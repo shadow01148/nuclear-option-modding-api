@@ -1,0 +1,327 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModdingApi.ChatCommandArgument
+  commentId: T:NuclearOption.ModdingApi.ChatCommandArgument
+  id: ChatCommandArgument
+  parent: NuclearOption.ModdingApi
+  children:
+  - NuclearOption.ModdingApi.ChatCommandArgument.#ctor(System.String,NuclearOption.ModdingApi.ChatArgumentType,System.Boolean)
+  - NuclearOption.ModdingApi.ChatCommandArgument.Choices
+  - NuclearOption.ModdingApi.ChatCommandArgument.FromChoices(System.String,System.String[],System.Boolean)
+  - NuclearOption.ModdingApi.ChatCommandArgument.Name
+  - NuclearOption.ModdingApi.ChatCommandArgument.Optional
+  - NuclearOption.ModdingApi.ChatCommandArgument.SuggestionFilter
+  - NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse(System.String,System.Boolean)
+  - NuclearOption.ModdingApi.ChatCommandArgument.Type
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandArgument
+  nameWithType: ChatCommandArgument
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public struct ChatCommandArgument
+    content.vb: Public Structure ChatCommandArgument
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.Name
+  commentId: F:NuclearOption.ModdingApi.ChatCommandArgument.Name
+  id: Name
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: ChatCommandArgument.Name
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.Name
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public string Name
+    return:
+      type: System.String
+    content.vb: Public Name As String
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.Type
+  commentId: F:NuclearOption.ModdingApi.ChatCommandArgument.Type
+  id: Type
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: Type
+  nameWithType: ChatCommandArgument.Type
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.Type
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public ChatArgumentType Type
+    return:
+      type: NuclearOption.ModdingApi.ChatArgumentType
+    content.vb: Public Type As ChatArgumentType
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.Optional
+  commentId: F:NuclearOption.ModdingApi.ChatCommandArgument.Optional
+  id: Optional
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: Optional
+  nameWithType: ChatCommandArgument.Optional
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.Optional
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool Optional
+    return:
+      type: System.Boolean
+    content.vb: Public [Optional] As Boolean
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.Choices
+  commentId: F:NuclearOption.ModdingApi.ChatCommandArgument.Choices
+  id: Choices
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: Choices
+  nameWithType: ChatCommandArgument.Choices
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.Choices
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public string[] Choices
+    return:
+      type: System.String[]
+    content.vb: Public Choices As String()
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.SuggestionFilter
+  commentId: F:NuclearOption.ModdingApi.ChatCommandArgument.SuggestionFilter
+  id: SuggestionFilter
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: SuggestionFilter
+  nameWithType: ChatCommandArgument.SuggestionFilter
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.SuggestionFilter
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public ChatSuggestionFilter SuggestionFilter
+    return:
+      type: NuclearOption.ModdingApi.ChatSuggestionFilter
+    content.vb: Public SuggestionFilter As ChatSuggestionFilter
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.#ctor(System.String,NuclearOption.ModdingApi.ChatArgumentType,System.Boolean)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandArgument.#ctor(System.String,NuclearOption.ModdingApi.ChatArgumentType,System.Boolean)
+  id: '#ctor(System.String,NuclearOption.ModdingApi.ChatArgumentType,System.Boolean)'
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandArgument(string, ChatArgumentType, bool)
+  nameWithType: ChatCommandArgument.ChatCommandArgument(string, ChatArgumentType, bool)
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.ChatCommandArgument(string, NuclearOption.ModdingApi.ChatArgumentType, bool)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public ChatCommandArgument(string name, ChatArgumentType type, bool optional = false)
+    parameters:
+    - id: name
+      type: System.String
+    - id: type
+      type: NuclearOption.ModdingApi.ChatArgumentType
+    - id: optional
+      type: System.Boolean
+    content.vb: Public Sub New(name As String, type As ChatArgumentType, [optional] As Boolean = False)
+  overload: NuclearOption.ModdingApi.ChatCommandArgument.#ctor*
+  nameWithType.vb: ChatCommandArgument.New(String, ChatArgumentType, Boolean)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandArgument.New(String, NuclearOption.ModdingApi.ChatArgumentType, Boolean)
+  name.vb: New(String, ChatArgumentType, Boolean)
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.FromChoices(System.String,System.String[],System.Boolean)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandArgument.FromChoices(System.String,System.String[],System.Boolean)
+  id: FromChoices(System.String,System.String[],System.Boolean)
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: FromChoices(string, string[], bool)
+  nameWithType: ChatCommandArgument.FromChoices(string, string[], bool)
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.FromChoices(string, string[], bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static ChatCommandArgument FromChoices(string name, string[] choices, bool optional = false)
+    parameters:
+    - id: name
+      type: System.String
+    - id: choices
+      type: System.String[]
+    - id: optional
+      type: System.Boolean
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandArgument
+    content.vb: Public Shared Function FromChoices(name As String, choices As String(), [optional] As Boolean = False) As ChatCommandArgument
+  overload: NuclearOption.ModdingApi.ChatCommandArgument.FromChoices*
+  nameWithType.vb: ChatCommandArgument.FromChoices(String, String(), Boolean)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandArgument.FromChoices(String, String(), Boolean)
+  name.vb: FromChoices(String, String(), Boolean)
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse(System.String,System.Boolean)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse(System.String,System.Boolean)
+  id: TrueFalse(System.String,System.Boolean)
+  parent: NuclearOption.ModdingApi.ChatCommandArgument
+  langs:
+  - csharp
+  - vb
+  name: TrueFalse(string, bool)
+  nameWithType: ChatCommandArgument.TrueFalse(string, bool)
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static ChatCommandArgument TrueFalse(string name, bool optional = false)
+    parameters:
+    - id: name
+      type: System.String
+    - id: optional
+      type: System.Boolean
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandArgument
+    content.vb: Public Shared Function TrueFalse(name As String, [optional] As Boolean = False) As ChatCommandArgument
+  overload: NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse*
+  nameWithType.vb: ChatCommandArgument.TrueFalse(String, Boolean)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse(String, Boolean)
+  name.vb: TrueFalse(String, Boolean)
+references:
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModdingApi.ChatArgumentType
+  commentId: T:NuclearOption.ModdingApi.ChatArgumentType
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatArgumentType.html
+  name: ChatArgumentType
+  nameWithType: ChatArgumentType
+  fullName: NuclearOption.ModdingApi.ChatArgumentType
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.ModdingApi.ChatSuggestionFilter
+  commentId: T:NuclearOption.ModdingApi.ChatSuggestionFilter
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatSuggestionFilter.html
+  name: ChatSuggestionFilter
+  nameWithType: ChatSuggestionFilter
+  fullName: NuclearOption.ModdingApi.ChatSuggestionFilter
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.#ctor*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandArgument.#ctor
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandArgument.html#NuclearOption_ModdingApi_ChatCommandArgument__ctor_System_String_NuclearOption_ModdingApi_ChatArgumentType_System_Boolean_
+  name: ChatCommandArgument
+  nameWithType: ChatCommandArgument.ChatCommandArgument
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.ChatCommandArgument
+  nameWithType.vb: ChatCommandArgument.New
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandArgument.New
+  name.vb: New
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.FromChoices*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandArgument.FromChoices
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandArgument.html#NuclearOption_ModdingApi_ChatCommandArgument_FromChoices_System_String_System_String___System_Boolean_
+  name: FromChoices
+  nameWithType: ChatCommandArgument.FromChoices
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.FromChoices
+- uid: NuclearOption.ModdingApi.ChatCommandArgument
+  commentId: T:NuclearOption.ModdingApi.ChatCommandArgument
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  name: ChatCommandArgument
+  nameWithType: ChatCommandArgument
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument
+- uid: NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandArgument.html#NuclearOption_ModdingApi_ChatCommandArgument_TrueFalse_System_String_System_Boolean_
+  name: TrueFalse
+  nameWithType: ChatCommandArgument.TrueFalse
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument.TrueFalse

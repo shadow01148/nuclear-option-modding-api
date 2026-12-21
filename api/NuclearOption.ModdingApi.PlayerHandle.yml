@@ -1,0 +1,1170 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModdingApi.PlayerHandle
+  commentId: T:NuclearOption.ModdingApi.PlayerHandle
+  id: PlayerHandle
+  parent: NuclearOption.ModdingApi
+  children:
+  - NuclearOption.ModdingApi.PlayerHandle.Equals(NuclearOption.ModdingApi.PlayerHandle)
+  - NuclearOption.ModdingApi.PlayerHandle.Equals(System.Object)
+  - NuclearOption.ModdingApi.PlayerHandle.FactionName
+  - NuclearOption.ModdingApi.PlayerHandle.GetAll(System.Collections.Generic.List{NuclearOption.ModdingApi.PlayerHandle})
+  - NuclearOption.ModdingApi.PlayerHandle.GetHashCode
+  - NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer
+  - NuclearOption.ModdingApi.PlayerHandle.IsHost
+  - NuclearOption.ModdingApi.PlayerHandle.Mention
+  - NuclearOption.ModdingApi.PlayerHandle.op_Equality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  - NuclearOption.ModdingApi.PlayerHandle.op_Inequality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  - NuclearOption.ModdingApi.PlayerHandle.PermissionLevel
+  - NuclearOption.ModdingApi.PlayerHandle.PlayerCount
+  - NuclearOption.ModdingApi.PlayerHandle.PlayerIndex
+  - NuclearOption.ModdingApi.PlayerHandle.PlayerJoined
+  - NuclearOption.ModdingApi.PlayerHandle.PlayerLeft
+  - NuclearOption.ModdingApi.PlayerHandle.PlayersCleared
+  - NuclearOption.ModdingApi.PlayerHandle.Score
+  - NuclearOption.ModdingApi.PlayerHandle.ServerTag
+  - NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel(NuclearOption.ModdingApi.PermissionLevel)
+  - NuclearOption.ModdingApi.PlayerHandle.SetServerTag(System.String)
+  - NuclearOption.ModdingApi.PlayerHandle.State
+  - NuclearOption.ModdingApi.PlayerHandle.SteamId
+  - NuclearOption.ModdingApi.PlayerHandle.TryFromArgument(System.String,NuclearOption.ModdingApi.PlayerHandle@)
+  - NuclearOption.ModdingApi.PlayerHandle.TryGet(System.UInt64,NuclearOption.ModdingApi.PlayerHandle@)
+  - NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex(System.Int32,NuclearOption.ModdingApi.PlayerHandle@)
+  - NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId(System.String,System.UInt64@)
+  langs:
+  - csharp
+  - vb
+  name: PlayerHandle
+  nameWithType: PlayerHandle
+  fullName: NuclearOption.ModdingApi.PlayerHandle
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public readonly struct PlayerHandle
+    content.vb: Public Structure PlayerHandle
+- uid: NuclearOption.ModdingApi.PlayerHandle.SteamId
+  commentId: F:NuclearOption.ModdingApi.PlayerHandle.SteamId
+  id: SteamId
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: SteamId
+  nameWithType: PlayerHandle.SteamId
+  fullName: NuclearOption.ModdingApi.PlayerHandle.SteamId
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public readonly ulong SteamId
+    return:
+      type: System.UInt64
+    content.vb: Public ReadOnly SteamId As ULong
+- uid: NuclearOption.ModdingApi.PlayerHandle.SetServerTag(System.String)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.SetServerTag(System.String)
+  id: SetServerTag(System.String)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: SetServerTag(string)
+  nameWithType: PlayerHandle.SetServerTag(string)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.SetServerTag(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool SetServerTag(string tag)
+    parameters:
+    - id: tag
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function SetServerTag(tag As String) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.SetServerTag*
+  nameWithType.vb: PlayerHandle.SetServerTag(String)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.SetServerTag(String)
+  name.vb: SetServerTag(String)
+- uid: NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel(NuclearOption.ModdingApi.PermissionLevel)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel(NuclearOption.ModdingApi.PermissionLevel)
+  id: SetPermissionLevel(NuclearOption.ModdingApi.PermissionLevel)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: SetPermissionLevel(PermissionLevel)
+  nameWithType: PlayerHandle.SetPermissionLevel(PermissionLevel)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel(NuclearOption.ModdingApi.PermissionLevel)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool SetPermissionLevel(PermissionLevel level)
+    parameters:
+    - id: level
+      type: NuclearOption.ModdingApi.PermissionLevel
+    return:
+      type: System.Boolean
+    content.vb: Public Function SetPermissionLevel(level As PermissionLevel) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel*
+- uid: NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer
+  id: GetInternalPlayer
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: GetInternalPlayer()
+  nameWithType: PlayerHandle.GetInternalPlayer()
+  fullName: NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public Player GetInternalPlayer()
+    return:
+      type: NuclearOption.Networking.Player
+    content.vb: Public Function GetInternalPlayer() As Player
+  overload: NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer*
+- uid: NuclearOption.ModdingApi.PlayerHandle.Equals(System.Object)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: Equals(object)
+  nameWithType: PlayerHandle.Equals(object)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.Equals(object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  example: []
+  syntax:
+    content: public override bool Equals(object obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.ValueType.Equals(System.Object)
+  overload: NuclearOption.ModdingApi.PlayerHandle.Equals*
+  nameWithType.vb: PlayerHandle.Equals(Object)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.Equals(Object)
+  name.vb: Equals(Object)
+- uid: NuclearOption.ModdingApi.PlayerHandle.Equals(NuclearOption.ModdingApi.PlayerHandle)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.Equals(NuclearOption.ModdingApi.PlayerHandle)
+  id: Equals(NuclearOption.ModdingApi.PlayerHandle)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: Equals(PlayerHandle)
+  nameWithType: PlayerHandle.Equals(PlayerHandle)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.Equals(NuclearOption.ModdingApi.PlayerHandle)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  example: []
+  syntax:
+    content: public bool Equals(PlayerHandle other)
+    parameters:
+    - id: other
+      type: NuclearOption.ModdingApi.PlayerHandle
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As PlayerHandle) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.Equals*
+- uid: NuclearOption.ModdingApi.PlayerHandle.GetHashCode
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.GetHashCode
+  id: GetHashCode
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: PlayerHandle.GetHashCode()
+  fullName: NuclearOption.ModdingApi.PlayerHandle.GetHashCode()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.ValueType.GetHashCode
+  overload: NuclearOption.ModdingApi.PlayerHandle.GetHashCode*
+- uid: NuclearOption.ModdingApi.PlayerHandle.op_Equality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.op_Equality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  id: op_Equality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: operator ==(PlayerHandle, PlayerHandle)
+  nameWithType: PlayerHandle.operator ==(PlayerHandle, PlayerHandle)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.operator ==(NuclearOption.ModdingApi.PlayerHandle, NuclearOption.ModdingApi.PlayerHandle)
+  type: Operator
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool operator ==(PlayerHandle a, PlayerHandle b)
+    parameters:
+    - id: a
+      type: NuclearOption.ModdingApi.PlayerHandle
+    - id: b
+      type: NuclearOption.ModdingApi.PlayerHandle
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(a As PlayerHandle, b As PlayerHandle) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.op_Equality*
+  nameWithType.vb: PlayerHandle.=(PlayerHandle, PlayerHandle)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.=(NuclearOption.ModdingApi.PlayerHandle, NuclearOption.ModdingApi.PlayerHandle)
+  name.vb: =(PlayerHandle, PlayerHandle)
+- uid: NuclearOption.ModdingApi.PlayerHandle.op_Inequality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.op_Inequality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  id: op_Inequality(NuclearOption.ModdingApi.PlayerHandle,NuclearOption.ModdingApi.PlayerHandle)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: operator !=(PlayerHandle, PlayerHandle)
+  nameWithType: PlayerHandle.operator !=(PlayerHandle, PlayerHandle)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.operator !=(NuclearOption.ModdingApi.PlayerHandle, NuclearOption.ModdingApi.PlayerHandle)
+  type: Operator
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool operator !=(PlayerHandle a, PlayerHandle b)
+    parameters:
+    - id: a
+      type: NuclearOption.ModdingApi.PlayerHandle
+    - id: b
+      type: NuclearOption.ModdingApi.PlayerHandle
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(a As PlayerHandle, b As PlayerHandle) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.op_Inequality*
+  nameWithType.vb: PlayerHandle.<>(PlayerHandle, PlayerHandle)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.<>(NuclearOption.ModdingApi.PlayerHandle, NuclearOption.ModdingApi.PlayerHandle)
+  name.vb: <>(PlayerHandle, PlayerHandle)
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryGet(System.UInt64,NuclearOption.ModdingApi.PlayerHandle@)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.TryGet(System.UInt64,NuclearOption.ModdingApi.PlayerHandle@)
+  id: TryGet(System.UInt64,NuclearOption.ModdingApi.PlayerHandle@)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: TryGet(ulong, out PlayerHandle)
+  nameWithType: PlayerHandle.TryGet(ulong, out PlayerHandle)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryGet(ulong, out NuclearOption.ModdingApi.PlayerHandle)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool TryGet(ulong steamId, out PlayerHandle player)
+    parameters:
+    - id: steamId
+      type: System.UInt64
+    - id: player
+      type: NuclearOption.ModdingApi.PlayerHandle
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryGet(steamId As ULong, player As PlayerHandle) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.TryGet*
+  nameWithType.vb: PlayerHandle.TryGet(ULong, PlayerHandle)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.TryGet(ULong, NuclearOption.ModdingApi.PlayerHandle)
+  name.vb: TryGet(ULong, PlayerHandle)
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex(System.Int32,NuclearOption.ModdingApi.PlayerHandle@)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex(System.Int32,NuclearOption.ModdingApi.PlayerHandle@)
+  id: TryGetByIndex(System.Int32,NuclearOption.ModdingApi.PlayerHandle@)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: TryGetByIndex(int, out PlayerHandle)
+  nameWithType: PlayerHandle.TryGetByIndex(int, out PlayerHandle)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex(int, out NuclearOption.ModdingApi.PlayerHandle)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool TryGetByIndex(int playerIndex, out PlayerHandle player)
+    parameters:
+    - id: playerIndex
+      type: System.Int32
+    - id: player
+      type: NuclearOption.ModdingApi.PlayerHandle
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryGetByIndex(playerIndex As Integer, player As PlayerHandle) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex*
+  nameWithType.vb: PlayerHandle.TryGetByIndex(Integer, PlayerHandle)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex(Integer, NuclearOption.ModdingApi.PlayerHandle)
+  name.vb: TryGetByIndex(Integer, PlayerHandle)
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId(System.String,System.UInt64@)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId(System.String,System.UInt64@)
+  id: TryParseSteamId(System.String,System.UInt64@)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: TryParseSteamId(string, out ulong)
+  nameWithType: PlayerHandle.TryParseSteamId(string, out ulong)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId(string, out ulong)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool TryParseSteamId(string text, out ulong steamId)
+    parameters:
+    - id: text
+      type: System.String
+    - id: steamId
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParseSteamId(text As String, steamId As ULong) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId*
+  nameWithType.vb: PlayerHandle.TryParseSteamId(String, ULong)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId(String, ULong)
+  name.vb: TryParseSteamId(String, ULong)
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryFromArgument(System.String,NuclearOption.ModdingApi.PlayerHandle@)
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.TryFromArgument(System.String,NuclearOption.ModdingApi.PlayerHandle@)
+  id: TryFromArgument(System.String,NuclearOption.ModdingApi.PlayerHandle@)
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: TryFromArgument(string, out PlayerHandle)
+  nameWithType: PlayerHandle.TryFromArgument(string, out PlayerHandle)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryFromArgument(string, out NuclearOption.ModdingApi.PlayerHandle)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool TryFromArgument(string argument, out PlayerHandle player)
+    parameters:
+    - id: argument
+      type: System.String
+    - id: player
+      type: NuclearOption.ModdingApi.PlayerHandle
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryFromArgument(argument As String, player As PlayerHandle) As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.TryFromArgument*
+  nameWithType.vb: PlayerHandle.TryFromArgument(String, PlayerHandle)
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.TryFromArgument(String, NuclearOption.ModdingApi.PlayerHandle)
+  name.vb: TryFromArgument(String, PlayerHandle)
+- uid: NuclearOption.ModdingApi.PlayerHandle.GetAll(System.Collections.Generic.List{NuclearOption.ModdingApi.PlayerHandle})
+  commentId: M:NuclearOption.ModdingApi.PlayerHandle.GetAll(System.Collections.Generic.List{NuclearOption.ModdingApi.PlayerHandle})
+  id: GetAll(System.Collections.Generic.List{NuclearOption.ModdingApi.PlayerHandle})
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: GetAll(List<PlayerHandle>)
+  nameWithType: PlayerHandle.GetAll(List<PlayerHandle>)
+  fullName: NuclearOption.ModdingApi.PlayerHandle.GetAll(System.Collections.Generic.List<NuclearOption.ModdingApi.PlayerHandle>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static void GetAll(List<PlayerHandle> results)
+    parameters:
+    - id: results
+      type: System.Collections.Generic.List{NuclearOption.ModdingApi.PlayerHandle}
+    content.vb: Public Shared Sub GetAll(results As List(Of PlayerHandle))
+  overload: NuclearOption.ModdingApi.PlayerHandle.GetAll*
+  nameWithType.vb: PlayerHandle.GetAll(List(Of PlayerHandle))
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.GetAll(System.Collections.Generic.List(Of NuclearOption.ModdingApi.PlayerHandle))
+  name.vb: GetAll(List(Of PlayerHandle))
+- uid: NuclearOption.ModdingApi.PlayerHandle.PlayerCount
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.PlayerCount
+  id: PlayerCount
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: PlayerCount
+  nameWithType: PlayerHandle.PlayerCount
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PlayerCount
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static int PlayerCount { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Shared ReadOnly Property PlayerCount As Integer
+  overload: NuclearOption.ModdingApi.PlayerHandle.PlayerCount*
+- uid: NuclearOption.ModdingApi.PlayerHandle.State
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.State
+  id: State
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: State
+  nameWithType: PlayerHandle.State
+  fullName: NuclearOption.ModdingApi.PlayerHandle.State
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public PlayerHandleState State { get; }
+    parameters: []
+    return:
+      type: NuclearOption.ModdingApi.PlayerHandleState
+    content.vb: Public ReadOnly Property State As PlayerHandleState
+  overload: NuclearOption.ModdingApi.PlayerHandle.State*
+- uid: NuclearOption.ModdingApi.PlayerHandle.Mention
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.Mention
+  id: Mention
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: Mention
+  nameWithType: PlayerHandle.Mention
+  fullName: NuclearOption.ModdingApi.PlayerHandle.Mention
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public string Mention { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property Mention As String
+  overload: NuclearOption.ModdingApi.PlayerHandle.Mention*
+- uid: NuclearOption.ModdingApi.PlayerHandle.PlayerIndex
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.PlayerIndex
+  id: PlayerIndex
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: PlayerIndex
+  nameWithType: PlayerHandle.PlayerIndex
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PlayerIndex
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public int PlayerIndex { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property PlayerIndex As Integer
+  overload: NuclearOption.ModdingApi.PlayerHandle.PlayerIndex*
+- uid: NuclearOption.ModdingApi.PlayerHandle.IsHost
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.IsHost
+  id: IsHost
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: IsHost
+  nameWithType: PlayerHandle.IsHost
+  fullName: NuclearOption.ModdingApi.PlayerHandle.IsHost
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool IsHost { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsHost As Boolean
+  overload: NuclearOption.ModdingApi.PlayerHandle.IsHost*
+- uid: NuclearOption.ModdingApi.PlayerHandle.ServerTag
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.ServerTag
+  id: ServerTag
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: ServerTag
+  nameWithType: PlayerHandle.ServerTag
+  fullName: NuclearOption.ModdingApi.PlayerHandle.ServerTag
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public string ServerTag { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property ServerTag As String
+  overload: NuclearOption.ModdingApi.PlayerHandle.ServerTag*
+- uid: NuclearOption.ModdingApi.PlayerHandle.PermissionLevel
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.PermissionLevel
+  id: PermissionLevel
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: PermissionLevel
+  nameWithType: PlayerHandle.PermissionLevel
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PermissionLevel
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public PermissionLevel PermissionLevel { get; }
+    parameters: []
+    return:
+      type: NuclearOption.ModdingApi.PermissionLevel
+    content.vb: Public ReadOnly Property PermissionLevel As PermissionLevel
+  overload: NuclearOption.ModdingApi.PlayerHandle.PermissionLevel*
+- uid: NuclearOption.ModdingApi.PlayerHandle.FactionName
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.FactionName
+  id: FactionName
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: FactionName
+  nameWithType: PlayerHandle.FactionName
+  fullName: NuclearOption.ModdingApi.PlayerHandle.FactionName
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public string FactionName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property FactionName As String
+  overload: NuclearOption.ModdingApi.PlayerHandle.FactionName*
+- uid: NuclearOption.ModdingApi.PlayerHandle.Score
+  commentId: P:NuclearOption.ModdingApi.PlayerHandle.Score
+  id: Score
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: Score
+  nameWithType: PlayerHandle.Score
+  fullName: NuclearOption.ModdingApi.PlayerHandle.Score
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public float Score { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property Score As Single
+  overload: NuclearOption.ModdingApi.PlayerHandle.Score*
+- uid: NuclearOption.ModdingApi.PlayerHandle.PlayerJoined
+  commentId: E:NuclearOption.ModdingApi.PlayerHandle.PlayerJoined
+  id: PlayerJoined
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: PlayerJoined
+  nameWithType: PlayerHandle.PlayerJoined
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PlayerJoined
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static event Action<PlayerHandle> PlayerJoined
+    return:
+      type: System.Action{NuclearOption.ModdingApi.PlayerHandle}
+    content.vb: Public Shared Event PlayerJoined As Action(Of PlayerHandle)
+- uid: NuclearOption.ModdingApi.PlayerHandle.PlayerLeft
+  commentId: E:NuclearOption.ModdingApi.PlayerHandle.PlayerLeft
+  id: PlayerLeft
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: PlayerLeft
+  nameWithType: PlayerHandle.PlayerLeft
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PlayerLeft
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static event Action<PlayerHandle> PlayerLeft
+    return:
+      type: System.Action{NuclearOption.ModdingApi.PlayerHandle}
+    content.vb: Public Shared Event PlayerLeft As Action(Of PlayerHandle)
+- uid: NuclearOption.ModdingApi.PlayerHandle.PlayersCleared
+  commentId: E:NuclearOption.ModdingApi.PlayerHandle.PlayersCleared
+  id: PlayersCleared
+  parent: NuclearOption.ModdingApi.PlayerHandle
+  langs:
+  - csharp
+  - vb
+  name: PlayersCleared
+  nameWithType: PlayerHandle.PlayersCleared
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PlayersCleared
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static event Action PlayersCleared
+    return:
+      type: System.Action
+    content.vb: Public Shared Event PlayersCleared As Action
+references:
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModdingApi.PlayerHandle.SetServerTag*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.SetServerTag
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_SetServerTag_System_String_
+  name: SetServerTag
+  nameWithType: PlayerHandle.SetServerTag
+  fullName: NuclearOption.ModdingApi.PlayerHandle.SetServerTag
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_SetPermissionLevel_NuclearOption_ModdingApi_PermissionLevel_
+  name: SetPermissionLevel
+  nameWithType: PlayerHandle.SetPermissionLevel
+  fullName: NuclearOption.ModdingApi.PlayerHandle.SetPermissionLevel
+- uid: NuclearOption.ModdingApi.PermissionLevel
+  commentId: T:NuclearOption.ModdingApi.PermissionLevel
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.PermissionLevel.html
+  name: PermissionLevel
+  nameWithType: PermissionLevel
+  fullName: NuclearOption.ModdingApi.PermissionLevel
+- uid: NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_GetInternalPlayer
+  name: GetInternalPlayer
+  nameWithType: PlayerHandle.GetInternalPlayer
+  fullName: NuclearOption.ModdingApi.PlayerHandle.GetInternalPlayer
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: )
+- uid: NuclearOption.ModdingApi.PlayerHandle.Equals*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.Equals
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_Equals_System_Object_
+  name: Equals
+  nameWithType: PlayerHandle.Equals
+  fullName: NuclearOption.ModdingApi.PlayerHandle.Equals
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: NuclearOption.ModdingApi.PlayerHandle
+  commentId: T:NuclearOption.ModdingApi.PlayerHandle
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html
+  name: PlayerHandle
+  nameWithType: PlayerHandle
+  fullName: NuclearOption.ModdingApi.PlayerHandle
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.ModdingApi.PlayerHandle.GetHashCode*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.GetHashCode
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_GetHashCode
+  name: GetHashCode
+  nameWithType: PlayerHandle.GetHashCode
+  fullName: NuclearOption.ModdingApi.PlayerHandle.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.ModdingApi.PlayerHandle.op_Equality*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.op_Equality
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_op_Equality_NuclearOption_ModdingApi_PlayerHandle_NuclearOption_ModdingApi_PlayerHandle_
+  name: operator ==
+  nameWithType: PlayerHandle.operator ==
+  fullName: NuclearOption.ModdingApi.PlayerHandle.operator ==
+  nameWithType.vb: PlayerHandle.=
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: NuclearOption.ModdingApi.PlayerHandle.op_Equality*
+    name: ==
+    isExternal: true
+    href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_op_Equality_NuclearOption_ModdingApi_PlayerHandle_NuclearOption_ModdingApi_PlayerHandle_
+- uid: NuclearOption.ModdingApi.PlayerHandle.op_Inequality*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.op_Inequality
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_op_Inequality_NuclearOption_ModdingApi_PlayerHandle_NuclearOption_ModdingApi_PlayerHandle_
+  name: operator !=
+  nameWithType: PlayerHandle.operator !=
+  fullName: NuclearOption.ModdingApi.PlayerHandle.operator !=
+  nameWithType.vb: PlayerHandle.<>
+  fullName.vb: NuclearOption.ModdingApi.PlayerHandle.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: NuclearOption.ModdingApi.PlayerHandle.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_op_Inequality_NuclearOption_ModdingApi_PlayerHandle_NuclearOption_ModdingApi_PlayerHandle_
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryGet*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.TryGet
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_TryGet_System_UInt64_NuclearOption_ModdingApi_PlayerHandle__
+  name: TryGet
+  nameWithType: PlayerHandle.TryGet
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryGet
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_TryGetByIndex_System_Int32_NuclearOption_ModdingApi_PlayerHandle__
+  name: TryGetByIndex
+  nameWithType: PlayerHandle.TryGetByIndex
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryGetByIndex
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_TryParseSteamId_System_String_System_UInt64__
+  name: TryParseSteamId
+  nameWithType: PlayerHandle.TryParseSteamId
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryParseSteamId
+- uid: NuclearOption.ModdingApi.PlayerHandle.TryFromArgument*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.TryFromArgument
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_TryFromArgument_System_String_NuclearOption_ModdingApi_PlayerHandle__
+  name: TryFromArgument
+  nameWithType: PlayerHandle.TryFromArgument
+  fullName: NuclearOption.ModdingApi.PlayerHandle.TryFromArgument
+- uid: NuclearOption.ModdingApi.PlayerHandle.GetAll*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.GetAll
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_GetAll_System_Collections_Generic_List_NuclearOption_ModdingApi_PlayerHandle__
+  name: GetAll
+  nameWithType: PlayerHandle.GetAll
+  fullName: NuclearOption.ModdingApi.PlayerHandle.GetAll
+- uid: System.Collections.Generic.List{NuclearOption.ModdingApi.PlayerHandle}
+  commentId: T:System.Collections.Generic.List{NuclearOption.ModdingApi.PlayerHandle}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.ModdingApi.PlayerHandle.html
+  name: List<PlayerHandle>
+  nameWithType: List<PlayerHandle>
+  fullName: System.Collections.Generic.List<NuclearOption.ModdingApi.PlayerHandle>
+  nameWithType.vb: List(Of PlayerHandle)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.ModdingApi.PlayerHandle)
+  name.vb: List(Of PlayerHandle)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.ModdingApi.PlayerHandle
+    name: PlayerHandle
+    isExternal: true
+    href: NuclearOption.ModdingApi.PlayerHandle.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.ModdingApi.PlayerHandle
+    name: PlayerHandle
+    isExternal: true
+    href: NuclearOption.ModdingApi.PlayerHandle.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.ModdingApi.PlayerHandle.PlayerCount*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.PlayerCount
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_PlayerCount
+  name: PlayerCount
+  nameWithType: PlayerHandle.PlayerCount
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PlayerCount
+- uid: NuclearOption.ModdingApi.PlayerHandle.State*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.State
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_State
+  name: State
+  nameWithType: PlayerHandle.State
+  fullName: NuclearOption.ModdingApi.PlayerHandle.State
+- uid: NuclearOption.ModdingApi.PlayerHandleState
+  commentId: T:NuclearOption.ModdingApi.PlayerHandleState
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandleState.html
+  name: PlayerHandleState
+  nameWithType: PlayerHandleState
+  fullName: NuclearOption.ModdingApi.PlayerHandleState
+- uid: NuclearOption.ModdingApi.PlayerHandle.Mention*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.Mention
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_Mention
+  name: Mention
+  nameWithType: PlayerHandle.Mention
+  fullName: NuclearOption.ModdingApi.PlayerHandle.Mention
+- uid: NuclearOption.ModdingApi.PlayerHandle.PlayerIndex*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.PlayerIndex
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_PlayerIndex
+  name: PlayerIndex
+  nameWithType: PlayerHandle.PlayerIndex
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PlayerIndex
+- uid: NuclearOption.ModdingApi.PlayerHandle.IsHost*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.IsHost
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_IsHost
+  name: IsHost
+  nameWithType: PlayerHandle.IsHost
+  fullName: NuclearOption.ModdingApi.PlayerHandle.IsHost
+- uid: NuclearOption.ModdingApi.PlayerHandle.ServerTag*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.ServerTag
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_ServerTag
+  name: ServerTag
+  nameWithType: PlayerHandle.ServerTag
+  fullName: NuclearOption.ModdingApi.PlayerHandle.ServerTag
+- uid: NuclearOption.ModdingApi.PlayerHandle.PermissionLevel*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.PermissionLevel
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_PermissionLevel
+  name: PermissionLevel
+  nameWithType: PlayerHandle.PermissionLevel
+  fullName: NuclearOption.ModdingApi.PlayerHandle.PermissionLevel
+- uid: NuclearOption.ModdingApi.PlayerHandle.FactionName*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.FactionName
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_FactionName
+  name: FactionName
+  nameWithType: PlayerHandle.FactionName
+  fullName: NuclearOption.ModdingApi.PlayerHandle.FactionName
+- uid: NuclearOption.ModdingApi.PlayerHandle.Score*
+  commentId: Overload:NuclearOption.ModdingApi.PlayerHandle.Score
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html#NuclearOption_ModdingApi_PlayerHandle_Score
+  name: Score
+  nameWithType: PlayerHandle.Score
+  fullName: NuclearOption.ModdingApi.PlayerHandle.Score
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Action{NuclearOption.ModdingApi.PlayerHandle}
+  commentId: T:System.Action{NuclearOption.ModdingApi.PlayerHandle}
+  parent: System
+  definition: System.Action`1
+  href: NuclearOption.ModdingApi.PlayerHandle.html
+  name: Action<PlayerHandle>
+  nameWithType: Action<PlayerHandle>
+  fullName: System.Action<NuclearOption.ModdingApi.PlayerHandle>
+  nameWithType.vb: Action(Of PlayerHandle)
+  fullName.vb: System.Action(Of NuclearOption.ModdingApi.PlayerHandle)
+  name.vb: Action(Of PlayerHandle)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.ModdingApi.PlayerHandle
+    name: PlayerHandle
+    isExternal: true
+    href: NuclearOption.ModdingApi.PlayerHandle.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.ModdingApi.PlayerHandle
+    name: PlayerHandle
+    isExternal: true
+    href: NuclearOption.ModdingApi.PlayerHandle.html
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Action
+  commentId: T:System.Action
+  parent: System
+  isExternal: true
+  name: Action
+  nameWithType: Action
+  fullName: System.Action

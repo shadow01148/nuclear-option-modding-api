@@ -1,0 +1,375 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModdingApi.ChatCommands
+  commentId: T:NuclearOption.ModdingApi.ChatCommands
+  id: ChatCommands
+  parent: NuclearOption.ModdingApi
+  children:
+  - NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  - NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  - NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  - NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  - NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand(System.String)
+  - NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand(System.String)
+  langs:
+  - csharp
+  - vb
+  name: ChatCommands
+  nameWithType: ChatCommands
+  fullName: NuclearOption.ModdingApi.ChatCommands
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static class ChatCommands
+    content.vb: Public Module ChatCommands
+  inheritance:
+  - System.Object
+- uid: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  commentId: M:NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  id: RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  parent: NuclearOption.ModdingApi.ChatCommands
+  langs:
+  - csharp
+  - vb
+  name: RegisterServerCommand(string, string, ChatCommandCallback, ChatCommandArgument[], PermissionLevel, string[])
+  nameWithType: ChatCommands.RegisterServerCommand(string, string, ChatCommandCallback, ChatCommandArgument[], PermissionLevel, string[])
+  fullName: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(string, string, NuclearOption.ModdingApi.ChatCommandCallback, NuclearOption.ModdingApi.ChatCommandArgument[], NuclearOption.ModdingApi.PermissionLevel, string[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool RegisterServerCommand(string name, string description, ChatCommandCallback callback, ChatCommandArgument[] arguments = null, PermissionLevel requiredPermission = PermissionLevel.Player, string[] aliases = null)
+    parameters:
+    - id: name
+      type: System.String
+    - id: description
+      type: System.String
+    - id: callback
+      type: NuclearOption.ModdingApi.ChatCommandCallback
+    - id: arguments
+      type: NuclearOption.ModdingApi.ChatCommandArgument[]
+    - id: requiredPermission
+      type: NuclearOption.ModdingApi.PermissionLevel
+    - id: aliases
+      type: System.String[]
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function RegisterServerCommand(name As String, description As String, callback As ChatCommandCallback, arguments As ChatCommandArgument() = Nothing, requiredPermission As PermissionLevel = PermissionLevel.Player, aliases As String() = Nothing) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand*
+  nameWithType.vb: ChatCommands.RegisterServerCommand(String, String, ChatCommandCallback, ChatCommandArgument(), PermissionLevel, String())
+  fullName.vb: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(String, String, NuclearOption.ModdingApi.ChatCommandCallback, NuclearOption.ModdingApi.ChatCommandArgument(), NuclearOption.ModdingApi.PermissionLevel, String())
+  name.vb: RegisterServerCommand(String, String, ChatCommandCallback, ChatCommandArgument(), PermissionLevel, String())
+- uid: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  commentId: M:NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  id: RegisterServerCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[])
+  parent: NuclearOption.ModdingApi.ChatCommands
+  langs:
+  - csharp
+  - vb
+  name: RegisterServerCommand(string, string, ChatCommandAsyncCallback, ChatCommandArgument[], PermissionLevel, string[])
+  nameWithType: ChatCommands.RegisterServerCommand(string, string, ChatCommandAsyncCallback, ChatCommandArgument[], PermissionLevel, string[])
+  fullName: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(string, string, NuclearOption.ModdingApi.ChatCommandAsyncCallback, NuclearOption.ModdingApi.ChatCommandArgument[], NuclearOption.ModdingApi.PermissionLevel, string[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool RegisterServerCommand(string name, string description, ChatCommandAsyncCallback callback, ChatCommandArgument[] arguments = null, PermissionLevel requiredPermission = PermissionLevel.Player, string[] aliases = null)
+    parameters:
+    - id: name
+      type: System.String
+    - id: description
+      type: System.String
+    - id: callback
+      type: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+    - id: arguments
+      type: NuclearOption.ModdingApi.ChatCommandArgument[]
+    - id: requiredPermission
+      type: NuclearOption.ModdingApi.PermissionLevel
+    - id: aliases
+      type: System.String[]
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function RegisterServerCommand(name As String, description As String, callback As ChatCommandAsyncCallback, arguments As ChatCommandArgument() = Nothing, requiredPermission As PermissionLevel = PermissionLevel.Player, aliases As String() = Nothing) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand*
+  nameWithType.vb: ChatCommands.RegisterServerCommand(String, String, ChatCommandAsyncCallback, ChatCommandArgument(), PermissionLevel, String())
+  fullName.vb: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand(String, String, NuclearOption.ModdingApi.ChatCommandAsyncCallback, NuclearOption.ModdingApi.ChatCommandArgument(), NuclearOption.ModdingApi.PermissionLevel, String())
+  name.vb: RegisterServerCommand(String, String, ChatCommandAsyncCallback, ChatCommandArgument(), PermissionLevel, String())
+- uid: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  commentId: M:NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  id: RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  parent: NuclearOption.ModdingApi.ChatCommands
+  langs:
+  - csharp
+  - vb
+  name: RegisterClientCommand(string, string, ChatCommandCallback, ChatCommandArgument[], string[])
+  nameWithType: ChatCommands.RegisterClientCommand(string, string, ChatCommandCallback, ChatCommandArgument[], string[])
+  fullName: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(string, string, NuclearOption.ModdingApi.ChatCommandCallback, NuclearOption.ModdingApi.ChatCommandArgument[], string[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool RegisterClientCommand(string name, string description, ChatCommandCallback callback, ChatCommandArgument[] arguments = null, string[] aliases = null)
+    parameters:
+    - id: name
+      type: System.String
+    - id: description
+      type: System.String
+    - id: callback
+      type: NuclearOption.ModdingApi.ChatCommandCallback
+    - id: arguments
+      type: NuclearOption.ModdingApi.ChatCommandArgument[]
+    - id: aliases
+      type: System.String[]
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function RegisterClientCommand(name As String, description As String, callback As ChatCommandCallback, arguments As ChatCommandArgument() = Nothing, aliases As String() = Nothing) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand*
+  nameWithType.vb: ChatCommands.RegisterClientCommand(String, String, ChatCommandCallback, ChatCommandArgument(), String())
+  fullName.vb: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(String, String, NuclearOption.ModdingApi.ChatCommandCallback, NuclearOption.ModdingApi.ChatCommandArgument(), String())
+  name.vb: RegisterClientCommand(String, String, ChatCommandCallback, ChatCommandArgument(), String())
+- uid: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  commentId: M:NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  id: RegisterClientCommand(System.String,System.String,NuclearOption.ModdingApi.ChatCommandAsyncCallback,NuclearOption.ModdingApi.ChatCommandArgument[],System.String[])
+  parent: NuclearOption.ModdingApi.ChatCommands
+  langs:
+  - csharp
+  - vb
+  name: RegisterClientCommand(string, string, ChatCommandAsyncCallback, ChatCommandArgument[], string[])
+  nameWithType: ChatCommands.RegisterClientCommand(string, string, ChatCommandAsyncCallback, ChatCommandArgument[], string[])
+  fullName: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(string, string, NuclearOption.ModdingApi.ChatCommandAsyncCallback, NuclearOption.ModdingApi.ChatCommandArgument[], string[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool RegisterClientCommand(string name, string description, ChatCommandAsyncCallback callback, ChatCommandArgument[] arguments = null, string[] aliases = null)
+    parameters:
+    - id: name
+      type: System.String
+    - id: description
+      type: System.String
+    - id: callback
+      type: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+    - id: arguments
+      type: NuclearOption.ModdingApi.ChatCommandArgument[]
+    - id: aliases
+      type: System.String[]
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function RegisterClientCommand(name As String, description As String, callback As ChatCommandAsyncCallback, arguments As ChatCommandArgument() = Nothing, aliases As String() = Nothing) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand*
+  nameWithType.vb: ChatCommands.RegisterClientCommand(String, String, ChatCommandAsyncCallback, ChatCommandArgument(), String())
+  fullName.vb: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand(String, String, NuclearOption.ModdingApi.ChatCommandAsyncCallback, NuclearOption.ModdingApi.ChatCommandArgument(), String())
+  name.vb: RegisterClientCommand(String, String, ChatCommandAsyncCallback, ChatCommandArgument(), String())
+- uid: NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand(System.String)
+  commentId: M:NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand(System.String)
+  id: UnregisterServerCommand(System.String)
+  parent: NuclearOption.ModdingApi.ChatCommands
+  langs:
+  - csharp
+  - vb
+  name: UnregisterServerCommand(string)
+  nameWithType: ChatCommands.UnregisterServerCommand(string)
+  fullName: NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool UnregisterServerCommand(string name)
+    parameters:
+    - id: name
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function UnregisterServerCommand(name As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand*
+  nameWithType.vb: ChatCommands.UnregisterServerCommand(String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand(String)
+  name.vb: UnregisterServerCommand(String)
+- uid: NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand(System.String)
+  commentId: M:NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand(System.String)
+  id: UnregisterClientCommand(System.String)
+  parent: NuclearOption.ModdingApi.ChatCommands
+  langs:
+  - csharp
+  - vb
+  name: UnregisterClientCommand(string)
+  nameWithType: ChatCommands.UnregisterClientCommand(string)
+  fullName: NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public static bool UnregisterClientCommand(string name)
+    parameters:
+    - id: name
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function UnregisterClientCommand(name As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand*
+  nameWithType.vb: ChatCommands.UnregisterClientCommand(String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand(String)
+  name.vb: UnregisterClientCommand(String)
+references:
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommands.html#NuclearOption_ModdingApi_ChatCommands_RegisterServerCommand_System_String_System_String_NuclearOption_ModdingApi_ChatCommandCallback_NuclearOption_ModdingApi_ChatCommandArgument___NuclearOption_ModdingApi_PermissionLevel_System_String___
+  name: RegisterServerCommand
+  nameWithType: ChatCommands.RegisterServerCommand
+  fullName: NuclearOption.ModdingApi.ChatCommands.RegisterServerCommand
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.ModdingApi.ChatCommandCallback
+  commentId: T:NuclearOption.ModdingApi.ChatCommandCallback
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandCallback.html
+  name: ChatCommandCallback
+  nameWithType: ChatCommandCallback
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback
+- uid: NuclearOption.ModdingApi.ChatCommandArgument[]
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  name: ChatCommandArgument[]
+  nameWithType: ChatCommandArgument[]
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument[]
+  nameWithType.vb: ChatCommandArgument()
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandArgument()
+  name.vb: ChatCommandArgument()
+  spec.csharp:
+  - uid: NuclearOption.ModdingApi.ChatCommandArgument
+    name: ChatCommandArgument
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: NuclearOption.ModdingApi.ChatCommandArgument
+    name: ChatCommandArgument
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  - name: (
+  - name: )
+- uid: NuclearOption.ModdingApi.PermissionLevel
+  commentId: T:NuclearOption.ModdingApi.PermissionLevel
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.PermissionLevel.html
+  name: PermissionLevel
+  nameWithType: PermissionLevel
+  fullName: NuclearOption.ModdingApi.PermissionLevel
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  commentId: T:NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandAsyncCallback.html
+  name: ChatCommandAsyncCallback
+  nameWithType: ChatCommandAsyncCallback
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+- uid: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommands.html#NuclearOption_ModdingApi_ChatCommands_RegisterClientCommand_System_String_System_String_NuclearOption_ModdingApi_ChatCommandCallback_NuclearOption_ModdingApi_ChatCommandArgument___System_String___
+  name: RegisterClientCommand
+  nameWithType: ChatCommands.RegisterClientCommand
+  fullName: NuclearOption.ModdingApi.ChatCommands.RegisterClientCommand
+- uid: NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommands.html#NuclearOption_ModdingApi_ChatCommands_UnregisterServerCommand_System_String_
+  name: UnregisterServerCommand
+  nameWithType: ChatCommands.UnregisterServerCommand
+  fullName: NuclearOption.ModdingApi.ChatCommands.UnregisterServerCommand
+- uid: NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommands.html#NuclearOption_ModdingApi_ChatCommands_UnregisterClientCommand_System_String_
+  name: UnregisterClientCommand
+  nameWithType: ChatCommands.UnregisterClientCommand
+  fullName: NuclearOption.ModdingApi.ChatCommands.UnregisterClientCommand

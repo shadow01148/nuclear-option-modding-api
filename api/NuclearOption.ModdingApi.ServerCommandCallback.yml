@@ -1,0 +1,326 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModdingApi.ServerCommandCallback
+  commentId: T:NuclearOption.ModdingApi.ServerCommandCallback
+  id: ServerCommandCallback
+  parent: NuclearOption.ModdingApi
+  children:
+  - NuclearOption.ModdingApi.ServerCommandCallback.#ctor(System.Object,System.IntPtr)
+  - NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke(System.Collections.Generic.IReadOnlyList{System.String},System.AsyncCallback,System.Object)
+  - NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke(System.IAsyncResult)
+  - NuclearOption.ModdingApi.ServerCommandCallback.Invoke(System.Collections.Generic.IReadOnlyList{System.String})
+  langs:
+  - csharp
+  - vb
+  name: ServerCommandCallback
+  nameWithType: ServerCommandCallback
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback
+  type: Delegate
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public delegate CommandResponse ServerCommandCallback(IReadOnlyList<string> arguments)
+    parameters:
+    - id: arguments
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    return:
+      type: NuclearOption.ModdingApi.CommandResponse
+    content.vb: Public Delegate Function ServerCommandCallback(arguments As IReadOnlyList(Of String)) As CommandResponse
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.#ctor(System.Object,System.IntPtr)
+  commentId: M:NuclearOption.ModdingApi.ServerCommandCallback.#ctor(System.Object,System.IntPtr)
+  id: '#ctor(System.Object,System.IntPtr)'
+  parent: NuclearOption.ModdingApi.ServerCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: ServerCommandCallback(object, IntPtr)
+  nameWithType: ServerCommandCallback.ServerCommandCallback(object, IntPtr)
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.ServerCommandCallback(object, System.IntPtr)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public ServerCommandCallback(object @object, IntPtr method)
+    parameters:
+    - id: object
+      type: System.Object
+    - id: method
+      type: System.IntPtr
+    content.vb: Public Sub New([object] As Object, method As IntPtr)
+  overload: NuclearOption.ModdingApi.ServerCommandCallback.#ctor*
+  nameWithType.vb: ServerCommandCallback.New(Object, IntPtr)
+  fullName.vb: NuclearOption.ModdingApi.ServerCommandCallback.New(Object, System.IntPtr)
+  name.vb: New(Object, IntPtr)
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.Invoke(System.Collections.Generic.IReadOnlyList{System.String})
+  commentId: M:NuclearOption.ModdingApi.ServerCommandCallback.Invoke(System.Collections.Generic.IReadOnlyList{System.String})
+  id: Invoke(System.Collections.Generic.IReadOnlyList{System.String})
+  parent: NuclearOption.ModdingApi.ServerCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: Invoke(IReadOnlyList<string>)
+  nameWithType: ServerCommandCallback.Invoke(IReadOnlyList<string>)
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.Invoke(System.Collections.Generic.IReadOnlyList<string>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual CommandResponse Invoke(IReadOnlyList<string> arguments)
+    parameters:
+    - id: arguments
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    return:
+      type: NuclearOption.ModdingApi.CommandResponse
+    content.vb: Public Overridable Function Invoke(arguments As IReadOnlyList(Of String)) As CommandResponse
+  overload: NuclearOption.ModdingApi.ServerCommandCallback.Invoke*
+  nameWithType.vb: ServerCommandCallback.Invoke(IReadOnlyList(Of String))
+  fullName.vb: NuclearOption.ModdingApi.ServerCommandCallback.Invoke(System.Collections.Generic.IReadOnlyList(Of String))
+  name.vb: Invoke(IReadOnlyList(Of String))
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke(System.Collections.Generic.IReadOnlyList{System.String},System.AsyncCallback,System.Object)
+  commentId: M:NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke(System.Collections.Generic.IReadOnlyList{System.String},System.AsyncCallback,System.Object)
+  id: BeginInvoke(System.Collections.Generic.IReadOnlyList{System.String},System.AsyncCallback,System.Object)
+  parent: NuclearOption.ModdingApi.ServerCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: BeginInvoke(IReadOnlyList<string>, AsyncCallback, object)
+  nameWithType: ServerCommandCallback.BeginInvoke(IReadOnlyList<string>, AsyncCallback, object)
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke(System.Collections.Generic.IReadOnlyList<string>, System.AsyncCallback, object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual IAsyncResult BeginInvoke(IReadOnlyList<string> arguments, AsyncCallback callback, object @object)
+    parameters:
+    - id: arguments
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    - id: callback
+      type: System.AsyncCallback
+    - id: object
+      type: System.Object
+    return:
+      type: System.IAsyncResult
+    content.vb: Public Overridable Function BeginInvoke(arguments As IReadOnlyList(Of String), callback As AsyncCallback, [object] As Object) As IAsyncResult
+  overload: NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke*
+  nameWithType.vb: ServerCommandCallback.BeginInvoke(IReadOnlyList(Of String), AsyncCallback, Object)
+  fullName.vb: NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke(System.Collections.Generic.IReadOnlyList(Of String), System.AsyncCallback, Object)
+  name.vb: BeginInvoke(IReadOnlyList(Of String), AsyncCallback, Object)
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke(System.IAsyncResult)
+  commentId: M:NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke(System.IAsyncResult)
+  id: EndInvoke(System.IAsyncResult)
+  parent: NuclearOption.ModdingApi.ServerCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: EndInvoke(IAsyncResult)
+  nameWithType: ServerCommandCallback.EndInvoke(IAsyncResult)
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke(System.IAsyncResult)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual CommandResponse EndInvoke(IAsyncResult result)
+    parameters:
+    - id: result
+      type: System.IAsyncResult
+    return:
+      type: NuclearOption.ModdingApi.CommandResponse
+    content.vb: Public Overridable Function EndInvoke(result As IAsyncResult) As CommandResponse
+  overload: NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke*
+references:
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.ModdingApi.CommandResponse
+  commentId: T:NuclearOption.ModdingApi.CommandResponse
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.CommandResponse.html
+  name: CommandResponse
+  nameWithType: CommandResponse
+  fullName: NuclearOption.ModdingApi.CommandResponse
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.#ctor*
+  commentId: Overload:NuclearOption.ModdingApi.ServerCommandCallback.#ctor
+  isExternal: true
+  href: NuclearOption.ModdingApi.ServerCommandCallback.html#NuclearOption_ModdingApi_ServerCommandCallback__ctor_System_Object_System_IntPtr_
+  name: ServerCommandCallback
+  nameWithType: ServerCommandCallback.ServerCommandCallback
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.ServerCommandCallback
+  nameWithType.vb: ServerCommandCallback.New
+  fullName.vb: NuclearOption.ModdingApi.ServerCommandCallback.New
+  name.vb: New
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IntPtr
+  commentId: T:System.IntPtr
+  parent: System
+  isExternal: true
+  name: IntPtr
+  nameWithType: IntPtr
+  fullName: System.IntPtr
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.Invoke*
+  commentId: Overload:NuclearOption.ModdingApi.ServerCommandCallback.Invoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ServerCommandCallback.html#NuclearOption_ModdingApi_ServerCommandCallback_Invoke_System_Collections_Generic_IReadOnlyList_System_String__
+  name: Invoke
+  nameWithType: ServerCommandCallback.Invoke
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.Invoke
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke*
+  commentId: Overload:NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ServerCommandCallback.html#NuclearOption_ModdingApi_ServerCommandCallback_BeginInvoke_System_Collections_Generic_IReadOnlyList_System_String__System_AsyncCallback_System_Object_
+  name: BeginInvoke
+  nameWithType: ServerCommandCallback.BeginInvoke
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.BeginInvoke
+- uid: System.AsyncCallback
+  commentId: T:System.AsyncCallback
+  parent: System
+  isExternal: true
+  name: AsyncCallback
+  nameWithType: AsyncCallback
+  fullName: System.AsyncCallback
+- uid: System.IAsyncResult
+  commentId: T:System.IAsyncResult
+  parent: System
+  isExternal: true
+  name: IAsyncResult
+  nameWithType: IAsyncResult
+  fullName: System.IAsyncResult
+- uid: NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke*
+  commentId: Overload:NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ServerCommandCallback.html#NuclearOption_ModdingApi_ServerCommandCallback_EndInvoke_System_IAsyncResult_
+  name: EndInvoke
+  nameWithType: ServerCommandCallback.EndInvoke
+  fullName: NuclearOption.ModdingApi.ServerCommandCallback.EndInvoke

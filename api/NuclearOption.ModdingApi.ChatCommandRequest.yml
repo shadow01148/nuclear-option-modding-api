@@ -1,0 +1,669 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModdingApi.ChatCommandRequest
+  commentId: T:NuclearOption.ModdingApi.ChatCommandRequest
+  id: ChatCommandRequest
+  parent: NuclearOption.ModdingApi
+  children:
+  - NuclearOption.ModdingApi.ChatCommandRequest.Args
+  - NuclearOption.ModdingApi.ChatCommandRequest.CommandName
+  - NuclearOption.ModdingApi.ChatCommandRequest.IsServer
+  - NuclearOption.ModdingApi.ChatCommandRequest.RawArgs
+  - NuclearOption.ModdingApi.ChatCommandRequest.Sender
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex(System.String,System.Int32@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(System.Int32,System.Single@,System.String@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(System.String,System.Single@,System.String@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(System.Int32,System.Int32@,System.String@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(System.String,System.Int32@,System.String@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(System.Int32,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(System.String,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(System.Int32,System.UInt64@,System.String@)
+  - NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(System.String,System.UInt64@,System.String@)
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandRequest
+  nameWithType: ChatCommandRequest
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public sealed class ChatCommandRequest
+    content.vb: Public NotInheritable Class ChatCommandRequest
+  inheritance:
+  - System.Object
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(System.Int32,System.UInt64@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(System.Int32,System.UInt64@,System.String@)
+  id: TryGetTargetSteamId(System.Int32,System.UInt64@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetTargetSteamId(int, out ulong, out string)
+  nameWithType: ChatCommandRequest.TryGetTargetSteamId(int, out ulong, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(int, out ulong, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetTargetSteamId(int argIndex, out ulong steamId, out string error)
+    parameters:
+    - id: argIndex
+      type: System.Int32
+    - id: steamId
+      type: System.UInt64
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetTargetSteamId(argIndex As Integer, steamId As ULong, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId*
+  nameWithType.vb: ChatCommandRequest.TryGetTargetSteamId(Integer, ULong, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(Integer, ULong, String)
+  name.vb: TryGetTargetSteamId(Integer, ULong, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(System.Int32,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(System.Int32,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  id: TryGetTargetPlayer(System.Int32,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetTargetPlayer(int, out PlayerHandle, out string)
+  nameWithType: ChatCommandRequest.TryGetTargetPlayer(int, out PlayerHandle, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(int, out NuclearOption.ModdingApi.PlayerHandle, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetTargetPlayer(int argIndex, out PlayerHandle player, out string error)
+    parameters:
+    - id: argIndex
+      type: System.Int32
+    - id: player
+      type: NuclearOption.ModdingApi.PlayerHandle
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetTargetPlayer(argIndex As Integer, player As PlayerHandle, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer*
+  nameWithType.vb: ChatCommandRequest.TryGetTargetPlayer(Integer, PlayerHandle, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(Integer, NuclearOption.ModdingApi.PlayerHandle, String)
+  name.vb: TryGetTargetPlayer(Integer, PlayerHandle, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(System.Int32,System.Int32@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(System.Int32,System.Int32@,System.String@)
+  id: TryGetInt(System.Int32,System.Int32@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetInt(int, out int, out string)
+  nameWithType: ChatCommandRequest.TryGetInt(int, out int, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(int, out int, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetInt(int argIndex, out int value, out string error)
+    parameters:
+    - id: argIndex
+      type: System.Int32
+    - id: value
+      type: System.Int32
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetInt(argIndex As Integer, value As Integer, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt*
+  nameWithType.vb: ChatCommandRequest.TryGetInt(Integer, Integer, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(Integer, Integer, String)
+  name.vb: TryGetInt(Integer, Integer, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(System.Int32,System.Single@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(System.Int32,System.Single@,System.String@)
+  id: TryGetFloat(System.Int32,System.Single@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetFloat(int, out float, out string)
+  nameWithType: ChatCommandRequest.TryGetFloat(int, out float, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(int, out float, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetFloat(int argIndex, out float value, out string error)
+    parameters:
+    - id: argIndex
+      type: System.Int32
+    - id: value
+      type: System.Single
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetFloat(argIndex As Integer, value As Single, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat*
+  nameWithType.vb: ChatCommandRequest.TryGetFloat(Integer, Single, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(Integer, Single, String)
+  name.vb: TryGetFloat(Integer, Single, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex(System.String,System.Int32@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex(System.String,System.Int32@)
+  id: TryGetArgIndex(System.String,System.Int32@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetArgIndex(string, out int)
+  nameWithType: ChatCommandRequest.TryGetArgIndex(string, out int)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex(string, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetArgIndex(string argName, out int index)
+    parameters:
+    - id: argName
+      type: System.String
+    - id: index
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetArgIndex(argName As String, index As Integer) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex*
+  nameWithType.vb: ChatCommandRequest.TryGetArgIndex(String, Integer)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex(String, Integer)
+  name.vb: TryGetArgIndex(String, Integer)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(System.String,System.UInt64@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(System.String,System.UInt64@,System.String@)
+  id: TryGetTargetSteamId(System.String,System.UInt64@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetTargetSteamId(string, out ulong, out string)
+  nameWithType: ChatCommandRequest.TryGetTargetSteamId(string, out ulong, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(string, out ulong, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetTargetSteamId(string argName, out ulong steamId, out string error)
+    parameters:
+    - id: argName
+      type: System.String
+    - id: steamId
+      type: System.UInt64
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetTargetSteamId(argName As String, steamId As ULong, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId*
+  nameWithType.vb: ChatCommandRequest.TryGetTargetSteamId(String, ULong, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId(String, ULong, String)
+  name.vb: TryGetTargetSteamId(String, ULong, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(System.String,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(System.String,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  id: TryGetTargetPlayer(System.String,NuclearOption.ModdingApi.PlayerHandle@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetTargetPlayer(string, out PlayerHandle, out string)
+  nameWithType: ChatCommandRequest.TryGetTargetPlayer(string, out PlayerHandle, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(string, out NuclearOption.ModdingApi.PlayerHandle, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetTargetPlayer(string argName, out PlayerHandle player, out string error)
+    parameters:
+    - id: argName
+      type: System.String
+    - id: player
+      type: NuclearOption.ModdingApi.PlayerHandle
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetTargetPlayer(argName As String, player As PlayerHandle, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer*
+  nameWithType.vb: ChatCommandRequest.TryGetTargetPlayer(String, PlayerHandle, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer(String, NuclearOption.ModdingApi.PlayerHandle, String)
+  name.vb: TryGetTargetPlayer(String, PlayerHandle, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(System.String,System.Int32@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(System.String,System.Int32@,System.String@)
+  id: TryGetInt(System.String,System.Int32@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetInt(string, out int, out string)
+  nameWithType: ChatCommandRequest.TryGetInt(string, out int, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(string, out int, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetInt(string argName, out int value, out string error)
+    parameters:
+    - id: argName
+      type: System.String
+    - id: value
+      type: System.Int32
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetInt(argName As String, value As Integer, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt*
+  nameWithType.vb: ChatCommandRequest.TryGetInt(String, Integer, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt(String, Integer, String)
+  name.vb: TryGetInt(String, Integer, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(System.String,System.Single@,System.String@)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(System.String,System.Single@,System.String@)
+  id: TryGetFloat(System.String,System.Single@,System.String@)
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: TryGetFloat(string, out float, out string)
+  nameWithType: ChatCommandRequest.TryGetFloat(string, out float, out string)
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(string, out float, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool TryGetFloat(string argName, out float value, out string error)
+    parameters:
+    - id: argName
+      type: System.String
+    - id: value
+      type: System.Single
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetFloat(argName As String, value As Single, [error] As String) As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat*
+  nameWithType.vb: ChatCommandRequest.TryGetFloat(String, Single, String)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat(String, Single, String)
+  name.vb: TryGetFloat(String, Single, String)
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.CommandName
+  commentId: P:NuclearOption.ModdingApi.ChatCommandRequest.CommandName
+  id: CommandName
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: CommandName
+  nameWithType: ChatCommandRequest.CommandName
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.CommandName
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public string CommandName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property CommandName As String
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.CommandName*
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.RawArgs
+  commentId: P:NuclearOption.ModdingApi.ChatCommandRequest.RawArgs
+  id: RawArgs
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: RawArgs
+  nameWithType: ChatCommandRequest.RawArgs
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.RawArgs
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public string RawArgs { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property RawArgs As String
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.RawArgs*
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.Args
+  commentId: P:NuclearOption.ModdingApi.ChatCommandRequest.Args
+  id: Args
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: Args
+  nameWithType: ChatCommandRequest.Args
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.Args
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public IReadOnlyList<string> Args { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: Public ReadOnly Property Args As IReadOnlyList(Of String)
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.Args*
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.IsServer
+  commentId: P:NuclearOption.ModdingApi.ChatCommandRequest.IsServer
+  id: IsServer
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: IsServer
+  nameWithType: ChatCommandRequest.IsServer
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.IsServer
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public bool IsServer { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsServer As Boolean
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.IsServer*
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.Sender
+  commentId: P:NuclearOption.ModdingApi.ChatCommandRequest.Sender
+  id: Sender
+  parent: NuclearOption.ModdingApi.ChatCommandRequest
+  langs:
+  - csharp
+  - vb
+  name: Sender
+  nameWithType: ChatCommandRequest.Sender
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.Sender
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public PlayerHandle Sender { get; }
+    parameters: []
+    return:
+      type: NuclearOption.ModdingApi.PlayerHandle
+    content.vb: Public ReadOnly Property Sender As PlayerHandle
+  overload: NuclearOption.ModdingApi.ChatCommandRequest.Sender*
+references:
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_TryGetTargetSteamId_System_Int32_System_UInt64__System_String__
+  name: TryGetTargetSteamId
+  nameWithType: ChatCommandRequest.TryGetTargetSteamId
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetSteamId
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_TryGetTargetPlayer_System_Int32_NuclearOption_ModdingApi_PlayerHandle__System_String__
+  name: TryGetTargetPlayer
+  nameWithType: ChatCommandRequest.TryGetTargetPlayer
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetTargetPlayer
+- uid: NuclearOption.ModdingApi.PlayerHandle
+  commentId: T:NuclearOption.ModdingApi.PlayerHandle
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.PlayerHandle.html
+  name: PlayerHandle
+  nameWithType: PlayerHandle
+  fullName: NuclearOption.ModdingApi.PlayerHandle
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_TryGetInt_System_Int32_System_Int32__System_String__
+  name: TryGetInt
+  nameWithType: ChatCommandRequest.TryGetInt
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetInt
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_TryGetFloat_System_Int32_System_Single__System_String__
+  name: TryGetFloat
+  nameWithType: ChatCommandRequest.TryGetFloat
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetFloat
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_TryGetArgIndex_System_String_System_Int32__
+  name: TryGetArgIndex
+  nameWithType: ChatCommandRequest.TryGetArgIndex
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.TryGetArgIndex
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.CommandName*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.CommandName
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_CommandName
+  name: CommandName
+  nameWithType: ChatCommandRequest.CommandName
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.CommandName
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.RawArgs*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.RawArgs
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_RawArgs
+  name: RawArgs
+  nameWithType: ChatCommandRequest.RawArgs
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.RawArgs
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.Args*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.Args
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_Args
+  name: Args
+  nameWithType: ChatCommandRequest.Args
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.Args
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.IsServer*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.IsServer
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_IsServer
+  name: IsServer
+  nameWithType: ChatCommandRequest.IsServer
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.IsServer
+- uid: NuclearOption.ModdingApi.ChatCommandRequest.Sender*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandRequest.Sender
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html#NuclearOption_ModdingApi_ChatCommandRequest_Sender
+  name: Sender
+  nameWithType: ChatCommandRequest.Sender
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest.Sender

@@ -1,0 +1,239 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModdingApi.ChatCommandCallback
+  commentId: T:NuclearOption.ModdingApi.ChatCommandCallback
+  id: ChatCommandCallback
+  parent: NuclearOption.ModdingApi
+  children:
+  - NuclearOption.ModdingApi.ChatCommandCallback.#ctor(System.Object,System.IntPtr)
+  - NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  - NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke(System.IAsyncResult)
+  - NuclearOption.ModdingApi.ChatCommandCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandCallback
+  nameWithType: ChatCommandCallback
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback
+  type: Delegate
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public delegate ChatCommandResult ChatCommandCallback(ChatCommandRequest request)
+    parameters:
+    - id: request
+      type: NuclearOption.ModdingApi.ChatCommandRequest
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandResult
+    content.vb: Public Delegate Function ChatCommandCallback(request As ChatCommandRequest) As ChatCommandResult
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.#ctor(System.Object,System.IntPtr)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandCallback.#ctor(System.Object,System.IntPtr)
+  id: '#ctor(System.Object,System.IntPtr)'
+  parent: NuclearOption.ModdingApi.ChatCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandCallback(object, IntPtr)
+  nameWithType: ChatCommandCallback.ChatCommandCallback(object, IntPtr)
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.ChatCommandCallback(object, System.IntPtr)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public ChatCommandCallback(object @object, IntPtr method)
+    parameters:
+    - id: object
+      type: System.Object
+    - id: method
+      type: System.IntPtr
+    content.vb: Public Sub New([object] As Object, method As IntPtr)
+  overload: NuclearOption.ModdingApi.ChatCommandCallback.#ctor*
+  nameWithType.vb: ChatCommandCallback.New(Object, IntPtr)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandCallback.New(Object, System.IntPtr)
+  name.vb: New(Object, IntPtr)
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  id: Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  parent: NuclearOption.ModdingApi.ChatCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: Invoke(ChatCommandRequest)
+  nameWithType: ChatCommandCallback.Invoke(ChatCommandRequest)
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual ChatCommandResult Invoke(ChatCommandRequest request)
+    parameters:
+    - id: request
+      type: NuclearOption.ModdingApi.ChatCommandRequest
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandResult
+    content.vb: Public Overridable Function Invoke(request As ChatCommandRequest) As ChatCommandResult
+  overload: NuclearOption.ModdingApi.ChatCommandCallback.Invoke*
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  id: BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  parent: NuclearOption.ModdingApi.ChatCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: BeginInvoke(ChatCommandRequest, AsyncCallback, object)
+  nameWithType: ChatCommandCallback.BeginInvoke(ChatCommandRequest, AsyncCallback, object)
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest, System.AsyncCallback, object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual IAsyncResult BeginInvoke(ChatCommandRequest request, AsyncCallback callback, object @object)
+    parameters:
+    - id: request
+      type: NuclearOption.ModdingApi.ChatCommandRequest
+    - id: callback
+      type: System.AsyncCallback
+    - id: object
+      type: System.Object
+    return:
+      type: System.IAsyncResult
+    content.vb: Public Overridable Function BeginInvoke(request As ChatCommandRequest, callback As AsyncCallback, [object] As Object) As IAsyncResult
+  overload: NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke*
+  nameWithType.vb: ChatCommandCallback.BeginInvoke(ChatCommandRequest, AsyncCallback, Object)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest, System.AsyncCallback, Object)
+  name.vb: BeginInvoke(ChatCommandRequest, AsyncCallback, Object)
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke(System.IAsyncResult)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke(System.IAsyncResult)
+  id: EndInvoke(System.IAsyncResult)
+  parent: NuclearOption.ModdingApi.ChatCommandCallback
+  langs:
+  - csharp
+  - vb
+  name: EndInvoke(IAsyncResult)
+  nameWithType: ChatCommandCallback.EndInvoke(IAsyncResult)
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke(System.IAsyncResult)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual ChatCommandResult EndInvoke(IAsyncResult result)
+    parameters:
+    - id: result
+      type: System.IAsyncResult
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandResult
+    content.vb: Public Overridable Function EndInvoke(result As IAsyncResult) As ChatCommandResult
+  overload: NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke*
+references:
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: NuclearOption.ModdingApi.ChatCommandRequest
+  commentId: T:NuclearOption.ModdingApi.ChatCommandRequest
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html
+  name: ChatCommandRequest
+  nameWithType: ChatCommandRequest
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest
+- uid: NuclearOption.ModdingApi.ChatCommandResult
+  commentId: T:NuclearOption.ModdingApi.ChatCommandResult
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandResult.html
+  name: ChatCommandResult
+  nameWithType: ChatCommandResult
+  fullName: NuclearOption.ModdingApi.ChatCommandResult
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.#ctor*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandCallback.#ctor
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandCallback.html#NuclearOption_ModdingApi_ChatCommandCallback__ctor_System_Object_System_IntPtr_
+  name: ChatCommandCallback
+  nameWithType: ChatCommandCallback.ChatCommandCallback
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.ChatCommandCallback
+  nameWithType.vb: ChatCommandCallback.New
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandCallback.New
+  name.vb: New
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IntPtr
+  commentId: T:System.IntPtr
+  parent: System
+  isExternal: true
+  name: IntPtr
+  nameWithType: IntPtr
+  fullName: System.IntPtr
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.Invoke*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandCallback.Invoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandCallback.html#NuclearOption_ModdingApi_ChatCommandCallback_Invoke_NuclearOption_ModdingApi_ChatCommandRequest_
+  name: Invoke
+  nameWithType: ChatCommandCallback.Invoke
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.Invoke
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandCallback.html#NuclearOption_ModdingApi_ChatCommandCallback_BeginInvoke_NuclearOption_ModdingApi_ChatCommandRequest_System_AsyncCallback_System_Object_
+  name: BeginInvoke
+  nameWithType: ChatCommandCallback.BeginInvoke
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.BeginInvoke
+- uid: System.AsyncCallback
+  commentId: T:System.AsyncCallback
+  parent: System
+  isExternal: true
+  name: AsyncCallback
+  nameWithType: AsyncCallback
+  fullName: System.AsyncCallback
+- uid: System.IAsyncResult
+  commentId: T:System.IAsyncResult
+  parent: System
+  isExternal: true
+  name: IAsyncResult
+  nameWithType: IAsyncResult
+  fullName: System.IAsyncResult
+- uid: NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandCallback.html#NuclearOption_ModdingApi_ChatCommandCallback_EndInvoke_System_IAsyncResult_
+  name: EndInvoke
+  nameWithType: ChatCommandCallback.EndInvoke
+  fullName: NuclearOption.ModdingApi.ChatCommandCallback.EndInvoke

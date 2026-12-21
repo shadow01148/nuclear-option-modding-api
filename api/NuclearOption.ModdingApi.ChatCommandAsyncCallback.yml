@@ -1,0 +1,319 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  commentId: T:NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  id: ChatCommandAsyncCallback
+  parent: NuclearOption.ModdingApi
+  children:
+  - NuclearOption.ModdingApi.ChatCommandAsyncCallback.#ctor(System.Object,System.IntPtr)
+  - NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  - NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke(System.IAsyncResult)
+  - NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandAsyncCallback
+  nameWithType: ChatCommandAsyncCallback
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  type: Delegate
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public delegate UniTask<ChatCommandResult> ChatCommandAsyncCallback(ChatCommandRequest request)
+    parameters:
+    - id: request
+      type: NuclearOption.ModdingApi.ChatCommandRequest
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+    content.vb: Public Delegate Function ChatCommandAsyncCallback(request As ChatCommandRequest) As UniTask(Of ChatCommandResult)
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.#ctor(System.Object,System.IntPtr)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandAsyncCallback.#ctor(System.Object,System.IntPtr)
+  id: '#ctor(System.Object,System.IntPtr)'
+  parent: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandAsyncCallback(object, IntPtr)
+  nameWithType: ChatCommandAsyncCallback.ChatCommandAsyncCallback(object, IntPtr)
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.ChatCommandAsyncCallback(object, System.IntPtr)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public ChatCommandAsyncCallback(object @object, IntPtr method)
+    parameters:
+    - id: object
+      type: System.Object
+    - id: method
+      type: System.IntPtr
+    content.vb: Public Sub New([object] As Object, method As IntPtr)
+  overload: NuclearOption.ModdingApi.ChatCommandAsyncCallback.#ctor*
+  nameWithType.vb: ChatCommandAsyncCallback.New(Object, IntPtr)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandAsyncCallback.New(Object, System.IntPtr)
+  name.vb: New(Object, IntPtr)
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  id: Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  parent: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  langs:
+  - csharp
+  - vb
+  name: Invoke(ChatCommandRequest)
+  nameWithType: ChatCommandAsyncCallback.Invoke(ChatCommandRequest)
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke(NuclearOption.ModdingApi.ChatCommandRequest)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual UniTask<ChatCommandResult> Invoke(ChatCommandRequest request)
+    parameters:
+    - id: request
+      type: NuclearOption.ModdingApi.ChatCommandRequest
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+    content.vb: Public Overridable Function Invoke(request As ChatCommandRequest) As UniTask(Of ChatCommandResult)
+  overload: NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke*
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  id: BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest,System.AsyncCallback,System.Object)
+  parent: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  langs:
+  - csharp
+  - vb
+  name: BeginInvoke(ChatCommandRequest, AsyncCallback, object)
+  nameWithType: ChatCommandAsyncCallback.BeginInvoke(ChatCommandRequest, AsyncCallback, object)
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest, System.AsyncCallback, object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual IAsyncResult BeginInvoke(ChatCommandRequest request, AsyncCallback callback, object @object)
+    parameters:
+    - id: request
+      type: NuclearOption.ModdingApi.ChatCommandRequest
+    - id: callback
+      type: System.AsyncCallback
+    - id: object
+      type: System.Object
+    return:
+      type: System.IAsyncResult
+    content.vb: Public Overridable Function BeginInvoke(request As ChatCommandRequest, callback As AsyncCallback, [object] As Object) As IAsyncResult
+  overload: NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke*
+  nameWithType.vb: ChatCommandAsyncCallback.BeginInvoke(ChatCommandRequest, AsyncCallback, Object)
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke(NuclearOption.ModdingApi.ChatCommandRequest, System.AsyncCallback, Object)
+  name.vb: BeginInvoke(ChatCommandRequest, AsyncCallback, Object)
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke(System.IAsyncResult)
+  commentId: M:NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke(System.IAsyncResult)
+  id: EndInvoke(System.IAsyncResult)
+  parent: NuclearOption.ModdingApi.ChatCommandAsyncCallback
+  langs:
+  - csharp
+  - vb
+  name: EndInvoke(IAsyncResult)
+  nameWithType: ChatCommandAsyncCallback.EndInvoke(IAsyncResult)
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke(System.IAsyncResult)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModdingApi
+  syntax:
+    content: public virtual UniTask<ChatCommandResult> EndInvoke(IAsyncResult result)
+    parameters:
+    - id: result
+      type: System.IAsyncResult
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+    content.vb: Public Overridable Function EndInvoke(result As IAsyncResult) As UniTask(Of ChatCommandResult)
+  overload: NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke*
+references:
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: NuclearOption.ModdingApi.ChatCommandRequest
+  commentId: T:NuclearOption.ModdingApi.ChatCommandRequest
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandRequest.html
+  name: ChatCommandRequest
+  nameWithType: ChatCommandRequest
+  fullName: NuclearOption.ModdingApi.ChatCommandRequest
+- uid: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  href: NuclearOption.ModdingApi.ChatCommandResult.html
+  name: UniTask<ChatCommandResult>
+  nameWithType: UniTask<ChatCommandResult>
+  fullName: Cysharp.Threading.Tasks.UniTask<NuclearOption.ModdingApi.ChatCommandResult>
+  nameWithType.vb: UniTask(Of ChatCommandResult)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of NuclearOption.ModdingApi.ChatCommandResult)
+  name.vb: UniTask(Of ChatCommandResult)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.ModdingApi.ChatCommandResult
+    name: ChatCommandResult
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandResult.html
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.ModdingApi.ChatCommandResult
+    name: ChatCommandResult
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandResult.html
+  - name: )
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.#ctor*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandAsyncCallback.#ctor
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandAsyncCallback.html#NuclearOption_ModdingApi_ChatCommandAsyncCallback__ctor_System_Object_System_IntPtr_
+  name: ChatCommandAsyncCallback
+  nameWithType: ChatCommandAsyncCallback.ChatCommandAsyncCallback
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.ChatCommandAsyncCallback
+  nameWithType.vb: ChatCommandAsyncCallback.New
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandAsyncCallback.New
+  name.vb: New
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IntPtr
+  commentId: T:System.IntPtr
+  parent: System
+  isExternal: true
+  name: IntPtr
+  nameWithType: IntPtr
+  fullName: System.IntPtr
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandAsyncCallback.html#NuclearOption_ModdingApi_ChatCommandAsyncCallback_Invoke_NuclearOption_ModdingApi_ChatCommandRequest_
+  name: Invoke
+  nameWithType: ChatCommandAsyncCallback.Invoke
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.Invoke
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandAsyncCallback.html#NuclearOption_ModdingApi_ChatCommandAsyncCallback_BeginInvoke_NuclearOption_ModdingApi_ChatCommandRequest_System_AsyncCallback_System_Object_
+  name: BeginInvoke
+  nameWithType: ChatCommandAsyncCallback.BeginInvoke
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.BeginInvoke
+- uid: System.AsyncCallback
+  commentId: T:System.AsyncCallback
+  parent: System
+  isExternal: true
+  name: AsyncCallback
+  nameWithType: AsyncCallback
+  fullName: System.AsyncCallback
+- uid: System.IAsyncResult
+  commentId: T:System.IAsyncResult
+  parent: System
+  isExternal: true
+  name: IAsyncResult
+  nameWithType: IAsyncResult
+  fullName: System.IAsyncResult
+- uid: NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke*
+  commentId: Overload:NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandAsyncCallback.html#NuclearOption_ModdingApi_ChatCommandAsyncCallback_EndInvoke_System_IAsyncResult_
+  name: EndInvoke
+  nameWithType: ChatCommandAsyncCallback.EndInvoke
+  fullName: NuclearOption.ModdingApi.ChatCommandAsyncCallback.EndInvoke
