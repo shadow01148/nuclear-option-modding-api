@@ -1,0 +1,1281 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Effects.GrassRenderer
+  commentId: T:NuclearOption.Effects.GrassRenderer
+  id: GrassRenderer
+  parent: NuclearOption.Effects
+  children:
+  - NuclearOption.Effects.GrassRenderer.#ctor
+  - NuclearOption.Effects.GrassRenderer.ArgIndex
+  - NuclearOption.Effects.GrassRenderer.BlastThreshold
+  - NuclearOption.Effects.GrassRenderer.CalculateMaxGrass(System.Int32@,System.Int32@,System.Int32@)
+  - NuclearOption.Effects.GrassRenderer.CommandRelease
+  - NuclearOption.Effects.GrassRenderer.CommandSetup(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  - NuclearOption.Effects.GrassRenderer.config
+  - NuclearOption.Effects.GrassRenderer.detailRenderer
+  - NuclearOption.Effects.GrassRenderer.DitheringFalloffPower
+  - NuclearOption.Effects.GrassRenderer.DitheringMaxDist
+  - NuclearOption.Effects.GrassRenderer.DitheringMinDist
+  - NuclearOption.Effects.GrassRenderer.EnabledSetting
+  - NuclearOption.Effects.GrassRenderer.grassGridSpacing
+  - NuclearOption.Effects.GrassRenderer.grassMaterialProps
+  - NuclearOption.Effects.GrassRenderer.IsActive
+  - NuclearOption.Effects.GrassRenderer.LushMapIndex0
+  - NuclearOption.Effects.GrassRenderer.meshRadius
+  - NuclearOption.Effects.GrassRenderer.PositionBufferSizePercent
+  - NuclearOption.Effects.GrassRenderer.PositionJitter
+  - NuclearOption.Effects.GrassRenderer.Render(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  - NuclearOption.Effects.GrassRenderer.UpdatePositions(UnityEngine.Rendering.CommandBuffer,NuclearOption.Effects.DetailRenderer.RendererOffsets,System.Boolean,UnityEngine.Vector2Int)
+  - NuclearOption.Effects.GrassRenderer.viewRadiusEdge
+  - NuclearOption.Effects.GrassRenderer.VisibleBufferSizePercent
+  - NuclearOption.Effects.GrassRenderer.windowSize
+  langs:
+  - csharp
+  - vb
+  name: GrassRenderer
+  nameWithType: GrassRenderer
+  fullName: NuclearOption.Effects.GrassRenderer
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [DefaultExecutionOrder(8)]
+
+      public class GrassRenderer : MonoBehaviour
+    content.vb: >-
+      <DefaultExecutionOrder(8)>
+
+      Public Class GrassRenderer Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  attributes:
+  - type: UnityEngine.DefaultExecutionOrder
+    ctor: UnityEngine.DefaultExecutionOrder.#ctor(System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 8
+- uid: NuclearOption.Effects.GrassRenderer.EnabledSetting
+  commentId: F:NuclearOption.Effects.GrassRenderer.EnabledSetting
+  id: EnabledSetting
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: EnabledSetting
+  nameWithType: GrassRenderer.EnabledSetting
+  fullName: NuclearOption.Effects.GrassRenderer.EnabledSetting
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public DetailEnabled EnabledSetting
+    return:
+      type: NuclearOption.Effects.DetailEnabled
+    content.vb: Public EnabledSetting As DetailEnabled
+- uid: NuclearOption.Effects.GrassRenderer.meshRadius
+  commentId: F:NuclearOption.Effects.GrassRenderer.meshRadius
+  id: meshRadius
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: meshRadius
+  nameWithType: GrassRenderer.meshRadius
+  fullName: NuclearOption.Effects.GrassRenderer.meshRadius
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("how big is mesh for frustum culling")]
+
+      public float meshRadius
+    return:
+      type: System.Single
+    content.vb: >-
+      <Tooltip("how big is mesh for frustum culling")>
+
+      Public meshRadius As Single
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: how big is mesh for frustum culling
+- uid: NuclearOption.Effects.GrassRenderer.detailRenderer
+  commentId: F:NuclearOption.Effects.GrassRenderer.detailRenderer
+  id: detailRenderer
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: detailRenderer
+  nameWithType: GrassRenderer.detailRenderer
+  fullName: NuclearOption.Effects.GrassRenderer.detailRenderer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Space]
+
+      [SerializeField]
+
+      public DetailRenderer detailRenderer
+    return:
+      type: NuclearOption.Effects.DetailRenderer
+    content.vb: >-
+      <Space>
+
+      <SerializeField>
+
+      Public detailRenderer As DetailRenderer
+  attributes:
+  - type: UnityEngine.SpaceAttribute
+    ctor: UnityEngine.SpaceAttribute.#ctor
+    arguments: []
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.Effects.GrassRenderer.windowSize
+  commentId: F:NuclearOption.Effects.GrassRenderer.windowSize
+  id: windowSize
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: windowSize
+  nameWithType: GrassRenderer.windowSize
+  fullName: NuclearOption.Effects.GrassRenderer.windowSize
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Header("Grass Positions")]
+
+      public int windowSize
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Header("Grass Positions")>
+
+      Public windowSize As Integer
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Grass Positions
+- uid: NuclearOption.Effects.GrassRenderer.viewRadiusEdge
+  commentId: F:NuclearOption.Effects.GrassRenderer.viewRadiusEdge
+  id: viewRadiusEdge
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: viewRadiusEdge
+  nameWithType: GrassRenderer.viewRadiusEdge
+  fullName: NuclearOption.Effects.GrassRenderer.viewRadiusEdge
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("what percent of windowSize to use for viewRadius. 1 = round, 1.4 = square")]
+
+      [Range(0.9, 1.5)]
+
+      public float viewRadiusEdge
+    return:
+      type: System.Single
+    content.vb: >-
+      <Tooltip("what percent of windowSize to use for viewRadius. 1 = round, 1.4 = square")>
+
+      <Range(0.9, 1.5)>
+
+      Public viewRadiusEdge As Single
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: what percent of windowSize to use for viewRadius. 1 = round, 1.4 = square
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0.9
+    - type: System.Single
+      value: 1.5
+- uid: NuclearOption.Effects.GrassRenderer.grassGridSpacing
+  commentId: F:NuclearOption.Effects.GrassRenderer.grassGridSpacing
+  id: grassGridSpacing
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: grassGridSpacing
+  nameWithType: GrassRenderer.grassGridSpacing
+  fullName: NuclearOption.Effects.GrassRenderer.grassGridSpacing
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("spacing of grass grid to use on compute shader, eg grass density")]
+
+      public float grassGridSpacing
+    return:
+      type: System.Single
+    content.vb: >-
+      <Tooltip("spacing of grass grid to use on compute shader, eg grass density")>
+
+      Public grassGridSpacing As Single
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: spacing of grass grid to use on compute shader, eg grass density
+- uid: NuclearOption.Effects.GrassRenderer.PositionJitter
+  commentId: F:NuclearOption.Effects.GrassRenderer.PositionJitter
+  id: PositionJitter
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: PositionJitter
+  nameWithType: GrassRenderer.PositionJitter
+  fullName: NuclearOption.Effects.GrassRenderer.PositionJitter
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Space]
+
+      [Tooltip("How much grass will be moved from grid position ")]
+
+      public float PositionJitter
+    return:
+      type: System.Single
+    content.vb: >-
+      <Space>
+
+      <Tooltip("How much grass will be moved from grid position ")>
+
+      Public PositionJitter As Single
+  attributes:
+  - type: UnityEngine.SpaceAttribute
+    ctor: UnityEngine.SpaceAttribute.#ctor
+    arguments: []
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: 'How much grass will be moved from grid position '
+- uid: NuclearOption.Effects.GrassRenderer.BlastThreshold
+  commentId: F:NuclearOption.Effects.GrassRenderer.BlastThreshold
+  id: BlastThreshold
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: BlastThreshold
+  nameWithType: GrassRenderer.BlastThreshold
+  fullName: NuclearOption.Effects.GrassRenderer.BlastThreshold
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Space]
+
+      public MinMax BlastThreshold
+    return:
+      type: NuclearOption.Effects.MinMax
+    content.vb: >-
+      <Space>
+
+      Public BlastThreshold As MinMax
+  attributes:
+  - type: UnityEngine.SpaceAttribute
+    ctor: UnityEngine.SpaceAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Effects.GrassRenderer.config
+  commentId: F:NuclearOption.Effects.GrassRenderer.config
+  id: config
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: config
+  nameWithType: GrassRenderer.config
+  fullName: NuclearOption.Effects.GrassRenderer.config
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public GrassRenderer.GrassConfig[] config
+    return:
+      type: NuclearOption.Effects.GrassRenderer.GrassConfig[]
+    content.vb: Public config As GrassRenderer.GrassConfig()
+- uid: NuclearOption.Effects.GrassRenderer.DitheringMinDist
+  commentId: F:NuclearOption.Effects.GrassRenderer.DitheringMinDist
+  id: DitheringMinDist
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: DitheringMinDist
+  nameWithType: GrassRenderer.DitheringMinDist
+  fullName: NuclearOption.Effects.GrassRenderer.DitheringMinDist
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Header("Dithering culling")]
+
+      public float DitheringMinDist
+    return:
+      type: System.Single
+    content.vb: >-
+      <Header("Dithering culling")>
+
+      Public DitheringMinDist As Single
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Dithering culling
+- uid: NuclearOption.Effects.GrassRenderer.DitheringMaxDist
+  commentId: F:NuclearOption.Effects.GrassRenderer.DitheringMaxDist
+  id: DitheringMaxDist
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: DitheringMaxDist
+  nameWithType: GrassRenderer.DitheringMaxDist
+  fullName: NuclearOption.Effects.GrassRenderer.DitheringMaxDist
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public float DitheringMaxDist
+    return:
+      type: System.Single
+    content.vb: Public DitheringMaxDist As Single
+- uid: NuclearOption.Effects.GrassRenderer.DitheringFalloffPower
+  commentId: F:NuclearOption.Effects.GrassRenderer.DitheringFalloffPower
+  id: DitheringFalloffPower
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: DitheringFalloffPower
+  nameWithType: GrassRenderer.DitheringFalloffPower
+  fullName: NuclearOption.Effects.GrassRenderer.DitheringFalloffPower
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public float DitheringFalloffPower
+    return:
+      type: System.Single
+    content.vb: Public DitheringFalloffPower As Single
+- uid: NuclearOption.Effects.GrassRenderer.PositionBufferSizePercent
+  commentId: F:NuclearOption.Effects.GrassRenderer.PositionBufferSizePercent
+  id: PositionBufferSizePercent
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: PositionBufferSizePercent
+  nameWithType: GrassRenderer.PositionBufferSizePercent
+  fullName: NuclearOption.Effects.GrassRenderer.PositionBufferSizePercent
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Header("Memory")]
+
+      [Tooltip("0.5 means we allocate for 50% of the possible grass blades. Lower = less VRAM, higher = less chance of holes.")]
+
+      [Range(0, 1)]
+
+      public float PositionBufferSizePercent
+    return:
+      type: System.Single
+    content.vb: >-
+      <Header("Memory")>
+
+      <Tooltip("0.5 means we allocate for 50% of the possible grass blades. Lower = less VRAM, higher = less chance of holes.")>
+
+      <Range(0, 1)>
+
+      Public PositionBufferSizePercent As Single
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Memory
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: 0.5 means we allocate for 50% of the possible grass blades. Lower = less VRAM, higher = less chance of holes.
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.GrassRenderer.VisibleBufferSizePercent
+  commentId: F:NuclearOption.Effects.GrassRenderer.VisibleBufferSizePercent
+  id: VisibleBufferSizePercent
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: VisibleBufferSizePercent
+  nameWithType: GrassRenderer.VisibleBufferSizePercent
+  fullName: NuclearOption.Effects.GrassRenderer.VisibleBufferSizePercent
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("0.5 means we allocate for 50% of the possible grass blades. Lower = less VRAM, higher = less chance of holes.")]
+
+      [Range(0, 1)]
+
+      public float VisibleBufferSizePercent
+    return:
+      type: System.Single
+    content.vb: >-
+      <Tooltip("0.5 means we allocate for 50% of the possible grass blades. Lower = less VRAM, higher = less chance of holes.")>
+
+      <Range(0, 1)>
+
+      Public VisibleBufferSizePercent As Single
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: 0.5 means we allocate for 50% of the possible grass blades. Lower = less VRAM, higher = less chance of holes.
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.GrassRenderer.grassMaterialProps
+  commentId: F:NuclearOption.Effects.GrassRenderer.grassMaterialProps
+  id: grassMaterialProps
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: grassMaterialProps
+  nameWithType: GrassRenderer.grassMaterialProps
+  fullName: NuclearOption.Effects.GrassRenderer.grassMaterialProps
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public MaterialPropertyBlock grassMaterialProps
+    return:
+      type: UnityEngine.MaterialPropertyBlock
+    content.vb: Public grassMaterialProps As MaterialPropertyBlock
+- uid: NuclearOption.Effects.GrassRenderer.CommandSetup(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  commentId: M:NuclearOption.Effects.GrassRenderer.CommandSetup(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  id: CommandSetup(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: CommandSetup(RendererOffsets)
+  nameWithType: GrassRenderer.CommandSetup(DetailRenderer.RendererOffsets)
+  fullName: NuclearOption.Effects.GrassRenderer.CommandSetup(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void CommandSetup(DetailRenderer.RendererOffsets argHelper)
+    parameters:
+    - id: argHelper
+      type: NuclearOption.Effects.DetailRenderer.RendererOffsets
+    content.vb: Public Sub CommandSetup(argHelper As DetailRenderer.RendererOffsets)
+  overload: NuclearOption.Effects.GrassRenderer.CommandSetup*
+- uid: NuclearOption.Effects.GrassRenderer.CommandRelease
+  commentId: M:NuclearOption.Effects.GrassRenderer.CommandRelease
+  id: CommandRelease
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: CommandRelease()
+  nameWithType: GrassRenderer.CommandRelease()
+  fullName: NuclearOption.Effects.GrassRenderer.CommandRelease()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void CommandRelease()
+    content.vb: Public Sub CommandRelease()
+  overload: NuclearOption.Effects.GrassRenderer.CommandRelease*
+- uid: NuclearOption.Effects.GrassRenderer.CalculateMaxGrass(System.Int32@,System.Int32@,System.Int32@)
+  commentId: M:NuclearOption.Effects.GrassRenderer.CalculateMaxGrass(System.Int32@,System.Int32@,System.Int32@)
+  id: CalculateMaxGrass(System.Int32@,System.Int32@,System.Int32@)
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: CalculateMaxGrass(out int, out int, out int)
+  nameWithType: GrassRenderer.CalculateMaxGrass(out int, out int, out int)
+  fullName: NuclearOption.Effects.GrassRenderer.CalculateMaxGrass(out int, out int, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void CalculateMaxGrass(out int sampleCount, out int positionBufferSize, out int indexBufferSize)
+    parameters:
+    - id: sampleCount
+      type: System.Int32
+    - id: positionBufferSize
+      type: System.Int32
+    - id: indexBufferSize
+      type: System.Int32
+    content.vb: Public Sub CalculateMaxGrass(sampleCount As Integer, positionBufferSize As Integer, indexBufferSize As Integer)
+  overload: NuclearOption.Effects.GrassRenderer.CalculateMaxGrass*
+  nameWithType.vb: GrassRenderer.CalculateMaxGrass(Integer, Integer, Integer)
+  fullName.vb: NuclearOption.Effects.GrassRenderer.CalculateMaxGrass(Integer, Integer, Integer)
+  name.vb: CalculateMaxGrass(Integer, Integer, Integer)
+- uid: NuclearOption.Effects.GrassRenderer.UpdatePositions(UnityEngine.Rendering.CommandBuffer,NuclearOption.Effects.DetailRenderer.RendererOffsets,System.Boolean,UnityEngine.Vector2Int)
+  commentId: M:NuclearOption.Effects.GrassRenderer.UpdatePositions(UnityEngine.Rendering.CommandBuffer,NuclearOption.Effects.DetailRenderer.RendererOffsets,System.Boolean,UnityEngine.Vector2Int)
+  id: UpdatePositions(UnityEngine.Rendering.CommandBuffer,NuclearOption.Effects.DetailRenderer.RendererOffsets,System.Boolean,UnityEngine.Vector2Int)
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: UpdatePositions(CommandBuffer, RendererOffsets, bool, Vector2Int)
+  nameWithType: GrassRenderer.UpdatePositions(CommandBuffer, DetailRenderer.RendererOffsets, bool, Vector2Int)
+  fullName: NuclearOption.Effects.GrassRenderer.UpdatePositions(UnityEngine.Rendering.CommandBuffer, NuclearOption.Effects.DetailRenderer.RendererOffsets, bool, UnityEngine.Vector2Int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void UpdatePositions(CommandBuffer cmd, DetailRenderer.RendererOffsets argHelper, bool windowMoved, Vector2Int windowIndex)
+    parameters:
+    - id: cmd
+      type: UnityEngine.Rendering.CommandBuffer
+    - id: argHelper
+      type: NuclearOption.Effects.DetailRenderer.RendererOffsets
+    - id: windowMoved
+      type: System.Boolean
+    - id: windowIndex
+      type: UnityEngine.Vector2Int
+    content.vb: Public Sub UpdatePositions(cmd As CommandBuffer, argHelper As DetailRenderer.RendererOffsets, windowMoved As Boolean, windowIndex As Vector2Int)
+  overload: NuclearOption.Effects.GrassRenderer.UpdatePositions*
+  nameWithType.vb: GrassRenderer.UpdatePositions(CommandBuffer, DetailRenderer.RendererOffsets, Boolean, Vector2Int)
+  fullName.vb: NuclearOption.Effects.GrassRenderer.UpdatePositions(UnityEngine.Rendering.CommandBuffer, NuclearOption.Effects.DetailRenderer.RendererOffsets, Boolean, UnityEngine.Vector2Int)
+  name.vb: UpdatePositions(CommandBuffer, RendererOffsets, Boolean, Vector2Int)
+- uid: NuclearOption.Effects.GrassRenderer.Render(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  commentId: M:NuclearOption.Effects.GrassRenderer.Render(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  id: Render(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: Render(RendererOffsets)
+  nameWithType: GrassRenderer.Render(DetailRenderer.RendererOffsets)
+  fullName: NuclearOption.Effects.GrassRenderer.Render(NuclearOption.Effects.DetailRenderer.RendererOffsets)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void Render(DetailRenderer.RendererOffsets argHelper)
+    parameters:
+    - id: argHelper
+      type: NuclearOption.Effects.DetailRenderer.RendererOffsets
+    content.vb: Public Sub Render(argHelper As DetailRenderer.RendererOffsets)
+  overload: NuclearOption.Effects.GrassRenderer.Render*
+- uid: NuclearOption.Effects.GrassRenderer.#ctor
+  commentId: M:NuclearOption.Effects.GrassRenderer.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: GrassRenderer()
+  nameWithType: GrassRenderer.GrassRenderer()
+  fullName: NuclearOption.Effects.GrassRenderer.GrassRenderer()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public GrassRenderer()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Effects.GrassRenderer.#ctor*
+  nameWithType.vb: GrassRenderer.New()
+  fullName.vb: NuclearOption.Effects.GrassRenderer.New()
+  name.vb: New()
+- uid: NuclearOption.Effects.GrassRenderer.IsActive
+  commentId: P:NuclearOption.Effects.GrassRenderer.IsActive
+  id: IsActive
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: IsActive
+  nameWithType: GrassRenderer.IsActive
+  fullName: NuclearOption.Effects.GrassRenderer.IsActive
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public bool IsActive { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsActive As Boolean
+  overload: NuclearOption.Effects.GrassRenderer.IsActive*
+- uid: NuclearOption.Effects.GrassRenderer.ArgIndex
+  commentId: P:NuclearOption.Effects.GrassRenderer.ArgIndex
+  id: ArgIndex
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: ArgIndex
+  nameWithType: GrassRenderer.ArgIndex
+  fullName: NuclearOption.Effects.GrassRenderer.ArgIndex
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public uint ArgIndex { get; set; }
+    parameters: []
+    return:
+      type: System.UInt32
+    content.vb: Public Property ArgIndex As UInteger
+  overload: NuclearOption.Effects.GrassRenderer.ArgIndex*
+- uid: NuclearOption.Effects.GrassRenderer.LushMapIndex0
+  commentId: P:NuclearOption.Effects.GrassRenderer.LushMapIndex0
+  id: LushMapIndex0
+  parent: NuclearOption.Effects.GrassRenderer
+  langs:
+  - csharp
+  - vb
+  name: LushMapIndex0
+  nameWithType: GrassRenderer.LushMapIndex0
+  fullName: NuclearOption.Effects.GrassRenderer.LushMapIndex0
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public Texture2D LushMapIndex0 { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Texture2D
+    content.vb: Public ReadOnly Property LushMapIndex0 As Texture2D
+  overload: NuclearOption.Effects.GrassRenderer.LushMapIndex0*
+references:
+- uid: NuclearOption.Effects
+  commentId: N:NuclearOption.Effects
+  isExternal: true
+  name: NuclearOption.Effects
+  nameWithType: NuclearOption.Effects
+  fullName: NuclearOption.Effects
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.Effects.DetailEnabled
+  commentId: T:NuclearOption.Effects.DetailEnabled
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.DetailEnabled.html
+  name: DetailEnabled
+  nameWithType: DetailEnabled
+  fullName: NuclearOption.Effects.DetailEnabled
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.Effects.DetailRenderer
+  commentId: T:NuclearOption.Effects.DetailRenderer
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.DetailRenderer.html
+  name: DetailRenderer
+  nameWithType: DetailRenderer
+  fullName: NuclearOption.Effects.DetailRenderer
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Effects.MinMax
+  commentId: T:NuclearOption.Effects.MinMax
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.MinMax.html
+  name: MinMax
+  nameWithType: MinMax
+  fullName: NuclearOption.Effects.MinMax
+- uid: NuclearOption.Effects.GrassRenderer.GrassConfig[]
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.GrassConfig.html
+  name: GrassConfig[]
+  nameWithType: GrassRenderer.GrassConfig[]
+  fullName: NuclearOption.Effects.GrassRenderer.GrassConfig[]
+  nameWithType.vb: GrassRenderer.GrassConfig()
+  fullName.vb: NuclearOption.Effects.GrassRenderer.GrassConfig()
+  name.vb: GrassConfig()
+  spec.csharp:
+  - uid: NuclearOption.Effects.GrassRenderer.GrassConfig
+    name: GrassConfig
+    isExternal: true
+    href: NuclearOption.Effects.GrassRenderer.GrassConfig.html
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: NuclearOption.Effects.GrassRenderer.GrassConfig
+    name: GrassConfig
+    isExternal: true
+    href: NuclearOption.Effects.GrassRenderer.GrassConfig.html
+  - name: (
+  - name: )
+- uid: UnityEngine.MaterialPropertyBlock
+  commentId: T:UnityEngine.MaterialPropertyBlock
+  parent: UnityEngine
+  isExternal: true
+  name: MaterialPropertyBlock
+  nameWithType: MaterialPropertyBlock
+  fullName: UnityEngine.MaterialPropertyBlock
+- uid: NuclearOption.Effects.GrassRenderer.CommandSetup*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.CommandSetup
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_CommandSetup_NuclearOption_Effects_DetailRenderer_RendererOffsets_
+  name: CommandSetup
+  nameWithType: GrassRenderer.CommandSetup
+  fullName: NuclearOption.Effects.GrassRenderer.CommandSetup
+- uid: NuclearOption.Effects.DetailRenderer.RendererOffsets
+  commentId: T:NuclearOption.Effects.DetailRenderer.RendererOffsets
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.DetailRenderer.html
+  name: DetailRenderer.RendererOffsets
+  nameWithType: DetailRenderer.RendererOffsets
+  fullName: NuclearOption.Effects.DetailRenderer.RendererOffsets
+  spec.csharp:
+  - uid: NuclearOption.Effects.DetailRenderer
+    name: DetailRenderer
+    isExternal: true
+    href: NuclearOption.Effects.DetailRenderer.html
+  - name: .
+  - uid: NuclearOption.Effects.DetailRenderer.RendererOffsets
+    name: RendererOffsets
+    isExternal: true
+    href: NuclearOption.Effects.DetailRenderer.RendererOffsets.html
+  spec.vb:
+  - uid: NuclearOption.Effects.DetailRenderer
+    name: DetailRenderer
+    isExternal: true
+    href: NuclearOption.Effects.DetailRenderer.html
+  - name: .
+  - uid: NuclearOption.Effects.DetailRenderer.RendererOffsets
+    name: RendererOffsets
+    isExternal: true
+    href: NuclearOption.Effects.DetailRenderer.RendererOffsets.html
+- uid: NuclearOption.Effects.GrassRenderer.CommandRelease*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.CommandRelease
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_CommandRelease
+  name: CommandRelease
+  nameWithType: GrassRenderer.CommandRelease
+  fullName: NuclearOption.Effects.GrassRenderer.CommandRelease
+- uid: NuclearOption.Effects.GrassRenderer.CalculateMaxGrass*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.CalculateMaxGrass
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_CalculateMaxGrass_System_Int32__System_Int32__System_Int32__
+  name: CalculateMaxGrass
+  nameWithType: GrassRenderer.CalculateMaxGrass
+  fullName: NuclearOption.Effects.GrassRenderer.CalculateMaxGrass
+- uid: NuclearOption.Effects.GrassRenderer.UpdatePositions*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.UpdatePositions
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_UpdatePositions_UnityEngine_Rendering_CommandBuffer_NuclearOption_Effects_DetailRenderer_RendererOffsets_System_Boolean_UnityEngine_Vector2Int_
+  name: UpdatePositions
+  nameWithType: GrassRenderer.UpdatePositions
+  fullName: NuclearOption.Effects.GrassRenderer.UpdatePositions
+- uid: UnityEngine.Rendering.CommandBuffer
+  commentId: T:UnityEngine.Rendering.CommandBuffer
+  parent: UnityEngine.Rendering
+  isExternal: true
+  name: CommandBuffer
+  nameWithType: CommandBuffer
+  fullName: UnityEngine.Rendering.CommandBuffer
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: UnityEngine.Vector2Int
+  commentId: T:UnityEngine.Vector2Int
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2Int
+  nameWithType: Vector2Int
+  fullName: UnityEngine.Vector2Int
+- uid: UnityEngine.Rendering
+  commentId: N:UnityEngine.Rendering
+  isExternal: true
+  name: UnityEngine.Rendering
+  nameWithType: UnityEngine.Rendering
+  fullName: UnityEngine.Rendering
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Rendering
+    name: Rendering
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Rendering
+    name: Rendering
+    isExternal: true
+- uid: NuclearOption.Effects.GrassRenderer.Render*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.Render
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_Render_NuclearOption_Effects_DetailRenderer_RendererOffsets_
+  name: Render
+  nameWithType: GrassRenderer.Render
+  fullName: NuclearOption.Effects.GrassRenderer.Render
+- uid: NuclearOption.Effects.GrassRenderer.#ctor*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.#ctor
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer__ctor
+  name: GrassRenderer
+  nameWithType: GrassRenderer.GrassRenderer
+  fullName: NuclearOption.Effects.GrassRenderer.GrassRenderer
+  nameWithType.vb: GrassRenderer.New
+  fullName.vb: NuclearOption.Effects.GrassRenderer.New
+  name.vb: New
+- uid: NuclearOption.Effects.GrassRenderer.IsActive*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.IsActive
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_IsActive
+  name: IsActive
+  nameWithType: GrassRenderer.IsActive
+  fullName: NuclearOption.Effects.GrassRenderer.IsActive
+- uid: NuclearOption.Effects.GrassRenderer.ArgIndex*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.ArgIndex
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_ArgIndex
+  name: ArgIndex
+  nameWithType: GrassRenderer.ArgIndex
+  fullName: NuclearOption.Effects.GrassRenderer.ArgIndex
+- uid: System.UInt32
+  commentId: T:System.UInt32
+  parent: System
+  isExternal: true
+  name: uint
+  nameWithType: uint
+  fullName: uint
+  nameWithType.vb: UInteger
+  fullName.vb: UInteger
+  name.vb: UInteger
+- uid: NuclearOption.Effects.GrassRenderer.LushMapIndex0*
+  commentId: Overload:NuclearOption.Effects.GrassRenderer.LushMapIndex0
+  isExternal: true
+  href: NuclearOption.Effects.GrassRenderer.html#NuclearOption_Effects_GrassRenderer_LushMapIndex0
+  name: LushMapIndex0
+  nameWithType: GrassRenderer.LushMapIndex0
+  fullName: NuclearOption.Effects.GrassRenderer.LushMapIndex0
+- uid: UnityEngine.Texture2D
+  commentId: T:UnityEngine.Texture2D
+  parent: UnityEngine
+  isExternal: true
+  name: Texture2D
+  nameWithType: Texture2D
+  fullName: UnityEngine.Texture2D

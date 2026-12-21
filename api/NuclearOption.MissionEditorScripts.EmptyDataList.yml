@@ -1,0 +1,1636 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList
+  commentId: T:NuclearOption.MissionEditorScripts.EmptyDataList
+  id: EmptyDataList
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.EmptyDataList.#ctor
+  - NuclearOption.MissionEditorScripts.EmptyDataList.AllowSwapItems
+  - NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList
+  - NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList
+  - NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList``1(System.Collections.Generic.List{``0},NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData{``0})
+  langs:
+  - csharp
+  - vb
+  name: EmptyDataList
+  nameWithType: EmptyDataList
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class EmptyDataList : ListControllerWithButtonsBase<EmptyDataItemWrapper>'
+    content.vb: Public Class EmptyDataList Inherits ListControllerWithButtonsBase(Of EmptyDataItemWrapper)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - JamesFrowen.ScriptableVariables.UI.ListController{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  inheritedMembers:
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}._layoutRoot
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.TitleText
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.newClicked
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.addClicked
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.addSelectedClicked
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.selectAssignedClicked
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.editClicked
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.deleteClicked
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.wrappers
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SetHeight(System.Int32)
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Awake
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.UpdateListFromWrapper
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RebuildLayout
+  - NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SwapItems(System.Int32,System.Int32)
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.AllowSwapItems
+  commentId: F:NuclearOption.MissionEditorScripts.EmptyDataList.AllowSwapItems
+  id: AllowSwapItems
+  parent: NuclearOption.MissionEditorScripts.EmptyDataList
+  langs:
+  - csharp
+  - vb
+  name: AllowSwapItems
+  nameWithType: EmptyDataList.AllowSwapItems
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.AllowSwapItems
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool AllowSwapItems
+    return:
+      type: System.Boolean
+    content.vb: Public AllowSwapItems As Boolean
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList
+  commentId: M:NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList
+  id: GetDataList
+  parent: NuclearOption.MissionEditorScripts.EmptyDataList
+  langs:
+  - csharp
+  - vb
+  name: GetDataList()
+  nameWithType: EmptyDataList.GetDataList()
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override IList GetDataList()
+    return:
+      type: System.Collections.IList
+    content.vb: Protected Overrides Function GetDataList() As IList
+  overridden: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.GetDataList
+  overload: NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList*
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList``1(System.Collections.Generic.List{``0},NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData{``0})
+  commentId: M:NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList``1(System.Collections.Generic.List{``0},NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData{``0})
+  id: UpdateList``1(System.Collections.Generic.List{``0},NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData{``0})
+  parent: NuclearOption.MissionEditorScripts.EmptyDataList
+  langs:
+  - csharp
+  - vb
+  name: UpdateList<T>(List<T>, DrawInnerData<T>)
+  nameWithType: EmptyDataList.UpdateList<T>(List<T>, EmptyDataList.DrawInnerData<T>)
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList<T>(System.Collections.Generic.List<T>, NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void UpdateList<T>(List<T> list, EmptyDataList.DrawInnerData<T> drawContent)
+    parameters:
+    - id: list
+      type: System.Collections.Generic.List{{T}}
+    - id: drawContent
+      type: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Sub UpdateList(Of T)(list As List(Of T), drawContent As EmptyDataList.DrawInnerData(Of T))
+  overload: NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList*
+  nameWithType.vb: EmptyDataList.UpdateList(Of T)(List(Of T), EmptyDataList.DrawInnerData(Of T))
+  fullName.vb: NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList(Of T)(System.Collections.Generic.List(Of T), NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData(Of T))
+  name.vb: UpdateList(Of T)(List(Of T), DrawInnerData(Of T))
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList
+  commentId: M:NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList
+  id: RefreshList
+  parent: NuclearOption.MissionEditorScripts.EmptyDataList
+  langs:
+  - csharp
+  - vb
+  name: RefreshList()
+  nameWithType: EmptyDataList.RefreshList()
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override void RefreshList()
+    content.vb: Public Overrides Sub RefreshList()
+  overridden: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RefreshList
+  overload: NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList*
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.EmptyDataList.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.EmptyDataList
+  langs:
+  - csharp
+  - vb
+  name: EmptyDataList()
+  nameWithType: EmptyDataList.EmptyDataList()
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.EmptyDataList()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public EmptyDataList()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.EmptyDataList.#ctor*
+  nameWithType.vb: EmptyDataList.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.EmptyDataList.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: JamesFrowen.ScriptableVariables.UI.ListController{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  commentId: T:JamesFrowen.ScriptableVariables.UI.ListController{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  parent: JamesFrowen.ScriptableVariables.UI
+  definition: JamesFrowen.ScriptableVariables.UI.ListController`1
+  href: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper.html
+  name: ListController<EmptyDataItemWrapper>
+  nameWithType: ListController<EmptyDataItemWrapper>
+  fullName: JamesFrowen.ScriptableVariables.UI.ListController<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>
+  nameWithType.vb: ListController(Of EmptyDataItemWrapper)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListController(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper)
+  name.vb: ListController(Of EmptyDataItemWrapper)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListController`1
+    name: ListController
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper
+    name: EmptyDataItemWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper.html
+  - name: '>'
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListController`1
+    name: ListController
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper
+    name: EmptyDataItemWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper.html
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  commentId: T:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  parent: NuclearOption.MissionEditorScripts
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html
+  name: ListControllerWithButtonsBase<EmptyDataItemWrapper>
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper)
+  name.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1
+    name: ListControllerWithButtonsBase
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html
+  - name: <
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper
+    name: EmptyDataItemWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1
+    name: ListControllerWithButtonsBase
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper
+    name: EmptyDataItemWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataItemWrapper.html
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}._layoutRoot
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}._layoutRoot
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1._layoutRoot
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1__layoutRoot
+  name: _layoutRoot
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>._layoutRoot
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>._layoutRoot
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper)._layoutRoot
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper)._layoutRoot
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.TitleText
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.TitleText
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.TitleText
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_TitleText
+  name: TitleText
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.TitleText
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.TitleText
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).TitleText
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).TitleText
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.newClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.newClicked
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.newClicked
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_newClicked
+  name: newClicked
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.newClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.newClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).newClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).newClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.addClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.addClicked
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.addClicked
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_addClicked
+  name: addClicked
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.addClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.addClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).addClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).addClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.addSelectedClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.addSelectedClicked
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.addSelectedClicked
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_addSelectedClicked
+  name: addSelectedClicked
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.addSelectedClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.addSelectedClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).addSelectedClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).addSelectedClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.selectAssignedClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.selectAssignedClicked
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.selectAssignedClicked
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_selectAssignedClicked
+  name: selectAssignedClicked
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.selectAssignedClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.selectAssignedClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).selectAssignedClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).selectAssignedClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.editClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.editClicked
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.editClicked
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_editClicked
+  name: editClicked
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.editClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.editClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).editClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).editClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.deleteClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.deleteClicked
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.deleteClicked
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_deleteClicked
+  name: deleteClicked
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.deleteClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.deleteClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).deleteClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).deleteClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.wrappers
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.wrappers
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.wrappers
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_wrappers
+  name: wrappers
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.wrappers
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.wrappers
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).wrappers
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).wrappers
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SetHeight(System.Int32)
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SetHeight(System.Int32)
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SetHeight(System.Int32)
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SetHeight_System_Int32_
+  name: SetHeight(int)
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.SetHeight(int)
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.SetHeight(int)
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).SetHeight(Integer)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).SetHeight(Integer)
+  name.vb: SetHeight(Integer)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SetHeight(System.Int32)
+    name: SetHeight
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SetHeight_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SetHeight(System.Int32)
+    name: SetHeight
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SetHeight_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Awake
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Awake
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Awake
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Awake
+  name: Awake()
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.Awake()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.Awake()
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).Awake()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).Awake()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Awake
+    name: Awake
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Awake
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Awake
+    name: Awake
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Awake
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Setup_System_Action_System_Action_System_Action_System_Int32__System_Action_System_Int32__System_Action_System_Action_
+  name: Setup(Action, Action, Action<int>, Action<int>, Action, Action)
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.Setup(Action, Action, Action<int>, Action<int>, Action, Action)
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.Setup(System.Action, System.Action, System.Action<int>, System.Action<int>, System.Action, System.Action)
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).Setup(Action, Action, Action(Of Integer), Action(Of Integer), Action, Action)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).Setup(System.Action, System.Action, System.Action(Of Integer), System.Action(Of Integer), System.Action, System.Action)
+  name.vb: Setup(Action, Action, Action(Of Integer), Action(Of Integer), Action, Action)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Setup_System_Action_System_Action_System_Action_System_Int32__System_Action_System_Int32__System_Action_System_Action_
+  - name: (
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Setup_System_Action_System_Action_System_Action_System_Int32__System_Action_System_Int32__System_Action_System_Action_
+  - name: (
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.UpdateListFromWrapper
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.UpdateListFromWrapper
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.UpdateListFromWrapper
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_UpdateListFromWrapper
+  name: UpdateListFromWrapper()
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.UpdateListFromWrapper()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.UpdateListFromWrapper()
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).UpdateListFromWrapper()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).UpdateListFromWrapper()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.UpdateListFromWrapper
+    name: UpdateListFromWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_UpdateListFromWrapper
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.UpdateListFromWrapper
+    name: UpdateListFromWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_UpdateListFromWrapper
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RebuildLayout
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RebuildLayout
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RebuildLayout
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RebuildLayout
+  name: RebuildLayout()
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.RebuildLayout()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.RebuildLayout()
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).RebuildLayout()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).RebuildLayout()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RebuildLayout
+    name: RebuildLayout
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RebuildLayout
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RebuildLayout
+    name: RebuildLayout
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RebuildLayout
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SwapItems(System.Int32,System.Int32)
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SwapItems(System.Int32,System.Int32)
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SwapItems(System.Int32,System.Int32)
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SwapItems_System_Int32_System_Int32_
+  name: SwapItems(int, int)
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.SwapItems(int, int)
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.SwapItems(int, int)
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).SwapItems(Integer, Integer)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).SwapItems(Integer, Integer)
+  name.vb: SwapItems(Integer, Integer)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SwapItems(System.Int32,System.Int32)
+    name: SwapItems
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SwapItems_System_Int32_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.SwapItems(System.Int32,System.Int32)
+    name: SwapItems
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SwapItems_System_Int32_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: JamesFrowen.ScriptableVariables.UI.ListController`1
+  commentId: T:JamesFrowen.ScriptableVariables.UI.ListController`1
+  isExternal: true
+  name: ListController<T>
+  nameWithType: ListController<T>
+  fullName: JamesFrowen.ScriptableVariables.UI.ListController<T>
+  nameWithType.vb: ListController(Of T)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListController(Of T)
+  name.vb: ListController(Of T)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListController`1
+    name: ListController
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListController`1
+    name: ListController
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: JamesFrowen.ScriptableVariables.UI
+  commentId: N:JamesFrowen.ScriptableVariables.UI
+  isExternal: true
+  name: JamesFrowen.ScriptableVariables.UI
+  nameWithType: JamesFrowen.ScriptableVariables.UI
+  fullName: JamesFrowen.ScriptableVariables.UI
+  spec.csharp:
+  - uid: JamesFrowen
+    name: JamesFrowen
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables
+    name: ScriptableVariables
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: JamesFrowen
+    name: JamesFrowen
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables
+    name: ScriptableVariables
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables.UI
+    name: UI
+    isExternal: true
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1
+  commentId: T:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html
+  name: ListControllerWithButtonsBase<TWrapper>
+  nameWithType: ListControllerWithButtonsBase<TWrapper>
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper)
+  name.vb: ListControllerWithButtonsBase(Of TWrapper)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1
+    name: ListControllerWithButtonsBase
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html
+  - name: <
+  - name: TWrapper
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1
+    name: ListControllerWithButtonsBase
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TWrapper
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1._layoutRoot
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1._layoutRoot
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1__layoutRoot
+  name: _layoutRoot
+  nameWithType: ListControllerWithButtonsBase<TWrapper>._layoutRoot
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>._layoutRoot
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper)._layoutRoot
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper)._layoutRoot
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.TitleText
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.TitleText
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_TitleText
+  name: TitleText
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.TitleText
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.TitleText
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).TitleText
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).TitleText
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.newClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.newClicked
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_newClicked
+  name: newClicked
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.newClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.newClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).newClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).newClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.addClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.addClicked
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_addClicked
+  name: addClicked
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.addClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.addClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).addClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).addClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.addSelectedClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.addSelectedClicked
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_addSelectedClicked
+  name: addSelectedClicked
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.addSelectedClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.addSelectedClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).addSelectedClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).addSelectedClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.selectAssignedClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.selectAssignedClicked
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_selectAssignedClicked
+  name: selectAssignedClicked
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.selectAssignedClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.selectAssignedClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).selectAssignedClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).selectAssignedClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.editClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.editClicked
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_editClicked
+  name: editClicked
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.editClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.editClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).editClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).editClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.deleteClicked
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.deleteClicked
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_deleteClicked
+  name: deleteClicked
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.deleteClicked
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.deleteClicked
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).deleteClicked
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).deleteClicked
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.wrappers
+  commentId: F:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.wrappers
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_wrappers
+  name: wrappers
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.wrappers
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.wrappers
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).wrappers
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).wrappers
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SetHeight(System.Int32)
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SetHeight(System.Int32)
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SetHeight_System_Int32_
+  name: SetHeight(int)
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.SetHeight(int)
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.SetHeight(int)
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).SetHeight(Integer)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).SetHeight(Integer)
+  name.vb: SetHeight(Integer)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SetHeight(System.Int32)
+    name: SetHeight
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SetHeight_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SetHeight(System.Int32)
+    name: SetHeight
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SetHeight_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Awake
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Awake
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Awake
+  name: Awake()
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.Awake()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.Awake()
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).Awake()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).Awake()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Awake
+    name: Awake
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Awake
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Awake
+    name: Awake
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Awake
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Setup_System_Action_System_Action_System_Action_System_Int32__System_Action_System_Int32__System_Action_System_Action_
+  name: Setup(Action, Action, Action<int>, Action<int>, Action, Action)
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.Setup(Action, Action, Action<int>, Action<int>, Action, Action)
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.Setup(System.Action, System.Action, System.Action<int>, System.Action<int>, System.Action, System.Action)
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).Setup(Action, Action, Action(Of Integer), Action(Of Integer), Action, Action)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).Setup(System.Action, System.Action, System.Action(Of Integer), System.Action(Of Integer), System.Action, System.Action)
+  name.vb: Setup(Action, Action, Action(Of Integer), Action(Of Integer), Action, Action)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Setup_System_Action_System_Action_System_Action_System_Int32__System_Action_System_Int32__System_Action_System_Action_
+  - name: (
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.Setup(System.Action,System.Action,System.Action{System.Int32},System.Action{System.Int32},System.Action,System.Action)
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_Setup_System_Action_System_Action_System_Action_System_Int32__System_Action_System_Int32__System_Action_System_Action_
+  - name: (
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.UpdateListFromWrapper
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.UpdateListFromWrapper
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_UpdateListFromWrapper
+  name: UpdateListFromWrapper()
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.UpdateListFromWrapper()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.UpdateListFromWrapper()
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).UpdateListFromWrapper()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).UpdateListFromWrapper()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.UpdateListFromWrapper
+    name: UpdateListFromWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_UpdateListFromWrapper
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.UpdateListFromWrapper
+    name: UpdateListFromWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_UpdateListFromWrapper
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RebuildLayout
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RebuildLayout
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RebuildLayout
+  name: RebuildLayout()
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.RebuildLayout()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.RebuildLayout()
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).RebuildLayout()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).RebuildLayout()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RebuildLayout
+    name: RebuildLayout
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RebuildLayout
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RebuildLayout
+    name: RebuildLayout
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RebuildLayout
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SwapItems(System.Int32,System.Int32)
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SwapItems(System.Int32,System.Int32)
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SwapItems_System_Int32_System_Int32_
+  name: SwapItems(int, int)
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.SwapItems(int, int)
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.SwapItems(int, int)
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).SwapItems(Integer, Integer)
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).SwapItems(Integer, Integer)
+  name.vb: SwapItems(Integer, Integer)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SwapItems(System.Int32,System.Int32)
+    name: SwapItems
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SwapItems_System_Int32_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.SwapItems(System.Int32,System.Int32)
+    name: SwapItems
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_SwapItems_System_Int32_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.GetDataList
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.GetDataList
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.GetDataList
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_GetDataList
+  name: GetDataList()
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.GetDataList()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.GetDataList()
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).GetDataList()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).GetDataList()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.GetDataList
+    name: GetDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_GetDataList
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.GetDataList
+    name: GetDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_GetDataList
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EmptyDataList.html#NuclearOption_MissionEditorScripts_EmptyDataList_GetDataList
+  name: GetDataList
+  nameWithType: EmptyDataList.GetDataList
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.GetDataList
+- uid: System.Collections.IList
+  commentId: T:System.Collections.IList
+  parent: System.Collections
+  isExternal: true
+  name: IList
+  nameWithType: IList
+  fullName: System.Collections.IList
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.GetDataList
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.GetDataList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_GetDataList
+  name: GetDataList()
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.GetDataList()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.GetDataList()
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).GetDataList()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).GetDataList()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.GetDataList
+    name: GetDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_GetDataList
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.GetDataList
+    name: GetDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_GetDataList
+  - name: (
+  - name: )
+- uid: System.Collections
+  commentId: N:System.Collections
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections
+  nameWithType: System.Collections
+  fullName: System.Collections
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EmptyDataList.html#NuclearOption_MissionEditorScripts_EmptyDataList_UpdateList__1_System_Collections_Generic_List___0__NuclearOption_MissionEditorScripts_EmptyDataList_DrawInnerData___0__
+  name: UpdateList
+  nameWithType: EmptyDataList.UpdateList
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.UpdateList
+- uid: System.Collections.Generic.List{{T}}
+  commentId: T:System.Collections.Generic.List{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData{{T}}
+  commentId: T:NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData{``0}
+  parent: NuclearOption.MissionEditorScripts
+  definition: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData`1
+  href: NuclearOption.MissionEditorScripts.EmptyDataList.html
+  name: EmptyDataList.DrawInnerData<T>
+  nameWithType: EmptyDataList.DrawInnerData<T>
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData<T>
+  nameWithType.vb: EmptyDataList.DrawInnerData(Of T)
+  fullName.vb: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData(Of T)
+  name.vb: EmptyDataList.DrawInnerData(Of T)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList
+    name: EmptyDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.html
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData`1
+    name: DrawInnerData
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList
+    name: EmptyDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.html
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData`1
+    name: DrawInnerData
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData`1
+  commentId: T:NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData`1
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EmptyDataList.html
+  name: EmptyDataList.DrawInnerData<T>
+  nameWithType: EmptyDataList.DrawInnerData<T>
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData<T>
+  nameWithType.vb: EmptyDataList.DrawInnerData(Of T)
+  fullName.vb: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData(Of T)
+  name.vb: EmptyDataList.DrawInnerData(Of T)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList
+    name: EmptyDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.html
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData`1
+    name: DrawInnerData
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList
+    name: EmptyDataList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.html
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData`1
+    name: DrawInnerData
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EmptyDataList.DrawInnerData-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RefreshList
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RefreshList
+  parent: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}
+  definition: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RefreshList
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RefreshList
+  name: RefreshList()
+  nameWithType: ListControllerWithButtonsBase<EmptyDataItemWrapper>.RefreshList()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<NuclearOption.MissionEditorScripts.EmptyDataItemWrapper>.RefreshList()
+  nameWithType.vb: ListControllerWithButtonsBase(Of EmptyDataItemWrapper).RefreshList()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of NuclearOption.MissionEditorScripts.EmptyDataItemWrapper).RefreshList()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RefreshList
+    name: RefreshList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RefreshList
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase{NuclearOption.MissionEditorScripts.EmptyDataItemWrapper}.RefreshList
+    name: RefreshList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RefreshList
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EmptyDataList.html#NuclearOption_MissionEditorScripts_EmptyDataList_RefreshList
+  name: RefreshList
+  nameWithType: EmptyDataList.RefreshList
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.RefreshList
+- uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RefreshList
+  commentId: M:NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RefreshList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RefreshList
+  name: RefreshList()
+  nameWithType: ListControllerWithButtonsBase<TWrapper>.RefreshList()
+  fullName: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase<TWrapper>.RefreshList()
+  nameWithType.vb: ListControllerWithButtonsBase(Of TWrapper).RefreshList()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase(Of TWrapper).RefreshList()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RefreshList
+    name: RefreshList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RefreshList
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase`1.RefreshList
+    name: RefreshList
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ListControllerWithButtonsBase-1.html#NuclearOption_MissionEditorScripts_ListControllerWithButtonsBase_1_RefreshList
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.EmptyDataList.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EmptyDataList.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EmptyDataList.html#NuclearOption_MissionEditorScripts_EmptyDataList__ctor
+  name: EmptyDataList
+  nameWithType: EmptyDataList.EmptyDataList
+  fullName: NuclearOption.MissionEditorScripts.EmptyDataList.EmptyDataList
+  nameWithType.vb: EmptyDataList.New
+  fullName.vb: NuclearOption.MissionEditorScripts.EmptyDataList.New
+  name.vb: New

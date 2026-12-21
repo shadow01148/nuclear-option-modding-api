@@ -1,0 +1,1110 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  commentId: T:NuclearOption.NetworkTransforms.ShipNetworkTransform
+  id: ShipNetworkTransform
+  parent: NuclearOption.NetworkTransforms
+  children:
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.#ctor
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.networkSmoother
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive(System.Double,Mirage.Serialization.NetworkReader)
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.Ship
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+  - NuclearOption.NetworkTransforms.ShipNetworkTransform.Write(Mirage.Serialization.NetworkWriter)
+  langs:
+  - csharp
+  - vb
+  name: ShipNetworkTransform
+  nameWithType: ShipNetworkTransform
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: 'public class ShipNetworkTransform : NetworkTransformBase'
+    content.vb: Public Class ShipNetworkTransform Inherits NetworkTransformBase
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Mirage.NetworkBehaviour
+  - NuclearOption.NetworkTransforms.NetworkTransformBase
+  inheritedMembers:
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.extrapolationFactor
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBuffer
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.debugActive
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.debugGui
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.Setup(NuclearOption.NetworkTransforms.SendTransformBatcher)
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.ForceSync
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.ResetUpdateTime(System.Double)
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.TimeToUpdate(System.Double)
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.TryGetSnapshot(NuclearOption.NetworkTransforms.VisualUpdateTime@,NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot@)
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.SendBatcher
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.Ship
+  commentId: F:NuclearOption.NetworkTransforms.ShipNetworkTransform.Ship
+  id: Ship
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: Ship
+  nameWithType: ShipNetworkTransform.Ship
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.Ship
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public Ship Ship
+    return:
+      type: Ship
+    content.vb: Public Ship As Ship
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.networkSmoother
+  commentId: F:NuclearOption.NetworkTransforms.ShipNetworkTransform.networkSmoother
+  id: networkSmoother
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: networkSmoother
+  nameWithType: ShipNetworkTransform.networkSmoother
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.networkSmoother
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public NetworkPIDSmoother networkSmoother
+    return:
+      type: NuclearOption.NetworkTransforms.NetworkPIDSmoother
+    content.vb: Public networkSmoother As NetworkPIDSmoother
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend
+  commentId: M:NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend
+  id: ShouldSend
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: ShouldSend()
+  nameWithType: ShipNetworkTransform.ShouldSend()
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  example: []
+  syntax:
+    content: public override bool ShouldSend()
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function ShouldSend() As Boolean
+  overridden: NuclearOption.NetworkTransforms.NetworkTransformBase.ShouldSend
+  overload: NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend*
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.Write(Mirage.Serialization.NetworkWriter)
+  commentId: M:NuclearOption.NetworkTransforms.ShipNetworkTransform.Write(Mirage.Serialization.NetworkWriter)
+  id: Write(Mirage.Serialization.NetworkWriter)
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: Write(NetworkWriter)
+  nameWithType: ShipNetworkTransform.Write(NetworkWriter)
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.Write(Mirage.Serialization.NetworkWriter)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  example: []
+  syntax:
+    content: public override void Write(NetworkWriter writer)
+    parameters:
+    - id: writer
+      type: Mirage.Serialization.NetworkWriter
+    content.vb: Public Overrides Sub Write(writer As NetworkWriter)
+  overridden: NuclearOption.NetworkTransforms.NetworkTransformBase.Write(Mirage.Serialization.NetworkWriter)
+  overload: NuclearOption.NetworkTransforms.ShipNetworkTransform.Write*
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive(System.Double,Mirage.Serialization.NetworkReader)
+  commentId: M:NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive(System.Double,Mirage.Serialization.NetworkReader)
+  id: Receive(System.Double,Mirage.Serialization.NetworkReader)
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: Receive(double, NetworkReader)
+  nameWithType: ShipNetworkTransform.Receive(double, NetworkReader)
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive(double, Mirage.Serialization.NetworkReader)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  example: []
+  syntax:
+    content: public override void Receive(double timestamp, NetworkReader reader)
+    parameters:
+    - id: timestamp
+      type: System.Double
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    content.vb: Public Overrides Sub Receive(timestamp As Double, reader As NetworkReader)
+  overridden: NuclearOption.NetworkTransforms.NetworkTransformBase.Receive(System.Double,Mirage.Serialization.NetworkReader)
+  overload: NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive*
+  nameWithType.vb: ShipNetworkTransform.Receive(Double, NetworkReader)
+  fullName.vb: NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive(Double, Mirage.Serialization.NetworkReader)
+  name.vb: Receive(Double, NetworkReader)
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+  commentId: M:NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+  id: VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: VisualUpdate(ref VisualUpdateTime)
+  nameWithType: ShipNetworkTransform.VisualUpdate(ref VisualUpdateTime)
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate(ref NuclearOption.NetworkTransforms.VisualUpdateTime)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  example: []
+  syntax:
+    content: public override void VisualUpdate(ref VisualUpdateTime visualTime)
+    parameters:
+    - id: visualTime
+      type: NuclearOption.NetworkTransforms.VisualUpdateTime
+    content.vb: Public Overrides Sub VisualUpdate(visualTime As VisualUpdateTime)
+  overridden: NuclearOption.NetworkTransforms.NetworkTransformBase.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+  overload: NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate*
+  nameWithType.vb: ShipNetworkTransform.VisualUpdate(VisualUpdateTime)
+  fullName.vb: NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime)
+  name.vb: VisualUpdate(VisualUpdateTime)
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.#ctor
+  commentId: M:NuclearOption.NetworkTransforms.ShipNetworkTransform.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: ShipNetworkTransform()
+  nameWithType: ShipNetworkTransform.ShipNetworkTransform()
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.ShipNetworkTransform()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public ShipNetworkTransform()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NetworkTransforms.ShipNetworkTransform.#ctor*
+  nameWithType.vb: ShipNetworkTransform.New()
+  fullName.vb: NuclearOption.NetworkTransforms.ShipNetworkTransform.New()
+  name.vb: New()
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount
+  commentId: M:NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount
+  id: GetRpcCount
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: GetRpcCount()
+  nameWithType: ShipNetworkTransform.GetRpcCount()
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  example: []
+  syntax:
+    content: protected override int GetRpcCount()
+    return:
+      type: System.Int32
+    content.vb: Protected Overrides Function GetRpcCount() As Integer
+  overridden: NuclearOption.NetworkTransforms.NetworkTransformBase.GetRpcCount
+  overload: NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount*
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval
+  commentId: P:NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval
+  id: SyncInterval
+  parent: NuclearOption.NetworkTransforms.ShipNetworkTransform
+  langs:
+  - csharp
+  - vb
+  name: SyncInterval
+  nameWithType: ShipNetworkTransform.SyncInterval
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  example: []
+  syntax:
+    content: public override float SyncInterval { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Overrides ReadOnly Property SyncInterval As Single
+  overridden: NuclearOption.NetworkTransforms.NetworkTransformBase.SyncInterval
+  overload: NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval*
+references:
+- uid: NuclearOption.NetworkTransforms
+  commentId: N:NuclearOption.NetworkTransforms
+  isExternal: true
+  name: NuclearOption.NetworkTransforms
+  nameWithType: NuclearOption.NetworkTransforms
+  fullName: NuclearOption.NetworkTransforms
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Mirage.NetworkBehaviour
+  commentId: T:Mirage.NetworkBehaviour
+  parent: Mirage
+  isExternal: true
+  name: NetworkBehaviour
+  nameWithType: NetworkBehaviour
+  fullName: Mirage.NetworkBehaviour
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+  commentId: T:NuclearOption.NetworkTransforms.NetworkTransformBase
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  name: NetworkTransformBase
+  nameWithType: NetworkTransformBase
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.extrapolationFactor
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.extrapolationFactor
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_extrapolationFactor
+  name: extrapolationFactor
+  nameWithType: NetworkTransformBase.extrapolationFactor
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.extrapolationFactor
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBuffer
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBuffer
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_SnapshotBuffer
+  name: SnapshotBuffer
+  nameWithType: NetworkTransformBase.SnapshotBuffer
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBuffer
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.debugActive
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.debugActive
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_debugActive
+  name: debugActive
+  nameWithType: NetworkTransformBase.debugActive
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.debugActive
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.debugGui
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.debugGui
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_debugGui
+  name: debugGui
+  nameWithType: NetworkTransformBase.debugGui
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.debugGui
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Setup(NuclearOption.NetworkTransforms.SendTransformBatcher)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.Setup(NuclearOption.NetworkTransforms.SendTransformBatcher)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Setup_NuclearOption_NetworkTransforms_SendTransformBatcher_
+  name: Setup(SendTransformBatcher)
+  nameWithType: NetworkTransformBase.Setup(SendTransformBatcher)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.Setup(NuclearOption.NetworkTransforms.SendTransformBatcher)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Setup(NuclearOption.NetworkTransforms.SendTransformBatcher)
+    name: Setup
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Setup_NuclearOption_NetworkTransforms_SendTransformBatcher_
+  - name: (
+  - uid: NuclearOption.NetworkTransforms.SendTransformBatcher
+    name: SendTransformBatcher
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SendTransformBatcher.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Setup(NuclearOption.NetworkTransforms.SendTransformBatcher)
+    name: Setup
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Setup_NuclearOption_NetworkTransforms_SendTransformBatcher_
+  - name: (
+  - uid: NuclearOption.NetworkTransforms.SendTransformBatcher
+    name: SendTransformBatcher
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SendTransformBatcher.html
+  - name: )
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ForceSync
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.ForceSync
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ForceSync
+  name: ForceSync()
+  nameWithType: NetworkTransformBase.ForceSync()
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.ForceSync()
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ForceSync
+    name: ForceSync
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ForceSync
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ForceSync
+    name: ForceSync
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ForceSync
+  - name: (
+  - name: )
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ResetUpdateTime(System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.ResetUpdateTime(System.Double)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ResetUpdateTime_System_Double_
+  name: ResetUpdateTime(double)
+  nameWithType: NetworkTransformBase.ResetUpdateTime(double)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.ResetUpdateTime(double)
+  nameWithType.vb: NetworkTransformBase.ResetUpdateTime(Double)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.ResetUpdateTime(Double)
+  name.vb: ResetUpdateTime(Double)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ResetUpdateTime(System.Double)
+    name: ResetUpdateTime
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ResetUpdateTime_System_Double_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ResetUpdateTime(System.Double)
+    name: ResetUpdateTime
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ResetUpdateTime_System_Double_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.TimeToUpdate(System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.TimeToUpdate(System.Double)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_TimeToUpdate_System_Double_
+  name: TimeToUpdate(double)
+  nameWithType: NetworkTransformBase.TimeToUpdate(double)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.TimeToUpdate(double)
+  nameWithType.vb: NetworkTransformBase.TimeToUpdate(Double)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.TimeToUpdate(Double)
+  name.vb: TimeToUpdate(Double)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.TimeToUpdate(System.Double)
+    name: TimeToUpdate
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_TimeToUpdate_System_Double_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.TimeToUpdate(System.Double)
+    name: TimeToUpdate
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_TimeToUpdate_System_Double_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.TryGetSnapshot(NuclearOption.NetworkTransforms.VisualUpdateTime@,NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot@)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.TryGetSnapshot(NuclearOption.NetworkTransforms.VisualUpdateTime@,NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot@)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_TryGetSnapshot_NuclearOption_NetworkTransforms_VisualUpdateTime__NuclearOption_NetworkTransforms_NetworkTransformBase_ViewSnapshot__
+  name: TryGetSnapshot(ref VisualUpdateTime, out ViewSnapshot)
+  nameWithType: NetworkTransformBase.TryGetSnapshot(ref VisualUpdateTime, out NetworkTransformBase.ViewSnapshot)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.TryGetSnapshot(ref NuclearOption.NetworkTransforms.VisualUpdateTime, out NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot)
+  nameWithType.vb: NetworkTransformBase.TryGetSnapshot(VisualUpdateTime, NetworkTransformBase.ViewSnapshot)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.TryGetSnapshot(NuclearOption.NetworkTransforms.VisualUpdateTime, NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot)
+  name.vb: TryGetSnapshot(VisualUpdateTime, ViewSnapshot)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.TryGetSnapshot(NuclearOption.NetworkTransforms.VisualUpdateTime@,NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot@)
+    name: TryGetSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_TryGetSnapshot_NuclearOption_NetworkTransforms_VisualUpdateTime__NuclearOption_NetworkTransforms_NetworkTransformBase_ViewSnapshot__
+  - name: (
+  - name: ref
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.VisualUpdateTime
+    name: VisualUpdateTime
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.VisualUpdateTime.html
+  - name: ','
+  - name: " "
+  - name: out
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+    name: ViewSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.TryGetSnapshot(NuclearOption.NetworkTransforms.VisualUpdateTime@,NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot@)
+    name: TryGetSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_TryGetSnapshot_NuclearOption_NetworkTransforms_VisualUpdateTime__NuclearOption_NetworkTransforms_NetworkTransformBase_ViewSnapshot__
+  - name: (
+  - uid: NuclearOption.NetworkTransforms.VisualUpdateTime
+    name: VisualUpdateTime
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.VisualUpdateTime.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+    name: ViewSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot.html
+  - name: )
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SendBatcher
+  commentId: P:NuclearOption.NetworkTransforms.NetworkTransformBase.SendBatcher
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_SendBatcher
+  name: SendBatcher
+  nameWithType: NetworkTransformBase.SendBatcher
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SendBatcher
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: Ship
+  commentId: T:Ship
+  isExternal: true
+  name: Ship
+  nameWithType: Ship
+  fullName: Ship
+- uid: NuclearOption.NetworkTransforms.NetworkPIDSmoother
+  commentId: T:NuclearOption.NetworkTransforms.NetworkPIDSmoother
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkPIDSmoother.html
+  name: NetworkPIDSmoother
+  nameWithType: NetworkPIDSmoother
+  fullName: NuclearOption.NetworkTransforms.NetworkPIDSmoother
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ShouldSend
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.ShouldSend
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ShouldSend
+  name: ShouldSend()
+  nameWithType: NetworkTransformBase.ShouldSend()
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.ShouldSend()
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ShouldSend
+    name: ShouldSend
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ShouldSend
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ShouldSend
+    name: ShouldSend
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_ShouldSend
+  - name: (
+  - name: )
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend*
+  commentId: Overload:NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ShipNetworkTransform.html#NuclearOption_NetworkTransforms_ShipNetworkTransform_ShouldSend
+  name: ShouldSend
+  nameWithType: ShipNetworkTransform.ShouldSend
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.ShouldSend
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Write(Mirage.Serialization.NetworkWriter)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.Write(Mirage.Serialization.NetworkWriter)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Write_Mirage_Serialization_NetworkWriter_
+  name: Write(NetworkWriter)
+  nameWithType: NetworkTransformBase.Write(NetworkWriter)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.Write(Mirage.Serialization.NetworkWriter)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Write(Mirage.Serialization.NetworkWriter)
+    name: Write
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Write_Mirage_Serialization_NetworkWriter_
+  - name: (
+  - uid: Mirage.Serialization.NetworkWriter
+    name: NetworkWriter
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Write(Mirage.Serialization.NetworkWriter)
+    name: Write
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Write_Mirage_Serialization_NetworkWriter_
+  - name: (
+  - uid: Mirage.Serialization.NetworkWriter
+    name: NetworkWriter
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.Write*
+  commentId: Overload:NuclearOption.NetworkTransforms.ShipNetworkTransform.Write
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ShipNetworkTransform.html#NuclearOption_NetworkTransforms_ShipNetworkTransform_Write_Mirage_Serialization_NetworkWriter_
+  name: Write
+  nameWithType: ShipNetworkTransform.Write
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.Write
+- uid: Mirage.Serialization.NetworkWriter
+  commentId: T:Mirage.Serialization.NetworkWriter
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkWriter
+  nameWithType: NetworkWriter
+  fullName: Mirage.Serialization.NetworkWriter
+- uid: Mirage.Serialization
+  commentId: N:Mirage.Serialization
+  isExternal: true
+  name: Mirage.Serialization
+  nameWithType: Mirage.Serialization
+  fullName: Mirage.Serialization
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Receive(System.Double,Mirage.Serialization.NetworkReader)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.Receive(System.Double,Mirage.Serialization.NetworkReader)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Receive_System_Double_Mirage_Serialization_NetworkReader_
+  name: Receive(double, NetworkReader)
+  nameWithType: NetworkTransformBase.Receive(double, NetworkReader)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.Receive(double, Mirage.Serialization.NetworkReader)
+  nameWithType.vb: NetworkTransformBase.Receive(Double, NetworkReader)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.Receive(Double, Mirage.Serialization.NetworkReader)
+  name.vb: Receive(Double, NetworkReader)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Receive(System.Double,Mirage.Serialization.NetworkReader)
+    name: Receive
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Receive_System_Double_Mirage_Serialization_NetworkReader_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: Mirage.Serialization.NetworkReader
+    name: NetworkReader
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.Receive(System.Double,Mirage.Serialization.NetworkReader)
+    name: Receive
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_Receive_System_Double_Mirage_Serialization_NetworkReader_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: Mirage.Serialization.NetworkReader
+    name: NetworkReader
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive*
+  commentId: Overload:NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ShipNetworkTransform.html#NuclearOption_NetworkTransforms_ShipNetworkTransform_Receive_System_Double_Mirage_Serialization_NetworkReader_
+  name: Receive
+  nameWithType: ShipNetworkTransform.Receive
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.Receive
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: Mirage.Serialization.NetworkReader
+  commentId: T:Mirage.Serialization.NetworkReader
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkReader
+  nameWithType: NetworkReader
+  fullName: Mirage.Serialization.NetworkReader
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_VisualUpdate_NuclearOption_NetworkTransforms_VisualUpdateTime__
+  name: VisualUpdate(ref VisualUpdateTime)
+  nameWithType: NetworkTransformBase.VisualUpdate(ref VisualUpdateTime)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.VisualUpdate(ref NuclearOption.NetworkTransforms.VisualUpdateTime)
+  nameWithType.vb: NetworkTransformBase.VisualUpdate(VisualUpdateTime)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime)
+  name.vb: VisualUpdate(VisualUpdateTime)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+    name: VisualUpdate
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_VisualUpdate_NuclearOption_NetworkTransforms_VisualUpdateTime__
+  - name: (
+  - name: ref
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.VisualUpdateTime
+    name: VisualUpdateTime
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.VisualUpdateTime.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.VisualUpdate(NuclearOption.NetworkTransforms.VisualUpdateTime@)
+    name: VisualUpdate
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_VisualUpdate_NuclearOption_NetworkTransforms_VisualUpdateTime__
+  - name: (
+  - uid: NuclearOption.NetworkTransforms.VisualUpdateTime
+    name: VisualUpdateTime
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.VisualUpdateTime.html
+  - name: )
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate*
+  commentId: Overload:NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ShipNetworkTransform.html#NuclearOption_NetworkTransforms_ShipNetworkTransform_VisualUpdate_NuclearOption_NetworkTransforms_VisualUpdateTime__
+  name: VisualUpdate
+  nameWithType: ShipNetworkTransform.VisualUpdate
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.VisualUpdate
+- uid: NuclearOption.NetworkTransforms.VisualUpdateTime
+  commentId: T:NuclearOption.NetworkTransforms.VisualUpdateTime
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.VisualUpdateTime.html
+  name: VisualUpdateTime
+  nameWithType: VisualUpdateTime
+  fullName: NuclearOption.NetworkTransforms.VisualUpdateTime
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.#ctor*
+  commentId: Overload:NuclearOption.NetworkTransforms.ShipNetworkTransform.#ctor
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ShipNetworkTransform.html#NuclearOption_NetworkTransforms_ShipNetworkTransform__ctor
+  name: ShipNetworkTransform
+  nameWithType: ShipNetworkTransform.ShipNetworkTransform
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.ShipNetworkTransform
+  nameWithType.vb: ShipNetworkTransform.New
+  fullName.vb: NuclearOption.NetworkTransforms.ShipNetworkTransform.New
+  name.vb: New
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.GetRpcCount
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.GetRpcCount
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_GetRpcCount
+  name: GetRpcCount()
+  nameWithType: NetworkTransformBase.GetRpcCount()
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.GetRpcCount()
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_GetRpcCount
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_GetRpcCount
+  - name: (
+  - name: )
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount*
+  commentId: Overload:NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ShipNetworkTransform.html#NuclearOption_NetworkTransforms_ShipNetworkTransform_GetRpcCount
+  name: GetRpcCount
+  nameWithType: ShipNetworkTransform.GetRpcCount
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.GetRpcCount
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SyncInterval
+  commentId: P:NuclearOption.NetworkTransforms.NetworkTransformBase.SyncInterval
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html#NuclearOption_NetworkTransforms_NetworkTransformBase_SyncInterval
+  name: SyncInterval
+  nameWithType: NetworkTransformBase.SyncInterval
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SyncInterval
+- uid: NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval*
+  commentId: Overload:NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ShipNetworkTransform.html#NuclearOption_NetworkTransforms_ShipNetworkTransform_SyncInterval
+  name: SyncInterval
+  nameWithType: ShipNetworkTransform.SyncInterval
+  fullName: NuclearOption.NetworkTransforms.ShipNetworkTransform.SyncInterval
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single

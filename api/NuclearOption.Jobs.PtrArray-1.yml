@@ -1,0 +1,348 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.PtrArray`1
+  commentId: T:NuclearOption.Jobs.PtrArray`1
+  id: PtrArray`1
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.PtrArray`1.#ctor(System.Int32)
+  - NuclearOption.Jobs.PtrArray`1.Dispose
+  - NuclearOption.Jobs.PtrArray`1.Dispose(NuclearOption.Jobs.PtrArray{`0}@)
+  - NuclearOption.Jobs.PtrArray`1.GetPtr(System.Int32)
+  - NuclearOption.Jobs.PtrArray`1.Item(System.Int32)
+  - NuclearOption.Jobs.PtrArray`1.Length
+  langs:
+  - csharp
+  - vb
+  name: PtrArray<T>
+  nameWithType: PtrArray<T>
+  fullName: NuclearOption.Jobs.PtrArray<T>
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public struct PtrArray<T> where T : unmanaged'
+    typeParameters:
+    - id: T
+    content.vb: Public Structure PtrArray(Of T As Structure)
+  nameWithType.vb: PtrArray(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T)
+  name.vb: PtrArray(Of T)
+- uid: NuclearOption.Jobs.PtrArray`1.Length
+  commentId: F:NuclearOption.Jobs.PtrArray`1.Length
+  id: Length
+  parent: NuclearOption.Jobs.PtrArray`1
+  langs:
+  - csharp
+  - vb
+  name: Length
+  nameWithType: PtrArray<T>.Length
+  fullName: NuclearOption.Jobs.PtrArray<T>.Length
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly int Length
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Length As Integer
+  nameWithType.vb: PtrArray(Of T).Length
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).Length
+- uid: NuclearOption.Jobs.PtrArray`1.#ctor(System.Int32)
+  commentId: M:NuclearOption.Jobs.PtrArray`1.#ctor(System.Int32)
+  id: '#ctor(System.Int32)'
+  parent: NuclearOption.Jobs.PtrArray`1
+  langs:
+  - csharp
+  - vb
+  name: PtrArray(int)
+  nameWithType: PtrArray<T>.PtrArray(int)
+  fullName: NuclearOption.Jobs.PtrArray<T>.PtrArray(int)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public PtrArray(int length)
+    parameters:
+    - id: length
+      type: System.Int32
+    content.vb: Public Sub New(length As Integer)
+  overload: NuclearOption.Jobs.PtrArray`1.#ctor*
+  nameWithType.vb: PtrArray(Of T).New(Integer)
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).New(Integer)
+  name.vb: New(Integer)
+- uid: NuclearOption.Jobs.PtrArray`1.Dispose
+  commentId: M:NuclearOption.Jobs.PtrArray`1.Dispose
+  id: Dispose
+  parent: NuclearOption.Jobs.PtrArray`1
+  langs:
+  - csharp
+  - vb
+  name: Dispose()
+  nameWithType: PtrArray<T>.Dispose()
+  fullName: NuclearOption.Jobs.PtrArray<T>.Dispose()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Dispose()
+    content.vb: Public Sub Dispose()
+  overload: NuclearOption.Jobs.PtrArray`1.Dispose*
+  nameWithType.vb: PtrArray(Of T).Dispose()
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).Dispose()
+- uid: NuclearOption.Jobs.PtrArray`1.Dispose(NuclearOption.Jobs.PtrArray{`0}@)
+  commentId: M:NuclearOption.Jobs.PtrArray`1.Dispose(NuclearOption.Jobs.PtrArray{`0}@)
+  id: Dispose(NuclearOption.Jobs.PtrArray{`0}@)
+  parent: NuclearOption.Jobs.PtrArray`1
+  langs:
+  - csharp
+  - vb
+  name: Dispose(ref PtrArray<T>)
+  nameWithType: PtrArray<T>.Dispose(ref PtrArray<T>)
+  fullName: NuclearOption.Jobs.PtrArray<T>.Dispose(ref NuclearOption.Jobs.PtrArray<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Dispose(ref PtrArray<T> array)
+    parameters:
+    - id: array
+      type: NuclearOption.Jobs.PtrArray`1
+    content.vb: Public Shared Sub Dispose(array As PtrArray(Of T))
+  overload: NuclearOption.Jobs.PtrArray`1.Dispose*
+  nameWithType.vb: PtrArray(Of T).Dispose(PtrArray(Of T))
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).Dispose(NuclearOption.Jobs.PtrArray(Of T))
+  name.vb: Dispose(PtrArray(Of T))
+- uid: NuclearOption.Jobs.PtrArray`1.GetPtr(System.Int32)
+  commentId: M:NuclearOption.Jobs.PtrArray`1.GetPtr(System.Int32)
+  id: GetPtr(System.Int32)
+  parent: NuclearOption.Jobs.PtrArray`1
+  langs:
+  - csharp
+  - vb
+  name: GetPtr(int)
+  nameWithType: PtrArray<T>.GetPtr(int)
+  fullName: NuclearOption.Jobs.PtrArray<T>.GetPtr(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public Ptr<T> GetPtr(int index)
+    parameters:
+    - id: index
+      type: System.Int32
+    return:
+      type: NuclearOption.Jobs.Ptr{{T}}
+    content.vb: Public Function GetPtr(index As Integer) As Ptr(Of T)
+  overload: NuclearOption.Jobs.PtrArray`1.GetPtr*
+  nameWithType.vb: PtrArray(Of T).GetPtr(Integer)
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).GetPtr(Integer)
+  name.vb: GetPtr(Integer)
+- uid: NuclearOption.Jobs.PtrArray`1.Item(System.Int32)
+  commentId: P:NuclearOption.Jobs.PtrArray`1.Item(System.Int32)
+  id: Item(System.Int32)
+  parent: NuclearOption.Jobs.PtrArray`1
+  langs:
+  - csharp
+  - vb
+  name: this[int]
+  nameWithType: PtrArray<T>.this[int]
+  fullName: NuclearOption.Jobs.PtrArray<T>.this[int]
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public ref T this[int index] { get; }
+    parameters:
+    - id: index
+      type: System.Int32
+    return:
+      type: '{T}'
+    content.vb: Public ReadOnly Default ByRef Property this[](index As Integer) As T
+  overload: NuclearOption.Jobs.PtrArray`1.Item*
+  nameWithType.vb: PtrArray(Of T).this[](Integer)
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).this[](Integer)
+  name.vb: this[](Integer)
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Jobs.PtrArray`1.#ctor*
+  commentId: Overload:NuclearOption.Jobs.PtrArray`1.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.PtrArray-1.html#NuclearOption_Jobs_PtrArray_1__ctor_System_Int32_
+  name: PtrArray
+  nameWithType: PtrArray<T>.PtrArray
+  fullName: NuclearOption.Jobs.PtrArray<T>.PtrArray
+  nameWithType.vb: PtrArray(Of T).New
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).New
+  name.vb: New
+- uid: NuclearOption.Jobs.PtrArray`1.Dispose*
+  commentId: Overload:NuclearOption.Jobs.PtrArray`1.Dispose
+  isExternal: true
+  href: NuclearOption.Jobs.PtrArray-1.html#NuclearOption_Jobs_PtrArray_1_Dispose
+  name: Dispose
+  nameWithType: PtrArray<T>.Dispose
+  fullName: NuclearOption.Jobs.PtrArray<T>.Dispose
+  nameWithType.vb: PtrArray(Of T).Dispose
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).Dispose
+- uid: NuclearOption.Jobs.PtrArray`1
+  commentId: T:NuclearOption.Jobs.PtrArray`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.PtrArray-1.html
+  name: PtrArray<T>
+  nameWithType: PtrArray<T>
+  fullName: NuclearOption.Jobs.PtrArray<T>
+  nameWithType.vb: PtrArray(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T)
+  name.vb: PtrArray(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrArray`1
+    name: PtrArray
+    isExternal: true
+    href: NuclearOption.Jobs.PtrArray-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrArray`1
+    name: PtrArray
+    isExternal: true
+    href: NuclearOption.Jobs.PtrArray-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrArray`1.GetPtr*
+  commentId: Overload:NuclearOption.Jobs.PtrArray`1.GetPtr
+  isExternal: true
+  href: NuclearOption.Jobs.PtrArray-1.html#NuclearOption_Jobs_PtrArray_1_GetPtr_System_Int32_
+  name: GetPtr
+  nameWithType: PtrArray<T>.GetPtr
+  fullName: NuclearOption.Jobs.PtrArray<T>.GetPtr
+  nameWithType.vb: PtrArray(Of T).GetPtr
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).GetPtr
+- uid: NuclearOption.Jobs.Ptr{{T}}
+  commentId: T:NuclearOption.Jobs.Ptr{`0}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrArray`1.Item*
+  commentId: Overload:NuclearOption.Jobs.PtrArray`1.Item
+  isExternal: true
+  href: NuclearOption.Jobs.PtrArray-1.html#NuclearOption_Jobs_PtrArray_1_Item_System_Int32_
+  name: this
+  nameWithType: PtrArray<T>.this
+  fullName: NuclearOption.Jobs.PtrArray<T>.this
+  nameWithType.vb: PtrArray(Of T).this[]
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T).this[]
+  name.vb: this[]
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T

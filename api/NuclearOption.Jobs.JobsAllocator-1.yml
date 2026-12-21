@@ -1,0 +1,402 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.JobsAllocator`1
+  commentId: T:NuclearOption.Jobs.JobsAllocator`1
+  id: JobsAllocator`1
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.JobsAllocator`1.Allocate(NuclearOption.Jobs.PtrAllocation{`0}@,System.Int32)
+  - NuclearOption.Jobs.JobsAllocator`1.AllocateRefCounter(NuclearOption.Jobs.PtrRefCounter{`0}@,System.Int32)
+  - NuclearOption.Jobs.JobsAllocator`1.Free(NuclearOption.Jobs.PtrAllocation{`0}@)
+  - NuclearOption.Jobs.JobsAllocator`1.Free(NuclearOption.Jobs.PtrRefCounter{`0}@)
+  langs:
+  - csharp
+  - vb
+  name: JobsAllocator<T>
+  nameWithType: JobsAllocator<T>
+  fullName: NuclearOption.Jobs.JobsAllocator<T>
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public class JobsAllocator<T> : JobsAllocator where T : unmanaged'
+    typeParameters:
+    - id: T
+    content.vb: Public Class JobsAllocator(Of T As Structure) Inherits JobsAllocator
+  inheritance:
+  - System.Object
+  - NuclearOption.Jobs.JobsAllocator
+  inheritedMembers:
+  - NuclearOption.Jobs.JobsAllocator.TotalBytes
+  - NuclearOption.Jobs.JobsAllocator.TotalItems
+  - NuclearOption.Jobs.JobsAllocator.AllocatedItems
+  - NuclearOption.Jobs.JobsAllocator.chunks
+  - NuclearOption.Jobs.JobsAllocator.freeItems
+  - NuclearOption.Jobs.JobsAllocator.Dispose
+  nameWithType.vb: JobsAllocator(Of T)
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T)
+  name.vb: JobsAllocator(Of T)
+- uid: NuclearOption.Jobs.JobsAllocator`1.Allocate(NuclearOption.Jobs.PtrAllocation{`0}@,System.Int32)
+  commentId: M:NuclearOption.Jobs.JobsAllocator`1.Allocate(NuclearOption.Jobs.PtrAllocation{`0}@,System.Int32)
+  id: Allocate(NuclearOption.Jobs.PtrAllocation{`0}@,System.Int32)
+  parent: NuclearOption.Jobs.JobsAllocator`1
+  langs:
+  - csharp
+  - vb
+  name: Allocate(ref PtrAllocation<T>, int)
+  nameWithType: JobsAllocator<T>.Allocate(ref PtrAllocation<T>, int)
+  fullName: NuclearOption.Jobs.JobsAllocator<T>.Allocate(ref NuclearOption.Jobs.PtrAllocation<T>, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Allocate(ref PtrAllocation<T> ptr, int newChunkSize = 256)
+    parameters:
+    - id: ptr
+      type: NuclearOption.Jobs.PtrAllocation{{T}}
+    - id: newChunkSize
+      type: System.Int32
+    content.vb: Public Shared Sub Allocate(ptr As PtrAllocation(Of T), newChunkSize As Integer = 256)
+  overload: NuclearOption.Jobs.JobsAllocator`1.Allocate*
+  nameWithType.vb: JobsAllocator(Of T).Allocate(PtrAllocation(Of T), Integer)
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T).Allocate(NuclearOption.Jobs.PtrAllocation(Of T), Integer)
+  name.vb: Allocate(PtrAllocation(Of T), Integer)
+- uid: NuclearOption.Jobs.JobsAllocator`1.AllocateRefCounter(NuclearOption.Jobs.PtrRefCounter{`0}@,System.Int32)
+  commentId: M:NuclearOption.Jobs.JobsAllocator`1.AllocateRefCounter(NuclearOption.Jobs.PtrRefCounter{`0}@,System.Int32)
+  id: AllocateRefCounter(NuclearOption.Jobs.PtrRefCounter{`0}@,System.Int32)
+  parent: NuclearOption.Jobs.JobsAllocator`1
+  langs:
+  - csharp
+  - vb
+  name: AllocateRefCounter(ref PtrRefCounter<T>, int)
+  nameWithType: JobsAllocator<T>.AllocateRefCounter(ref PtrRefCounter<T>, int)
+  fullName: NuclearOption.Jobs.JobsAllocator<T>.AllocateRefCounter(ref NuclearOption.Jobs.PtrRefCounter<T>, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void AllocateRefCounter(ref PtrRefCounter<T> ptrRefCounter, int newChunkSize = 256)
+    parameters:
+    - id: ptrRefCounter
+      type: NuclearOption.Jobs.PtrRefCounter{{T}}
+    - id: newChunkSize
+      type: System.Int32
+    content.vb: Public Shared Sub AllocateRefCounter(ptrRefCounter As PtrRefCounter(Of T), newChunkSize As Integer = 256)
+  overload: NuclearOption.Jobs.JobsAllocator`1.AllocateRefCounter*
+  nameWithType.vb: JobsAllocator(Of T).AllocateRefCounter(PtrRefCounter(Of T), Integer)
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T).AllocateRefCounter(NuclearOption.Jobs.PtrRefCounter(Of T), Integer)
+  name.vb: AllocateRefCounter(PtrRefCounter(Of T), Integer)
+- uid: NuclearOption.Jobs.JobsAllocator`1.Free(NuclearOption.Jobs.PtrAllocation{`0}@)
+  commentId: M:NuclearOption.Jobs.JobsAllocator`1.Free(NuclearOption.Jobs.PtrAllocation{`0}@)
+  id: Free(NuclearOption.Jobs.PtrAllocation{`0}@)
+  parent: NuclearOption.Jobs.JobsAllocator`1
+  langs:
+  - csharp
+  - vb
+  name: Free(ref PtrAllocation<T>)
+  nameWithType: JobsAllocator<T>.Free(ref PtrAllocation<T>)
+  fullName: NuclearOption.Jobs.JobsAllocator<T>.Free(ref NuclearOption.Jobs.PtrAllocation<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Free(ref PtrAllocation<T> ptr)
+    parameters:
+    - id: ptr
+      type: NuclearOption.Jobs.PtrAllocation{{T}}
+    content.vb: Public Shared Sub Free(ptr As PtrAllocation(Of T))
+  overload: NuclearOption.Jobs.JobsAllocator`1.Free*
+  nameWithType.vb: JobsAllocator(Of T).Free(PtrAllocation(Of T))
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T).Free(NuclearOption.Jobs.PtrAllocation(Of T))
+  name.vb: Free(PtrAllocation(Of T))
+- uid: NuclearOption.Jobs.JobsAllocator`1.Free(NuclearOption.Jobs.PtrRefCounter{`0}@)
+  commentId: M:NuclearOption.Jobs.JobsAllocator`1.Free(NuclearOption.Jobs.PtrRefCounter{`0}@)
+  id: Free(NuclearOption.Jobs.PtrRefCounter{`0}@)
+  parent: NuclearOption.Jobs.JobsAllocator`1
+  langs:
+  - csharp
+  - vb
+  name: Free(ref PtrRefCounter<T>)
+  nameWithType: JobsAllocator<T>.Free(ref PtrRefCounter<T>)
+  fullName: NuclearOption.Jobs.JobsAllocator<T>.Free(ref NuclearOption.Jobs.PtrRefCounter<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Free(ref PtrRefCounter<T> ptrRefCounter)
+    parameters:
+    - id: ptrRefCounter
+      type: NuclearOption.Jobs.PtrRefCounter{{T}}
+    content.vb: Public Shared Sub Free(ptrRefCounter As PtrRefCounter(Of T))
+  overload: NuclearOption.Jobs.JobsAllocator`1.Free*
+  nameWithType.vb: JobsAllocator(Of T).Free(PtrRefCounter(Of T))
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T).Free(NuclearOption.Jobs.PtrRefCounter(Of T))
+  name.vb: Free(PtrRefCounter(Of T))
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.Jobs.JobsAllocator
+  commentId: T:NuclearOption.Jobs.JobsAllocator
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator.html
+  name: JobsAllocator
+  nameWithType: JobsAllocator
+  fullName: NuclearOption.Jobs.JobsAllocator
+- uid: NuclearOption.Jobs.JobsAllocator.TotalBytes
+  commentId: F:NuclearOption.Jobs.JobsAllocator.TotalBytes
+  parent: NuclearOption.Jobs.JobsAllocator
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_TotalBytes
+  name: TotalBytes
+  nameWithType: JobsAllocator.TotalBytes
+  fullName: NuclearOption.Jobs.JobsAllocator.TotalBytes
+- uid: NuclearOption.Jobs.JobsAllocator.TotalItems
+  commentId: F:NuclearOption.Jobs.JobsAllocator.TotalItems
+  parent: NuclearOption.Jobs.JobsAllocator
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_TotalItems
+  name: TotalItems
+  nameWithType: JobsAllocator.TotalItems
+  fullName: NuclearOption.Jobs.JobsAllocator.TotalItems
+- uid: NuclearOption.Jobs.JobsAllocator.AllocatedItems
+  commentId: F:NuclearOption.Jobs.JobsAllocator.AllocatedItems
+  parent: NuclearOption.Jobs.JobsAllocator
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_AllocatedItems
+  name: AllocatedItems
+  nameWithType: JobsAllocator.AllocatedItems
+  fullName: NuclearOption.Jobs.JobsAllocator.AllocatedItems
+- uid: NuclearOption.Jobs.JobsAllocator.chunks
+  commentId: F:NuclearOption.Jobs.JobsAllocator.chunks
+  parent: NuclearOption.Jobs.JobsAllocator
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_chunks
+  name: chunks
+  nameWithType: JobsAllocator.chunks
+  fullName: NuclearOption.Jobs.JobsAllocator.chunks
+- uid: NuclearOption.Jobs.JobsAllocator.freeItems
+  commentId: F:NuclearOption.Jobs.JobsAllocator.freeItems
+  parent: NuclearOption.Jobs.JobsAllocator
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_freeItems
+  name: freeItems
+  nameWithType: JobsAllocator.freeItems
+  fullName: NuclearOption.Jobs.JobsAllocator.freeItems
+- uid: NuclearOption.Jobs.JobsAllocator.Dispose
+  commentId: M:NuclearOption.Jobs.JobsAllocator.Dispose
+  parent: NuclearOption.Jobs.JobsAllocator
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_Dispose
+  name: Dispose()
+  nameWithType: JobsAllocator.Dispose()
+  fullName: NuclearOption.Jobs.JobsAllocator.Dispose()
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobsAllocator.Dispose
+    name: Dispose
+    isExternal: true
+    href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_Dispose
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobsAllocator.Dispose
+    name: Dispose
+    isExternal: true
+    href: NuclearOption.Jobs.JobsAllocator.html#NuclearOption_Jobs_JobsAllocator_Dispose
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Jobs.JobsAllocator`1.Allocate*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocator`1.Allocate
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator-1.html#NuclearOption_Jobs_JobsAllocator_1_Allocate_NuclearOption_Jobs_PtrAllocation__0___System_Int32_
+  name: Allocate
+  nameWithType: JobsAllocator<T>.Allocate
+  fullName: NuclearOption.Jobs.JobsAllocator<T>.Allocate
+  nameWithType.vb: JobsAllocator(Of T).Allocate
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T).Allocate
+- uid: NuclearOption.Jobs.PtrAllocation{{T}}
+  commentId: T:NuclearOption.Jobs.PtrAllocation{`0}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.PtrAllocation`1
+  href: NuclearOption.Jobs.PtrAllocation-1.html
+  name: PtrAllocation<T>
+  nameWithType: PtrAllocation<T>
+  fullName: NuclearOption.Jobs.PtrAllocation<T>
+  nameWithType.vb: PtrAllocation(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrAllocation(Of T)
+  name.vb: PtrAllocation(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Jobs.PtrAllocation`1
+  commentId: T:NuclearOption.Jobs.PtrAllocation`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.PtrAllocation-1.html
+  name: PtrAllocation<T>
+  nameWithType: PtrAllocation<T>
+  fullName: NuclearOption.Jobs.PtrAllocation<T>
+  nameWithType.vb: PtrAllocation(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrAllocation(Of T)
+  name.vb: PtrAllocation(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.JobsAllocator`1.AllocateRefCounter*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocator`1.AllocateRefCounter
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator-1.html#NuclearOption_Jobs_JobsAllocator_1_AllocateRefCounter_NuclearOption_Jobs_PtrRefCounter__0___System_Int32_
+  name: AllocateRefCounter
+  nameWithType: JobsAllocator<T>.AllocateRefCounter
+  fullName: NuclearOption.Jobs.JobsAllocator<T>.AllocateRefCounter
+  nameWithType.vb: JobsAllocator(Of T).AllocateRefCounter
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T).AllocateRefCounter
+- uid: NuclearOption.Jobs.PtrRefCounter{{T}}
+  commentId: T:NuclearOption.Jobs.PtrRefCounter{`0}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.PtrRefCounter`1
+  href: NuclearOption.Jobs.PtrRefCounter-1.html
+  name: PtrRefCounter<T>
+  nameWithType: PtrRefCounter<T>
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>
+  nameWithType.vb: PtrRefCounter(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T)
+  name.vb: PtrRefCounter(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrRefCounter`1
+  commentId: T:NuclearOption.Jobs.PtrRefCounter`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html
+  name: PtrRefCounter<T>
+  nameWithType: PtrRefCounter<T>
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>
+  nameWithType.vb: PtrRefCounter(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T)
+  name.vb: PtrRefCounter(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.JobsAllocator`1.Free*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocator`1.Free
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocator-1.html#NuclearOption_Jobs_JobsAllocator_1_Free_NuclearOption_Jobs_PtrAllocation__0___
+  name: Free
+  nameWithType: JobsAllocator<T>.Free
+  fullName: NuclearOption.Jobs.JobsAllocator<T>.Free
+  nameWithType.vb: JobsAllocator(Of T).Free
+  fullName.vb: NuclearOption.Jobs.JobsAllocator(Of T).Free

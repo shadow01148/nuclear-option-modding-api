@@ -1,0 +1,370 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.SetLocalRotationJob
+  commentId: T:NuclearOption.Jobs.SetLocalRotationJob
+  id: SetLocalRotationJob
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.SetLocalRotationJob.#ctor(Unity.Collections.NativeArray{UnityEngine.Quaternion},NuclearOption.Jobs.Ptr{System.Int64})
+  - NuclearOption.Jobs.SetLocalRotationJob.Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  - NuclearOption.Jobs.SetLocalRotationJob.rotations
+  - NuclearOption.Jobs.SetLocalRotationJob.timer
+  langs:
+  - csharp
+  - vb
+  name: SetLocalRotationJob
+  nameWithType: SetLocalRotationJob
+  fullName: NuclearOption.Jobs.SetLocalRotationJob
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [BurstCompile]
+
+      public struct SetLocalRotationJob
+    content.vb: >-
+      <BurstCompile>
+
+      Public Structure SetLocalRotationJob
+  attributes:
+  - type: Unity.Burst.BurstCompileAttribute
+    ctor: Unity.Burst.BurstCompileAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.SetLocalRotationJob.rotations
+  commentId: F:NuclearOption.Jobs.SetLocalRotationJob.rotations
+  id: rotations
+  parent: NuclearOption.Jobs.SetLocalRotationJob
+  langs:
+  - csharp
+  - vb
+  name: rotations
+  nameWithType: SetLocalRotationJob.rotations
+  fullName: NuclearOption.Jobs.SetLocalRotationJob.rotations
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<Quaternion> rotations
+    return:
+      type: Unity.Collections.NativeArray{UnityEngine.Quaternion}
+    content.vb: >-
+      <ReadOnly>
+
+      Public rotations As NativeArray(Of Quaternion)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.SetLocalRotationJob.timer
+  commentId: F:NuclearOption.Jobs.SetLocalRotationJob.timer
+  id: timer
+  parent: NuclearOption.Jobs.SetLocalRotationJob
+  langs:
+  - csharp
+  - vb
+  name: timer
+  nameWithType: SetLocalRotationJob.timer
+  fullName: NuclearOption.Jobs.SetLocalRotationJob.timer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [NativeDisableUnsafePtrRestriction]
+
+      public Ptr<long> timer
+    return:
+      type: NuclearOption.Jobs.Ptr{System.Int64}
+    content.vb: >-
+      <NativeDisableUnsafePtrRestriction>
+
+      Public timer As Ptr(Of Long)
+  attributes:
+  - type: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute
+    ctor: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.SetLocalRotationJob.#ctor(Unity.Collections.NativeArray{UnityEngine.Quaternion},NuclearOption.Jobs.Ptr{System.Int64})
+  commentId: M:NuclearOption.Jobs.SetLocalRotationJob.#ctor(Unity.Collections.NativeArray{UnityEngine.Quaternion},NuclearOption.Jobs.Ptr{System.Int64})
+  id: '#ctor(Unity.Collections.NativeArray{UnityEngine.Quaternion},NuclearOption.Jobs.Ptr{System.Int64})'
+  parent: NuclearOption.Jobs.SetLocalRotationJob
+  langs:
+  - csharp
+  - vb
+  name: SetLocalRotationJob(NativeArray<Quaternion>, Ptr<long>)
+  nameWithType: SetLocalRotationJob.SetLocalRotationJob(NativeArray<Quaternion>, Ptr<long>)
+  fullName: NuclearOption.Jobs.SetLocalRotationJob.SetLocalRotationJob(Unity.Collections.NativeArray<UnityEngine.Quaternion>, NuclearOption.Jobs.Ptr<long>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public SetLocalRotationJob(NativeArray<Quaternion> rotations, Ptr<long> timer)
+    parameters:
+    - id: rotations
+      type: Unity.Collections.NativeArray{UnityEngine.Quaternion}
+    - id: timer
+      type: NuclearOption.Jobs.Ptr{System.Int64}
+    content.vb: Public Sub New(rotations As NativeArray(Of Quaternion), timer As Ptr(Of Long))
+  overload: NuclearOption.Jobs.SetLocalRotationJob.#ctor*
+  nameWithType.vb: SetLocalRotationJob.New(NativeArray(Of Quaternion), Ptr(Of Long))
+  fullName.vb: NuclearOption.Jobs.SetLocalRotationJob.New(Unity.Collections.NativeArray(Of UnityEngine.Quaternion), NuclearOption.Jobs.Ptr(Of Long))
+  name.vb: New(NativeArray(Of Quaternion), Ptr(Of Long))
+- uid: NuclearOption.Jobs.SetLocalRotationJob.Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  commentId: M:NuclearOption.Jobs.SetLocalRotationJob.Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  id: Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  parent: NuclearOption.Jobs.SetLocalRotationJob
+  langs:
+  - csharp
+  - vb
+  name: Execute(int, TransformAccess)
+  nameWithType: SetLocalRotationJob.Execute(int, TransformAccess)
+  fullName: NuclearOption.Jobs.SetLocalRotationJob.Execute(int, UnityEngine.Jobs.TransformAccess)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Execute(int i, TransformAccess access)
+    parameters:
+    - id: i
+      type: System.Int32
+    - id: access
+      type: UnityEngine.Jobs.TransformAccess
+    content.vb: Public Sub Execute(i As Integer, access As TransformAccess)
+  overload: NuclearOption.Jobs.SetLocalRotationJob.Execute*
+  nameWithType.vb: SetLocalRotationJob.Execute(Integer, TransformAccess)
+  fullName.vb: NuclearOption.Jobs.SetLocalRotationJob.Execute(Integer, UnityEngine.Jobs.TransformAccess)
+  name.vb: Execute(Integer, TransformAccess)
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{UnityEngine.Quaternion}
+  commentId: T:Unity.Collections.NativeArray{UnityEngine.Quaternion}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  name: NativeArray<Quaternion>
+  nameWithType: NativeArray<Quaternion>
+  fullName: Unity.Collections.NativeArray<UnityEngine.Quaternion>
+  nameWithType.vb: NativeArray(Of Quaternion)
+  fullName.vb: Unity.Collections.NativeArray(Of UnityEngine.Quaternion)
+  name.vb: NativeArray(Of Quaternion)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: NuclearOption.Jobs.Ptr{System.Int64}
+  commentId: T:NuclearOption.Jobs.Ptr{System.Int64}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<long>
+  nameWithType: Ptr<long>
+  fullName: NuclearOption.Jobs.Ptr<long>
+  nameWithType.vb: Ptr(Of Long)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of Long)
+  name.vb: Ptr(Of Long)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: System.Int64
+    name: long
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int64
+    name: Long
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.SetLocalRotationJob.#ctor*
+  commentId: Overload:NuclearOption.Jobs.SetLocalRotationJob.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.SetLocalRotationJob.html#NuclearOption_Jobs_SetLocalRotationJob__ctor_Unity_Collections_NativeArray_UnityEngine_Quaternion__NuclearOption_Jobs_Ptr_System_Int64__
+  name: SetLocalRotationJob
+  nameWithType: SetLocalRotationJob.SetLocalRotationJob
+  fullName: NuclearOption.Jobs.SetLocalRotationJob.SetLocalRotationJob
+  nameWithType.vb: SetLocalRotationJob.New
+  fullName.vb: NuclearOption.Jobs.SetLocalRotationJob.New
+  name.vb: New
+- uid: NuclearOption.Jobs.SetLocalRotationJob.Execute*
+  commentId: Overload:NuclearOption.Jobs.SetLocalRotationJob.Execute
+  isExternal: true
+  href: NuclearOption.Jobs.SetLocalRotationJob.html#NuclearOption_Jobs_SetLocalRotationJob_Execute_System_Int32_UnityEngine_Jobs_TransformAccess_
+  name: Execute
+  nameWithType: SetLocalRotationJob.Execute
+  fullName: NuclearOption.Jobs.SetLocalRotationJob.Execute
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: UnityEngine.Jobs.TransformAccess
+  commentId: T:UnityEngine.Jobs.TransformAccess
+  parent: UnityEngine.Jobs
+  isExternal: true
+  name: TransformAccess
+  nameWithType: TransformAccess
+  fullName: UnityEngine.Jobs.TransformAccess
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Jobs
+  commentId: N:UnityEngine.Jobs
+  isExternal: true
+  name: UnityEngine.Jobs
+  nameWithType: UnityEngine.Jobs
+  fullName: UnityEngine.Jobs
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true

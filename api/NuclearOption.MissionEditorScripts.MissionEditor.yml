@@ -1,0 +1,1534 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.MissionEditor
+  commentId: T:NuclearOption.MissionEditorScripts.MissionEditor
+  id: MissionEditor
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.MissionEditor.#ctor
+  - NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride(Unit,NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.MissionEditorScripts.MissionEditor.allowCameraClip
+  - NuclearOption.MissionEditorScripts.MissionEditor.allowTerrainFollowing
+  - NuclearOption.MissionEditorScripts.MissionEditor.Awake
+  - NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave(NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType)
+  - NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag(UnityEngine.Color,System.Single)
+  - NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase(Airbase)
+  - NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit(NuclearOption.SavedMission.SavedUnit,UnityEngine.Vector3,System.Boolean)
+  - NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits(System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},UnityEngine.Vector3)
+  - NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor
+  - NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NewMissionConfig)
+  - NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NuclearOption.SavedMission.Mission)
+  - NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor
+  - NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit(Unit,System.String)
+  - NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase(Airbase)
+  - NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(Unit)
+  - NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor
+  - NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip(System.Boolean)
+  - NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText(NuclearOption.SavedMission.Mission)
+  - NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow(System.Boolean)
+  - NuclearOption.MissionEditorScripts.MissionEditor.stickyFaction
+  - NuclearOption.MissionEditorScripts.MissionEditor.Tabs
+  - NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip
+  - NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow
+  langs:
+  - csharp
+  - vb
+  name: MissionEditor
+  nameWithType: MissionEditor
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class MissionEditor : SceneSingleton<MissionEditor>'
+    content.vb: Public Class MissionEditor Inherits SceneSingleton(Of MissionEditor)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.stickyFaction
+  commentId: F:NuclearOption.MissionEditorScripts.MissionEditor.stickyFaction
+  id: stickyFaction
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: stickyFaction
+  nameWithType: MissionEditor.stickyFaction
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.stickyFaction
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public string stickyFaction
+    return:
+      type: System.String
+    content.vb: Public stickyFaction As String
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.allowCameraClip
+  commentId: F:NuclearOption.MissionEditorScripts.MissionEditor.allowCameraClip
+  id: allowCameraClip
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: allowCameraClip
+  nameWithType: MissionEditor.allowCameraClip
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.allowCameraClip
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [Header("Camera Clipping")]
+
+      public bool allowCameraClip
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Header("Camera Clipping")>
+
+      Public allowCameraClip As Boolean
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Camera Clipping
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.allowTerrainFollowing
+  commentId: F:NuclearOption.MissionEditorScripts.MissionEditor.allowTerrainFollowing
+  id: allowTerrainFollowing
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: allowTerrainFollowing
+  nameWithType: MissionEditor.allowTerrainFollowing
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.allowTerrainFollowing
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [Header("Terrain Following")]
+
+      public bool allowTerrainFollowing
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Header("Terrain Following")>
+
+      Public allowTerrainFollowing As Boolean
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Terrain Following
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave(NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave(NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType)
+  id: CheckAutoSave(NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: CheckAutoSave(AutoSaveType)
+  nameWithType: MissionEditor.CheckAutoSave(EditorMissionGroup.AutoSaveType)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave(NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static void CheckAutoSave(EditorMissionGroup.AutoSaveType type)
+    parameters:
+    - id: type
+      type: NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType
+    content.vb: Public Shared Sub CheckAutoSave(type As EditorMissionGroup.AutoSaveType)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.Awake
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.Awake
+  id: Awake
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: MissionEditor.Awake()
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}.Awake
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.Awake*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(Unit)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(Unit)
+  id: RemoveUnit(Unit)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: RemoveUnit(Unit)
+  nameWithType: MissionEditor.RemoveUnit(Unit)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(Unit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void RemoveUnit(Unit unit)
+    parameters:
+    - id: unit
+      type: Unit
+    content.vb: Public Sub RemoveUnit(unit As Unit)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(NuclearOption.SavedMission.SavedUnit)
+  id: RemoveUnit(NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: RemoveUnit(SavedUnit)
+  nameWithType: MissionEditor.RemoveUnit(SavedUnit)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit(NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void RemoveUnit(SavedUnit saved)
+    parameters:
+    - id: saved
+      type: NuclearOption.SavedMission.SavedUnit
+    content.vb: Public Sub RemoveUnit(saved As SavedUnit)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase(Airbase)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase(Airbase)
+  id: RemoveAirbase(Airbase)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: RemoveAirbase(Airbase)
+  nameWithType: MissionEditor.RemoveAirbase(Airbase)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase(Airbase)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static bool RemoveAirbase(Airbase airbase)
+    parameters:
+    - id: airbase
+      type: Airbase
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function RemoveAirbase(airbase As Airbase) As Boolean
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip
+  id: ToggleCameraClip
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: ToggleCameraClip()
+  nameWithType: MissionEditor.ToggleCameraClip()
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ToggleCameraClip()
+    content.vb: Public Sub ToggleCameraClip()
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip(System.Boolean)
+  id: SetCameraClip(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: SetCameraClip(bool)
+  nameWithType: MissionEditor.SetCameraClip(bool)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetCameraClip(bool value)
+    parameters:
+    - id: value
+      type: System.Boolean
+    content.vb: Public Sub SetCameraClip(value As Boolean)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip*
+  nameWithType.vb: MissionEditor.SetCameraClip(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip(Boolean)
+  name.vb: SetCameraClip(Boolean)
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow
+  id: ToggleTerrainFollow
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: ToggleTerrainFollow()
+  nameWithType: MissionEditor.ToggleTerrainFollow()
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ToggleTerrainFollow()
+    content.vb: Public Sub ToggleTerrainFollow()
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow(System.Boolean)
+  id: SetTerrainFollow(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: SetTerrainFollow(bool)
+  nameWithType: MissionEditor.SetTerrainFollow(bool)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetTerrainFollow(bool value)
+    parameters:
+    - id: value
+      type: System.Boolean
+    content.vb: Public Sub SetTerrainFollow(value As Boolean)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow*
+  nameWithType.vb: MissionEditor.SetTerrainFollow(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow(Boolean)
+  name.vb: SetTerrainFollow(Boolean)
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NewMissionConfig)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NewMissionConfig)
+  id: LoadEditor(NewMissionConfig)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: LoadEditor(NewMissionConfig)
+  nameWithType: MissionEditor.LoadEditor(NewMissionConfig)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NewMissionConfig)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static UniTask LoadEditor(NewMissionConfig config)
+    parameters:
+    - id: config
+      type: NewMissionConfig
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function LoadEditor(config As NewMissionConfig) As UniTask
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NuclearOption.SavedMission.Mission)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NuclearOption.SavedMission.Mission)
+  id: LoadEditor(NuclearOption.SavedMission.Mission)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: LoadEditor(Mission)
+  nameWithType: MissionEditor.LoadEditor(Mission)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor(NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static UniTask LoadEditor(Mission mission)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function LoadEditor(mission As Mission) As UniTask
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor
+  id: PlayFromEditor
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: PlayFromEditor()
+  nameWithType: MissionEditor.PlayFromEditor()
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static UniTask PlayFromEditor()
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function PlayFromEditor() As UniTask
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor
+  id: ReturnToEditor
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: ReturnToEditor()
+  nameWithType: MissionEditor.ReturnToEditor()
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static UniTask ReturnToEditor()
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function ReturnToEditor() As UniTask
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor
+  id: ExitEditor
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: ExitEditor()
+  nameWithType: MissionEditor.ExitEditor()
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static UniTask ExitEditor()
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function ExitEditor() As UniTask
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText(NuclearOption.SavedMission.Mission)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText(NuclearOption.SavedMission.Mission)
+  id: SetMissionNameText(NuclearOption.SavedMission.Mission)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: SetMissionNameText(Mission)
+  nameWithType: MissionEditor.SetMissionNameText(Mission)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText(NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetMissionNameText(Mission mission)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Sub SetMissionNameText(mission As Mission)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag(UnityEngine.Color,System.Single)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag(UnityEngine.Color,System.Single)
+  id: CreateFlag(UnityEngine.Color,System.Single)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: CreateFlag(Color, float)
+  nameWithType: MissionEditor.CreateFlag(Color, float)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag(UnityEngine.Color, float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static AirbaseEditorFlag CreateFlag(Color color, float scale)
+    parameters:
+    - id: color
+      type: UnityEngine.Color
+    - id: scale
+      type: System.Single
+    return:
+      type: NuclearOption.MissionEditorScripts.AirbaseEditorFlag
+    content.vb: Public Shared Function CreateFlag(color As Color, scale As Single) As AirbaseEditorFlag
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag*
+  nameWithType.vb: MissionEditor.CreateFlag(Color, Single)
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag(UnityEngine.Color, Single)
+  name.vb: CreateFlag(Color, Single)
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase(Airbase)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase(Airbase)
+  id: CreateFlagForAirbase(Airbase)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: CreateFlagForAirbase(Airbase)
+  nameWithType: MissionEditor.CreateFlagForAirbase(Airbase)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase(Airbase)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static void CreateFlagForAirbase(Airbase airbase)
+    parameters:
+    - id: airbase
+      type: Airbase
+    content.vb: Public Shared Sub CreateFlagForAirbase(airbase As Airbase)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit(Unit,System.String)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit(Unit,System.String)
+  id: RegisterNewUnit(Unit,System.String)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: RegisterNewUnit(Unit, string)
+  nameWithType: MissionEditor.RegisterNewUnit(Unit, string)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit(Unit, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public SavedUnit RegisterNewUnit(Unit unit, string uniqueName)
+    parameters:
+    - id: unit
+      type: Unit
+    - id: uniqueName
+      type: System.String
+    return:
+      type: NuclearOption.SavedMission.SavedUnit
+    content.vb: Public Function RegisterNewUnit(unit As Unit, uniqueName As String) As SavedUnit
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit*
+  nameWithType.vb: MissionEditor.RegisterNewUnit(Unit, String)
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit(Unit, String)
+  name.vb: RegisterNewUnit(Unit, String)
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride(Unit,NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride(Unit,NuclearOption.SavedMission.SavedUnit)
+  id: AddUnitOverride(Unit,NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: AddUnitOverride(Unit, SavedUnit)
+  nameWithType: MissionEditor.AddUnitOverride(Unit, SavedUnit)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride(Unit, NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void AddUnitOverride(Unit unit, SavedUnit savedUnit)
+    parameters:
+    - id: unit
+      type: Unit
+    - id: savedUnit
+      type: NuclearOption.SavedMission.SavedUnit
+    content.vb: Public Sub AddUnitOverride(unit As Unit, savedUnit As SavedUnit)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride*
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits(System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},UnityEngine.Vector3)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits(System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},UnityEngine.Vector3)
+  id: DuplicateUnits(System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},UnityEngine.Vector3)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: DuplicateUnits(List<SavedUnit>, Vector3)
+  nameWithType: MissionEditor.DuplicateUnits(List<SavedUnit>, Vector3)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits(System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>, UnityEngine.Vector3)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public List<Unit> DuplicateUnits(List<SavedUnit> sources, Vector3 offset)
+    parameters:
+    - id: sources
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+    - id: offset
+      type: UnityEngine.Vector3
+    return:
+      type: System.Collections.Generic.List{Unit}
+    content.vb: Public Function DuplicateUnits(sources As List(Of SavedUnit), offset As Vector3) As List(Of Unit)
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits*
+  nameWithType.vb: MissionEditor.DuplicateUnits(List(Of SavedUnit), Vector3)
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits(System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit), UnityEngine.Vector3)
+  name.vb: DuplicateUnits(List(Of SavedUnit), Vector3)
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit(NuclearOption.SavedMission.SavedUnit,UnityEngine.Vector3,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit(NuclearOption.SavedMission.SavedUnit,UnityEngine.Vector3,System.Boolean)
+  id: DuplicateUnit(NuclearOption.SavedMission.SavedUnit,UnityEngine.Vector3,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: DuplicateUnit(SavedUnit, Vector3, bool)
+  nameWithType: MissionEditor.DuplicateUnit(SavedUnit, Vector3, bool)
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit(NuclearOption.SavedMission.SavedUnit, UnityEngine.Vector3, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public Unit DuplicateUnit(SavedUnit source, Vector3 offset, bool syncPhysics = true)
+    parameters:
+    - id: source
+      type: NuclearOption.SavedMission.SavedUnit
+    - id: offset
+      type: UnityEngine.Vector3
+    - id: syncPhysics
+      type: System.Boolean
+    return:
+      type: Unit
+    content.vb: Public Function DuplicateUnit(source As SavedUnit, offset As Vector3, syncPhysics As Boolean = True) As Unit
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit*
+  nameWithType.vb: MissionEditor.DuplicateUnit(SavedUnit, Vector3, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit(NuclearOption.SavedMission.SavedUnit, UnityEngine.Vector3, Boolean)
+  name.vb: DuplicateUnit(SavedUnit, Vector3, Boolean)
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.MissionEditor.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: MissionEditor()
+  nameWithType: MissionEditor.MissionEditor()
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.MissionEditor()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public MissionEditor()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.#ctor*
+  nameWithType.vb: MissionEditor.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.Tabs
+  commentId: P:NuclearOption.MissionEditorScripts.MissionEditor.Tabs
+  id: Tabs
+  parent: NuclearOption.MissionEditorScripts.MissionEditor
+  langs:
+  - csharp
+  - vb
+  name: Tabs
+  nameWithType: MissionEditor.Tabs
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.Tabs
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public EditorTabs Tabs { get; }
+    parameters: []
+    return:
+      type: NuclearOption.MissionEditorScripts.EditorTabs
+    content.vb: Public ReadOnly Property Tabs As EditorTabs
+  overload: NuclearOption.MissionEditorScripts.MissionEditor.Tabs*
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}
+  commentId: T:SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}
+  definition: SceneSingleton`1
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html
+  name: SceneSingleton<MissionEditor>
+  nameWithType: SceneSingleton<MissionEditor>
+  fullName: SceneSingleton<NuclearOption.MissionEditorScripts.MissionEditor>
+  nameWithType.vb: SceneSingleton(Of MissionEditor)
+  fullName.vb: SceneSingleton(Of NuclearOption.MissionEditorScripts.MissionEditor)
+  name.vb: SceneSingleton(Of MissionEditor)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.MissionEditorScripts.MissionEditor
+    name: MissionEditor
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.MissionEditor.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.MissionEditor
+    name: MissionEditor
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.MissionEditor.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_CheckAutoSave_NuclearOption_SavedMission_EditorMissionGroup_AutoSaveType_
+  name: CheckAutoSave
+  nameWithType: MissionEditor.CheckAutoSave
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.CheckAutoSave
+- uid: NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType
+  commentId: T:NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.EditorMissionGroup.html
+  name: EditorMissionGroup.AutoSaveType
+  nameWithType: EditorMissionGroup.AutoSaveType
+  fullName: NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.EditorMissionGroup
+    name: EditorMissionGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.EditorMissionGroup.html
+  - name: .
+  - uid: NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType
+    name: AutoSaveType
+    isExternal: true
+    href: NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType.html
+  spec.vb:
+  - uid: NuclearOption.SavedMission.EditorMissionGroup
+    name: EditorMissionGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.EditorMissionGroup.html
+  - name: .
+  - uid: NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType
+    name: AutoSaveType
+    isExternal: true
+    href: NuclearOption.SavedMission.EditorMissionGroup.AutoSaveType.html
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}.Awake
+  commentId: M:SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}.Awake
+  parent: SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<MissionEditor>.Awake()
+  fullName: SceneSingleton<NuclearOption.MissionEditorScripts.MissionEditor>.Awake()
+  nameWithType.vb: SceneSingleton(Of MissionEditor).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.MissionEditorScripts.MissionEditor).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.MissionEditorScripts.MissionEditor}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.Awake*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.Awake
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_Awake
+  name: Awake
+  nameWithType: MissionEditor.Awake
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_RemoveUnit_Unit_
+  name: RemoveUnit
+  nameWithType: MissionEditor.RemoveUnit
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.RemoveUnit
+- uid: Unit
+  commentId: T:Unit
+  isExternal: true
+  name: Unit
+  nameWithType: Unit
+  fullName: Unit
+- uid: NuclearOption.SavedMission.SavedUnit
+  commentId: T:NuclearOption.SavedMission.SavedUnit
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: SavedUnit
+  nameWithType: SavedUnit
+  fullName: NuclearOption.SavedMission.SavedUnit
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_RemoveAirbase_Airbase_
+  name: RemoveAirbase
+  nameWithType: MissionEditor.RemoveAirbase
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.RemoveAirbase
+- uid: Airbase
+  commentId: T:Airbase
+  isExternal: true
+  name: Airbase
+  nameWithType: Airbase
+  fullName: Airbase
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_ToggleCameraClip
+  name: ToggleCameraClip
+  nameWithType: MissionEditor.ToggleCameraClip
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ToggleCameraClip
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_SetCameraClip_System_Boolean_
+  name: SetCameraClip
+  nameWithType: MissionEditor.SetCameraClip
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.SetCameraClip
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_ToggleTerrainFollow
+  name: ToggleTerrainFollow
+  nameWithType: MissionEditor.ToggleTerrainFollow
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ToggleTerrainFollow
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_SetTerrainFollow_System_Boolean_
+  name: SetTerrainFollow
+  nameWithType: MissionEditor.SetTerrainFollow
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.SetTerrainFollow
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_LoadEditor_NewMissionConfig_
+  name: LoadEditor
+  nameWithType: MissionEditor.LoadEditor
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.LoadEditor
+- uid: NewMissionConfig
+  commentId: T:NewMissionConfig
+  isExternal: true
+  name: NewMissionConfig
+  nameWithType: NewMissionConfig
+  fullName: NewMissionConfig
+- uid: Cysharp.Threading.Tasks.UniTask
+  commentId: T:Cysharp.Threading.Tasks.UniTask
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTask
+  nameWithType: UniTask
+  fullName: Cysharp.Threading.Tasks.UniTask
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_PlayFromEditor
+  name: PlayFromEditor
+  nameWithType: MissionEditor.PlayFromEditor
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.PlayFromEditor
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_ReturnToEditor
+  name: ReturnToEditor
+  nameWithType: MissionEditor.ReturnToEditor
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ReturnToEditor
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_ExitEditor
+  name: ExitEditor
+  nameWithType: MissionEditor.ExitEditor
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.ExitEditor
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_SetMissionNameText_NuclearOption_SavedMission_Mission_
+  name: SetMissionNameText
+  nameWithType: MissionEditor.SetMissionNameText
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.SetMissionNameText
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_CreateFlag_UnityEngine_Color_System_Single_
+  name: CreateFlag
+  nameWithType: MissionEditor.CreateFlag
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlag
+- uid: UnityEngine.Color
+  commentId: T:UnityEngine.Color
+  parent: UnityEngine
+  isExternal: true
+  name: Color
+  nameWithType: Color
+  fullName: UnityEngine.Color
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.MissionEditorScripts.AirbaseEditorFlag
+  commentId: T:NuclearOption.MissionEditorScripts.AirbaseEditorFlag
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AirbaseEditorFlag.html
+  name: AirbaseEditorFlag
+  nameWithType: AirbaseEditorFlag
+  fullName: NuclearOption.MissionEditorScripts.AirbaseEditorFlag
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_CreateFlagForAirbase_Airbase_
+  name: CreateFlagForAirbase
+  nameWithType: MissionEditor.CreateFlagForAirbase
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.CreateFlagForAirbase
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_RegisterNewUnit_Unit_System_String_
+  name: RegisterNewUnit
+  nameWithType: MissionEditor.RegisterNewUnit
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.RegisterNewUnit
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_AddUnitOverride_Unit_NuclearOption_SavedMission_SavedUnit_
+  name: AddUnitOverride
+  nameWithType: MissionEditor.AddUnitOverride
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.AddUnitOverride
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_DuplicateUnits_System_Collections_Generic_List_NuclearOption_SavedMission_SavedUnit__UnityEngine_Vector3_
+  name: DuplicateUnits
+  nameWithType: MissionEditor.DuplicateUnits
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnits
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: List<SavedUnit>
+  nameWithType: List<SavedUnit>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>
+  nameWithType.vb: List(Of SavedUnit)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit)
+  name.vb: List(Of SavedUnit)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: System.Collections.Generic.List{Unit}
+  commentId: T:System.Collections.Generic.List{Unit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<Unit>
+  nameWithType: List<Unit>
+  fullName: System.Collections.Generic.List<Unit>
+  nameWithType.vb: List(Of Unit)
+  fullName.vb: System.Collections.Generic.List(Of Unit)
+  name.vb: List(Of Unit)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_DuplicateUnit_NuclearOption_SavedMission_SavedUnit_UnityEngine_Vector3_System_Boolean_
+  name: DuplicateUnit
+  nameWithType: MissionEditor.DuplicateUnit
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.DuplicateUnit
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor__ctor
+  name: MissionEditor
+  nameWithType: MissionEditor.MissionEditor
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.MissionEditor
+  nameWithType.vb: MissionEditor.New
+  fullName.vb: NuclearOption.MissionEditorScripts.MissionEditor.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.MissionEditor.Tabs*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MissionEditor.Tabs
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MissionEditor.html#NuclearOption_MissionEditorScripts_MissionEditor_Tabs
+  name: Tabs
+  nameWithType: MissionEditor.Tabs
+  fullName: NuclearOption.MissionEditorScripts.MissionEditor.Tabs
+- uid: NuclearOption.MissionEditorScripts.EditorTabs
+  commentId: T:NuclearOption.MissionEditorScripts.EditorTabs
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorTabs.html
+  name: EditorTabs
+  nameWithType: EditorTabs
+  fullName: NuclearOption.MissionEditorScripts.EditorTabs

@@ -1,0 +1,883 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.ChatHelper
+  commentId: T:NuclearOption.Chat.ChatHelper
+  id: ChatHelper
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.ChatHelper.COMMAND_COLOR
+  - NuclearOption.Chat.ChatHelper.COMMAND_USAGE_COLOR
+  - NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError(System.String)
+  - NuclearOption.Chat.ChatHelper.DecodeMentions(System.String)
+  - NuclearOption.Chat.ChatHelper.FormatMention(System.UInt64)
+  - NuclearOption.Chat.ChatHelper.GetMentionName(Steamworks.CSteamID)
+  - NuclearOption.Chat.ChatHelper.GetUnescapedMentionName(Steamworks.CSteamID)
+  - NuclearOption.Chat.ChatHelper.IsCommand(System.ReadOnlySpan{System.Char})
+  - NuclearOption.Chat.ChatHelper.MENTION_COLOR
+  - NuclearOption.Chat.ChatHelper.ParseArgs(System.String,System.Nullable{System.Int32})
+  - NuclearOption.Chat.ChatHelper.ParseCommand(System.String,System.String@,System.String@)
+  - NuclearOption.Chat.ChatHelper.PLAYER_LINK_PREFIX
+  - NuclearOption.Chat.ChatHelper.ToMentionArg(System.String,Steamworks.CSteamID)
+  - NuclearOption.Chat.ChatHelper.TryGetLinkPlayer(System.String,NuclearOption.Networking.Player@)
+  - NuclearOption.Chat.ChatHelper.TryParseFloat(System.String,System.Single@)
+  - NuclearOption.Chat.ChatHelper.TryParseInt(System.String,System.Int32@)
+  - NuclearOption.Chat.ChatHelper.TryParsePlayerIndex(System.String,System.Int32@)
+  - NuclearOption.Chat.ChatHelper.TryParseSteamId(System.String,Steamworks.CSteamID@)
+  - NuclearOption.Chat.ChatHelper.TryReadMention(System.String,System.Int32,Steamworks.CSteamID@,System.Int32@)
+  langs:
+  - csharp
+  - vb
+  name: ChatHelper
+  nameWithType: ChatHelper
+  fullName: NuclearOption.Chat.ChatHelper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static class ChatHelper
+    content.vb: Public Module ChatHelper
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Chat.ChatHelper.PLAYER_LINK_PREFIX
+  commentId: F:NuclearOption.Chat.ChatHelper.PLAYER_LINK_PREFIX
+  id: PLAYER_LINK_PREFIX
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: PLAYER_LINK_PREFIX
+  nameWithType: ChatHelper.PLAYER_LINK_PREFIX
+  fullName: NuclearOption.Chat.ChatHelper.PLAYER_LINK_PREFIX
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const string PLAYER_LINK_PREFIX = "player:"
+    return:
+      type: System.String
+    content.vb: Public Const PLAYER_LINK_PREFIX As String = "player:"
+- uid: NuclearOption.Chat.ChatHelper.COMMAND_COLOR
+  commentId: F:NuclearOption.Chat.ChatHelper.COMMAND_COLOR
+  id: COMMAND_COLOR
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: COMMAND_COLOR
+  nameWithType: ChatHelper.COMMAND_COLOR
+  fullName: NuclearOption.Chat.ChatHelper.COMMAND_COLOR
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const string COMMAND_COLOR = "#38bdf8"
+    return:
+      type: System.String
+    content.vb: Public Const COMMAND_COLOR As String = "#38bdf8"
+- uid: NuclearOption.Chat.ChatHelper.COMMAND_USAGE_COLOR
+  commentId: F:NuclearOption.Chat.ChatHelper.COMMAND_USAGE_COLOR
+  id: COMMAND_USAGE_COLOR
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: COMMAND_USAGE_COLOR
+  nameWithType: ChatHelper.COMMAND_USAGE_COLOR
+  fullName: NuclearOption.Chat.ChatHelper.COMMAND_USAGE_COLOR
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const string COMMAND_USAGE_COLOR = "#fbbf24"
+    return:
+      type: System.String
+    content.vb: Public Const COMMAND_USAGE_COLOR As String = "#fbbf24"
+- uid: NuclearOption.Chat.ChatHelper.MENTION_COLOR
+  commentId: F:NuclearOption.Chat.ChatHelper.MENTION_COLOR
+  id: MENTION_COLOR
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: MENTION_COLOR
+  nameWithType: ChatHelper.MENTION_COLOR
+  fullName: NuclearOption.Chat.ChatHelper.MENTION_COLOR
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const string MENTION_COLOR = "#fbbf24"
+    return:
+      type: System.String
+    content.vb: Public Const MENTION_COLOR As String = "#fbbf24"
+- uid: NuclearOption.Chat.ChatHelper.TryGetLinkPlayer(System.String,NuclearOption.Networking.Player@)
+  commentId: M:NuclearOption.Chat.ChatHelper.TryGetLinkPlayer(System.String,NuclearOption.Networking.Player@)
+  id: TryGetLinkPlayer(System.String,NuclearOption.Networking.Player@)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: TryGetLinkPlayer(string, out Player)
+  nameWithType: ChatHelper.TryGetLinkPlayer(string, out Player)
+  fullName: NuclearOption.Chat.ChatHelper.TryGetLinkPlayer(string, out NuclearOption.Networking.Player)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool TryGetLinkPlayer(string linkId, out Player player)
+    parameters:
+    - id: linkId
+      type: System.String
+    - id: player
+      type: NuclearOption.Networking.Player
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryGetLinkPlayer(linkId As String, player As Player) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.TryGetLinkPlayer*
+  nameWithType.vb: ChatHelper.TryGetLinkPlayer(String, Player)
+  fullName.vb: NuclearOption.Chat.ChatHelper.TryGetLinkPlayer(String, NuclearOption.Networking.Player)
+  name.vb: TryGetLinkPlayer(String, Player)
+- uid: NuclearOption.Chat.ChatHelper.IsCommand(System.ReadOnlySpan{System.Char})
+  commentId: M:NuclearOption.Chat.ChatHelper.IsCommand(System.ReadOnlySpan{System.Char})
+  id: IsCommand(System.ReadOnlySpan{System.Char})
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: IsCommand(ReadOnlySpan<char>)
+  nameWithType: ChatHelper.IsCommand(ReadOnlySpan<char>)
+  fullName: NuclearOption.Chat.ChatHelper.IsCommand(System.ReadOnlySpan<char>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool IsCommand(ReadOnlySpan<char> message)
+    parameters:
+    - id: message
+      type: System.ReadOnlySpan{System.Char}
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsCommand(message As ReadOnlySpan(Of Char)) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.IsCommand*
+  nameWithType.vb: ChatHelper.IsCommand(ReadOnlySpan(Of Char))
+  fullName.vb: NuclearOption.Chat.ChatHelper.IsCommand(System.ReadOnlySpan(Of Char))
+  name.vb: IsCommand(ReadOnlySpan(Of Char))
+- uid: NuclearOption.Chat.ChatHelper.ParseCommand(System.String,System.String@,System.String@)
+  commentId: M:NuclearOption.Chat.ChatHelper.ParseCommand(System.String,System.String@,System.String@)
+  id: ParseCommand(System.String,System.String@,System.String@)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: ParseCommand(string, out string, out string)
+  nameWithType: ChatHelper.ParseCommand(string, out string, out string)
+  fullName: NuclearOption.Chat.ChatHelper.ParseCommand(string, out string, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool ParseCommand(string message, out string commandName, out string rawArgs)
+    parameters:
+    - id: message
+      type: System.String
+    - id: commandName
+      type: System.String
+    - id: rawArgs
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function ParseCommand(message As String, commandName As String, rawArgs As String) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.ParseCommand*
+  nameWithType.vb: ChatHelper.ParseCommand(String, String, String)
+  fullName.vb: NuclearOption.Chat.ChatHelper.ParseCommand(String, String, String)
+  name.vb: ParseCommand(String, String, String)
+- uid: NuclearOption.Chat.ChatHelper.ParseArgs(System.String,System.Nullable{System.Int32})
+  commentId: M:NuclearOption.Chat.ChatHelper.ParseArgs(System.String,System.Nullable{System.Int32})
+  id: ParseArgs(System.String,System.Nullable{System.Int32})
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: ParseArgs(string, int?)
+  nameWithType: ChatHelper.ParseArgs(string, int?)
+  fullName: NuclearOption.Chat.ChatHelper.ParseArgs(string, int?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string[] ParseArgs(string input, int? maxArgs = null)
+    parameters:
+    - id: input
+      type: System.String
+    - id: maxArgs
+      type: System.Nullable{System.Int32}
+    return:
+      type: System.String[]
+    content.vb: Public Shared Function ParseArgs(input As String, maxArgs As Integer? = Nothing) As String()
+  overload: NuclearOption.Chat.ChatHelper.ParseArgs*
+  nameWithType.vb: ChatHelper.ParseArgs(String, Integer?)
+  fullName.vb: NuclearOption.Chat.ChatHelper.ParseArgs(String, Integer?)
+  name.vb: ParseArgs(String, Integer?)
+- uid: NuclearOption.Chat.ChatHelper.TryParseSteamId(System.String,Steamworks.CSteamID@)
+  commentId: M:NuclearOption.Chat.ChatHelper.TryParseSteamId(System.String,Steamworks.CSteamID@)
+  id: TryParseSteamId(System.String,Steamworks.CSteamID@)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: TryParseSteamId(string, out CSteamID)
+  nameWithType: ChatHelper.TryParseSteamId(string, out CSteamID)
+  fullName: NuclearOption.Chat.ChatHelper.TryParseSteamId(string, out Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool TryParseSteamId(string token, out CSteamID steamId)
+    parameters:
+    - id: token
+      type: System.String
+    - id: steamId
+      type: Steamworks.CSteamID
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParseSteamId(token As String, steamId As CSteamID) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.TryParseSteamId*
+  nameWithType.vb: ChatHelper.TryParseSteamId(String, CSteamID)
+  fullName.vb: NuclearOption.Chat.ChatHelper.TryParseSteamId(String, Steamworks.CSteamID)
+  name.vb: TryParseSteamId(String, CSteamID)
+- uid: NuclearOption.Chat.ChatHelper.TryReadMention(System.String,System.Int32,Steamworks.CSteamID@,System.Int32@)
+  commentId: M:NuclearOption.Chat.ChatHelper.TryReadMention(System.String,System.Int32,Steamworks.CSteamID@,System.Int32@)
+  id: TryReadMention(System.String,System.Int32,Steamworks.CSteamID@,System.Int32@)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: TryReadMention(string, int, out CSteamID, out int)
+  nameWithType: ChatHelper.TryReadMention(string, int, out CSteamID, out int)
+  fullName: NuclearOption.Chat.ChatHelper.TryReadMention(string, int, out Steamworks.CSteamID, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool TryReadMention(string text, int start, out CSteamID steamId, out int end)
+    parameters:
+    - id: text
+      type: System.String
+    - id: start
+      type: System.Int32
+    - id: steamId
+      type: Steamworks.CSteamID
+    - id: end
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryReadMention(text As String, start As Integer, steamId As CSteamID, [end] As Integer) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.TryReadMention*
+  nameWithType.vb: ChatHelper.TryReadMention(String, Integer, CSteamID, Integer)
+  fullName.vb: NuclearOption.Chat.ChatHelper.TryReadMention(String, Integer, Steamworks.CSteamID, Integer)
+  name.vb: TryReadMention(String, Integer, CSteamID, Integer)
+- uid: NuclearOption.Chat.ChatHelper.TryParsePlayerIndex(System.String,System.Int32@)
+  commentId: M:NuclearOption.Chat.ChatHelper.TryParsePlayerIndex(System.String,System.Int32@)
+  id: TryParsePlayerIndex(System.String,System.Int32@)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: TryParsePlayerIndex(string, out int)
+  nameWithType: ChatHelper.TryParsePlayerIndex(string, out int)
+  fullName: NuclearOption.Chat.ChatHelper.TryParsePlayerIndex(string, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool TryParsePlayerIndex(string token, out int playerIndex)
+    parameters:
+    - id: token
+      type: System.String
+    - id: playerIndex
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParsePlayerIndex(token As String, playerIndex As Integer) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.TryParsePlayerIndex*
+  nameWithType.vb: ChatHelper.TryParsePlayerIndex(String, Integer)
+  fullName.vb: NuclearOption.Chat.ChatHelper.TryParsePlayerIndex(String, Integer)
+  name.vb: TryParsePlayerIndex(String, Integer)
+- uid: NuclearOption.Chat.ChatHelper.FormatMention(System.UInt64)
+  commentId: M:NuclearOption.Chat.ChatHelper.FormatMention(System.UInt64)
+  id: FormatMention(System.UInt64)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: FormatMention(ulong)
+  nameWithType: ChatHelper.FormatMention(ulong)
+  fullName: NuclearOption.Chat.ChatHelper.FormatMention(ulong)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string FormatMention(ulong steamId)
+    parameters:
+    - id: steamId
+      type: System.UInt64
+    return:
+      type: System.String
+    content.vb: Public Shared Function FormatMention(steamId As ULong) As String
+  overload: NuclearOption.Chat.ChatHelper.FormatMention*
+  nameWithType.vb: ChatHelper.FormatMention(ULong)
+  fullName.vb: NuclearOption.Chat.ChatHelper.FormatMention(ULong)
+  name.vb: FormatMention(ULong)
+- uid: NuclearOption.Chat.ChatHelper.ToMentionArg(System.String,Steamworks.CSteamID)
+  commentId: M:NuclearOption.Chat.ChatHelper.ToMentionArg(System.String,Steamworks.CSteamID)
+  id: ToMentionArg(System.String,Steamworks.CSteamID)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: ToMentionArg(string, CSteamID)
+  nameWithType: ChatHelper.ToMentionArg(string, CSteamID)
+  fullName: NuclearOption.Chat.ChatHelper.ToMentionArg(string, Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string ToMentionArg(string arg, CSteamID steamId)
+    parameters:
+    - id: arg
+      type: System.String
+    - id: steamId
+      type: Steamworks.CSteamID
+    return:
+      type: System.String
+    content.vb: Public Shared Function ToMentionArg(arg As String, steamId As CSteamID) As String
+  overload: NuclearOption.Chat.ChatHelper.ToMentionArg*
+  nameWithType.vb: ChatHelper.ToMentionArg(String, CSteamID)
+  fullName.vb: NuclearOption.Chat.ChatHelper.ToMentionArg(String, Steamworks.CSteamID)
+  name.vb: ToMentionArg(String, CSteamID)
+- uid: NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError(System.String)
+  commentId: M:NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError(System.String)
+  id: CreateInvalidPlayerArgError(System.String)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: CreateInvalidPlayerArgError(string)
+  nameWithType: ChatHelper.CreateInvalidPlayerArgError(string)
+  fullName: NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string CreateInvalidPlayerArgError(string arg)
+    parameters:
+    - id: arg
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function CreateInvalidPlayerArgError(arg As String) As String
+  overload: NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError*
+  nameWithType.vb: ChatHelper.CreateInvalidPlayerArgError(String)
+  fullName.vb: NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError(String)
+  name.vb: CreateInvalidPlayerArgError(String)
+- uid: NuclearOption.Chat.ChatHelper.TryParseInt(System.String,System.Int32@)
+  commentId: M:NuclearOption.Chat.ChatHelper.TryParseInt(System.String,System.Int32@)
+  id: TryParseInt(System.String,System.Int32@)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: TryParseInt(string, out int)
+  nameWithType: ChatHelper.TryParseInt(string, out int)
+  fullName: NuclearOption.Chat.ChatHelper.TryParseInt(string, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool TryParseInt(string arg, out int value)
+    parameters:
+    - id: arg
+      type: System.String
+    - id: value
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParseInt(arg As String, value As Integer) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.TryParseInt*
+  nameWithType.vb: ChatHelper.TryParseInt(String, Integer)
+  fullName.vb: NuclearOption.Chat.ChatHelper.TryParseInt(String, Integer)
+  name.vb: TryParseInt(String, Integer)
+- uid: NuclearOption.Chat.ChatHelper.TryParseFloat(System.String,System.Single@)
+  commentId: M:NuclearOption.Chat.ChatHelper.TryParseFloat(System.String,System.Single@)
+  id: TryParseFloat(System.String,System.Single@)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: TryParseFloat(string, out float)
+  nameWithType: ChatHelper.TryParseFloat(string, out float)
+  fullName: NuclearOption.Chat.ChatHelper.TryParseFloat(string, out float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool TryParseFloat(string arg, out float value)
+    parameters:
+    - id: arg
+      type: System.String
+    - id: value
+      type: System.Single
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParseFloat(arg As String, value As Single) As Boolean
+  overload: NuclearOption.Chat.ChatHelper.TryParseFloat*
+  nameWithType.vb: ChatHelper.TryParseFloat(String, Single)
+  fullName.vb: NuclearOption.Chat.ChatHelper.TryParseFloat(String, Single)
+  name.vb: TryParseFloat(String, Single)
+- uid: NuclearOption.Chat.ChatHelper.GetMentionName(Steamworks.CSteamID)
+  commentId: M:NuclearOption.Chat.ChatHelper.GetMentionName(Steamworks.CSteamID)
+  id: GetMentionName(Steamworks.CSteamID)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: GetMentionName(CSteamID)
+  nameWithType: ChatHelper.GetMentionName(CSteamID)
+  fullName: NuclearOption.Chat.ChatHelper.GetMentionName(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string GetMentionName(CSteamID steamId)
+    parameters:
+    - id: steamId
+      type: Steamworks.CSteamID
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetMentionName(steamId As CSteamID) As String
+  overload: NuclearOption.Chat.ChatHelper.GetMentionName*
+- uid: NuclearOption.Chat.ChatHelper.GetUnescapedMentionName(Steamworks.CSteamID)
+  commentId: M:NuclearOption.Chat.ChatHelper.GetUnescapedMentionName(Steamworks.CSteamID)
+  id: GetUnescapedMentionName(Steamworks.CSteamID)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: GetUnescapedMentionName(CSteamID)
+  nameWithType: ChatHelper.GetUnescapedMentionName(CSteamID)
+  fullName: NuclearOption.Chat.ChatHelper.GetUnescapedMentionName(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string GetUnescapedMentionName(CSteamID steamId)
+    parameters:
+    - id: steamId
+      type: Steamworks.CSteamID
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetUnescapedMentionName(steamId As CSteamID) As String
+  overload: NuclearOption.Chat.ChatHelper.GetUnescapedMentionName*
+- uid: NuclearOption.Chat.ChatHelper.DecodeMentions(System.String)
+  commentId: M:NuclearOption.Chat.ChatHelper.DecodeMentions(System.String)
+  id: DecodeMentions(System.String)
+  parent: NuclearOption.Chat.ChatHelper
+  langs:
+  - csharp
+  - vb
+  name: DecodeMentions(string)
+  nameWithType: ChatHelper.DecodeMentions(string)
+  fullName: NuclearOption.Chat.ChatHelper.DecodeMentions(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string DecodeMentions(string message)
+    parameters:
+    - id: message
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function DecodeMentions(message As String) As String
+  overload: NuclearOption.Chat.ChatHelper.DecodeMentions*
+  nameWithType.vb: ChatHelper.DecodeMentions(String)
+  fullName.vb: NuclearOption.Chat.ChatHelper.DecodeMentions(String)
+  name.vb: DecodeMentions(String)
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Chat.ChatHelper.TryGetLinkPlayer*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.TryGetLinkPlayer
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_TryGetLinkPlayer_System_String_NuclearOption_Networking_Player__
+  name: TryGetLinkPlayer
+  nameWithType: ChatHelper.TryGetLinkPlayer
+  fullName: NuclearOption.Chat.ChatHelper.TryGetLinkPlayer
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: NuclearOption.Chat.ChatHelper.IsCommand*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.IsCommand
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_IsCommand_System_ReadOnlySpan_System_Char__
+  name: IsCommand
+  nameWithType: ChatHelper.IsCommand
+  fullName: NuclearOption.Chat.ChatHelper.IsCommand
+- uid: System.ReadOnlySpan{System.Char}
+  commentId: T:System.ReadOnlySpan{System.Char}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  name: ReadOnlySpan<char>
+  nameWithType: ReadOnlySpan<char>
+  fullName: System.ReadOnlySpan<char>
+  nameWithType.vb: ReadOnlySpan(Of Char)
+  fullName.vb: System.ReadOnlySpan(Of Char)
+  name.vb: ReadOnlySpan(Of Char)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: <
+  - uid: System.Char
+    name: char
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Char
+    name: Char
+    isExternal: true
+  - name: )
+- uid: System.ReadOnlySpan`1
+  commentId: T:System.ReadOnlySpan`1
+  isExternal: true
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Chat.ChatHelper.ParseCommand*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.ParseCommand
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_ParseCommand_System_String_System_String__System_String__
+  name: ParseCommand
+  nameWithType: ChatHelper.ParseCommand
+  fullName: NuclearOption.Chat.ChatHelper.ParseCommand
+- uid: NuclearOption.Chat.ChatHelper.ParseArgs*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.ParseArgs
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_ParseArgs_System_String_System_Nullable_System_Int32__
+  name: ParseArgs
+  nameWithType: ChatHelper.ParseArgs
+  fullName: NuclearOption.Chat.ChatHelper.ParseArgs
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: '?'
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Chat.ChatHelper.TryParseSteamId*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.TryParseSteamId
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_TryParseSteamId_System_String_Steamworks_CSteamID__
+  name: TryParseSteamId
+  nameWithType: ChatHelper.TryParseSteamId
+  fullName: NuclearOption.Chat.ChatHelper.TryParseSteamId
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.Chat.ChatHelper.TryReadMention*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.TryReadMention
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_TryReadMention_System_String_System_Int32_Steamworks_CSteamID__System_Int32__
+  name: TryReadMention
+  nameWithType: ChatHelper.TryReadMention
+  fullName: NuclearOption.Chat.ChatHelper.TryReadMention
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Chat.ChatHelper.TryParsePlayerIndex*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.TryParsePlayerIndex
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_TryParsePlayerIndex_System_String_System_Int32__
+  name: TryParsePlayerIndex
+  nameWithType: ChatHelper.TryParsePlayerIndex
+  fullName: NuclearOption.Chat.ChatHelper.TryParsePlayerIndex
+- uid: NuclearOption.Chat.ChatHelper.FormatMention*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.FormatMention
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_FormatMention_System_UInt64_
+  name: FormatMention
+  nameWithType: ChatHelper.FormatMention
+  fullName: NuclearOption.Chat.ChatHelper.FormatMention
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
+- uid: NuclearOption.Chat.ChatHelper.ToMentionArg*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.ToMentionArg
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_ToMentionArg_System_String_Steamworks_CSteamID_
+  name: ToMentionArg
+  nameWithType: ChatHelper.ToMentionArg
+  fullName: NuclearOption.Chat.ChatHelper.ToMentionArg
+- uid: NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_CreateInvalidPlayerArgError_System_String_
+  name: CreateInvalidPlayerArgError
+  nameWithType: ChatHelper.CreateInvalidPlayerArgError
+  fullName: NuclearOption.Chat.ChatHelper.CreateInvalidPlayerArgError
+- uid: NuclearOption.Chat.ChatHelper.TryParseInt*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.TryParseInt
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_TryParseInt_System_String_System_Int32__
+  name: TryParseInt
+  nameWithType: ChatHelper.TryParseInt
+  fullName: NuclearOption.Chat.ChatHelper.TryParseInt
+- uid: NuclearOption.Chat.ChatHelper.TryParseFloat*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.TryParseFloat
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_TryParseFloat_System_String_System_Single__
+  name: TryParseFloat
+  nameWithType: ChatHelper.TryParseFloat
+  fullName: NuclearOption.Chat.ChatHelper.TryParseFloat
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.Chat.ChatHelper.GetMentionName*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.GetMentionName
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_GetMentionName_Steamworks_CSteamID_
+  name: GetMentionName
+  nameWithType: ChatHelper.GetMentionName
+  fullName: NuclearOption.Chat.ChatHelper.GetMentionName
+- uid: NuclearOption.Chat.ChatHelper.GetUnescapedMentionName*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.GetUnescapedMentionName
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_GetUnescapedMentionName_Steamworks_CSteamID_
+  name: GetUnescapedMentionName
+  nameWithType: ChatHelper.GetUnescapedMentionName
+  fullName: NuclearOption.Chat.ChatHelper.GetUnescapedMentionName
+- uid: NuclearOption.Chat.ChatHelper.DecodeMentions*
+  commentId: Overload:NuclearOption.Chat.ChatHelper.DecodeMentions
+  isExternal: true
+  href: NuclearOption.Chat.ChatHelper.html#NuclearOption_Chat_ChatHelper_DecodeMentions_System_String_
+  name: DecodeMentions
+  nameWithType: ChatHelper.DecodeMentions
+  fullName: NuclearOption.Chat.ChatHelper.DecodeMentions

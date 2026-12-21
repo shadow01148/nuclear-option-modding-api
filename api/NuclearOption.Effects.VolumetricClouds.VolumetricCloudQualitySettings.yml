@@ -1,0 +1,806 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  commentId: T:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  id: VolumetricCloudQualitySettings
+  parent: NuclearOption.Effects.VolumetricClouds
+  children:
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.#ctor
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPixelSize
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPower
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthSlices
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableCloudDepth
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableFlythrough
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableWeatherHaze
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.farSunOcclusion
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxLocalLights
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchSteps
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchStride
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxShadowedLocalLights
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.rayStep
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderDistance
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderScale
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowResolution
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowSteps
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowUpdateInterval
+  langs:
+  - csharp
+  - vb
+  name: VolumetricCloudQualitySettings
+  nameWithType: VolumetricCloudQualitySettings
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "VolumetricCloudQuality", menuName = "Rendering/Volumetric Cloud Quality")]
+
+      public sealed class VolumetricCloudQualitySettings : ScriptableObject
+    content.vb: >-
+      <CreateAssetMenu(fileName:="VolumetricCloudQuality", menuName:="Rendering/Volumetric Cloud Quality")>
+
+      Public NotInheritable Class VolumetricCloudQualitySettings Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: VolumetricCloudQuality
+    - name: menuName
+      type: System.String
+      value: Rendering/Volumetric Cloud Quality
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderScale
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderScale
+  id: renderScale
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: renderScale
+  nameWithType: VolumetricCloudQualitySettings.renderScale
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderScale
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0.01, 1)]
+
+      public float renderScale
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0.01, 1)>
+
+      Public renderScale As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0.01
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderDistance
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderDistance
+  id: renderDistance
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: renderDistance
+  nameWithType: VolumetricCloudQualitySettings.renderDistance
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.renderDistance
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      public float renderDistance
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(1)>
+
+      Public renderDistance As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchStride
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchStride
+  id: maxRaymarchStride
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: maxRaymarchStride
+  nameWithType: VolumetricCloudQualitySettings.maxRaymarchStride
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchStride
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(1, 16)]
+
+      [Tooltip("Maximum projected-footprint raymarch stride. Supported strides are 1, 2, 4, 8, and 16; intermediate values use the next lower supported stride.")]
+
+      public int maxRaymarchStride
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Range(1, 16)>
+
+      <Tooltip("Maximum projected-footprint raymarch stride. Supported strides are 1, 2, 4, 8, and 16; intermediate values use the next lower supported stride.")>
+
+      Public maxRaymarchStride As Integer
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+    - type: System.Single
+      value: 16
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Maximum projected-footprint raymarch stride. Supported strides are 1, 2, 4, 8, and 16; intermediate values use the next lower supported stride.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.rayStep
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.rayStep
+  id: rayStep
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: rayStep
+  nameWithType: VolumetricCloudQualitySettings.rayStep
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.rayStep
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      public float rayStep
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(1)>
+
+      Public rayStep As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchSteps
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchSteps
+  id: maxRaymarchSteps
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: maxRaymarchSteps
+  nameWithType: VolumetricCloudQualitySettings.maxRaymarchSteps
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxRaymarchSteps
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      [Tooltip("Maximum cloud density integration steps per ray. Longer intervals use coarser steps instead of stopping early.")]
+
+      public int maxRaymarchSteps
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Min(1)>
+
+      <Tooltip("Maximum cloud density integration steps per ray. Longer intervals use coarser steps instead of stopping early.")>
+
+      Public maxRaymarchSteps As Integer
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Maximum cloud density integration steps per ray. Longer intervals use coarser steps instead of stopping early.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableFlythrough
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableFlythrough
+  id: enableFlythrough
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: enableFlythrough
+  nameWithType: VolumetricCloudQualitySettings.enableFlythrough
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableFlythrough
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("Enables camera flythrough deformation/detail for this quality preset.")]
+
+      public bool enableFlythrough
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Tooltip("Enables camera flythrough deformation/detail for this quality preset.")>
+
+      Public enableFlythrough As Boolean
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Enables camera flythrough deformation/detail for this quality preset.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.farSunOcclusion
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.farSunOcclusion
+  id: farSunOcclusion
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: farSunOcclusion
+  nameWithType: VolumetricCloudQualitySettings.farSunOcclusion
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.farSunOcclusion
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("Samples the filtered parent cloud beyond the local directional-light march to catch broad distant blockers.")]
+
+      public bool farSunOcclusion
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Tooltip("Samples the filtered parent cloud beyond the local directional-light march to catch broad distant blockers.")>
+
+      Public farSunOcclusion As Boolean
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Samples the filtered parent cloud beyond the local directional-light march to catch broad distant blockers.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxLocalLights
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxLocalLights
+  id: maxLocalLights
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: maxLocalLights
+  nameWithType: VolumetricCloudQualitySettings.maxLocalLights
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxLocalLights
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 16)]
+
+      public int maxLocalLights
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Range(0, 16)>
+
+      Public maxLocalLights As Integer
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 16
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxShadowedLocalLights
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxShadowedLocalLights
+  id: maxShadowedLocalLights
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: maxShadowedLocalLights
+  nameWithType: VolumetricCloudQualitySettings.maxShadowedLocalLights
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.maxShadowedLocalLights
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 16)]
+
+      [Tooltip("Maximum number of local lights that receive cloud self-shadowing. Other selected local lights remain unshadowed.")]
+
+      public int maxShadowedLocalLights
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Range(0, 16)>
+
+      <Tooltip("Maximum number of local lights that receive cloud self-shadowing. Other selected local lights remain unshadowed.")>
+
+      Public maxShadowedLocalLights As Integer
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 16
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Maximum number of local lights that receive cloud self-shadowing. Other selected local lights remain unshadowed.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowSteps
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowSteps
+  id: shadowSteps
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: shadowSteps
+  nameWithType: VolumetricCloudQualitySettings.shadowSteps
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowSteps
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(1, 16)]
+
+      public int shadowSteps
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Range(1, 16)>
+
+      Public shadowSteps As Integer
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+    - type: System.Single
+      value: 16
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowResolution
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowResolution
+  id: shadowResolution
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: shadowResolution
+  nameWithType: VolumetricCloudQualitySettings.shadowResolution
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowResolution
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(0)]
+
+      [Tooltip("Shadow cookie resolution. 0 disables cloud shadows for this quality preset.")]
+
+      public int shadowResolution
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Min(0)>
+
+      <Tooltip("Shadow cookie resolution. 0 disables cloud shadows for this quality preset.")>
+
+      Public shadowResolution As Integer
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Shadow cookie resolution. 0 disables cloud shadows for this quality preset.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowUpdateInterval
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowUpdateInterval
+  id: shadowUpdateInterval
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: shadowUpdateInterval
+  nameWithType: VolumetricCloudQualitySettings.shadowUpdateInterval
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.shadowUpdateInterval
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(0)]
+
+      public float shadowUpdateInterval
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(0)>
+
+      Public shadowUpdateInterval As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableWeatherHaze
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableWeatherHaze
+  id: enableWeatherHaze
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: enableWeatherHaze
+  nameWithType: VolumetricCloudQualitySettings.enableWeatherHaze
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableWeatherHaze
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("Enables spatial weather haze for this quality preset.")]
+
+      public bool enableWeatherHaze
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Tooltip("Enables spatial weather haze for this quality preset.")>
+
+      Public enableWeatherHaze As Boolean
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Enables spatial weather haze for this quality preset.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableCloudDepth
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableCloudDepth
+  id: enableCloudDepth
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: enableCloudDepth
+  nameWithType: VolumetricCloudQualitySettings.enableCloudDepth
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.enableCloudDepth
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("Enables volumetric extinction for transparent materials.")]
+
+      public bool enableCloudDepth
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Tooltip("Enables volumetric extinction for transparent materials.")>
+
+      Public enableCloudDepth As Boolean
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Enables volumetric extinction for transparent materials.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPixelSize
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPixelSize
+  id: cloudDepthPixelSize
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: cloudDepthPixelSize
+  nameWithType: VolumetricCloudQualitySettings.cloudDepthPixelSize
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPixelSize
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      [FormerlySerializedAs("interactionPixelSize")]
+
+      public int cloudDepthPixelSize
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Min(1)>
+
+      <FormerlySerializedAs("interactionPixelSize")>
+
+      Public cloudDepthPixelSize As Integer
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.Serialization.FormerlySerializedAsAttribute
+    ctor: UnityEngine.Serialization.FormerlySerializedAsAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: interactionPixelSize
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthSlices
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthSlices
+  id: cloudDepthSlices
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: cloudDepthSlices
+  nameWithType: VolumetricCloudQualitySettings.cloudDepthSlices
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthSlices
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(2)]
+
+      [FormerlySerializedAs("interactionDepthSlices")]
+
+      public int cloudDepthSlices
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Min(2)>
+
+      <FormerlySerializedAs("interactionDepthSlices")>
+
+      Public cloudDepthSlices As Integer
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 2
+  - type: UnityEngine.Serialization.FormerlySerializedAsAttribute
+    ctor: UnityEngine.Serialization.FormerlySerializedAsAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: interactionDepthSlices
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPower
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPower
+  id: cloudDepthPower
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: cloudDepthPower
+  nameWithType: VolumetricCloudQualitySettings.cloudDepthPower
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.cloudDepthPower
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(0.01)]
+
+      [InspectorName("Cloud Depth Distribution")]
+
+      [Tooltip("Controls how cloud depth slices are distributed over Max Distance. 1 is linear; higher values concentrate resolution nearer the camera.")]
+
+      [FormerlySerializedAs("interactionDepthPower")]
+
+      public float cloudDepthPower
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(0.01)>
+
+      <InspectorName("Cloud Depth Distribution")>
+
+      <Tooltip("Controls how cloud depth slices are distributed over Max Distance. 1 is linear; higher values concentrate resolution nearer the camera.")>
+
+      <FormerlySerializedAs("interactionDepthPower")>
+
+      Public cloudDepthPower As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 0.01
+  - type: UnityEngine.InspectorNameAttribute
+    ctor: UnityEngine.InspectorNameAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Cloud Depth Distribution
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Controls how cloud depth slices are distributed over Max Distance. 1 is linear; higher values concentrate resolution nearer the camera.
+  - type: UnityEngine.Serialization.FormerlySerializedAsAttribute
+    ctor: UnityEngine.Serialization.FormerlySerializedAsAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: interactionDepthPower
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.#ctor
+  commentId: M:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings
+  langs:
+  - csharp
+  - vb
+  name: VolumetricCloudQualitySettings()
+  nameWithType: VolumetricCloudQualitySettings.VolumetricCloudQualitySettings()
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.VolumetricCloudQualitySettings()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: public VolumetricCloudQualitySettings()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.#ctor*
+  nameWithType.vb: VolumetricCloudQualitySettings.New()
+  fullName.vb: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.Effects.VolumetricClouds
+  commentId: N:NuclearOption.Effects.VolumetricClouds
+  isExternal: true
+  name: NuclearOption.Effects.VolumetricClouds
+  nameWithType: NuclearOption.Effects.VolumetricClouds
+  fullName: NuclearOption.Effects.VolumetricClouds
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects.VolumetricClouds
+    name: VolumetricClouds
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects.VolumetricClouds
+    name: VolumetricClouds
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.#ctor*
+  commentId: Overload:NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.#ctor
+  isExternal: true
+  href: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.html#NuclearOption_Effects_VolumetricClouds_VolumetricCloudQualitySettings__ctor
+  name: VolumetricCloudQualitySettings
+  nameWithType: VolumetricCloudQualitySettings.VolumetricCloudQualitySettings
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.VolumetricCloudQualitySettings
+  nameWithType.vb: VolumetricCloudQualitySettings.New
+  fullName.vb: NuclearOption.Effects.VolumetricClouds.VolumetricCloudQualitySettings.New
+  name.vb: New

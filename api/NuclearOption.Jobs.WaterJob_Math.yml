@@ -1,0 +1,391 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.WaterJob_Math
+  commentId: T:NuclearOption.Jobs.WaterJob_Math
+  id: WaterJob_Math
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.WaterJob_Math.Execute(System.Int32)
+  - NuclearOption.Jobs.WaterJob_Math.fields
+  - NuclearOption.Jobs.WaterJob_Math.shared
+  - NuclearOption.Jobs.WaterJob_Math.transformValues
+  langs:
+  - csharp
+  - vb
+  name: WaterJob_Math
+  nameWithType: WaterJob_Math
+  fullName: NuclearOption.Jobs.WaterJob_Math
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [BurstCompile]
+
+      public struct WaterJob_Math
+    content.vb: >-
+      <BurstCompile>
+
+      Public Structure WaterJob_Math
+  attributes:
+  - type: Unity.Burst.BurstCompileAttribute
+    ctor: Unity.Burst.BurstCompileAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.WaterJob_Math.fields
+  commentId: F:NuclearOption.Jobs.WaterJob_Math.fields
+  id: fields
+  parent: NuclearOption.Jobs.WaterJob_Math
+  langs:
+  - csharp
+  - vb
+  name: fields
+  nameWithType: WaterJob_Math.fields
+  fullName: NuclearOption.Jobs.WaterJob_Math.fields
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<Ptr<ShipPartFields>> fields
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ShipPartFields}}
+    content.vb: >-
+      <ReadOnly>
+
+      Public fields As NativeArray(Of Ptr(Of ShipPartFields))
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.WaterJob_Math.transformValues
+  commentId: F:NuclearOption.Jobs.WaterJob_Math.transformValues
+  id: transformValues
+  parent: NuclearOption.Jobs.WaterJob_Math
+  langs:
+  - csharp
+  - vb
+  name: transformValues
+  nameWithType: WaterJob_Math.transformValues
+  fullName: NuclearOption.Jobs.WaterJob_Math.transformValues
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<JobTransformValues> transformValues
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+    content.vb: >-
+      <ReadOnly>
+
+      Public transformValues As NativeArray(Of JobTransformValues)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.WaterJob_Math.shared
+  commentId: F:NuclearOption.Jobs.WaterJob_Math.shared
+  id: shared
+  parent: NuclearOption.Jobs.WaterJob_Math
+  langs:
+  - csharp
+  - vb
+  name: shared
+  nameWithType: WaterJob_Math.shared
+  fullName: NuclearOption.Jobs.WaterJob_Math.shared
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      [NativeDisableUnsafePtrRestriction]
+
+      public Ptr<JobSharedFields> shared
+    return:
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: >-
+      <ReadOnly>
+
+      <NativeDisableUnsafePtrRestriction>
+
+      Public [shared] As Ptr(Of JobSharedFields)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+  - type: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute
+    ctor: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.WaterJob_Math.Execute(System.Int32)
+  commentId: M:NuclearOption.Jobs.WaterJob_Math.Execute(System.Int32)
+  id: Execute(System.Int32)
+  parent: NuclearOption.Jobs.WaterJob_Math
+  langs:
+  - csharp
+  - vb
+  name: Execute(int)
+  nameWithType: WaterJob_Math.Execute(int)
+  fullName: NuclearOption.Jobs.WaterJob_Math.Execute(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Execute(int i)
+    parameters:
+    - id: i
+      type: System.Int32
+    content.vb: Public Sub Execute(i As Integer)
+  overload: NuclearOption.Jobs.WaterJob_Math.Execute*
+  nameWithType.vb: WaterJob_Math.Execute(Integer)
+  fullName.vb: NuclearOption.Jobs.WaterJob_Math.Execute(Integer)
+  name.vb: Execute(Integer)
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ShipPartFields}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ShipPartFields}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: NativeArray<Ptr<ShipPartFields>>
+  nameWithType: NativeArray<Ptr<ShipPartFields>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.Ptr<NuclearOption.Jobs.ShipPartFields>>
+  nameWithType.vb: NativeArray(Of Ptr(Of ShipPartFields))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.ShipPartFields))
+  name.vb: NativeArray(Of Ptr(Of ShipPartFields))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: )
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.JobTransformValues.html
+  name: NativeArray<JobTransformValues>
+  nameWithType: NativeArray<JobTransformValues>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.JobTransformValues>
+  nameWithType.vb: NativeArray(Of JobTransformValues)
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.JobTransformValues)
+  name.vb: NativeArray(Of JobTransformValues)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  commentId: T:NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<JobSharedFields>
+  nameWithType: Ptr<JobSharedFields>
+  fullName: NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>
+  nameWithType.vb: Ptr(Of JobSharedFields)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields)
+  name.vb: Ptr(Of JobSharedFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.WaterJob_Math.Execute*
+  commentId: Overload:NuclearOption.Jobs.WaterJob_Math.Execute
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJob_Math.html#NuclearOption_Jobs_WaterJob_Math_Execute_System_Int32_
+  name: Execute
+  nameWithType: WaterJob_Math.Execute
+  fullName: NuclearOption.Jobs.WaterJob_Math.Execute
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

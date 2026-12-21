@@ -1,0 +1,449 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Workshop.WorkshopJson
+  commentId: T:NuclearOption.Workshop.WorkshopJson
+  id: WorkshopJson
+  parent: NuclearOption.Workshop
+  children:
+  - NuclearOption.Workshop.WorkshopJson.#ctor(Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})
+  - NuclearOption.Workshop.WorkshopJson.CustomTags
+  - NuclearOption.Workshop.WorkshopJson.Id
+  - NuclearOption.Workshop.WorkshopJson.ModRequired
+  - NuclearOption.Workshop.WorkshopJson.PublishedId
+  - NuclearOption.Workshop.WorkshopJson.TryReadFile(System.String,NuclearOption.Workshop.WorkshopJson@,System.Boolean)
+  - NuclearOption.Workshop.WorkshopJson.Type
+  - NuclearOption.Workshop.WorkshopJson.TypeHint
+  - NuclearOption.Workshop.WorkshopJson.WriteFile(System.String,Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})
+  langs:
+  - csharp
+  - vb
+  name: WorkshopJson
+  nameWithType: WorkshopJson
+  fullName: NuclearOption.Workshop.WorkshopJson
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public struct WorkshopJson
+    content.vb: Public Structure WorkshopJson
+- uid: NuclearOption.Workshop.WorkshopJson.Id
+  commentId: F:NuclearOption.Workshop.WorkshopJson.Id
+  id: Id
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: WorkshopJson.Id
+  fullName: NuclearOption.Workshop.WorkshopJson.Id
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public ulong Id
+    return:
+      type: System.UInt64
+    content.vb: Public Id As ULong
+- uid: NuclearOption.Workshop.WorkshopJson.Type
+  commentId: F:NuclearOption.Workshop.WorkshopJson.Type
+  id: Type
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: Type
+  nameWithType: WorkshopJson.Type
+  fullName: NuclearOption.Workshop.WorkshopJson.Type
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public SubscribedItemType Type
+    return:
+      type: NuclearOption.Workshop.SubscribedItemType
+    content.vb: Public Type As SubscribedItemType
+- uid: NuclearOption.Workshop.WorkshopJson.TypeHint
+  commentId: F:NuclearOption.Workshop.WorkshopJson.TypeHint
+  id: TypeHint
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: TypeHint
+  nameWithType: WorkshopJson.TypeHint
+  fullName: NuclearOption.Workshop.WorkshopJson.TypeHint
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public string TypeHint
+    return:
+      type: System.String
+    content.vb: Public TypeHint As String
+- uid: NuclearOption.Workshop.WorkshopJson.ModRequired
+  commentId: F:NuclearOption.Workshop.WorkshopJson.ModRequired
+  id: ModRequired
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: ModRequired
+  nameWithType: WorkshopJson.ModRequired
+  fullName: NuclearOption.Workshop.WorkshopJson.ModRequired
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public bool ModRequired
+    return:
+      type: System.Boolean
+    content.vb: Public ModRequired As Boolean
+- uid: NuclearOption.Workshop.WorkshopJson.CustomTags
+  commentId: F:NuclearOption.Workshop.WorkshopJson.CustomTags
+  id: CustomTags
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: CustomTags
+  nameWithType: WorkshopJson.CustomTags
+  fullName: NuclearOption.Workshop.WorkshopJson.CustomTags
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public List<string> CustomTags
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public CustomTags As List(Of String)
+- uid: NuclearOption.Workshop.WorkshopJson.#ctor(Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})
+  commentId: M:NuclearOption.Workshop.WorkshopJson.#ctor(Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})
+  id: '#ctor(Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})'
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: WorkshopJson(PublishedFileId_t, SubscribedItemType, bool, List<string>)
+  nameWithType: WorkshopJson.WorkshopJson(PublishedFileId_t, SubscribedItemType, bool, List<string>)
+  fullName: NuclearOption.Workshop.WorkshopJson.WorkshopJson(Steamworks.PublishedFileId_t, NuclearOption.Workshop.SubscribedItemType, bool, System.Collections.Generic.List<string>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public WorkshopJson(PublishedFileId_t id, SubscribedItemType type, bool modRequired, List<string> customTags)
+    parameters:
+    - id: id
+      type: Steamworks.PublishedFileId_t
+    - id: type
+      type: NuclearOption.Workshop.SubscribedItemType
+    - id: modRequired
+      type: System.Boolean
+    - id: customTags
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Sub New(id As PublishedFileId_t, type As SubscribedItemType, modRequired As Boolean, customTags As List(Of String))
+  overload: NuclearOption.Workshop.WorkshopJson.#ctor*
+  nameWithType.vb: WorkshopJson.New(PublishedFileId_t, SubscribedItemType, Boolean, List(Of String))
+  fullName.vb: NuclearOption.Workshop.WorkshopJson.New(Steamworks.PublishedFileId_t, NuclearOption.Workshop.SubscribedItemType, Boolean, System.Collections.Generic.List(Of String))
+  name.vb: New(PublishedFileId_t, SubscribedItemType, Boolean, List(Of String))
+- uid: NuclearOption.Workshop.WorkshopJson.TryReadFile(System.String,NuclearOption.Workshop.WorkshopJson@,System.Boolean)
+  commentId: M:NuclearOption.Workshop.WorkshopJson.TryReadFile(System.String,NuclearOption.Workshop.WorkshopJson@,System.Boolean)
+  id: TryReadFile(System.String,NuclearOption.Workshop.WorkshopJson@,System.Boolean)
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: TryReadFile(string, out WorkshopJson, bool)
+  nameWithType: WorkshopJson.TryReadFile(string, out WorkshopJson, bool)
+  fullName: NuclearOption.Workshop.WorkshopJson.TryReadFile(string, out NuclearOption.Workshop.WorkshopJson, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public static bool TryReadFile(string folder, out WorkshopJson workshopJson, bool ignoreNotFoundWarning = false)
+    parameters:
+    - id: folder
+      type: System.String
+    - id: workshopJson
+      type: NuclearOption.Workshop.WorkshopJson
+    - id: ignoreNotFoundWarning
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryReadFile(folder As String, workshopJson As WorkshopJson, ignoreNotFoundWarning As Boolean = False) As Boolean
+  overload: NuclearOption.Workshop.WorkshopJson.TryReadFile*
+  nameWithType.vb: WorkshopJson.TryReadFile(String, WorkshopJson, Boolean)
+  fullName.vb: NuclearOption.Workshop.WorkshopJson.TryReadFile(String, NuclearOption.Workshop.WorkshopJson, Boolean)
+  name.vb: TryReadFile(String, WorkshopJson, Boolean)
+- uid: NuclearOption.Workshop.WorkshopJson.WriteFile(System.String,Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})
+  commentId: M:NuclearOption.Workshop.WorkshopJson.WriteFile(System.String,Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})
+  id: WriteFile(System.String,Steamworks.PublishedFileId_t,NuclearOption.Workshop.SubscribedItemType,System.Boolean,System.Collections.Generic.List{System.String})
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: WriteFile(string, PublishedFileId_t, SubscribedItemType, bool, List<string>)
+  nameWithType: WorkshopJson.WriteFile(string, PublishedFileId_t, SubscribedItemType, bool, List<string>)
+  fullName: NuclearOption.Workshop.WorkshopJson.WriteFile(string, Steamworks.PublishedFileId_t, NuclearOption.Workshop.SubscribedItemType, bool, System.Collections.Generic.List<string>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public static void WriteFile(string folder, PublishedFileId_t id, SubscribedItemType type, bool modRequired, List<string> customTags)
+    parameters:
+    - id: folder
+      type: System.String
+    - id: id
+      type: Steamworks.PublishedFileId_t
+    - id: type
+      type: NuclearOption.Workshop.SubscribedItemType
+    - id: modRequired
+      type: System.Boolean
+    - id: customTags
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Shared Sub WriteFile(folder As String, id As PublishedFileId_t, type As SubscribedItemType, modRequired As Boolean, customTags As List(Of String))
+  overload: NuclearOption.Workshop.WorkshopJson.WriteFile*
+  nameWithType.vb: WorkshopJson.WriteFile(String, PublishedFileId_t, SubscribedItemType, Boolean, List(Of String))
+  fullName.vb: NuclearOption.Workshop.WorkshopJson.WriteFile(String, Steamworks.PublishedFileId_t, NuclearOption.Workshop.SubscribedItemType, Boolean, System.Collections.Generic.List(Of String))
+  name.vb: WriteFile(String, PublishedFileId_t, SubscribedItemType, Boolean, List(Of String))
+- uid: NuclearOption.Workshop.WorkshopJson.PublishedId
+  commentId: P:NuclearOption.Workshop.WorkshopJson.PublishedId
+  id: PublishedId
+  parent: NuclearOption.Workshop.WorkshopJson
+  langs:
+  - csharp
+  - vb
+  name: PublishedId
+  nameWithType: WorkshopJson.PublishedId
+  fullName: NuclearOption.Workshop.WorkshopJson.PublishedId
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public readonly PublishedFileId_t PublishedId { get; }
+    parameters: []
+    return:
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public ReadOnly Property PublishedId As PublishedFileId_t
+  overload: NuclearOption.Workshop.WorkshopJson.PublishedId*
+references:
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Workshop.SubscribedItemType
+  commentId: T:NuclearOption.Workshop.SubscribedItemType
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.SubscribedItemType.html
+  name: SubscribedItemType
+  nameWithType: SubscribedItemType
+  fullName: NuclearOption.Workshop.SubscribedItemType
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.Workshop.WorkshopJson.#ctor*
+  commentId: Overload:NuclearOption.Workshop.WorkshopJson.#ctor
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopJson.html#NuclearOption_Workshop_WorkshopJson__ctor_Steamworks_PublishedFileId_t_NuclearOption_Workshop_SubscribedItemType_System_Boolean_System_Collections_Generic_List_System_String__
+  name: WorkshopJson
+  nameWithType: WorkshopJson.WorkshopJson
+  fullName: NuclearOption.Workshop.WorkshopJson.WorkshopJson
+  nameWithType.vb: WorkshopJson.New
+  fullName.vb: NuclearOption.Workshop.WorkshopJson.New
+  name.vb: New
+- uid: Steamworks.PublishedFileId_t
+  commentId: T:Steamworks.PublishedFileId_t
+  parent: Steamworks
+  isExternal: true
+  name: PublishedFileId_t
+  nameWithType: PublishedFileId_t
+  fullName: Steamworks.PublishedFileId_t
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.Workshop.WorkshopJson.TryReadFile*
+  commentId: Overload:NuclearOption.Workshop.WorkshopJson.TryReadFile
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopJson.html#NuclearOption_Workshop_WorkshopJson_TryReadFile_System_String_NuclearOption_Workshop_WorkshopJson__System_Boolean_
+  name: TryReadFile
+  nameWithType: WorkshopJson.TryReadFile
+  fullName: NuclearOption.Workshop.WorkshopJson.TryReadFile
+- uid: NuclearOption.Workshop.WorkshopJson
+  commentId: T:NuclearOption.Workshop.WorkshopJson
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopJson.html
+  name: WorkshopJson
+  nameWithType: WorkshopJson
+  fullName: NuclearOption.Workshop.WorkshopJson
+- uid: NuclearOption.Workshop.WorkshopJson.WriteFile*
+  commentId: Overload:NuclearOption.Workshop.WorkshopJson.WriteFile
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopJson.html#NuclearOption_Workshop_WorkshopJson_WriteFile_System_String_Steamworks_PublishedFileId_t_NuclearOption_Workshop_SubscribedItemType_System_Boolean_System_Collections_Generic_List_System_String__
+  name: WriteFile
+  nameWithType: WorkshopJson.WriteFile
+  fullName: NuclearOption.Workshop.WorkshopJson.WriteFile
+- uid: NuclearOption.Workshop.WorkshopJson.PublishedId*
+  commentId: Overload:NuclearOption.Workshop.WorkshopJson.PublishedId
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopJson.html#NuclearOption_Workshop_WorkshopJson_PublishedId
+  name: PublishedId
+  nameWithType: WorkshopJson.PublishedId
+  fullName: NuclearOption.Workshop.WorkshopJson.PublishedId

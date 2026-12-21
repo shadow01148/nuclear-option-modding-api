@@ -1,0 +1,1360 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  id: NetworkAuthenticatorNuclearOption
+  parent: NuclearOption.Networking.Authentication
+  children:
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.#ctor
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanList
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer(Steamworks.CSteamID,System.String,System.String)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData(System.Boolean)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ErrorKickImmuneList
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId(Mirage.INetworkPlayer)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.KickList
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.MissionKickList
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick(Mirage.INetworkPlayer)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Mirage.INetworkPlayer)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Steamworks.CSteamID)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword(System.String)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword(System.String)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SteamTransport
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath
+  langs:
+  - csharp
+  - vb
+  name: NetworkAuthenticatorNuclearOption
+  nameWithType: NetworkAuthenticatorNuclearOption
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: 'public class NetworkAuthenticatorNuclearOption : NetworkAuthenticator<NetworkAuthenticatorNuclearOption.AuthMessage>'
+    content.vb: Public Class NetworkAuthenticatorNuclearOption Inherits NetworkAuthenticator(Of NetworkAuthenticatorNuclearOption.AuthMessage)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Mirage.Authentication.NetworkAuthenticator
+  - Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SteamTransport
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SteamTransport
+  id: SteamTransport
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SteamTransport
+  nameWithType: NetworkAuthenticatorNuclearOption.SteamTransport
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SteamTransport
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public SteamworksSocketFactory SteamTransport
+    return:
+      type: Mirage.SteamworksSocket.SteamworksSocketFactory
+    content.vb: Public SteamTransport As SteamworksSocketFactory
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.KickList
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.KickList
+  id: KickList
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: KickList
+  nameWithType: NetworkAuthenticatorNuclearOption.KickList
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.KickList
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public readonly AllowBanList KickList
+    return:
+      type: NuclearOption.DedicatedServer.AllowBanList
+    content.vb: Public ReadOnly KickList As AllowBanList
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanList
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanList
+  id: BanList
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: BanList
+  nameWithType: NetworkAuthenticatorNuclearOption.BanList
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanList
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public readonly AllowBanList BanList
+    return:
+      type: NuclearOption.DedicatedServer.AllowBanList
+    content.vb: Public ReadOnly BanList As AllowBanList
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.MissionKickList
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.MissionKickList
+  id: MissionKickList
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: MissionKickList
+  nameWithType: NetworkAuthenticatorNuclearOption.MissionKickList
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.MissionKickList
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public readonly AllowBanList MissionKickList
+    return:
+      type: NuclearOption.DedicatedServer.AllowBanList
+    content.vb: Public ReadOnly MissionKickList As AllowBanList
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ErrorKickImmuneList
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ErrorKickImmuneList
+  id: ErrorKickImmuneList
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ErrorKickImmuneList
+  nameWithType: NetworkAuthenticatorNuclearOption.ErrorKickImmuneList
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ErrorKickImmuneList
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public readonly AllowBanList ErrorKickImmuneList
+    return:
+      type: NuclearOption.DedicatedServer.AllowBanList
+    content.vb: Public ReadOnly ErrorKickImmuneList As AllowBanList
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick(Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick(Mirage.INetworkPlayer)
+  id: OnKick(Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: OnKick(INetworkPlayer)
+  nameWithType: NetworkAuthenticatorNuclearOption.OnKick(INetworkPlayer)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick(Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void OnKick(INetworkPlayer conn)
+    parameters:
+    - id: conn
+      type: Mirage.INetworkPlayer
+    content.vb: Public Sub OnKick(conn As INetworkPlayer)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer(Steamworks.CSteamID,System.String,System.String)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer(Steamworks.CSteamID,System.String,System.String)
+  id: BanPlayer(Steamworks.CSteamID,System.String,System.String)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: BanPlayer(CSteamID, string, string)
+  nameWithType: NetworkAuthenticatorNuclearOption.BanPlayer(CSteamID, string, string)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer(Steamworks.CSteamID, string, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void BanPlayer(CSteamID id, string reason, string optionalBanFile = null)
+    parameters:
+    - id: id
+      type: Steamworks.CSteamID
+    - id: reason
+      type: System.String
+    - id: optionalBanFile
+      type: System.String
+    content.vb: Public Sub BanPlayer(id As CSteamID, reason As String, optionalBanFile As String = Nothing)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer*
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.BanPlayer(CSteamID, String, String)
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer(Steamworks.CSteamID, String, String)
+  name.vb: BanPlayer(CSteamID, String, String)
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Mirage.INetworkPlayer)
+  id: OnMissionKick(Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: OnMissionKick(INetworkPlayer)
+  nameWithType: NetworkAuthenticatorNuclearOption.OnMissionKick(INetworkPlayer)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void OnMissionKick(INetworkPlayer conn)
+    parameters:
+    - id: conn
+      type: Mirage.INetworkPlayer
+    content.vb: Public Sub OnMissionKick(conn As INetworkPlayer)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Steamworks.CSteamID)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Steamworks.CSteamID)
+  id: OnMissionKick(Steamworks.CSteamID)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: OnMissionKick(CSteamID)
+  nameWithType: NetworkAuthenticatorNuclearOption.OnMissionKick(CSteamID)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void OnMissionKick(CSteamID id)
+    parameters:
+    - id: id
+      type: Steamworks.CSteamID
+    content.vb: Public Sub OnMissionKick(id As CSteamID)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList
+  id: ClearMissionKickList
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ClearMissionKickList()
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearMissionKickList()
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void ClearMissionKickList()
+    content.vb: Public Sub ClearMissionKickList()
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  id: AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: AuthenticateAsync(INetworkPlayer, AuthMessage, CancellationToken)
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthenticateAsync(INetworkPlayer, NetworkAuthenticatorNuclearOption.AuthMessage, CancellationToken)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync(Mirage.INetworkPlayer, NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  example: []
+  syntax:
+    content: protected override UniTask<AuthenticationResult> AuthenticateAsync(INetworkPlayer player, NetworkAuthenticatorNuclearOption.AuthMessage message, CancellationToken cancellationToken)
+    parameters:
+    - id: player
+      type: Mirage.INetworkPlayer
+    - id: message
+      type: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{Mirage.Authentication.AuthenticationResult}
+    content.vb: Protected Overrides Function AuthenticateAsync(player As INetworkPlayer, message As NetworkAuthenticatorNuclearOption.AuthMessage, cancellationToken As CancellationToken) As UniTask(Of AuthenticationResult)
+  overridden: Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  id: AuthenticateAsyncInternal(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: AuthenticateAsyncInternal(INetworkPlayer, AuthMessage, CancellationToken)
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal(INetworkPlayer, NetworkAuthenticatorNuclearOption.AuthMessage, CancellationToken)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal(Mirage.INetworkPlayer, NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: protected UniTask<AuthenticationResult> AuthenticateAsyncInternal(INetworkPlayer player, NetworkAuthenticatorNuclearOption.AuthMessage message, CancellationToken cancellationToken)
+    parameters:
+    - id: player
+      type: Mirage.INetworkPlayer
+    - id: message
+      type: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{Mirage.Authentication.AuthenticationResult}
+    content.vb: Protected Function AuthenticateAsyncInternal(player As INetworkPlayer, message As NetworkAuthenticatorNuclearOption.AuthMessage, cancellationToken As CancellationToken) As UniTask(Of AuthenticationResult)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId(Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId(Mirage.INetworkPlayer)
+  id: GetSteamId(Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: GetSteamId(INetworkPlayer)
+  nameWithType: NetworkAuthenticatorNuclearOption.GetSteamId(INetworkPlayer)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId(Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public static CSteamID GetSteamId(INetworkPlayer player)
+    parameters:
+    - id: player
+      type: Mirage.INetworkPlayer
+    return:
+      type: Steamworks.CSteamID
+    content.vb: Public Shared Function GetSteamId(player As INetworkPlayer) As CSteamID
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData(System.Boolean)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData(System.Boolean)
+  id: ClearRejoinSaveData(System.Boolean)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ClearRejoinSaveData(bool)
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearRejoinSaveData(bool)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void ClearRejoinSaveData(bool serverStopping)
+    parameters:
+    - id: serverStopping
+      type: System.Boolean
+    content.vb: Public Sub ClearRejoinSaveData(serverStopping As Boolean)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData*
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.ClearRejoinSaveData(Boolean)
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData(Boolean)
+  name.vb: ClearRejoinSaveData(Boolean)
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword(System.String)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword(System.String)
+  id: SetServerPassword(System.String)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SetServerPassword(string)
+  nameWithType: NetworkAuthenticatorNuclearOption.SetServerPassword(string)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void SetServerPassword(string lobbyPassword)
+    parameters:
+    - id: lobbyPassword
+      type: System.String
+    content.vb: Public Sub SetServerPassword(lobbyPassword As String)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword*
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.SetServerPassword(String)
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword(String)
+  name.vb: SetServerPassword(String)
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword
+  id: ClearServerPassword
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ClearServerPassword()
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearServerPassword()
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void ClearServerPassword()
+    content.vb: Public Sub ClearServerPassword()
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword(System.String)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword(System.String)
+  id: SetClientPassword(System.String)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SetClientPassword(string)
+  nameWithType: NetworkAuthenticatorNuclearOption.SetClientPassword(string)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void SetClientPassword(string lobbyPassword)
+    parameters:
+    - id: lobbyPassword
+      type: System.String
+    content.vb: Public Sub SetClientPassword(lobbyPassword As String)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword*
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.SetClientPassword(String)
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword(String)
+  name.vb: SetClientPassword(String)
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword
+  id: ClearClientPassword
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ClearClientPassword()
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearClientPassword()
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void ClearClientPassword()
+    content.vb: Public Sub ClearClientPassword()
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.#ctor
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: NetworkAuthenticatorNuclearOption()
+  nameWithType: NetworkAuthenticatorNuclearOption.NetworkAuthenticatorNuclearOption()
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.NetworkAuthenticatorNuclearOption()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public NetworkAuthenticatorNuclearOption()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.#ctor*
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.New()
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.New()
+  name.vb: New()
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath
+  commentId: P:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath
+  id: UserBanListPath
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: UserBanListPath
+  nameWithType: NetworkAuthenticatorNuclearOption.UserBanListPath
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public static string UserBanListPath { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Shared ReadOnly Property UserBanListPath As String
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath*
+references:
+- uid: NuclearOption.Networking.Authentication
+  commentId: N:NuclearOption.Networking.Authentication
+  isExternal: true
+  name: NuclearOption.Networking.Authentication
+  nameWithType: NuclearOption.Networking.Authentication
+  fullName: NuclearOption.Networking.Authentication
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Mirage.Authentication.NetworkAuthenticator
+  commentId: T:Mirage.Authentication.NetworkAuthenticator
+  parent: Mirage.Authentication
+  isExternal: true
+  name: NetworkAuthenticator
+  nameWithType: NetworkAuthenticator
+  fullName: Mirage.Authentication.NetworkAuthenticator
+- uid: Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}
+  commentId: T:Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}
+  parent: Mirage.Authentication
+  definition: Mirage.Authentication.NetworkAuthenticator`1
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  name: NetworkAuthenticator<NetworkAuthenticatorNuclearOption.AuthMessage>
+  nameWithType: NetworkAuthenticator<NetworkAuthenticatorNuclearOption.AuthMessage>
+  fullName: Mirage.Authentication.NetworkAuthenticator<NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage>
+  nameWithType.vb: NetworkAuthenticator(Of NetworkAuthenticatorNuclearOption.AuthMessage)
+  fullName.vb: Mirage.Authentication.NetworkAuthenticator(Of NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage)
+  name.vb: NetworkAuthenticator(Of NetworkAuthenticatorNuclearOption.AuthMessage)
+  spec.csharp:
+  - uid: Mirage.Authentication.NetworkAuthenticator`1
+    name: NetworkAuthenticator
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+  - name: '>'
+  spec.vb:
+  - uid: Mirage.Authentication.NetworkAuthenticator`1
+    name: NetworkAuthenticator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Mirage.Authentication
+  commentId: N:Mirage.Authentication
+  isExternal: true
+  name: Mirage.Authentication
+  nameWithType: Mirage.Authentication
+  fullName: Mirage.Authentication
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Authentication
+    name: Authentication
+    isExternal: true
+- uid: Mirage.Authentication.NetworkAuthenticator`1
+  commentId: T:Mirage.Authentication.NetworkAuthenticator`1
+  isExternal: true
+  name: NetworkAuthenticator<T>
+  nameWithType: NetworkAuthenticator<T>
+  fullName: Mirage.Authentication.NetworkAuthenticator<T>
+  nameWithType.vb: NetworkAuthenticator(Of T)
+  fullName.vb: Mirage.Authentication.NetworkAuthenticator(Of T)
+  name.vb: NetworkAuthenticator(Of T)
+  spec.csharp:
+  - uid: Mirage.Authentication.NetworkAuthenticator`1
+    name: NetworkAuthenticator
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Mirage.Authentication.NetworkAuthenticator`1
+    name: NetworkAuthenticator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: Mirage.SteamworksSocket.SteamworksSocketFactory
+  commentId: T:Mirage.SteamworksSocket.SteamworksSocketFactory
+  parent: Mirage.SteamworksSocket
+  isExternal: true
+  name: SteamworksSocketFactory
+  nameWithType: SteamworksSocketFactory
+  fullName: Mirage.SteamworksSocket.SteamworksSocketFactory
+- uid: Mirage.SteamworksSocket
+  commentId: N:Mirage.SteamworksSocket
+  isExternal: true
+  name: Mirage.SteamworksSocket
+  nameWithType: Mirage.SteamworksSocket
+  fullName: Mirage.SteamworksSocket
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.SteamworksSocket
+    name: SteamworksSocket
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.SteamworksSocket
+    name: SteamworksSocket
+    isExternal: true
+- uid: NuclearOption.DedicatedServer.AllowBanList
+  commentId: T:NuclearOption.DedicatedServer.AllowBanList
+  parent: NuclearOption.DedicatedServer
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html
+  name: AllowBanList
+  nameWithType: AllowBanList
+  fullName: NuclearOption.DedicatedServer.AllowBanList
+- uid: NuclearOption.DedicatedServer
+  commentId: N:NuclearOption.DedicatedServer
+  isExternal: true
+  name: NuclearOption.DedicatedServer
+  nameWithType: NuclearOption.DedicatedServer
+  fullName: NuclearOption.DedicatedServer
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_OnKick_Mirage_INetworkPlayer_
+  name: OnKick
+  nameWithType: NetworkAuthenticatorNuclearOption.OnKick
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnKick
+- uid: Mirage.INetworkPlayer
+  commentId: T:Mirage.INetworkPlayer
+  parent: Mirage
+  isExternal: true
+  name: INetworkPlayer
+  nameWithType: INetworkPlayer
+  fullName: Mirage.INetworkPlayer
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_BanPlayer_Steamworks_CSteamID_System_String_System_String_
+  name: BanPlayer
+  nameWithType: NetworkAuthenticatorNuclearOption.BanPlayer
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.BanPlayer
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_OnMissionKick_Mirage_INetworkPlayer_
+  name: OnMissionKick
+  nameWithType: NetworkAuthenticatorNuclearOption.OnMissionKick
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.OnMissionKick
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_ClearMissionKickList
+  name: ClearMissionKickList
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearMissionKickList
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearMissionKickList
+- uid: Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  commentId: M:Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+  parent: Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}
+  definition: Mirage.Authentication.NetworkAuthenticator`1.AuthenticateAsync(Mirage.INetworkPlayer,`0,System.Threading.CancellationToken)
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+  name: AuthenticateAsync(INetworkPlayer, AuthMessage, CancellationToken)
+  nameWithType: NetworkAuthenticator<NetworkAuthenticatorNuclearOption.AuthMessage>.AuthenticateAsync(INetworkPlayer, NetworkAuthenticatorNuclearOption.AuthMessage, CancellationToken)
+  fullName: Mirage.Authentication.NetworkAuthenticator<NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage>.AuthenticateAsync(Mirage.INetworkPlayer, NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage, System.Threading.CancellationToken)
+  nameWithType.vb: NetworkAuthenticator(Of NetworkAuthenticatorNuclearOption.AuthMessage).AuthenticateAsync(INetworkPlayer, NetworkAuthenticatorNuclearOption.AuthMessage, CancellationToken)
+  fullName.vb: Mirage.Authentication.NetworkAuthenticator(Of NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage).AuthenticateAsync(Mirage.INetworkPlayer, NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage, System.Threading.CancellationToken)
+  spec.csharp:
+  - uid: Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+    name: AuthenticateAsync
+    isExternal: true
+  - name: (
+  - uid: Mirage.INetworkPlayer
+    name: INetworkPlayer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.Authentication.NetworkAuthenticator{NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage}.AuthenticateAsync(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage,System.Threading.CancellationToken)
+    name: AuthenticateAsync
+    isExternal: true
+  - name: (
+  - uid: Mirage.INetworkPlayer
+    name: INetworkPlayer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_AuthenticateAsync_Mirage_INetworkPlayer_NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_AuthMessage_System_Threading_CancellationToken_
+  name: AuthenticateAsync
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthenticateAsync
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsync
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  parent: NuclearOption.Networking.Authentication
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  name: NetworkAuthenticatorNuclearOption.AuthMessage
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  spec.csharp:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+  spec.vb:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: Cysharp.Threading.Tasks.UniTask{Mirage.Authentication.AuthenticationResult}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{Mirage.Authentication.AuthenticationResult}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<AuthenticationResult>
+  nameWithType: UniTask<AuthenticationResult>
+  fullName: Cysharp.Threading.Tasks.UniTask<Mirage.Authentication.AuthenticationResult>
+  nameWithType.vb: UniTask(Of AuthenticationResult)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of Mirage.Authentication.AuthenticationResult)
+  name.vb: UniTask(Of AuthenticationResult)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: Mirage.Authentication.AuthenticationResult
+    name: AuthenticationResult
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Mirage.Authentication.AuthenticationResult
+    name: AuthenticationResult
+    isExternal: true
+  - name: )
+- uid: Mirage.Authentication.NetworkAuthenticator`1.AuthenticateAsync(Mirage.INetworkPlayer,`0,System.Threading.CancellationToken)
+  commentId: M:Mirage.Authentication.NetworkAuthenticator`1.AuthenticateAsync(Mirage.INetworkPlayer,`0,System.Threading.CancellationToken)
+  isExternal: true
+  name: AuthenticateAsync(INetworkPlayer, T, CancellationToken)
+  nameWithType: NetworkAuthenticator<T>.AuthenticateAsync(INetworkPlayer, T, CancellationToken)
+  fullName: Mirage.Authentication.NetworkAuthenticator<T>.AuthenticateAsync(Mirage.INetworkPlayer, T, System.Threading.CancellationToken)
+  nameWithType.vb: NetworkAuthenticator(Of T).AuthenticateAsync(INetworkPlayer, T, CancellationToken)
+  fullName.vb: Mirage.Authentication.NetworkAuthenticator(Of T).AuthenticateAsync(Mirage.INetworkPlayer, T, System.Threading.CancellationToken)
+  spec.csharp:
+  - uid: Mirage.Authentication.NetworkAuthenticator`1.AuthenticateAsync(Mirage.INetworkPlayer,`0,System.Threading.CancellationToken)
+    name: AuthenticateAsync
+    isExternal: true
+  - name: (
+  - uid: Mirage.INetworkPlayer
+    name: INetworkPlayer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.Authentication.NetworkAuthenticator`1.AuthenticateAsync(Mirage.INetworkPlayer,`0,System.Threading.CancellationToken)
+    name: AuthenticateAsync
+    isExternal: true
+  - name: (
+  - uid: Mirage.INetworkPlayer
+    name: INetworkPlayer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_AuthenticateAsyncInternal_Mirage_INetworkPlayer_NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_AuthMessage_System_Threading_CancellationToken_
+  name: AuthenticateAsyncInternal
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthenticateAsyncInternal
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_GetSteamId_Mirage_INetworkPlayer_
+  name: GetSteamId
+  nameWithType: NetworkAuthenticatorNuclearOption.GetSteamId
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.GetSteamId
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_ClearRejoinSaveData_System_Boolean_
+  name: ClearRejoinSaveData
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearRejoinSaveData
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearRejoinSaveData
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_SetServerPassword_System_String_
+  name: SetServerPassword
+  nameWithType: NetworkAuthenticatorNuclearOption.SetServerPassword
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetServerPassword
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_ClearServerPassword
+  name: ClearServerPassword
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearServerPassword
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearServerPassword
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_SetClientPassword_System_String_
+  name: SetClientPassword
+  nameWithType: NetworkAuthenticatorNuclearOption.SetClientPassword
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.SetClientPassword
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_ClearClientPassword
+  name: ClearClientPassword
+  nameWithType: NetworkAuthenticatorNuclearOption.ClearClientPassword
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.ClearClientPassword
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.#ctor*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption__ctor
+  name: NetworkAuthenticatorNuclearOption
+  nameWithType: NetworkAuthenticatorNuclearOption.NetworkAuthenticatorNuclearOption
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.NetworkAuthenticatorNuclearOption
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.New
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.New
+  name.vb: New
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_UserBanListPath
+  name: UserBanListPath
+  nameWithType: NetworkAuthenticatorNuclearOption.UserBanListPath
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.UserBanListPath

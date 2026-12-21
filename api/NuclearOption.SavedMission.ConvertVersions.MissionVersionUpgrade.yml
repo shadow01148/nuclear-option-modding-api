@@ -1,0 +1,205 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade
+  commentId: T:NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade
+  id: MissionVersionUpgrade
+  parent: NuclearOption.SavedMission.ConvertVersions
+  children:
+  - NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5(System.String,System.String)
+  - NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.LatestVersion
+  - NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade(NuclearOption.SavedMission.Mission)
+  langs:
+  - csharp
+  - vb
+  name: MissionVersionUpgrade
+  nameWithType: MissionVersionUpgrade
+  fullName: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public static class MissionVersionUpgrade
+    content.vb: Public Module MissionVersionUpgrade
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.LatestVersion
+  commentId: F:NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.LatestVersion
+  id: LatestVersion
+  parent: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade
+  langs:
+  - csharp
+  - vb
+  name: LatestVersion
+  nameWithType: MissionVersionUpgrade.LatestVersion
+  fullName: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.LatestVersion
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public static int LatestVersion
+    return:
+      type: System.Int32
+    content.vb: Public Shared LatestVersion As Integer
+- uid: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5(System.String,System.String)
+  commentId: M:NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5(System.String,System.String)
+  id: FromV5(System.String,System.String)
+  parent: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade
+  langs:
+  - csharp
+  - vb
+  name: FromV5(string, string)
+  nameWithType: MissionVersionUpgrade.FromV5(string, string)
+  fullName: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5(string, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public static Mission FromV5(string json, string missionName = null)
+    parameters:
+    - id: json
+      type: System.String
+    - id: missionName
+      type: System.String
+    return:
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Shared Function FromV5(json As String, missionName As String = Nothing) As Mission
+  overload: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5*
+  nameWithType.vb: MissionVersionUpgrade.FromV5(String, String)
+  fullName.vb: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5(String, String)
+  name.vb: FromV5(String, String)
+- uid: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade(NuclearOption.SavedMission.Mission)
+  commentId: M:NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade(NuclearOption.SavedMission.Mission)
+  id: Upgrade(NuclearOption.SavedMission.Mission)
+  parent: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade
+  langs:
+  - csharp
+  - vb
+  name: Upgrade(Mission)
+  nameWithType: MissionVersionUpgrade.Upgrade(Mission)
+  fullName: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade(NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public static void Upgrade(Mission mission)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Shared Sub Upgrade(mission As Mission)
+  overload: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade*
+references:
+- uid: NuclearOption.SavedMission.ConvertVersions
+  commentId: N:NuclearOption.SavedMission.ConvertVersions
+  isExternal: true
+  name: NuclearOption.SavedMission.ConvertVersions
+  nameWithType: NuclearOption.SavedMission.ConvertVersions
+  fullName: NuclearOption.SavedMission.ConvertVersions
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission.ConvertVersions
+    name: ConvertVersions
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission.ConvertVersions
+    name: ConvertVersions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5*
+  commentId: Overload:NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5
+  isExternal: true
+  href: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.html#NuclearOption_SavedMission_ConvertVersions_MissionVersionUpgrade_FromV5_System_String_System_String_
+  name: FromV5
+  nameWithType: MissionVersionUpgrade.FromV5
+  fullName: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.FromV5
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade*
+  commentId: Overload:NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade
+  isExternal: true
+  href: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.html#NuclearOption_SavedMission_ConvertVersions_MissionVersionUpgrade_Upgrade_NuclearOption_SavedMission_Mission_
+  name: Upgrade
+  nameWithType: MissionVersionUpgrade.Upgrade
+  fullName: NuclearOption.SavedMission.ConvertVersions.MissionVersionUpgrade.Upgrade

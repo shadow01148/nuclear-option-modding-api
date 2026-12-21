@@ -1,0 +1,638 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  commentId: T:NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  id: SnapshotBuffer`1
+  parent: NuclearOption.NetworkTransforms
+  children:
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.#ctor
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.buffer
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+  langs:
+  - csharp
+  - vb
+  name: SnapshotBuffer<T>
+  nameWithType: SnapshotBuffer<T>
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: 'public class SnapshotBuffer<T> : ISnapshotBuffer where T : struct'
+    typeParameters:
+    - id: T
+    content.vb: Public Class SnapshotBuffer(Of T As Structure) Implements ISnapshotBuffer
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot
+  implements:
+  - NuclearOption.NetworkTransforms.ISnapshotBuffer
+  nameWithType.vb: SnapshotBuffer(Of T)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T)
+  name.vb: SnapshotBuffer(Of T)
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.buffer
+  commentId: F:NuclearOption.NetworkTransforms.SnapshotBuffer`1.buffer
+  id: buffer
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: buffer
+  nameWithType: SnapshotBuffer<T>.buffer
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.buffer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: protected readonly List<SnapshotBuffer<T>.TimedSnapshot> buffer
+    return:
+      type: System.Collections.Generic.List{NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot}
+    content.vb: Protected ReadOnly buffer As List(Of SnapshotBuffer(Of T).TimedSnapshot)
+  nameWithType.vb: SnapshotBuffer(Of T).buffer
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).buffer
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+  id: Get(System.Int32)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: Get(int)
+  nameWithType: SnapshotBuffer<T>.Get(int)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Get(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public SnapshotBuffer<T>.TimedSnapshot Get(int i)
+    parameters:
+    - id: i
+      type: System.Int32
+    return:
+      type: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    content.vb: Public Function [Get](i As Integer) As SnapshotBuffer(Of T).TimedSnapshot
+  overload: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get*
+  nameWithType.vb: SnapshotBuffer(Of T).Get(Integer)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Get(Integer)
+  name.vb: Get(Integer)
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+  id: GetNullable(System.Int32)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: GetNullable(int)
+  nameWithType: SnapshotBuffer<T>.GetNullable(int)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.GetNullable(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public SnapshotBuffer<T>.TimedSnapshot? GetNullable(int i)
+    parameters:
+    - id: i
+      type: System.Int32
+    return:
+      type: System.Nullable{NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot}
+    content.vb: Public Function GetNullable(i As Integer) As SnapshotBuffer(Of T).TimedSnapshot?
+  overload: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable*
+  nameWithType.vb: SnapshotBuffer(Of T).GetNullable(Integer)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).GetNullable(Integer)
+  name.vb: GetNullable(Integer)
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+  id: GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: GetLastValues(out TimedSnapshot, out TimedSnapshot)
+  nameWithType: SnapshotBuffer<T>.GetLastValues(out SnapshotBuffer<T>.TimedSnapshot, out SnapshotBuffer<T>.TimedSnapshot)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.GetLastValues(out NuclearOption.NetworkTransforms.SnapshotBuffer<T>.TimedSnapshot, out NuclearOption.NetworkTransforms.SnapshotBuffer<T>.TimedSnapshot)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public void GetLastValues(out SnapshotBuffer<T>.TimedSnapshot previous, out SnapshotBuffer<T>.TimedSnapshot current)
+    parameters:
+    - id: previous
+      type: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    - id: current
+      type: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    content.vb: Public Sub GetLastValues(previous As SnapshotBuffer(Of T).TimedSnapshot, current As SnapshotBuffer(Of T).TimedSnapshot)
+  overload: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues*
+  nameWithType.vb: SnapshotBuffer(Of T).GetLastValues(SnapshotBuffer(Of T).TimedSnapshot, SnapshotBuffer(Of T).TimedSnapshot)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).TimedSnapshot, NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).TimedSnapshot)
+  name.vb: GetLastValues(TimedSnapshot, TimedSnapshot)
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+  id: Insert(System.Double,`0,System.Boolean)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: Insert(double, T, bool)
+  nameWithType: SnapshotBuffer<T>.Insert(double, T, bool)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Insert(double, T, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public void Insert(double timestamp, T snapshot, bool ignoreWarning = false)
+    parameters:
+    - id: timestamp
+      type: System.Double
+    - id: snapshot
+      type: '{T}'
+    - id: ignoreWarning
+      type: System.Boolean
+    content.vb: Public Sub Insert(timestamp As Double, snapshot As T, ignoreWarning As Boolean = False)
+  overload: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert*
+  nameWithType.vb: SnapshotBuffer(Of T).Insert(Double, T, Boolean)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Insert(Double, T, Boolean)
+  name.vb: Insert(Double, T, Boolean)
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+  id: RemoveOld(System.Double)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: RemoveOld(double)
+  nameWithType: SnapshotBuffer<T>.RemoveOld(double)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.RemoveOld(double)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  example: []
+  syntax:
+    content: public void RemoveOld(double timestamp)
+    parameters:
+    - id: timestamp
+      type: System.Double
+    content.vb: Public Sub RemoveOld(timestamp As Double)
+  overload: NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld*
+  implements:
+  - NuclearOption.NetworkTransforms.ISnapshotBuffer.RemoveOld(System.Double)
+  nameWithType.vb: SnapshotBuffer(Of T).RemoveOld(Double)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).RemoveOld(Double)
+  name.vb: RemoveOld(Double)
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.#ctor
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: SnapshotBuffer()
+  nameWithType: SnapshotBuffer<T>.SnapshotBuffer()
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.SnapshotBuffer()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public SnapshotBuffer()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NetworkTransforms.SnapshotBuffer`1.#ctor*
+  nameWithType.vb: SnapshotBuffer(Of T).New()
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).New()
+  name.vb: New()
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count
+  commentId: P:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count
+  id: Count
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  langs:
+  - csharp
+  - vb
+  name: Count
+  nameWithType: SnapshotBuffer<T>.Count
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Count
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public int Count { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property Count As Integer
+  overload: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count*
+  nameWithType.vb: SnapshotBuffer(Of T).Count
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Count
+references:
+- uid: NuclearOption.NetworkTransforms
+  commentId: N:NuclearOption.NetworkTransforms
+  isExternal: true
+  name: NuclearOption.NetworkTransforms
+  nameWithType: NuclearOption.NetworkTransforms
+  fullName: NuclearOption.NetworkTransforms
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.NetworkTransforms.ISnapshotBuffer
+  commentId: T:NuclearOption.NetworkTransforms.ISnapshotBuffer
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ISnapshotBuffer.html
+  name: ISnapshotBuffer
+  nameWithType: ISnapshotBuffer
+  fullName: NuclearOption.NetworkTransforms.ISnapshotBuffer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.List{NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot}
+  commentId: T:System.Collections.Generic.List{NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  name: List<SnapshotBuffer<T>.TimedSnapshot>
+  nameWithType: List<SnapshotBuffer<T>.TimedSnapshot>
+  fullName: System.Collections.Generic.List<NuclearOption.NetworkTransforms.SnapshotBuffer<T>.TimedSnapshot>
+  nameWithType.vb: List(Of SnapshotBuffer(Of T).TimedSnapshot)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).TimedSnapshot)
+  name.vb: List(Of SnapshotBuffer(Of T).TimedSnapshot)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get*
+  commentId: Overload:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Get_System_Int32_
+  name: Get
+  nameWithType: SnapshotBuffer<T>.Get
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Get
+  nameWithType.vb: SnapshotBuffer(Of T).Get
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Get
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+  commentId: T:NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  name: SnapshotBuffer<T>.TimedSnapshot
+  nameWithType: SnapshotBuffer<T>.TimedSnapshot
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.TimedSnapshot
+  nameWithType.vb: SnapshotBuffer(Of T).TimedSnapshot
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).TimedSnapshot
+  name.vb: SnapshotBuffer(Of T).TimedSnapshot
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable*
+  commentId: Overload:NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetNullable_System_Int32_
+  name: GetNullable
+  nameWithType: SnapshotBuffer<T>.GetNullable
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.GetNullable
+  nameWithType.vb: SnapshotBuffer(Of T).GetNullable
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).GetNullable
+- uid: System.Nullable{NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot}
+  commentId: T:System.Nullable{NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot}
+  parent: System
+  definition: System.Nullable`1
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  name: SnapshotBuffer<T>.TimedSnapshot?
+  nameWithType: SnapshotBuffer<T>.TimedSnapshot?
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.TimedSnapshot?
+  nameWithType.vb: SnapshotBuffer(Of T).TimedSnapshot?
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).TimedSnapshot?
+  name.vb: SnapshotBuffer(Of T).TimedSnapshot?
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: '?'
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues*
+  commentId: Overload:NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetLastValues_NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__
+  name: GetLastValues
+  nameWithType: SnapshotBuffer<T>.GetLastValues
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.GetLastValues
+  nameWithType.vb: SnapshotBuffer(Of T).GetLastValues
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).GetLastValues
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert*
+  commentId: Overload:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Insert_System_Double__0_System_Boolean_
+  name: Insert
+  nameWithType: SnapshotBuffer<T>.Insert
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Insert
+  nameWithType.vb: SnapshotBuffer(Of T).Insert
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Insert
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld*
+  commentId: Overload:NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_RemoveOld_System_Double_
+  name: RemoveOld
+  nameWithType: SnapshotBuffer<T>.RemoveOld
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.RemoveOld
+  nameWithType.vb: SnapshotBuffer(Of T).RemoveOld
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).RemoveOld
+- uid: NuclearOption.NetworkTransforms.ISnapshotBuffer.RemoveOld(System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.ISnapshotBuffer.RemoveOld(System.Double)
+  parent: NuclearOption.NetworkTransforms.ISnapshotBuffer
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ISnapshotBuffer.html#NuclearOption_NetworkTransforms_ISnapshotBuffer_RemoveOld_System_Double_
+  name: RemoveOld(double)
+  nameWithType: ISnapshotBuffer.RemoveOld(double)
+  fullName: NuclearOption.NetworkTransforms.ISnapshotBuffer.RemoveOld(double)
+  nameWithType.vb: ISnapshotBuffer.RemoveOld(Double)
+  fullName.vb: NuclearOption.NetworkTransforms.ISnapshotBuffer.RemoveOld(Double)
+  name.vb: RemoveOld(Double)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.ISnapshotBuffer.RemoveOld(System.Double)
+    name: RemoveOld
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.ISnapshotBuffer.html#NuclearOption_NetworkTransforms_ISnapshotBuffer_RemoveOld_System_Double_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.ISnapshotBuffer.RemoveOld(System.Double)
+    name: RemoveOld
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.ISnapshotBuffer.html#NuclearOption_NetworkTransforms_ISnapshotBuffer_RemoveOld_System_Double_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.#ctor*
+  commentId: Overload:NuclearOption.NetworkTransforms.SnapshotBuffer`1.#ctor
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1__ctor
+  name: SnapshotBuffer
+  nameWithType: SnapshotBuffer<T>.SnapshotBuffer
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.SnapshotBuffer
+  nameWithType.vb: SnapshotBuffer(Of T).New
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).New
+  name.vb: New
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count*
+  commentId: Overload:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Count
+  name: Count
+  nameWithType: SnapshotBuffer<T>.Count
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Count
+  nameWithType.vb: SnapshotBuffer(Of T).Count
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Count

@@ -1,0 +1,217 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ReserveNotice
+  commentId: T:NuclearOption.ReserveNotice
+  id: ReserveNotice
+  parent: NuclearOption
+  children:
+  - NuclearOption.ReserveNotice.#ctor(NuclearOption.ReserveEvent,AircraftDefinition,System.Boolean,System.Int32)
+  - NuclearOption.ReserveNotice.aircraftDefinition
+  - NuclearOption.ReserveNotice.Invalid
+  - NuclearOption.ReserveNotice.isReserving
+  - NuclearOption.ReserveNotice.outcome
+  - NuclearOption.ReserveNotice.queuePosition
+  langs:
+  - csharp
+  - vb
+  name: ReserveNotice
+  nameWithType: ReserveNotice
+  fullName: NuclearOption.ReserveNotice
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption
+  syntax:
+    content: public struct ReserveNotice
+    content.vb: Public Structure ReserveNotice
+- uid: NuclearOption.ReserveNotice.outcome
+  commentId: F:NuclearOption.ReserveNotice.outcome
+  id: outcome
+  parent: NuclearOption.ReserveNotice
+  langs:
+  - csharp
+  - vb
+  name: outcome
+  nameWithType: ReserveNotice.outcome
+  fullName: NuclearOption.ReserveNotice.outcome
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption
+  syntax:
+    content: public ReserveEvent outcome
+    return:
+      type: NuclearOption.ReserveEvent
+    content.vb: Public outcome As ReserveEvent
+- uid: NuclearOption.ReserveNotice.aircraftDefinition
+  commentId: F:NuclearOption.ReserveNotice.aircraftDefinition
+  id: aircraftDefinition
+  parent: NuclearOption.ReserveNotice
+  langs:
+  - csharp
+  - vb
+  name: aircraftDefinition
+  nameWithType: ReserveNotice.aircraftDefinition
+  fullName: NuclearOption.ReserveNotice.aircraftDefinition
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption
+  syntax:
+    content: public AircraftDefinition aircraftDefinition
+    return:
+      type: AircraftDefinition
+    content.vb: Public aircraftDefinition As AircraftDefinition
+- uid: NuclearOption.ReserveNotice.isReserving
+  commentId: F:NuclearOption.ReserveNotice.isReserving
+  id: isReserving
+  parent: NuclearOption.ReserveNotice
+  langs:
+  - csharp
+  - vb
+  name: isReserving
+  nameWithType: ReserveNotice.isReserving
+  fullName: NuclearOption.ReserveNotice.isReserving
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption
+  syntax:
+    content: public bool isReserving
+    return:
+      type: System.Boolean
+    content.vb: Public isReserving As Boolean
+- uid: NuclearOption.ReserveNotice.queuePosition
+  commentId: F:NuclearOption.ReserveNotice.queuePosition
+  id: queuePosition
+  parent: NuclearOption.ReserveNotice
+  langs:
+  - csharp
+  - vb
+  name: queuePosition
+  nameWithType: ReserveNotice.queuePosition
+  fullName: NuclearOption.ReserveNotice.queuePosition
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption
+  syntax:
+    content: public int queuePosition
+    return:
+      type: System.Int32
+    content.vb: Public queuePosition As Integer
+- uid: NuclearOption.ReserveNotice.Invalid
+  commentId: F:NuclearOption.ReserveNotice.Invalid
+  id: Invalid
+  parent: NuclearOption.ReserveNotice
+  langs:
+  - csharp
+  - vb
+  name: Invalid
+  nameWithType: ReserveNotice.Invalid
+  fullName: NuclearOption.ReserveNotice.Invalid
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption
+  syntax:
+    content: public static readonly ReserveNotice Invalid
+    return:
+      type: NuclearOption.ReserveNotice
+    content.vb: Public Shared ReadOnly Invalid As ReserveNotice
+- uid: NuclearOption.ReserveNotice.#ctor(NuclearOption.ReserveEvent,AircraftDefinition,System.Boolean,System.Int32)
+  commentId: M:NuclearOption.ReserveNotice.#ctor(NuclearOption.ReserveEvent,AircraftDefinition,System.Boolean,System.Int32)
+  id: '#ctor(NuclearOption.ReserveEvent,AircraftDefinition,System.Boolean,System.Int32)'
+  parent: NuclearOption.ReserveNotice
+  langs:
+  - csharp
+  - vb
+  name: ReserveNotice(ReserveEvent, AircraftDefinition, bool, int)
+  nameWithType: ReserveNotice.ReserveNotice(ReserveEvent, AircraftDefinition, bool, int)
+  fullName: NuclearOption.ReserveNotice.ReserveNotice(NuclearOption.ReserveEvent, AircraftDefinition, bool, int)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption
+  syntax:
+    content: public ReserveNotice(ReserveEvent outcome, AircraftDefinition aircraftDefinition, bool isReserving, int queuePosition)
+    parameters:
+    - id: outcome
+      type: NuclearOption.ReserveEvent
+    - id: aircraftDefinition
+      type: AircraftDefinition
+    - id: isReserving
+      type: System.Boolean
+    - id: queuePosition
+      type: System.Int32
+    content.vb: Public Sub New(outcome As ReserveEvent, aircraftDefinition As AircraftDefinition, isReserving As Boolean, queuePosition As Integer)
+  overload: NuclearOption.ReserveNotice.#ctor*
+  nameWithType.vb: ReserveNotice.New(ReserveEvent, AircraftDefinition, Boolean, Integer)
+  fullName.vb: NuclearOption.ReserveNotice.New(NuclearOption.ReserveEvent, AircraftDefinition, Boolean, Integer)
+  name.vb: New(ReserveEvent, AircraftDefinition, Boolean, Integer)
+references:
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.ReserveEvent
+  commentId: T:NuclearOption.ReserveEvent
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.ReserveEvent.html
+  name: ReserveEvent
+  nameWithType: ReserveEvent
+  fullName: NuclearOption.ReserveEvent
+- uid: AircraftDefinition
+  commentId: T:AircraftDefinition
+  isExternal: true
+  name: AircraftDefinition
+  nameWithType: AircraftDefinition
+  fullName: AircraftDefinition
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.ReserveNotice
+  commentId: T:NuclearOption.ReserveNotice
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.ReserveNotice.html
+  name: ReserveNotice
+  nameWithType: ReserveNotice
+  fullName: NuclearOption.ReserveNotice
+- uid: NuclearOption.ReserveNotice.#ctor*
+  commentId: Overload:NuclearOption.ReserveNotice.#ctor
+  isExternal: true
+  href: NuclearOption.ReserveNotice.html#NuclearOption_ReserveNotice__ctor_NuclearOption_ReserveEvent_AircraftDefinition_System_Boolean_System_Int32_
+  name: ReserveNotice
+  nameWithType: ReserveNotice.ReserveNotice
+  fullName: NuclearOption.ReserveNotice.ReserveNotice
+  nameWithType.vb: ReserveNotice.New
+  fullName.vb: NuclearOption.ReserveNotice.New
+  name.vb: New

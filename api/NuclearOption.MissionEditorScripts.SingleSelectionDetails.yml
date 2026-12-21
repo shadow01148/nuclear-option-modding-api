@@ -1,0 +1,465 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+  commentId: T:NuclearOption.MissionEditorScripts.SingleSelectionDetails
+  id: SingleSelectionDetails
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.SingleSelectionDetails.#ctor(NuclearOption.MissionEditorScripts.IEditorSelectable,NuclearOption.SavedMission.IValueWrapper{GlobalPosition},NuclearOption.SavedMission.IValueWrapper{UnityEngine.Quaternion})
+  - NuclearOption.MissionEditorScripts.SingleSelectionDetails.Source
+  langs:
+  - csharp
+  - vb
+  name: SingleSelectionDetails
+  nameWithType: SingleSelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public abstract class SingleSelectionDetails : SelectionDetails'
+    content.vb: Public MustInherit Class SingleSelectionDetails Inherits SelectionDetails
+  inheritance:
+  - System.Object
+  - NuclearOption.MissionEditorScripts.SelectionDetails
+  derivedClasses:
+  - NuclearOption.MissionEditorScripts.AirbaseSelectionDetails
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointSelectionDetails
+  - NuclearOption.MissionEditorScripts.PositionSelectionDetails
+  - NuclearOption.MissionEditorScripts.UnitSelectionDetails
+  - NuclearOption.MissionEditorScripts.WaypointSelectionDetails
+  inheritedMembers:
+  - NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+  - NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  - NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+  - NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+  - NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+  - NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+  - NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+  - NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+  - NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+  - NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+  - NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+  - NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+  - NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+- uid: NuclearOption.MissionEditorScripts.SingleSelectionDetails.Source
+  commentId: F:NuclearOption.MissionEditorScripts.SingleSelectionDetails.Source
+  id: Source
+  parent: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: Source
+  nameWithType: SingleSelectionDetails.Source
+  fullName: NuclearOption.MissionEditorScripts.SingleSelectionDetails.Source
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public readonly IEditorSelectable Source
+    return:
+      type: NuclearOption.MissionEditorScripts.IEditorSelectable
+    content.vb: Public ReadOnly Source As IEditorSelectable
+- uid: NuclearOption.MissionEditorScripts.SingleSelectionDetails.#ctor(NuclearOption.MissionEditorScripts.IEditorSelectable,NuclearOption.SavedMission.IValueWrapper{GlobalPosition},NuclearOption.SavedMission.IValueWrapper{UnityEngine.Quaternion})
+  commentId: M:NuclearOption.MissionEditorScripts.SingleSelectionDetails.#ctor(NuclearOption.MissionEditorScripts.IEditorSelectable,NuclearOption.SavedMission.IValueWrapper{GlobalPosition},NuclearOption.SavedMission.IValueWrapper{UnityEngine.Quaternion})
+  id: '#ctor(NuclearOption.MissionEditorScripts.IEditorSelectable,NuclearOption.SavedMission.IValueWrapper{GlobalPosition},NuclearOption.SavedMission.IValueWrapper{UnityEngine.Quaternion})'
+  parent: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: SingleSelectionDetails(IEditorSelectable, IValueWrapper<GlobalPosition>, IValueWrapper<Quaternion>)
+  nameWithType: SingleSelectionDetails.SingleSelectionDetails(IEditorSelectable, IValueWrapper<GlobalPosition>, IValueWrapper<Quaternion>)
+  fullName: NuclearOption.MissionEditorScripts.SingleSelectionDetails.SingleSelectionDetails(NuclearOption.MissionEditorScripts.IEditorSelectable, NuclearOption.SavedMission.IValueWrapper<GlobalPosition>, NuclearOption.SavedMission.IValueWrapper<UnityEngine.Quaternion>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: protected SingleSelectionDetails(IEditorSelectable source, IValueWrapper<GlobalPosition> positionWrapper, IValueWrapper<Quaternion> rotationWrapper)
+    parameters:
+    - id: source
+      type: NuclearOption.MissionEditorScripts.IEditorSelectable
+    - id: positionWrapper
+      type: NuclearOption.SavedMission.IValueWrapper{GlobalPosition}
+    - id: rotationWrapper
+      type: NuclearOption.SavedMission.IValueWrapper{UnityEngine.Quaternion}
+    content.vb: Protected Sub New(source As IEditorSelectable, positionWrapper As IValueWrapper(Of GlobalPosition), rotationWrapper As IValueWrapper(Of Quaternion))
+  overload: NuclearOption.MissionEditorScripts.SingleSelectionDetails.#ctor*
+  nameWithType.vb: SingleSelectionDetails.New(IEditorSelectable, IValueWrapper(Of GlobalPosition), IValueWrapper(Of Quaternion))
+  fullName.vb: NuclearOption.MissionEditorScripts.SingleSelectionDetails.New(NuclearOption.MissionEditorScripts.IEditorSelectable, NuclearOption.SavedMission.IValueWrapper(Of GlobalPosition), NuclearOption.SavedMission.IValueWrapper(Of UnityEngine.Quaternion))
+  name.vb: New(IEditorSelectable, IValueWrapper(Of GlobalPosition), IValueWrapper(Of Quaternion))
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails
+  commentId: T:NuclearOption.MissionEditorScripts.SelectionDetails
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html
+  name: SelectionDetails
+  nameWithType: SelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_TryGetFaction_Faction__
+  name: TryGetFaction(out Faction)
+  nameWithType: SelectionDetails.TryGetFaction(out Faction)
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(out Faction)
+  nameWithType.vb: SelectionDetails.TryGetFaction(Faction)
+  fullName.vb: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction)
+  name.vb: TryGetFaction(Faction)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+    name: TryGetFaction
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_TryGetFaction_Faction__
+  - name: (
+  - name: out
+  - name: " "
+  - uid: Faction
+    name: Faction
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+    name: TryGetFaction
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_TryGetFaction_Faction__
+  - name: (
+  - uid: Faction
+    name: Faction
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ClampPosition_GlobalPosition_
+  name: ClampPosition(GlobalPosition)
+  nameWithType: SelectionDetails.ClampPosition(GlobalPosition)
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+    name: ClampPosition
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ClampPosition_GlobalPosition_
+  - name: (
+  - uid: GlobalPosition
+    name: GlobalPosition
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+    name: ClampPosition
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ClampPosition_GlobalPosition_
+  - name: (
+  - uid: GlobalPosition
+    name: GlobalPosition
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Focus
+  name: Focus()
+  nameWithType: SelectionDetails.Focus()
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.Focus()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+    name: Focus
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Focus
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+    name: Focus
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Focus
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Delete
+  name: Delete()
+  nameWithType: SelectionDetails.Delete()
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.Delete()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+    name: Delete
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Delete
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+    name: Delete
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Delete
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ToString
+  name: ToString()
+  nameWithType: SelectionDetails.ToString()
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.ToString()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ToString
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ToString
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_DisplayName
+  name: DisplayName
+  nameWithType: SelectionDetails.DisplayName
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_IsDestroyed
+  name: IsDestroyed
+  nameWithType: SelectionDetails.IsDestroyed
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_AutoUnhover
+  name: AutoUnhover
+  nameWithType: SelectionDetails.AutoUnhover
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_AllowedPositionAxes
+  name: AllowedPositionAxes
+  nameWithType: SelectionDetails.AllowedPositionAxes
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_PositionHandleAllowed
+  name: PositionHandleAllowed
+  nameWithType: SelectionDetails.PositionHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_RotationHandleAllowed
+  name: RotationHandleAllowed
+  nameWithType: SelectionDetails.RotationHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_PositionWrapper
+  name: PositionWrapper
+  nameWithType: SelectionDetails.PositionWrapper
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_RotationWrapper
+  name: RotationWrapper
+  nameWithType: SelectionDetails.RotationWrapper
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.MissionEditorScripts.IEditorSelectable
+  commentId: T:NuclearOption.MissionEditorScripts.IEditorSelectable
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IEditorSelectable.html
+  name: IEditorSelectable
+  nameWithType: IEditorSelectable
+  fullName: NuclearOption.MissionEditorScripts.IEditorSelectable
+- uid: NuclearOption.MissionEditorScripts.SingleSelectionDetails.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.SingleSelectionDetails.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SingleSelectionDetails.html#NuclearOption_MissionEditorScripts_SingleSelectionDetails__ctor_NuclearOption_MissionEditorScripts_IEditorSelectable_NuclearOption_SavedMission_IValueWrapper_GlobalPosition__NuclearOption_SavedMission_IValueWrapper_UnityEngine_Quaternion__
+  name: SingleSelectionDetails
+  nameWithType: SingleSelectionDetails.SingleSelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.SingleSelectionDetails.SingleSelectionDetails
+  nameWithType.vb: SingleSelectionDetails.New
+  fullName.vb: NuclearOption.MissionEditorScripts.SingleSelectionDetails.New
+  name.vb: New
+- uid: NuclearOption.SavedMission.IValueWrapper{GlobalPosition}
+  commentId: T:NuclearOption.SavedMission.IValueWrapper{GlobalPosition}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.IValueWrapper`1
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<GlobalPosition>
+  nameWithType: IValueWrapper<GlobalPosition>
+  fullName: NuclearOption.SavedMission.IValueWrapper<GlobalPosition>
+  nameWithType.vb: IValueWrapper(Of GlobalPosition)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of GlobalPosition)
+  name.vb: IValueWrapper(Of GlobalPosition)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - uid: GlobalPosition
+    name: GlobalPosition
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: GlobalPosition
+    name: GlobalPosition
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper{UnityEngine.Quaternion}
+  commentId: T:NuclearOption.SavedMission.IValueWrapper{UnityEngine.Quaternion}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.IValueWrapper`1
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<Quaternion>
+  nameWithType: IValueWrapper<Quaternion>
+  fullName: NuclearOption.SavedMission.IValueWrapper<UnityEngine.Quaternion>
+  nameWithType.vb: IValueWrapper(Of Quaternion)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of UnityEngine.Quaternion)
+  name.vb: IValueWrapper(Of Quaternion)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper`1
+  commentId: T:NuclearOption.SavedMission.IValueWrapper`1
+  isExternal: true
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<T>
+  nameWithType: IValueWrapper<T>
+  fullName: NuclearOption.SavedMission.IValueWrapper<T>
+  nameWithType.vb: IValueWrapper(Of T)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of T)
+  name.vb: IValueWrapper(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true

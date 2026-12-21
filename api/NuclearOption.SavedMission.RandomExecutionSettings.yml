@@ -1,0 +1,998 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.RandomExecutionSettings
+  commentId: T:NuclearOption.SavedMission.RandomExecutionSettings
+  id: RandomExecutionSettings
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.RandomExecutionSettings.#ctor
+  - NuclearOption.SavedMission.RandomExecutionSettings.#ctor(System.Int32)
+  - NuclearOption.SavedMission.RandomExecutionSettings.AddPins(NuclearOption.NodeGraph.GraphNodeData,System.Object,NuclearOption.SavedMission.RandomExecutionSettings)
+  - NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities(System.Span{System.Single})
+  - NuclearOption.SavedMission.RandomExecutionSettings.Clone
+  - NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Action{``0},System.Predicate{``0})
+  - NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{``0},System.Predicate{``0})
+  - NuclearOption.SavedMission.RandomExecutionSettings.executionMode
+  - NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions
+  - NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount
+  - NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount
+  - NuclearOption.SavedMission.RandomExecutionSettings.itemWeights
+  - NuclearOption.SavedMission.RandomExecutionSettings.maxCount
+  - NuclearOption.SavedMission.RandomExecutionSettings.minCount
+  - NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices(System.Collections.Generic.List{System.Single},System.Span{System.Int32})
+  - NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices``1(System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{System.Single},System.Span{System.Int32},System.Predicate{``0})
+  - NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount(System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: RandomExecutionSettings
+  nameWithType: RandomExecutionSettings
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public class RandomExecutionSettings
+    content.vb: Public Class RandomExecutionSettings
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.executionMode
+  commentId: F:NuclearOption.SavedMission.RandomExecutionSettings.executionMode
+  id: executionMode
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: executionMode
+  nameWithType: RandomExecutionSettings.executionMode
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.executionMode
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public ExecutionMode executionMode
+    return:
+      type: NuclearOption.SavedMission.ExecutionMode
+    content.vb: Public executionMode As ExecutionMode
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.minCount
+  commentId: F:NuclearOption.SavedMission.RandomExecutionSettings.minCount
+  id: minCount
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: minCount
+  nameWithType: RandomExecutionSettings.minCount
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.minCount
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public int minCount
+    return:
+      type: System.Int32
+    content.vb: Public minCount As Integer
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.maxCount
+  commentId: F:NuclearOption.SavedMission.RandomExecutionSettings.maxCount
+  id: maxCount
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: maxCount
+  nameWithType: RandomExecutionSettings.maxCount
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.maxCount
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public int maxCount
+    return:
+      type: System.Int32
+    content.vb: Public maxCount As Integer
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.itemWeights
+  commentId: F:NuclearOption.SavedMission.RandomExecutionSettings.itemWeights
+  id: itemWeights
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: itemWeights
+  nameWithType: RandomExecutionSettings.itemWeights
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.itemWeights
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<float> itemWeights
+    return:
+      type: System.Collections.Generic.List{System.Single}
+    content.vb: Public itemWeights As List(Of Single)
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.AddPins(NuclearOption.NodeGraph.GraphNodeData,System.Object,NuclearOption.SavedMission.RandomExecutionSettings)
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.AddPins(NuclearOption.NodeGraph.GraphNodeData,System.Object,NuclearOption.SavedMission.RandomExecutionSettings)
+  id: AddPins(NuclearOption.NodeGraph.GraphNodeData,System.Object,NuclearOption.SavedMission.RandomExecutionSettings)
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: AddPins(GraphNodeData, object, RandomExecutionSettings)
+  nameWithType: RandomExecutionSettings.AddPins(GraphNodeData, object, RandomExecutionSettings)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.AddPins(NuclearOption.NodeGraph.GraphNodeData, object, NuclearOption.SavedMission.RandomExecutionSettings)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void AddPins(GraphNodeData data, object owner, RandomExecutionSettings settings)
+    parameters:
+    - id: data
+      type: NuclearOption.NodeGraph.GraphNodeData
+    - id: owner
+      type: System.Object
+    - id: settings
+      type: NuclearOption.SavedMission.RandomExecutionSettings
+    content.vb: Public Shared Sub AddPins(data As GraphNodeData, owner As Object, settings As RandomExecutionSettings)
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.AddPins*
+  nameWithType.vb: RandomExecutionSettings.AddPins(GraphNodeData, Object, RandomExecutionSettings)
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.AddPins(NuclearOption.NodeGraph.GraphNodeData, Object, NuclearOption.SavedMission.RandomExecutionSettings)
+  name.vb: AddPins(GraphNodeData, Object, RandomExecutionSettings)
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.#ctor
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: RandomExecutionSettings()
+  nameWithType: RandomExecutionSettings.RandomExecutionSettings()
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.RandomExecutionSettings()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public RandomExecutionSettings()
+    content.vb: Public Sub New()
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.#ctor*
+  nameWithType.vb: RandomExecutionSettings.New()
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.New()
+  name.vb: New()
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.#ctor(System.Int32)
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.#ctor(System.Int32)
+  id: '#ctor(System.Int32)'
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: RandomExecutionSettings(int)
+  nameWithType: RandomExecutionSettings.RandomExecutionSettings(int)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.RandomExecutionSettings(int)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public RandomExecutionSettings(int defaultCount)
+    parameters:
+    - id: defaultCount
+      type: System.Int32
+    content.vb: Public Sub New(defaultCount As Integer)
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.#ctor*
+  nameWithType.vb: RandomExecutionSettings.New(Integer)
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.New(Integer)
+  name.vb: New(Integer)
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount
+  id: GetFixedCount
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: GetFixedCount()
+  nameWithType: RandomExecutionSettings.GetFixedCount()
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public int GetFixedCount()
+    return:
+      type: System.Int32
+    content.vb: Public Function GetFixedCount() As Integer
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount*
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount
+  id: GetRandomCount
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: GetRandomCount()
+  nameWithType: RandomExecutionSettings.GetRandomCount()
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public int GetRandomCount()
+    return:
+      type: System.Int32
+    content.vb: Public Function GetRandomCount() As Integer
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount*
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.Clone
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.Clone
+  id: Clone
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: Clone()
+  nameWithType: RandomExecutionSettings.Clone()
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.Clone()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public RandomExecutionSettings Clone()
+    return:
+      type: NuclearOption.SavedMission.RandomExecutionSettings
+    content.vb: Public Function Clone() As RandomExecutionSettings
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.Clone*
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount(System.Int32)
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount(System.Int32)
+  id: SyncWeightsCount(System.Int32)
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: SyncWeightsCount(int)
+  nameWithType: RandomExecutionSettings.SyncWeightsCount(int)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void SyncWeightsCount(int targetCount)
+    parameters:
+    - id: targetCount
+      type: System.Int32
+    content.vb: Public Sub SyncWeightsCount(targetCount As Integer)
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount*
+  nameWithType.vb: RandomExecutionSettings.SyncWeightsCount(Integer)
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount(Integer)
+  name.vb: SyncWeightsCount(Integer)
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices(System.Collections.Generic.List{System.Single},System.Span{System.Int32})
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices(System.Collections.Generic.List{System.Single},System.Span{System.Int32})
+  id: PickRandomIndices(System.Collections.Generic.List{System.Single},System.Span{System.Int32})
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: PickRandomIndices(List<float>, Span<int>)
+  nameWithType: RandomExecutionSettings.PickRandomIndices(List<float>, Span<int>)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices(System.Collections.Generic.List<float>, System.Span<int>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static int PickRandomIndices(List<float> itemWeights, Span<int> outputIndices)
+    parameters:
+    - id: itemWeights
+      type: System.Collections.Generic.List{System.Single}
+    - id: outputIndices
+      type: System.Span{System.Int32}
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function PickRandomIndices(itemWeights As List(Of Single), outputIndices As Span(Of Integer)) As Integer
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices*
+  nameWithType.vb: RandomExecutionSettings.PickRandomIndices(List(Of Single), Span(Of Integer))
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices(System.Collections.Generic.List(Of Single), System.Span(Of Integer))
+  name.vb: PickRandomIndices(List(Of Single), Span(Of Integer))
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices``1(System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{System.Single},System.Span{System.Int32},System.Predicate{``0})
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices``1(System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{System.Single},System.Span{System.Int32},System.Predicate{``0})
+  id: PickRandomIndices``1(System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{System.Single},System.Span{System.Int32},System.Predicate{``0})
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: PickRandomIndices<T>(IReadOnlyList<T>, List<float>, Span<int>, Predicate<T>)
+  nameWithType: RandomExecutionSettings.PickRandomIndices<T>(IReadOnlyList<T>, List<float>, Span<int>, Predicate<T>)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices<T>(System.Collections.Generic.IReadOnlyList<T>, System.Collections.Generic.List<float>, System.Span<int>, System.Predicate<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static int PickRandomIndices<T>(IReadOnlyList<T> items, List<float> itemWeights, Span<int> outputIndices, Predicate<T> filter = null)
+    parameters:
+    - id: items
+      type: System.Collections.Generic.IReadOnlyList{{T}}
+    - id: itemWeights
+      type: System.Collections.Generic.List{System.Single}
+    - id: outputIndices
+      type: System.Span{System.Int32}
+    - id: filter
+      type: System.Predicate{{T}}
+    typeParameters:
+    - id: T
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function PickRandomIndices(Of T)(items As IReadOnlyList(Of T), itemWeights As List(Of Single), outputIndices As Span(Of Integer), filter As Predicate(Of T) = Nothing) As Integer
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices*
+  nameWithType.vb: RandomExecutionSettings.PickRandomIndices(Of T)(IReadOnlyList(Of T), List(Of Single), Span(Of Integer), Predicate(Of T))
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices(Of T)(System.Collections.Generic.IReadOnlyList(Of T), System.Collections.Generic.List(Of Single), System.Span(Of Integer), System.Predicate(Of T))
+  name.vb: PickRandomIndices(Of T)(IReadOnlyList(Of T), List(Of Single), Span(Of Integer), Predicate(Of T))
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities(System.Span{System.Single})
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities(System.Span{System.Single})
+  id: CalculateProbabilities(System.Span{System.Single})
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: CalculateProbabilities(Span<float>)
+  nameWithType: RandomExecutionSettings.CalculateProbabilities(Span<float>)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities(System.Span<float>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void CalculateProbabilities(Span<float> outProbabilities)
+    parameters:
+    - id: outProbabilities
+      type: System.Span{System.Single}
+    content.vb: Public Sub CalculateProbabilities(outProbabilities As Span(Of Single))
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities*
+  nameWithType.vb: RandomExecutionSettings.CalculateProbabilities(Span(Of Single))
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities(System.Span(Of Single))
+  name.vb: CalculateProbabilities(Span(Of Single))
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{``0},System.Predicate{``0})
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{``0},System.Predicate{``0})
+  id: ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Collections.Generic.List{``0},System.Predicate{``0})
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: ExecuteList<T>(RandomExecutionSettings, IReadOnlyList<T>, List<T>, Predicate<T>)
+  nameWithType: RandomExecutionSettings.ExecuteList<T>(RandomExecutionSettings, IReadOnlyList<T>, List<T>, Predicate<T>)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList<T>(NuclearOption.SavedMission.RandomExecutionSettings, System.Collections.Generic.IReadOnlyList<T>, System.Collections.Generic.List<T>, System.Predicate<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void ExecuteList<T>(RandomExecutionSettings settings, IReadOnlyList<T> items, List<T> outList, Predicate<T> filter = null)
+    parameters:
+    - id: settings
+      type: NuclearOption.SavedMission.RandomExecutionSettings
+    - id: items
+      type: System.Collections.Generic.IReadOnlyList{{T}}
+    - id: outList
+      type: System.Collections.Generic.List{{T}}
+    - id: filter
+      type: System.Predicate{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub ExecuteList(Of T)(settings As RandomExecutionSettings, items As IReadOnlyList(Of T), outList As List(Of T), filter As Predicate(Of T) = Nothing)
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList*
+  nameWithType.vb: RandomExecutionSettings.ExecuteList(Of T)(RandomExecutionSettings, IReadOnlyList(Of T), List(Of T), Predicate(Of T))
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList(Of T)(NuclearOption.SavedMission.RandomExecutionSettings, System.Collections.Generic.IReadOnlyList(Of T), System.Collections.Generic.List(Of T), System.Predicate(Of T))
+  name.vb: ExecuteList(Of T)(RandomExecutionSettings, IReadOnlyList(Of T), List(Of T), Predicate(Of T))
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Action{``0},System.Predicate{``0})
+  commentId: M:NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Action{``0},System.Predicate{``0})
+  id: ExecuteList``1(NuclearOption.SavedMission.RandomExecutionSettings,System.Collections.Generic.IReadOnlyList{``0},System.Action{``0},System.Predicate{``0})
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: ExecuteList<T>(RandomExecutionSettings, IReadOnlyList<T>, Action<T>, Predicate<T>)
+  nameWithType: RandomExecutionSettings.ExecuteList<T>(RandomExecutionSettings, IReadOnlyList<T>, Action<T>, Predicate<T>)
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList<T>(NuclearOption.SavedMission.RandomExecutionSettings, System.Collections.Generic.IReadOnlyList<T>, System.Action<T>, System.Predicate<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void ExecuteList<T>(RandomExecutionSettings settings, IReadOnlyList<T> items, Action<T> executeItem, Predicate<T> filter = null)
+    parameters:
+    - id: settings
+      type: NuclearOption.SavedMission.RandomExecutionSettings
+    - id: items
+      type: System.Collections.Generic.IReadOnlyList{{T}}
+    - id: executeItem
+      type: System.Action{{T}}
+    - id: filter
+      type: System.Predicate{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub ExecuteList(Of T)(settings As RandomExecutionSettings, items As IReadOnlyList(Of T), executeItem As Action(Of T), filter As Predicate(Of T) = Nothing)
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList*
+  nameWithType.vb: RandomExecutionSettings.ExecuteList(Of T)(RandomExecutionSettings, IReadOnlyList(Of T), Action(Of T), Predicate(Of T))
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList(Of T)(NuclearOption.SavedMission.RandomExecutionSettings, System.Collections.Generic.IReadOnlyList(Of T), System.Action(Of T), System.Predicate(Of T))
+  name.vb: ExecuteList(Of T)(RandomExecutionSettings, IReadOnlyList(Of T), Action(Of T), Predicate(Of T))
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions
+  commentId: P:NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions
+  id: ExecutionModeOptions
+  parent: NuclearOption.SavedMission.RandomExecutionSettings
+  langs:
+  - csharp
+  - vb
+  name: ExecutionModeOptions
+  nameWithType: RandomExecutionSettings.ExecutionModeOptions
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static List<string> ExecutionModeOptions { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Shared ReadOnly Property ExecutionModeOptions As List(Of String)
+  overload: NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions*
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.ExecutionMode
+  commentId: T:NuclearOption.SavedMission.ExecutionMode
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ExecutionMode.html
+  name: ExecutionMode
+  nameWithType: ExecutionMode
+  fullName: NuclearOption.SavedMission.ExecutionMode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Collections.Generic.List{System.Single}
+  commentId: T:System.Collections.Generic.List{System.Single}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<float>
+  nameWithType: List<float>
+  fullName: System.Collections.Generic.List<float>
+  nameWithType.vb: List(Of Single)
+  fullName.vb: System.Collections.Generic.List(Of Single)
+  name.vb: List(Of Single)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.AddPins*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.AddPins
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_AddPins_NuclearOption_NodeGraph_GraphNodeData_System_Object_NuclearOption_SavedMission_RandomExecutionSettings_
+  name: AddPins
+  nameWithType: RandomExecutionSettings.AddPins
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.AddPins
+- uid: NuclearOption.NodeGraph.GraphNodeData
+  commentId: T:NuclearOption.NodeGraph.GraphNodeData
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNodeData.html
+  name: GraphNodeData
+  nameWithType: GraphNodeData
+  fullName: NuclearOption.NodeGraph.GraphNodeData
+- uid: NuclearOption.SavedMission.RandomExecutionSettings
+  commentId: T:NuclearOption.SavedMission.RandomExecutionSettings
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html
+  name: RandomExecutionSettings
+  nameWithType: RandomExecutionSettings
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings__ctor
+  name: RandomExecutionSettings
+  nameWithType: RandomExecutionSettings.RandomExecutionSettings
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.RandomExecutionSettings
+  nameWithType.vb: RandomExecutionSettings.New
+  fullName.vb: NuclearOption.SavedMission.RandomExecutionSettings.New
+  name.vb: New
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_GetFixedCount
+  name: GetFixedCount
+  nameWithType: RandomExecutionSettings.GetFixedCount
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.GetFixedCount
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_GetRandomCount
+  name: GetRandomCount
+  nameWithType: RandomExecutionSettings.GetRandomCount
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.GetRandomCount
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.Clone*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.Clone
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_Clone
+  name: Clone
+  nameWithType: RandomExecutionSettings.Clone
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.Clone
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_SyncWeightsCount_System_Int32_
+  name: SyncWeightsCount
+  nameWithType: RandomExecutionSettings.SyncWeightsCount
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.SyncWeightsCount
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_PickRandomIndices_System_Collections_Generic_List_System_Single__System_Span_System_Int32__
+  name: PickRandomIndices
+  nameWithType: RandomExecutionSettings.PickRandomIndices
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.PickRandomIndices
+- uid: System.Span{System.Int32}
+  commentId: T:System.Span{System.Int32}
+  parent: System
+  definition: System.Span`1
+  name: Span<int>
+  nameWithType: Span<int>
+  fullName: System.Span<int>
+  nameWithType.vb: Span(Of Integer)
+  fullName.vb: System.Span(Of Integer)
+  name.vb: Span(Of Integer)
+  spec.csharp:
+  - uid: System.Span`1
+    name: Span
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Span`1
+    name: Span
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: System.Span`1
+  commentId: T:System.Span`1
+  isExternal: true
+  name: Span<T>
+  nameWithType: Span<T>
+  fullName: System.Span<T>
+  nameWithType.vb: Span(Of T)
+  fullName.vb: System.Span(Of T)
+  name.vb: Span(Of T)
+  spec.csharp:
+  - uid: System.Span`1
+    name: Span
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Span`1
+    name: Span
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList{{T}}
+  commentId: T:System.Collections.Generic.IReadOnlyList{``0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Predicate{{T}}
+  commentId: T:System.Predicate{``0}
+  parent: System
+  definition: System.Predicate`1
+  name: Predicate<T>
+  nameWithType: Predicate<T>
+  fullName: System.Predicate<T>
+  nameWithType.vb: Predicate(Of T)
+  fullName.vb: System.Predicate(Of T)
+  name.vb: Predicate(Of T)
+  spec.csharp:
+  - uid: System.Predicate`1
+    name: Predicate
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Predicate`1
+    name: Predicate
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Predicate`1
+  commentId: T:System.Predicate`1
+  isExternal: true
+  name: Predicate<T>
+  nameWithType: Predicate<T>
+  fullName: System.Predicate<T>
+  nameWithType.vb: Predicate(Of T)
+  fullName.vb: System.Predicate(Of T)
+  name.vb: Predicate(Of T)
+  spec.csharp:
+  - uid: System.Predicate`1
+    name: Predicate
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Predicate`1
+    name: Predicate
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_CalculateProbabilities_System_Span_System_Single__
+  name: CalculateProbabilities
+  nameWithType: RandomExecutionSettings.CalculateProbabilities
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.CalculateProbabilities
+- uid: System.Span{System.Single}
+  commentId: T:System.Span{System.Single}
+  parent: System
+  definition: System.Span`1
+  name: Span<float>
+  nameWithType: Span<float>
+  fullName: System.Span<float>
+  nameWithType.vb: Span(Of Single)
+  fullName.vb: System.Span(Of Single)
+  name.vb: Span(Of Single)
+  spec.csharp:
+  - uid: System.Span`1
+    name: Span
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Span`1
+    name: Span
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_ExecuteList__1_NuclearOption_SavedMission_RandomExecutionSettings_System_Collections_Generic_IReadOnlyList___0__System_Collections_Generic_List___0__System_Predicate___0__
+  name: ExecuteList
+  nameWithType: RandomExecutionSettings.ExecuteList
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.ExecuteList
+- uid: System.Collections.Generic.List{{T}}
+  commentId: T:System.Collections.Generic.List{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Action{{T}}
+  commentId: T:System.Action{`0}
+  parent: System
+  definition: System.Action`1
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions*
+  commentId: Overload:NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html#NuclearOption_SavedMission_RandomExecutionSettings_ExecutionModeOptions
+  name: ExecutionModeOptions
+  nameWithType: RandomExecutionSettings.ExecutionModeOptions
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings.ExecutionModeOptions
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )

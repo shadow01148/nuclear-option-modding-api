@@ -1,0 +1,1041 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  commentId: T:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  id: MultiSelectSelectionDetails
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.#ctor
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add(NuclearOption.MissionEditorScripts.SingleSelectionDetails,System.Boolean)
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany(System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails},System.Boolean)
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Items
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove(NuclearOption.MissionEditorScripts.IEditorSelectable,System.Boolean)
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll``1(System.Collections.Generic.List{``0},System.Boolean)
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationMode
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.SingleSelectionDetails)
+  - NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction(Faction@)
+  langs:
+  - csharp
+  - vb
+  name: MultiSelectSelectionDetails
+  nameWithType: MultiSelectSelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class MultiSelectSelectionDetails : SelectionDetails'
+    content.vb: Public Class MultiSelectSelectionDetails Inherits SelectionDetails
+  inheritance:
+  - System.Object
+  - NuclearOption.MissionEditorScripts.SelectionDetails
+  inheritedMembers:
+  - NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  - NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+  - NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+  - NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+  - NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+  - NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Items
+  commentId: F:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Items
+  id: Items
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: Items
+  nameWithType: MultiSelectSelectionDetails.Items
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Items
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public readonly List<SingleSelectionDetails> Items
+    return:
+      type: System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails}
+    content.vb: Public ReadOnly Items As List(Of SingleSelectionDetails)
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationMode
+  commentId: F:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationMode
+  id: RotationMode
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: RotationMode
+  nameWithType: MultiSelectSelectionDetails.RotationMode
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationMode
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static GroupRotationMode RotationMode
+    return:
+      type: NuclearOption.MissionEditorScripts.GroupRotationMode
+    content.vb: Public Shared RotationMode As GroupRotationMode
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction(Faction@)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction(Faction@)
+  id: TryGetFaction(Faction@)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: TryGetFaction(out Faction)
+  nameWithType: MultiSelectSelectionDetails.TryGetFaction(out Faction)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction(out Faction)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override bool TryGetFaction(out Faction faction)
+    parameters:
+    - id: faction
+      type: Faction
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function TryGetFaction(faction As Faction) As Boolean
+  overridden: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction*
+  nameWithType.vb: MultiSelectSelectionDetails.TryGetFaction(Faction)
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction(Faction)
+  name.vb: TryGetFaction(Faction)
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: MultiSelectSelectionDetails()
+  nameWithType: MultiSelectSelectionDetails.MultiSelectSelectionDetails()
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.MultiSelectSelectionDetails()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public MultiSelectSelectionDetails()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.#ctor*
+  nameWithType.vb: MultiSelectSelectionDetails.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete
+  id: Delete
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: Delete()
+  nameWithType: MultiSelectSelectionDetails.Delete()
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override bool Delete()
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Delete() As Boolean
+  overridden: NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus
+  id: Focus
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: Focus()
+  nameWithType: MultiSelectSelectionDetails.Focus()
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override void Focus()
+    content.vb: Public Overrides Sub Focus()
+  overridden: NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add(NuclearOption.MissionEditorScripts.SingleSelectionDetails,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add(NuclearOption.MissionEditorScripts.SingleSelectionDetails,System.Boolean)
+  id: Add(NuclearOption.MissionEditorScripts.SingleSelectionDetails,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: Add(SingleSelectionDetails, bool)
+  nameWithType: MultiSelectSelectionDetails.Add(SingleSelectionDetails, bool)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add(NuclearOption.MissionEditorScripts.SingleSelectionDetails, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Add(SingleSelectionDetails single, bool updatePosition = true)
+    parameters:
+    - id: single
+      type: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+    - id: updatePosition
+      type: System.Boolean
+    content.vb: Public Sub Add([single] As SingleSelectionDetails, updatePosition As Boolean = True)
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add*
+  nameWithType.vb: MultiSelectSelectionDetails.Add(SingleSelectionDetails, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add(NuclearOption.MissionEditorScripts.SingleSelectionDetails, Boolean)
+  name.vb: Add(SingleSelectionDetails, Boolean)
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany(System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails},System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany(System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails},System.Boolean)
+  id: AddMany(System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails},System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: AddMany(List<SingleSelectionDetails>, bool)
+  nameWithType: MultiSelectSelectionDetails.AddMany(List<SingleSelectionDetails>, bool)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany(System.Collections.Generic.List<NuclearOption.MissionEditorScripts.SingleSelectionDetails>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void AddMany(List<SingleSelectionDetails> many, bool skipEqualsChecks)
+    parameters:
+    - id: many
+      type: System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails}
+    - id: skipEqualsChecks
+      type: System.Boolean
+    content.vb: Public Sub AddMany(many As List(Of SingleSelectionDetails), skipEqualsChecks As Boolean)
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany*
+  nameWithType.vb: MultiSelectSelectionDetails.AddMany(List(Of SingleSelectionDetails), Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany(System.Collections.Generic.List(Of NuclearOption.MissionEditorScripts.SingleSelectionDetails), Boolean)
+  name.vb: AddMany(List(Of SingleSelectionDetails), Boolean)
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  id: ClearIfSelected(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: ClearIfSelected(IEditorSelectable)
+  nameWithType: MultiSelectSelectionDetails.ClearIfSelected(IEditorSelectable)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ClearIfSelected(IEditorSelectable value)
+    parameters:
+    - id: value
+      type: NuclearOption.MissionEditorScripts.IEditorSelectable
+    content.vb: Public Sub ClearIfSelected(value As IEditorSelectable)
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove(NuclearOption.MissionEditorScripts.IEditorSelectable,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove(NuclearOption.MissionEditorScripts.IEditorSelectable,System.Boolean)
+  id: Remove(NuclearOption.MissionEditorScripts.IEditorSelectable,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: Remove(IEditorSelectable, bool)
+  nameWithType: MultiSelectSelectionDetails.Remove(IEditorSelectable, bool)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove(NuclearOption.MissionEditorScripts.IEditorSelectable, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Remove(IEditorSelectable obj, bool errorIfNotSelected = true)
+    parameters:
+    - id: obj
+      type: NuclearOption.MissionEditorScripts.IEditorSelectable
+    - id: errorIfNotSelected
+      type: System.Boolean
+    content.vb: Public Sub Remove(obj As IEditorSelectable, errorIfNotSelected As Boolean = True)
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove*
+  nameWithType.vb: MultiSelectSelectionDetails.Remove(IEditorSelectable, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove(NuclearOption.MissionEditorScripts.IEditorSelectable, Boolean)
+  name.vb: Remove(IEditorSelectable, Boolean)
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll``1(System.Collections.Generic.List{``0},System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll``1(System.Collections.Generic.List{``0},System.Boolean)
+  id: RemoveAll``1(System.Collections.Generic.List{``0},System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: RemoveAll<T>(List<T>, bool)
+  nameWithType: MultiSelectSelectionDetails.RemoveAll<T>(List<T>, bool)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll<T>(System.Collections.Generic.List<T>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public void RemoveAll<T>(List<T> toRemove, bool errorIfNotSelected) where T : IEditorSelectable'
+    parameters:
+    - id: toRemove
+      type: System.Collections.Generic.List{{T}}
+    - id: errorIfNotSelected
+      type: System.Boolean
+    typeParameters:
+    - id: T
+    content.vb: Public Sub RemoveAll(Of T As IEditorSelectable)(toRemove As List(Of T), errorIfNotSelected As Boolean)
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll*
+  nameWithType.vb: MultiSelectSelectionDetails.RemoveAll(Of T)(List(Of T), Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll(Of T)(System.Collections.Generic.List(Of T), Boolean)
+  name.vb: RemoveAll(Of T)(List(Of T), Boolean)
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose
+  id: Dispose
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: Dispose()
+  nameWithType: MultiSelectSelectionDetails.Dispose()
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public void Dispose()
+    content.vb: Public Sub Dispose()
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  id: SetPivot(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: SetPivot(IEditorSelectable)
+  nameWithType: MultiSelectSelectionDetails.SetPivot(IEditorSelectable)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.IEditorSelectable)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool SetPivot(IEditorSelectable source)
+    parameters:
+    - id: source
+      type: NuclearOption.MissionEditorScripts.IEditorSelectable
+    return:
+      type: System.Boolean
+    content.vb: Public Function SetPivot(source As IEditorSelectable) As Boolean
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.SingleSelectionDetails)
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.SingleSelectionDetails)
+  id: SetPivot(NuclearOption.MissionEditorScripts.SingleSelectionDetails)
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: SetPivot(SingleSelectionDetails)
+  nameWithType: MultiSelectSelectionDetails.SetPivot(SingleSelectionDetails)
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot(NuclearOption.MissionEditorScripts.SingleSelectionDetails)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool SetPivot(SingleSelectionDetails target)
+    parameters:
+    - id: target
+      type: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+    return:
+      type: System.Boolean
+    content.vb: Public Function SetPivot(target As SingleSelectionDetails) As Boolean
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation
+  commentId: M:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation
+  id: RecalculatePositionsAndRotation
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: RecalculatePositionsAndRotation()
+  nameWithType: MultiSelectSelectionDetails.RecalculatePositionsAndRotation()
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void RecalculatePositionsAndRotation()
+    content.vb: Public Sub RecalculatePositionsAndRotation()
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed
+  commentId: P:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed
+  id: PositionHandleAllowed
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: PositionHandleAllowed
+  nameWithType: MultiSelectSelectionDetails.PositionHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override bool PositionHandleAllowed { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides ReadOnly Property PositionHandleAllowed As Boolean
+  overridden: NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed
+  commentId: P:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed
+  id: RotationHandleAllowed
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: RotationHandleAllowed
+  nameWithType: MultiSelectSelectionDetails.RotationHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override bool RotationHandleAllowed { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides ReadOnly Property RotationHandleAllowed As Boolean
+  overridden: NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType
+  commentId: P:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType
+  id: SelectionType
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: SelectionType
+  nameWithType: MultiSelectSelectionDetails.SelectionType
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public Type SelectionType { get; }
+    parameters: []
+    return:
+      type: System.Type
+    content.vb: Public ReadOnly Property SelectionType As Type
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName
+  commentId: P:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName
+  id: DisplayName
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: DisplayName
+  nameWithType: MultiSelectSelectionDetails.DisplayName
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override string DisplayName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Overrides ReadOnly Property DisplayName As String
+  overridden: NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName*
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed
+  commentId: P:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed
+  id: IsDestroyed
+  parent: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails
+  langs:
+  - csharp
+  - vb
+  name: IsDestroyed
+  nameWithType: MultiSelectSelectionDetails.IsDestroyed
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override bool IsDestroyed { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides ReadOnly Property IsDestroyed As Boolean
+  overridden: NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+  overload: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed*
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails
+  commentId: T:NuclearOption.MissionEditorScripts.SelectionDetails
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html
+  name: SelectionDetails
+  nameWithType: SelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ClampPosition_GlobalPosition_
+  name: ClampPosition(GlobalPosition)
+  nameWithType: SelectionDetails.ClampPosition(GlobalPosition)
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+    name: ClampPosition
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ClampPosition_GlobalPosition_
+  - name: (
+  - uid: GlobalPosition
+    name: GlobalPosition
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ClampPosition(GlobalPosition)
+    name: ClampPosition
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ClampPosition_GlobalPosition_
+  - name: (
+  - uid: GlobalPosition
+    name: GlobalPosition
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ToString
+  name: ToString()
+  nameWithType: SelectionDetails.ToString()
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.ToString()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ToString
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_ToString
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_AutoUnhover
+  name: AutoUnhover
+  nameWithType: SelectionDetails.AutoUnhover
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.AutoUnhover
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_AllowedPositionAxes
+  name: AllowedPositionAxes
+  nameWithType: SelectionDetails.AllowedPositionAxes
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.AllowedPositionAxes
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_PositionWrapper
+  name: PositionWrapper
+  nameWithType: SelectionDetails.PositionWrapper
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.PositionWrapper
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_RotationWrapper
+  name: RotationWrapper
+  nameWithType: SelectionDetails.RotationWrapper
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.RotationWrapper
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails}
+  commentId: T:System.Collections.Generic.List{NuclearOption.MissionEditorScripts.SingleSelectionDetails}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.MissionEditorScripts.SingleSelectionDetails.html
+  name: List<SingleSelectionDetails>
+  nameWithType: List<SingleSelectionDetails>
+  fullName: System.Collections.Generic.List<NuclearOption.MissionEditorScripts.SingleSelectionDetails>
+  nameWithType.vb: List(Of SingleSelectionDetails)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.MissionEditorScripts.SingleSelectionDetails)
+  name.vb: List(Of SingleSelectionDetails)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+    name: SingleSelectionDetails
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SingleSelectionDetails.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+    name: SingleSelectionDetails
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SingleSelectionDetails.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.MissionEditorScripts.GroupRotationMode
+  commentId: T:NuclearOption.MissionEditorScripts.GroupRotationMode
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.GroupRotationMode.html
+  name: GroupRotationMode
+  nameWithType: GroupRotationMode
+  fullName: NuclearOption.MissionEditorScripts.GroupRotationMode
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_TryGetFaction_Faction__
+  name: TryGetFaction(out Faction)
+  nameWithType: SelectionDetails.TryGetFaction(out Faction)
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(out Faction)
+  nameWithType.vb: SelectionDetails.TryGetFaction(Faction)
+  fullName.vb: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction)
+  name.vb: TryGetFaction(Faction)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+    name: TryGetFaction
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_TryGetFaction_Faction__
+  - name: (
+  - name: out
+  - name: " "
+  - uid: Faction
+    name: Faction
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.TryGetFaction(Faction@)
+    name: TryGetFaction
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_TryGetFaction_Faction__
+  - name: (
+  - uid: Faction
+    name: Faction
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_TryGetFaction_Faction__
+  name: TryGetFaction
+  nameWithType: MultiSelectSelectionDetails.TryGetFaction
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.TryGetFaction
+- uid: Faction
+  commentId: T:Faction
+  isExternal: true
+  name: Faction
+  nameWithType: Faction
+  fullName: Faction
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails__ctor
+  name: MultiSelectSelectionDetails
+  nameWithType: MultiSelectSelectionDetails.MultiSelectSelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.MultiSelectSelectionDetails
+  nameWithType.vb: MultiSelectSelectionDetails.New
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Delete
+  name: Delete()
+  nameWithType: SelectionDetails.Delete()
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.Delete()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+    name: Delete
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Delete
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Delete
+    name: Delete
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Delete
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_Delete
+  name: Delete
+  nameWithType: MultiSelectSelectionDetails.Delete
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Delete
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+  commentId: M:NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Focus
+  name: Focus()
+  nameWithType: SelectionDetails.Focus()
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.Focus()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+    name: Focus
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Focus
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.SelectionDetails.Focus
+    name: Focus
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_Focus
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_Focus
+  name: Focus
+  nameWithType: MultiSelectSelectionDetails.Focus
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Focus
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_Add_NuclearOption_MissionEditorScripts_SingleSelectionDetails_System_Boolean_
+  name: Add
+  nameWithType: MultiSelectSelectionDetails.Add
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Add
+- uid: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+  commentId: T:NuclearOption.MissionEditorScripts.SingleSelectionDetails
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SingleSelectionDetails.html
+  name: SingleSelectionDetails
+  nameWithType: SingleSelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.SingleSelectionDetails
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_AddMany_System_Collections_Generic_List_NuclearOption_MissionEditorScripts_SingleSelectionDetails__System_Boolean_
+  name: AddMany
+  nameWithType: MultiSelectSelectionDetails.AddMany
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.AddMany
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_ClearIfSelected_NuclearOption_MissionEditorScripts_IEditorSelectable_
+  name: ClearIfSelected
+  nameWithType: MultiSelectSelectionDetails.ClearIfSelected
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.ClearIfSelected
+- uid: NuclearOption.MissionEditorScripts.IEditorSelectable
+  commentId: T:NuclearOption.MissionEditorScripts.IEditorSelectable
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IEditorSelectable.html
+  name: IEditorSelectable
+  nameWithType: IEditorSelectable
+  fullName: NuclearOption.MissionEditorScripts.IEditorSelectable
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_Remove_NuclearOption_MissionEditorScripts_IEditorSelectable_System_Boolean_
+  name: Remove
+  nameWithType: MultiSelectSelectionDetails.Remove
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Remove
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_RemoveAll__1_System_Collections_Generic_List___0__System_Boolean_
+  name: RemoveAll
+  nameWithType: MultiSelectSelectionDetails.RemoveAll
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RemoveAll
+- uid: System.Collections.Generic.List{{T}}
+  commentId: T:System.Collections.Generic.List{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_Dispose
+  name: Dispose
+  nameWithType: MultiSelectSelectionDetails.Dispose
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.Dispose
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_SetPivot_NuclearOption_MissionEditorScripts_IEditorSelectable_
+  name: SetPivot
+  nameWithType: MultiSelectSelectionDetails.SetPivot
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SetPivot
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_RecalculatePositionsAndRotation
+  name: RecalculatePositionsAndRotation
+  nameWithType: MultiSelectSelectionDetails.RecalculatePositionsAndRotation
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RecalculatePositionsAndRotation
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_PositionHandleAllowed
+  name: PositionHandleAllowed
+  nameWithType: SelectionDetails.PositionHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.PositionHandleAllowed
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_PositionHandleAllowed
+  name: PositionHandleAllowed
+  nameWithType: MultiSelectSelectionDetails.PositionHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.PositionHandleAllowed
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_RotationHandleAllowed
+  name: RotationHandleAllowed
+  nameWithType: SelectionDetails.RotationHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.RotationHandleAllowed
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_RotationHandleAllowed
+  name: RotationHandleAllowed
+  nameWithType: MultiSelectSelectionDetails.RotationHandleAllowed
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.RotationHandleAllowed
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_SelectionType
+  name: SelectionType
+  nameWithType: MultiSelectSelectionDetails.SelectionType
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.SelectionType
+- uid: System.Type
+  commentId: T:System.Type
+  parent: System
+  isExternal: true
+  name: Type
+  nameWithType: Type
+  fullName: System.Type
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_DisplayName
+  name: DisplayName
+  nameWithType: SelectionDetails.DisplayName
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.DisplayName
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_DisplayName
+  name: DisplayName
+  nameWithType: MultiSelectSelectionDetails.DisplayName
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.DisplayName
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+  commentId: P:NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+  parent: NuclearOption.MissionEditorScripts.SelectionDetails
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html#NuclearOption_MissionEditorScripts_SelectionDetails_IsDestroyed
+  name: IsDestroyed
+  nameWithType: SelectionDetails.IsDestroyed
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails.IsDestroyed
+- uid: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed*
+  commentId: Overload:NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.html#NuclearOption_MissionEditorScripts_MultiSelectSelectionDetails_IsDestroyed
+  name: IsDestroyed
+  nameWithType: MultiSelectSelectionDetails.IsDestroyed
+  fullName: NuclearOption.MissionEditorScripts.MultiSelectSelectionDetails.IsDestroyed

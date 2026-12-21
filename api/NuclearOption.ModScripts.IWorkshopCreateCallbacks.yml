@@ -1,0 +1,145 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  commentId: T:NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  id: IWorkshopCreateCallbacks
+  parent: NuclearOption.ModScripts
+  children:
+  - NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+  - NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail(Steamworks.PublishedFileId_t)
+  langs:
+  - csharp
+  - vb
+  name: IWorkshopCreateCallbacks
+  nameWithType: IWorkshopCreateCallbacks
+  fullName: NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  type: Interface
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public interface IWorkshopCreateCallbacks
+    content.vb: Public Interface IWorkshopCreateCallbacks
+  derivedClasses:
+  - NuclearOption.ModScripts.WorkshopUploadItem
+- uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail(Steamworks.PublishedFileId_t)
+  commentId: M:NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail(Steamworks.PublishedFileId_t)
+  id: OnCreateOrFail(Steamworks.PublishedFileId_t)
+  parent: NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  langs:
+  - csharp
+  - vb
+  name: OnCreateOrFail(PublishedFileId_t)
+  nameWithType: IWorkshopCreateCallbacks.OnCreateOrFail(PublishedFileId_t)
+  fullName: NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail(Steamworks.PublishedFileId_t)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: void OnCreateOrFail(PublishedFileId_t id)
+    parameters:
+    - id: id
+      type: Steamworks.PublishedFileId_t
+    content.vb: Sub OnCreateOrFail(id As PublishedFileId_t)
+  overload: NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail*
+- uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+  commentId: M:NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+  id: CreateStaging
+  parent: NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  langs:
+  - csharp
+  - vb
+  name: CreateStaging()
+  nameWithType: IWorkshopCreateCallbacks.CreateStaging()
+  fullName: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: WorkshopStaging CreateStaging()
+    return:
+      type: NuclearOption.Workshop.WorkshopStaging
+    content.vb: Function CreateStaging() As WorkshopStaging
+  overload: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging*
+references:
+- uid: NuclearOption.ModScripts
+  commentId: N:NuclearOption.ModScripts
+  isExternal: true
+  name: NuclearOption.ModScripts
+  nameWithType: NuclearOption.ModScripts
+  fullName: NuclearOption.ModScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+- uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail*
+  commentId: Overload:NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail
+  isExternal: true
+  href: NuclearOption.ModScripts.IWorkshopCreateCallbacks.html#NuclearOption_ModScripts_IWorkshopCreateCallbacks_OnCreateOrFail_Steamworks_PublishedFileId_t_
+  name: OnCreateOrFail
+  nameWithType: IWorkshopCreateCallbacks.OnCreateOrFail
+  fullName: NuclearOption.ModScripts.IWorkshopCreateCallbacks.OnCreateOrFail
+- uid: Steamworks.PublishedFileId_t
+  commentId: T:Steamworks.PublishedFileId_t
+  parent: Steamworks
+  isExternal: true
+  name: PublishedFileId_t
+  nameWithType: PublishedFileId_t
+  fullName: Steamworks.PublishedFileId_t
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging*
+  commentId: Overload:NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+  isExternal: true
+  href: NuclearOption.ModScripts.IWorkshopCreateCallbacks.html#NuclearOption_ModScripts_IWorkshopCreateCallbacks_CreateStaging
+  name: CreateStaging
+  nameWithType: IWorkshopCreateCallbacks.CreateStaging
+  fullName: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+- uid: NuclearOption.Workshop.WorkshopStaging
+  commentId: T:NuclearOption.Workshop.WorkshopStaging
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopStaging.html
+  name: WorkshopStaging
+  nameWithType: WorkshopStaging
+  fullName: NuclearOption.Workshop.WorkshopStaging
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true

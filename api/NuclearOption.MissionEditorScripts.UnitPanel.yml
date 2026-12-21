@@ -1,0 +1,887 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.UnitPanel
+  commentId: T:NuclearOption.MissionEditorScripts.UnitPanel
+  id: UnitPanel
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.UnitPanel.#ctor
+  - NuclearOption.MissionEditorScripts.UnitPanel.CanCapture(NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction(NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName(System.String)
+  - NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides
+  - NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride(NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard
+  - NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel
+  - NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard
+  - NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit
+  - NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed
+  - NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction(NuclearOption.SavedMission.SavedUnit,System.String)
+  - NuclearOption.MissionEditorScripts.UnitPanel.Setup(NuclearOption.MissionEditorScripts.SelectionDetails)
+  - NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts
+  - NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList
+  - NuclearOption.MissionEditorScripts.UnitPanel.Start
+  langs:
+  - csharp
+  - vb
+  name: UnitPanel
+  nameWithType: UnitPanel
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class UnitPanel : MonoBehaviour'
+    content.vb: Public Class UnitPanel Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CanCapture(NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.CanCapture(NuclearOption.SavedMission.SavedUnit)
+  id: CanCapture(NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: CanCapture(SavedUnit)
+  nameWithType: UnitPanel.CanCapture(SavedUnit)
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CanCapture(NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static bool CanCapture(SavedUnit unit)
+    parameters:
+    - id: unit
+      type: NuclearOption.SavedMission.SavedUnit
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function CanCapture(unit As SavedUnit) As Boolean
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.CanCapture*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction(NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction(NuclearOption.SavedMission.SavedUnit)
+  id: CanHaveFaction(NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: CanHaveFaction(SavedUnit)
+  nameWithType: UnitPanel.CanHaveFaction(SavedUnit)
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction(NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static bool CanHaveFaction(SavedUnit unit)
+    parameters:
+    - id: unit
+      type: NuclearOption.SavedMission.SavedUnit
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function CanHaveFaction(unit As SavedUnit) As Boolean
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction(NuclearOption.SavedMission.SavedUnit,System.String)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction(NuclearOption.SavedMission.SavedUnit,System.String)
+  id: SetUnitFaction(NuclearOption.SavedMission.SavedUnit,System.String)
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: SetUnitFaction(SavedUnit, string)
+  nameWithType: UnitPanel.SetUnitFaction(SavedUnit, string)
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction(NuclearOption.SavedMission.SavedUnit, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static void SetUnitFaction(SavedUnit saved, string factionName)
+    parameters:
+    - id: saved
+      type: NuclearOption.SavedMission.SavedUnit
+    - id: factionName
+      type: System.String
+    content.vb: Public Shared Sub SetUnitFaction(saved As SavedUnit, factionName As String)
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction*
+  nameWithType.vb: UnitPanel.SetUnitFaction(SavedUnit, String)
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction(NuclearOption.SavedMission.SavedUnit, String)
+  name.vb: SetUnitFaction(SavedUnit, String)
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.Start
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.Start
+  id: Start
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: Start()
+  nameWithType: UnitPanel.Start()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.Start()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Start()
+    content.vb: Public Sub Start()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.Start*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed
+  id: SelectedRefreshed
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: SelectedRefreshed()
+  nameWithType: UnitPanel.SelectedRefreshed()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SelectedRefreshed()
+    content.vb: Public Sub SelectedRefreshed()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.Setup(NuclearOption.MissionEditorScripts.SelectionDetails)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.Setup(NuclearOption.MissionEditorScripts.SelectionDetails)
+  id: Setup(NuclearOption.MissionEditorScripts.SelectionDetails)
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: Setup(SelectionDetails)
+  nameWithType: UnitPanel.Setup(SelectionDetails)
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.Setup(NuclearOption.MissionEditorScripts.SelectionDetails)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Setup(SelectionDetails details)
+    parameters:
+    - id: details
+      type: NuclearOption.MissionEditorScripts.SelectionDetails
+    content.vb: Public Sub Setup(details As SelectionDetails)
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.Setup*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel
+  id: OpenInventoryPanel
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: OpenInventoryPanel()
+  nameWithType: UnitPanel.OpenInventoryPanel()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void OpenInventoryPanel()
+    content.vb: Public Sub OpenInventoryPanel()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard
+  id: CopyToClipboard
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: CopyToClipboard()
+  nameWithType: UnitPanel.CopyToClipboard()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void CopyToClipboard()
+    content.vb: Public Sub CopyToClipboard()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard
+  id: PasteFromClipboard
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: PasteFromClipboard()
+  nameWithType: UnitPanel.PasteFromClipboard()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void PasteFromClipboard()
+    content.vb: Public Sub PasteFromClipboard()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit
+  id: RemoveUnit
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: RemoveUnit()
+  nameWithType: UnitPanel.RemoveUnit()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void RemoveUnit()
+    content.vb: Public Sub RemoveUnit()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName(System.String)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName(System.String)
+  id: ChangeUniqueName(System.String)
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: ChangeUniqueName(string)
+  nameWithType: UnitPanel.ChangeUniqueName(string)
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ChangeUniqueName(string newValue)
+    parameters:
+    - id: newValue
+      type: System.String
+    content.vb: Public Sub ChangeUniqueName(newValue As String)
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName*
+  nameWithType.vb: UnitPanel.ChangeUniqueName(String)
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName(String)
+  name.vb: ChangeUniqueName(String)
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides
+  id: CheckAllOverrides
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: CheckAllOverrides()
+  nameWithType: UnitPanel.CheckAllOverrides()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void CheckAllOverrides()
+    content.vb: Public Sub CheckAllOverrides()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride(NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride(NuclearOption.SavedMission.SavedUnit)
+  id: CheckOverride(NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: CheckOverride(SavedUnit)
+  nameWithType: UnitPanel.CheckOverride(SavedUnit)
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride(NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void CheckOverride(SavedUnit savedUnit)
+    parameters:
+    - id: savedUnit
+      type: NuclearOption.SavedMission.SavedUnit
+    content.vb: Public Sub CheckOverride(savedUnit As SavedUnit)
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.UnitPanel.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: UnitPanel()
+  nameWithType: UnitPanel.UnitPanel()
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.UnitPanel()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public UnitPanel()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.#ctor*
+  nameWithType.vb: UnitPanel.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitPanel.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList
+  commentId: P:NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList
+  id: SpawnPointList
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: SpawnPointList
+  nameWithType: UnitPanel.SpawnPointList
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public SpawnPointList SpawnPointList { get; }
+    parameters: []
+    return:
+      type: NuclearOption.MissionEditorScripts.SpawnPointList
+    content.vb: Public ReadOnly Property SpawnPointList As SpawnPointList
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList*
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts
+  commentId: P:NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts
+  id: SpawnPointGhosts
+  parent: NuclearOption.MissionEditorScripts.UnitPanel
+  langs:
+  - csharp
+  - vb
+  name: SpawnPointGhosts
+  nameWithType: UnitPanel.SpawnPointGhosts
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public SpawnPointGhosts SpawnPointGhosts { get; }
+    parameters: []
+    return:
+      type: NuclearOption.MissionEditorScripts.SpawnPointGhosts
+    content.vb: Public ReadOnly Property SpawnPointGhosts As SpawnPointGhosts
+  overload: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts*
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CanCapture*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.CanCapture
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_CanCapture_NuclearOption_SavedMission_SavedUnit_
+  name: CanCapture
+  nameWithType: UnitPanel.CanCapture
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CanCapture
+- uid: NuclearOption.SavedMission.SavedUnit
+  commentId: T:NuclearOption.SavedMission.SavedUnit
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: SavedUnit
+  nameWithType: SavedUnit
+  fullName: NuclearOption.SavedMission.SavedUnit
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_CanHaveFaction_NuclearOption_SavedMission_SavedUnit_
+  name: CanHaveFaction
+  nameWithType: UnitPanel.CanHaveFaction
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CanHaveFaction
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_SetUnitFaction_NuclearOption_SavedMission_SavedUnit_System_String_
+  name: SetUnitFaction
+  nameWithType: UnitPanel.SetUnitFaction
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SetUnitFaction
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.Start*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.Start
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_Start
+  name: Start
+  nameWithType: UnitPanel.Start
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.Start
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_SelectedRefreshed
+  name: SelectedRefreshed
+  nameWithType: UnitPanel.SelectedRefreshed
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SelectedRefreshed
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.Setup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.Setup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_Setup_NuclearOption_MissionEditorScripts_SelectionDetails_
+  name: Setup
+  nameWithType: UnitPanel.Setup
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.Setup
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails
+  commentId: T:NuclearOption.MissionEditorScripts.SelectionDetails
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html
+  name: SelectionDetails
+  nameWithType: SelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_OpenInventoryPanel
+  name: OpenInventoryPanel
+  nameWithType: UnitPanel.OpenInventoryPanel
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.OpenInventoryPanel
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_CopyToClipboard
+  name: CopyToClipboard
+  nameWithType: UnitPanel.CopyToClipboard
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CopyToClipboard
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_PasteFromClipboard
+  name: PasteFromClipboard
+  nameWithType: UnitPanel.PasteFromClipboard
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.PasteFromClipboard
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_RemoveUnit
+  name: RemoveUnit
+  nameWithType: UnitPanel.RemoveUnit
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.RemoveUnit
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_ChangeUniqueName_System_String_
+  name: ChangeUniqueName
+  nameWithType: UnitPanel.ChangeUniqueName
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.ChangeUniqueName
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_CheckAllOverrides
+  name: CheckAllOverrides
+  nameWithType: UnitPanel.CheckAllOverrides
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CheckAllOverrides
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_CheckOverride_NuclearOption_SavedMission_SavedUnit_
+  name: CheckOverride
+  nameWithType: UnitPanel.CheckOverride
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.CheckOverride
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel__ctor
+  name: UnitPanel
+  nameWithType: UnitPanel.UnitPanel
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.UnitPanel
+  nameWithType.vb: UnitPanel.New
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitPanel.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_SpawnPointList
+  name: SpawnPointList
+  nameWithType: UnitPanel.SpawnPointList
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointList
+- uid: NuclearOption.MissionEditorScripts.SpawnPointList
+  commentId: T:NuclearOption.MissionEditorScripts.SpawnPointList
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SpawnPointList.html
+  name: SpawnPointList
+  nameWithType: SpawnPointList
+  fullName: NuclearOption.MissionEditorScripts.SpawnPointList
+- uid: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitPanel.html#NuclearOption_MissionEditorScripts_UnitPanel_SpawnPointGhosts
+  name: SpawnPointGhosts
+  nameWithType: UnitPanel.SpawnPointGhosts
+  fullName: NuclearOption.MissionEditorScripts.UnitPanel.SpawnPointGhosts
+- uid: NuclearOption.MissionEditorScripts.SpawnPointGhosts
+  commentId: T:NuclearOption.MissionEditorScripts.SpawnPointGhosts
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SpawnPointGhosts.html
+  name: SpawnPointGhosts
+  nameWithType: SpawnPointGhosts
+  fullName: NuclearOption.MissionEditorScripts.SpawnPointGhosts

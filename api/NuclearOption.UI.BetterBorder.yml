@@ -1,0 +1,653 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.UI.BetterBorder
+  commentId: T:NuclearOption.UI.BetterBorder
+  id: BetterBorder
+  parent: NuclearOption.UI
+  children:
+  - NuclearOption.UI.BetterBorder.#ctor
+  - NuclearOption.UI.BetterBorder.BorderThickness
+  - NuclearOption.UI.BetterBorder.color
+  - NuclearOption.UI.BetterBorder.FillColor
+  - NuclearOption.UI.BetterBorder.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  langs:
+  - csharp
+  - vb
+  name: BetterBorder
+  nameWithType: BetterBorder
+  fullName: NuclearOption.UI.BetterBorder
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: >-
+      [AddComponentMenu("UI/Better Border", 532)]
+
+      [RequireComponent(typeof(RectTransform))]
+
+      [RequireComponent(typeof(CanvasRenderer))]
+
+      public class BetterBorder : MaskableGraphic
+    content.vb: >-
+      <AddComponentMenu("UI/Better Border", 532)>
+
+      <RequireComponent(GetType(RectTransform))>
+
+      <RequireComponent(GetType(CanvasRenderer))>
+
+      Public Class BetterBorder Inherits MaskableGraphic
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - UnityEngine.EventSystems.UIBehaviour
+  - UnityEngine.UI.Graphic
+  - UnityEngine.UI.MaskableGraphic
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  attributes:
+  - type: UnityEngine.AddComponentMenu
+    ctor: UnityEngine.AddComponentMenu.#ctor(System.String,System.Int32)
+    arguments:
+    - type: System.String
+      value: UI/Better Border
+    - type: System.Int32
+      value: 532
+- uid: NuclearOption.UI.BetterBorder.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  commentId: M:NuclearOption.UI.BetterBorder.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  id: OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  parent: NuclearOption.UI.BetterBorder
+  langs:
+  - csharp
+  - vb
+  name: OnPopulateMesh(VertexHelper)
+  nameWithType: BetterBorder.OnPopulateMesh(VertexHelper)
+  fullName: NuclearOption.UI.BetterBorder.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: protected override void OnPopulateMesh(VertexHelper vh)
+    parameters:
+    - id: vh
+      type: UnityEngine.UI.VertexHelper
+    content.vb: Protected Overrides Sub OnPopulateMesh(vh As VertexHelper)
+  overridden: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  overload: NuclearOption.UI.BetterBorder.OnPopulateMesh*
+- uid: NuclearOption.UI.BetterBorder.#ctor
+  commentId: M:NuclearOption.UI.BetterBorder.#ctor
+  id: '#ctor'
+  parent: NuclearOption.UI.BetterBorder
+  langs:
+  - csharp
+  - vb
+  name: BetterBorder()
+  nameWithType: BetterBorder.BetterBorder()
+  fullName: NuclearOption.UI.BetterBorder.BetterBorder()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public BetterBorder()
+    content.vb: Public Sub New()
+  overload: NuclearOption.UI.BetterBorder.#ctor*
+  nameWithType.vb: BetterBorder.New()
+  fullName.vb: NuclearOption.UI.BetterBorder.New()
+  name.vb: New()
+- uid: NuclearOption.UI.BetterBorder.BorderThickness
+  commentId: P:NuclearOption.UI.BetterBorder.BorderThickness
+  id: BorderThickness
+  parent: NuclearOption.UI.BetterBorder
+  langs:
+  - csharp
+  - vb
+  name: BorderThickness
+  nameWithType: BetterBorder.BorderThickness
+  fullName: NuclearOption.UI.BetterBorder.BorderThickness
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public float BorderThickness { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property BorderThickness As Single
+  overload: NuclearOption.UI.BetterBorder.BorderThickness*
+- uid: NuclearOption.UI.BetterBorder.color
+  commentId: P:NuclearOption.UI.BetterBorder.color
+  id: color
+  parent: NuclearOption.UI.BetterBorder
+  langs:
+  - csharp
+  - vb
+  name: color
+  nameWithType: BetterBorder.color
+  fullName: NuclearOption.UI.BetterBorder.color
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: public override Color color { get; set; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public Overrides Property color As Color
+  overridden: UnityEngine.UI.Graphic.color
+  overload: NuclearOption.UI.BetterBorder.color*
+- uid: NuclearOption.UI.BetterBorder.FillColor
+  commentId: P:NuclearOption.UI.BetterBorder.FillColor
+  id: FillColor
+  parent: NuclearOption.UI.BetterBorder
+  langs:
+  - csharp
+  - vb
+  name: FillColor
+  nameWithType: BetterBorder.FillColor
+  fullName: NuclearOption.UI.BetterBorder.FillColor
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public Color FillColor { get; set; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public Property FillColor As Color
+  overload: NuclearOption.UI.BetterBorder.FillColor*
+references:
+- uid: NuclearOption.UI
+  commentId: N:NuclearOption.UI
+  isExternal: true
+  name: NuclearOption.UI
+  nameWithType: NuclearOption.UI
+  fullName: NuclearOption.UI
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.EventSystems.UIBehaviour
+  commentId: T:UnityEngine.EventSystems.UIBehaviour
+  parent: UnityEngine.EventSystems
+  isExternal: true
+  name: UIBehaviour
+  nameWithType: UIBehaviour
+  fullName: UnityEngine.EventSystems.UIBehaviour
+- uid: UnityEngine.UI.Graphic
+  commentId: T:UnityEngine.UI.Graphic
+  parent: UnityEngine.UI
+  isExternal: true
+  name: Graphic
+  nameWithType: Graphic
+  fullName: UnityEngine.UI.Graphic
+- uid: UnityEngine.UI.MaskableGraphic
+  commentId: T:UnityEngine.UI.MaskableGraphic
+  parent: UnityEngine.UI
+  isExternal: true
+  name: MaskableGraphic
+  nameWithType: MaskableGraphic
+  fullName: UnityEngine.UI.MaskableGraphic
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.EventSystems
+  commentId: N:UnityEngine.EventSystems
+  isExternal: true
+  name: UnityEngine.EventSystems
+  nameWithType: UnityEngine.EventSystems
+  fullName: UnityEngine.EventSystems
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+- uid: UnityEngine.UI
+  commentId: N:UnityEngine.UI
+  isExternal: true
+  name: UnityEngine.UI
+  nameWithType: UnityEngine.UI
+  fullName: UnityEngine.UI
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  commentId: M:UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  parent: UnityEngine.UI.Graphic
+  isExternal: true
+  name: OnPopulateMesh(VertexHelper)
+  nameWithType: Graphic.OnPopulateMesh(VertexHelper)
+  fullName: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  spec.csharp:
+  - uid: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+    name: OnPopulateMesh
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.UI.VertexHelper
+    name: VertexHelper
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+    name: OnPopulateMesh
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.UI.VertexHelper
+    name: VertexHelper
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.BetterBorder.OnPopulateMesh*
+  commentId: Overload:NuclearOption.UI.BetterBorder.OnPopulateMesh
+  isExternal: true
+  href: NuclearOption.UI.BetterBorder.html#NuclearOption_UI_BetterBorder_OnPopulateMesh_UnityEngine_UI_VertexHelper_
+  name: OnPopulateMesh
+  nameWithType: BetterBorder.OnPopulateMesh
+  fullName: NuclearOption.UI.BetterBorder.OnPopulateMesh
+- uid: UnityEngine.UI.VertexHelper
+  commentId: T:UnityEngine.UI.VertexHelper
+  parent: UnityEngine.UI
+  isExternal: true
+  name: VertexHelper
+  nameWithType: VertexHelper
+  fullName: UnityEngine.UI.VertexHelper
+- uid: NuclearOption.UI.BetterBorder.#ctor*
+  commentId: Overload:NuclearOption.UI.BetterBorder.#ctor
+  isExternal: true
+  href: NuclearOption.UI.BetterBorder.html#NuclearOption_UI_BetterBorder__ctor
+  name: BetterBorder
+  nameWithType: BetterBorder.BetterBorder
+  fullName: NuclearOption.UI.BetterBorder.BetterBorder
+  nameWithType.vb: BetterBorder.New
+  fullName.vb: NuclearOption.UI.BetterBorder.New
+  name.vb: New
+- uid: NuclearOption.UI.BetterBorder.BorderThickness*
+  commentId: Overload:NuclearOption.UI.BetterBorder.BorderThickness
+  isExternal: true
+  href: NuclearOption.UI.BetterBorder.html#NuclearOption_UI_BetterBorder_BorderThickness
+  name: BorderThickness
+  nameWithType: BetterBorder.BorderThickness
+  fullName: NuclearOption.UI.BetterBorder.BorderThickness
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: UnityEngine.UI.Graphic.color
+  commentId: P:UnityEngine.UI.Graphic.color
+  parent: UnityEngine.UI.Graphic
+  isExternal: true
+  name: color
+  nameWithType: Graphic.color
+  fullName: UnityEngine.UI.Graphic.color
+- uid: NuclearOption.UI.BetterBorder.color*
+  commentId: Overload:NuclearOption.UI.BetterBorder.color
+  isExternal: true
+  href: NuclearOption.UI.BetterBorder.html#NuclearOption_UI_BetterBorder_color
+  name: color
+  nameWithType: BetterBorder.color
+  fullName: NuclearOption.UI.BetterBorder.color
+- uid: UnityEngine.Color
+  commentId: T:UnityEngine.Color
+  parent: UnityEngine
+  isExternal: true
+  name: Color
+  nameWithType: Color
+  fullName: UnityEngine.Color
+- uid: NuclearOption.UI.BetterBorder.FillColor*
+  commentId: Overload:NuclearOption.UI.BetterBorder.FillColor
+  isExternal: true
+  href: NuclearOption.UI.BetterBorder.html#NuclearOption_UI_BetterBorder_FillColor
+  name: FillColor
+  nameWithType: BetterBorder.FillColor
+  fullName: NuclearOption.UI.BetterBorder.FillColor

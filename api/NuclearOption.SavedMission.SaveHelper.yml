@@ -1,0 +1,1109 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.SaveHelper
+  commentId: T:NuclearOption.SavedMission.SaveHelper
+  id: SaveHelper
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.SaveHelper.CountSpawnedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.SavedMission.SaveHelper.CountStartedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  - NuclearOption.SavedMission.SaveHelper.CountUsedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  - NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Objective)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Outcome)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnit,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference})
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,NuclearOption.SavedMission.ISaveableReference,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.HashSet{System.String},System.Boolean)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.IEnumerable{System.String},System.Boolean)
+  - NuclearOption.SavedMission.SaveHelper.MakeUnique``1(System.String@,System.Collections.Generic.Dictionary{System.String,``0},System.Boolean)
+  - NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  - NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  - NuclearOption.SavedMission.SaveHelper.ValidateEnum``1(``0)
+  langs:
+  - csharp
+  - vb
+  name: SaveHelper
+  nameWithType: SaveHelper
+  fullName: NuclearOption.SavedMission.SaveHelper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static class SaveHelper
+    content.vb: Public Module SaveHelper
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+  id: GetNameSavedCheckDestroyed``1(``0)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: GetNameSavedCheckDestroyed<T>(T)
+  nameWithType: SaveHelper.GetNameSavedCheckDestroyed<T>(T)
+  fullName: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed<T>(T)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public static string GetNameSavedCheckDestroyed<T>(this T reference) where T : ISaveableReference'
+    parameters:
+    - id: reference
+      type: '{T}'
+    typeParameters:
+    - id: T
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetNameSavedCheckDestroyed(Of T As ISaveableReference)(reference As T) As String
+  overload: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed*
+  nameWithType.vb: SaveHelper.GetNameSavedCheckDestroyed(Of T)(T)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed(Of T)(T)
+  name.vb: GetNameSavedCheckDestroyed(Of T)(T)
+- uid: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  id: ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: ThrowIfDestroyed(ISaveableReference)
+  nameWithType: SaveHelper.ThrowIfDestroyed(ISaveableReference)
+  fullName: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void ThrowIfDestroyed(this ISaveableReference reference)
+    parameters:
+    - id: reference
+      type: NuclearOption.SavedMission.ISaveableReference
+    content.vb: Public Shared Sub ThrowIfDestroyed(reference As ISaveableReference)
+  overload: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed*
+- uid: NuclearOption.SavedMission.SaveHelper.ValidateEnum``1(``0)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.ValidateEnum``1(``0)
+  id: ValidateEnum``1(``0)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: ValidateEnum<T>(T)
+  nameWithType: SaveHelper.ValidateEnum<T>(T)
+  fullName: NuclearOption.SavedMission.SaveHelper.ValidateEnum<T>(T)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public static void ValidateEnum<T>(T value) where T : Enum'
+    parameters:
+    - id: value
+      type: '{T}'
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub ValidateEnum(Of T As [Enum])(value As T)
+  overload: NuclearOption.SavedMission.SaveHelper.ValidateEnum*
+  nameWithType.vb: SaveHelper.ValidateEnum(Of T)(T)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.ValidateEnum(Of T)(T)
+  name.vb: ValidateEnum(Of T)(T)
+- uid: NuclearOption.SavedMission.SaveHelper.CountStartedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.CountStartedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  id: CountStartedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: CountStartedBy(MissionObjectives, Objective)
+  nameWithType: SaveHelper.CountStartedBy(MissionObjectives, Objective)
+  fullName: NuclearOption.SavedMission.SaveHelper.CountStartedBy(NuclearOption.SavedMission.MissionObjectives, NuclearOption.SavedMission.Objective)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static int CountStartedBy(MissionObjectives missionObjectives, Objective objective)
+    parameters:
+    - id: missionObjectives
+      type: NuclearOption.SavedMission.MissionObjectives
+    - id: objective
+      type: NuclearOption.SavedMission.Objective
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function CountStartedBy(missionObjectives As MissionObjectives, objective As Objective) As Integer
+  overload: NuclearOption.SavedMission.SaveHelper.CountStartedBy*
+- uid: NuclearOption.SavedMission.SaveHelper.CountUsedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.CountUsedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  id: CountUsedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: CountUsedBy(MissionObjectives, Outcome)
+  nameWithType: SaveHelper.CountUsedBy(MissionObjectives, Outcome)
+  fullName: NuclearOption.SavedMission.SaveHelper.CountUsedBy(NuclearOption.SavedMission.MissionObjectives, NuclearOption.SavedMission.Outcome)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static int CountUsedBy(MissionObjectives missionObjectives, Outcome outcome)
+    parameters:
+    - id: missionObjectives
+      type: NuclearOption.SavedMission.MissionObjectives
+    - id: outcome
+      type: NuclearOption.SavedMission.Outcome
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function CountUsedBy(missionObjectives As MissionObjectives, outcome As Outcome) As Integer
+  overload: NuclearOption.SavedMission.SaveHelper.CountUsedBy*
+- uid: NuclearOption.SavedMission.SaveHelper.CountSpawnedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.CountSpawnedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.SavedUnit)
+  id: CountSpawnedBy(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: CountSpawnedBy(MissionObjectives, SavedUnit)
+  nameWithType: SaveHelper.CountSpawnedBy(MissionObjectives, SavedUnit)
+  fullName: NuclearOption.SavedMission.SaveHelper.CountSpawnedBy(NuclearOption.SavedMission.MissionObjectives, NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static int CountSpawnedBy(MissionObjectives missionObjectives, SavedUnit savedUnit)
+    parameters:
+    - id: missionObjectives
+      type: NuclearOption.SavedMission.MissionObjectives
+    - id: savedUnit
+      type: NuclearOption.SavedMission.SavedUnit
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function CountSpawnedBy(missionObjectives As MissionObjectives, savedUnit As SavedUnit) As Integer
+  overload: NuclearOption.SavedMission.SaveHelper.CountSpawnedBy*
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  id: MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Objective)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(MissionObjectives, Objective)
+  nameWithType: SaveHelper.MakeUnique(MissionObjectives, Objective)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives, NuclearOption.SavedMission.Objective)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(this MissionObjectives mission, Objective objective)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.MissionObjectives
+    - id: objective
+      type: NuclearOption.SavedMission.Objective
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(mission As MissionObjectives, objective As Objective) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Objective)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Objective)
+  id: MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Objective)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(MissionObjectives, ref string, Objective)
+  nameWithType: SaveHelper.MakeUnique(MissionObjectives, ref string, Objective)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives, ref string, NuclearOption.SavedMission.Objective)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(this MissionObjectives mission, ref string name, Objective objective)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.MissionObjectives
+    - id: name
+      type: System.String
+    - id: objective
+      type: NuclearOption.SavedMission.Objective
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(mission As MissionObjectives, name As String, objective As Objective) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(MissionObjectives, String, Objective)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives, String, NuclearOption.SavedMission.Objective)
+  name.vb: MakeUnique(MissionObjectives, String, Objective)
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  id: MakeUnique(NuclearOption.SavedMission.MissionObjectives,NuclearOption.SavedMission.Outcome)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(MissionObjectives, Outcome)
+  nameWithType: SaveHelper.MakeUnique(MissionObjectives, Outcome)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives, NuclearOption.SavedMission.Outcome)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(this MissionObjectives mission, Outcome outcome)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.MissionObjectives
+    - id: outcome
+      type: NuclearOption.SavedMission.Outcome
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(mission As MissionObjectives, outcome As Outcome) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Outcome)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Outcome)
+  id: MakeUnique(NuclearOption.SavedMission.MissionObjectives,System.String@,NuclearOption.SavedMission.Outcome)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(MissionObjectives, ref string, Outcome)
+  nameWithType: SaveHelper.MakeUnique(MissionObjectives, ref string, Outcome)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives, ref string, NuclearOption.SavedMission.Outcome)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(this MissionObjectives mission, ref string name, Outcome outcome)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.MissionObjectives
+    - id: name
+      type: System.String
+    - id: outcome
+      type: NuclearOption.SavedMission.Outcome
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(mission As MissionObjectives, name As String, outcome As Outcome) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(MissionObjectives, String, Outcome)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.MissionObjectives, String, NuclearOption.SavedMission.Outcome)
+  name.vb: MakeUnique(MissionObjectives, String, Outcome)
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  id: MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(Mission, SavedUnit)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedUnit)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(this Mission mission, SavedUnit unit)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: unit
+      type: NuclearOption.SavedMission.SavedUnit
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(mission As Mission, unit As SavedUnit) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnit,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference})
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnit,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference})
+  id: MakeUnique(NuclearOption.SavedMission.SavedUnit,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference})
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(SavedUnit, IEnumerable<ISaveableReference>)
+  nameWithType: SaveHelper.MakeUnique(SavedUnit, IEnumerable<ISaveableReference>)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnit, System.Collections.Generic.IEnumerable<NuclearOption.SavedMission.ISaveableReference>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(SavedUnit unit, IEnumerable<ISaveableReference> allUnits)
+    parameters:
+    - id: unit
+      type: NuclearOption.SavedMission.SavedUnit
+    - id: allUnits
+      type: System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference}
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(unit As SavedUnit, allUnits As IEnumerable(Of ISaveableReference)) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(SavedUnit, IEnumerable(Of ISaveableReference))
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnit, System.Collections.Generic.IEnumerable(Of NuclearOption.SavedMission.ISaveableReference))
+  name.vb: MakeUnique(SavedUnit, IEnumerable(Of ISaveableReference))
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  id: MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(Mission, SavedAirbase)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedAirbase)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedAirbase)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(this Mission mission, SavedAirbase airbase)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: airbase
+      type: NuclearOption.SavedMission.SavedAirbase
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(mission As Mission, airbase As SavedAirbase) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  id: MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(Mission, SavedUnitGroup, List<SavedUnit>)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedUnitGroup, List<SavedUnit>)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnitGroup, System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(this Mission mission, SavedUnitGroup unitGroup, List<SavedUnit> allUnits)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: unitGroup
+      type: NuclearOption.SavedMission.SavedUnitGroup
+    - id: allUnits
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(mission As Mission, unitGroup As SavedUnitGroup, allUnits As List(Of SavedUnit)) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(Mission, SavedUnitGroup, List(Of SavedUnit))
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnitGroup, System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit))
+  name.vb: MakeUnique(Mission, SavedUnitGroup, List(Of SavedUnit))
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,NuclearOption.SavedMission.ISaveableReference,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,NuclearOption.SavedMission.ISaveableReference,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  id: MakeUnique(System.String@,NuclearOption.SavedMission.ISaveableReference,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(ref string, ISaveableReference, IEnumerable<ISaveableReference>, bool)
+  nameWithType: SaveHelper.MakeUnique(ref string, ISaveableReference, IEnumerable<ISaveableReference>, bool)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(ref string, NuclearOption.SavedMission.ISaveableReference, System.Collections.Generic.IEnumerable<NuclearOption.SavedMission.ISaveableReference>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(ref string name, ISaveableReference current, IEnumerable<ISaveableReference> others, bool warn = true)
+    parameters:
+    - id: name
+      type: System.String
+    - id: current
+      type: NuclearOption.SavedMission.ISaveableReference
+    - id: others
+      type: System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference}
+    - id: warn
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(name As String, current As ISaveableReference, others As IEnumerable(Of ISaveableReference), warn As Boolean = True) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(String, ISaveableReference, IEnumerable(Of ISaveableReference), Boolean)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(String, NuclearOption.SavedMission.ISaveableReference, System.Collections.Generic.IEnumerable(Of NuclearOption.SavedMission.ISaveableReference), Boolean)
+  name.vb: MakeUnique(String, ISaveableReference, IEnumerable(Of ISaveableReference), Boolean)
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  id: MakeUnique(System.String@,System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference},System.Boolean)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(ref string, IEnumerable<ISaveableReference>, bool)
+  nameWithType: SaveHelper.MakeUnique(ref string, IEnumerable<ISaveableReference>, bool)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(ref string, System.Collections.Generic.IEnumerable<NuclearOption.SavedMission.ISaveableReference>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(ref string name, IEnumerable<ISaveableReference> others, bool warn = true)
+    parameters:
+    - id: name
+      type: System.String
+    - id: others
+      type: System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference}
+    - id: warn
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(name As String, others As IEnumerable(Of ISaveableReference), warn As Boolean = True) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(String, IEnumerable(Of ISaveableReference), Boolean)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(String, System.Collections.Generic.IEnumerable(Of NuclearOption.SavedMission.ISaveableReference), Boolean)
+  name.vb: MakeUnique(String, IEnumerable(Of ISaveableReference), Boolean)
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique``1(System.String@,System.Collections.Generic.Dictionary{System.String,``0},System.Boolean)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique``1(System.String@,System.Collections.Generic.Dictionary{System.String,``0},System.Boolean)
+  id: MakeUnique``1(System.String@,System.Collections.Generic.Dictionary{System.String,``0},System.Boolean)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique<T>(ref string, Dictionary<string, T>, bool)
+  nameWithType: SaveHelper.MakeUnique<T>(ref string, Dictionary<string, T>, bool)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique<T>(ref string, System.Collections.Generic.Dictionary<string, T>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique<T>(ref string name, Dictionary<string, T> others, bool warn = true)
+    parameters:
+    - id: name
+      type: System.String
+    - id: others
+      type: System.Collections.Generic.Dictionary{System.String,{T}}
+    - id: warn
+      type: System.Boolean
+    typeParameters:
+    - id: T
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(Of T)(name As String, others As Dictionary(Of String, T), warn As Boolean = True) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(Of T)(String, Dictionary(Of String, T), Boolean)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(Of T)(String, System.Collections.Generic.Dictionary(Of String, T), Boolean)
+  name.vb: MakeUnique(Of T)(String, Dictionary(Of String, T), Boolean)
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.HashSet{System.String},System.Boolean)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.HashSet{System.String},System.Boolean)
+  id: MakeUnique(System.String@,System.Collections.Generic.HashSet{System.String},System.Boolean)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(ref string, HashSet<string>, bool)
+  nameWithType: SaveHelper.MakeUnique(ref string, HashSet<string>, bool)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(ref string, System.Collections.Generic.HashSet<string>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(ref string name, HashSet<string> others, bool warn = true)
+    parameters:
+    - id: name
+      type: System.String
+    - id: others
+      type: System.Collections.Generic.HashSet{System.String}
+    - id: warn
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(name As String, others As HashSet(Of String), warn As Boolean = True) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(String, HashSet(Of String), Boolean)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(String, System.Collections.Generic.HashSet(Of String), Boolean)
+  name.vb: MakeUnique(String, HashSet(Of String), Boolean)
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.IEnumerable{System.String},System.Boolean)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(System.String@,System.Collections.Generic.IEnumerable{System.String},System.Boolean)
+  id: MakeUnique(System.String@,System.Collections.Generic.IEnumerable{System.String},System.Boolean)
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: MakeUnique(ref string, IEnumerable<string>, bool)
+  nameWithType: SaveHelper.MakeUnique(ref string, IEnumerable<string>, bool)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(ref string, System.Collections.Generic.IEnumerable<string>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool MakeUnique(ref string name, IEnumerable<string> others, bool warn = true)
+    parameters:
+    - id: name
+      type: System.String
+    - id: others
+      type: System.Collections.Generic.IEnumerable{System.String}
+    - id: warn
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MakeUnique(name As String, others As IEnumerable(Of String), warn As Boolean = True) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  nameWithType.vb: SaveHelper.MakeUnique(String, IEnumerable(Of String), Boolean)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(String, System.Collections.Generic.IEnumerable(Of String), Boolean)
+  name.vb: MakeUnique(String, IEnumerable(Of String), Boolean)
+- uid: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  id: SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.SaveHelper
+  langs:
+  - csharp
+  - vb
+  name: SavedReferenceEquals<T>(T, ISaveableReference)
+  nameWithType: SaveHelper.SavedReferenceEquals<T>(T, ISaveableReference)
+  fullName: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals<T>(T, NuclearOption.SavedMission.ISaveableReference)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public static bool SavedReferenceEquals<T>(this T field, ISaveableReference other) where T : class, ISaveableReference'
+    parameters:
+    - id: field
+      type: '{T}'
+    - id: other
+      type: NuclearOption.SavedMission.ISaveableReference
+    typeParameters:
+    - id: T
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function SavedReferenceEquals(Of T As {Class, ISaveableReference})(field As T, other As ISaveableReference) As Boolean
+  overload: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals*
+  nameWithType.vb: SaveHelper.SavedReferenceEquals(Of T)(T, ISaveableReference)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals(Of T)(T, NuclearOption.SavedMission.ISaveableReference)
+  name.vb: SavedReferenceEquals(Of T)(T, ISaveableReference)
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_GetNameSavedCheckDestroyed__1___0_
+  name: GetNameSavedCheckDestroyed
+  nameWithType: SaveHelper.GetNameSavedCheckDestroyed
+  fullName: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ThrowIfDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  name: ThrowIfDestroyed
+  nameWithType: SaveHelper.ThrowIfDestroyed
+  fullName: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed
+- uid: NuclearOption.SavedMission.ISaveableReference
+  commentId: T:NuclearOption.SavedMission.ISaveableReference
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ISaveableReference.html
+  name: ISaveableReference
+  nameWithType: ISaveableReference
+  fullName: NuclearOption.SavedMission.ISaveableReference
+- uid: NuclearOption.SavedMission.SaveHelper.ValidateEnum*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.ValidateEnum
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ValidateEnum__1___0_
+  name: ValidateEnum
+  nameWithType: SaveHelper.ValidateEnum
+  fullName: NuclearOption.SavedMission.SaveHelper.ValidateEnum
+- uid: NuclearOption.SavedMission.SaveHelper.CountStartedBy*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.CountStartedBy
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_CountStartedBy_NuclearOption_SavedMission_MissionObjectives_NuclearOption_SavedMission_Objective_
+  name: CountStartedBy
+  nameWithType: SaveHelper.CountStartedBy
+  fullName: NuclearOption.SavedMission.SaveHelper.CountStartedBy
+- uid: NuclearOption.SavedMission.MissionObjectives
+  commentId: T:NuclearOption.SavedMission.MissionObjectives
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionObjectives.html
+  name: MissionObjectives
+  nameWithType: MissionObjectives
+  fullName: NuclearOption.SavedMission.MissionObjectives
+- uid: NuclearOption.SavedMission.Objective
+  commentId: T:NuclearOption.SavedMission.Objective
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html
+  name: Objective
+  nameWithType: Objective
+  fullName: NuclearOption.SavedMission.Objective
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.SavedMission.SaveHelper.CountUsedBy*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.CountUsedBy
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_CountUsedBy_NuclearOption_SavedMission_MissionObjectives_NuclearOption_SavedMission_Outcome_
+  name: CountUsedBy
+  nameWithType: SaveHelper.CountUsedBy
+  fullName: NuclearOption.SavedMission.SaveHelper.CountUsedBy
+- uid: NuclearOption.SavedMission.Outcome
+  commentId: T:NuclearOption.SavedMission.Outcome
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Outcome.html
+  name: Outcome
+  nameWithType: Outcome
+  fullName: NuclearOption.SavedMission.Outcome
+- uid: NuclearOption.SavedMission.SaveHelper.CountSpawnedBy*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.CountSpawnedBy
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_CountSpawnedBy_NuclearOption_SavedMission_MissionObjectives_NuclearOption_SavedMission_SavedUnit_
+  name: CountSpawnedBy
+  nameWithType: SaveHelper.CountSpawnedBy
+  fullName: NuclearOption.SavedMission.SaveHelper.CountSpawnedBy
+- uid: NuclearOption.SavedMission.SavedUnit
+  commentId: T:NuclearOption.SavedMission.SavedUnit
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: SavedUnit
+  nameWithType: SavedUnit
+  fullName: NuclearOption.SavedMission.SavedUnit
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.MakeUnique
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_MissionObjectives_NuclearOption_SavedMission_Objective_
+  name: MakeUnique
+  nameWithType: SaveHelper.MakeUnique
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference}
+  commentId: T:System.Collections.Generic.IEnumerable{NuclearOption.SavedMission.ISaveableReference}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: NuclearOption.SavedMission.ISaveableReference.html
+  name: IEnumerable<ISaveableReference>
+  nameWithType: IEnumerable<ISaveableReference>
+  fullName: System.Collections.Generic.IEnumerable<NuclearOption.SavedMission.ISaveableReference>
+  nameWithType.vb: IEnumerable(Of ISaveableReference)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of NuclearOption.SavedMission.ISaveableReference)
+  name.vb: IEnumerable(Of ISaveableReference)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.SavedMission.SavedAirbase
+  commentId: T:NuclearOption.SavedMission.SavedAirbase
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedAirbase.html
+  name: SavedAirbase
+  nameWithType: SavedAirbase
+  fullName: NuclearOption.SavedMission.SavedAirbase
+- uid: NuclearOption.SavedMission.SavedUnitGroup
+  commentId: T:NuclearOption.SavedMission.SavedUnitGroup
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnitGroup.html
+  name: SavedUnitGroup
+  nameWithType: SavedUnitGroup
+  fullName: NuclearOption.SavedMission.SavedUnitGroup
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: List<SavedUnit>
+  nameWithType: List<SavedUnit>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>
+  nameWithType.vb: List(Of SavedUnit)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit)
+  name.vb: List(Of SavedUnit)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.Dictionary{System.String,{T}}
+  commentId: T:System.Collections.Generic.Dictionary{System.String,``0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.Dictionary`2
+  name: Dictionary<string, T>
+  nameWithType: Dictionary<string, T>
+  fullName: System.Collections.Generic.Dictionary<string, T>
+  nameWithType.vb: Dictionary(Of String, T)
+  fullName.vb: System.Collections.Generic.Dictionary(Of String, T)
+  name.vb: Dictionary(Of String, T)
+  spec.csharp:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.Dictionary`2
+  commentId: T:System.Collections.Generic.Dictionary`2
+  isExternal: true
+  name: Dictionary<TKey, TValue>
+  nameWithType: Dictionary<TKey, TValue>
+  fullName: System.Collections.Generic.Dictionary<TKey, TValue>
+  nameWithType.vb: Dictionary(Of TKey, TValue)
+  fullName.vb: System.Collections.Generic.Dictionary(Of TKey, TValue)
+  name.vb: Dictionary(Of TKey, TValue)
+  spec.csharp:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: <
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: System.Collections.Generic.HashSet{System.String}
+  commentId: T:System.Collections.Generic.HashSet{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.HashSet`1
+  name: HashSet<string>
+  nameWithType: HashSet<string>
+  fullName: System.Collections.Generic.HashSet<string>
+  nameWithType.vb: HashSet(Of String)
+  fullName.vb: System.Collections.Generic.HashSet(Of String)
+  name.vb: HashSet(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.HashSet`1
+  commentId: T:System.Collections.Generic.HashSet`1
+  isExternal: true
+  name: HashSet<T>
+  nameWithType: HashSet<T>
+  fullName: System.Collections.Generic.HashSet<T>
+  nameWithType.vb: HashSet(Of T)
+  fullName.vb: System.Collections.Generic.HashSet(Of T)
+  name.vb: HashSet(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.IEnumerable{System.String}
+  commentId: T:System.Collections.Generic.IEnumerable{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  name: IEnumerable<string>
+  nameWithType: IEnumerable<string>
+  fullName: System.Collections.Generic.IEnumerable<string>
+  nameWithType.vb: IEnumerable(Of String)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of String)
+  name.vb: IEnumerable(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals*
+  commentId: Overload:NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_SavedReferenceEquals__1___0_NuclearOption_SavedMission_ISaveableReference_
+  name: SavedReferenceEquals
+  nameWithType: SaveHelper.SavedReferenceEquals
+  fullName: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals

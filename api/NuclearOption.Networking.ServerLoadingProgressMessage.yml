@@ -1,0 +1,90 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.ServerLoadingProgressMessage
+  commentId: T:NuclearOption.Networking.ServerLoadingProgressMessage
+  id: ServerLoadingProgressMessage
+  parent: NuclearOption.Networking
+  children:
+  - NuclearOption.Networking.ServerLoadingProgressMessage.LoadingMessage
+  langs:
+  - csharp
+  - vb
+  name: ServerLoadingProgressMessage
+  nameWithType: ServerLoadingProgressMessage
+  fullName: NuclearOption.Networking.ServerLoadingProgressMessage
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: >-
+      [NetworkMessage]
+
+      public struct ServerLoadingProgressMessage
+    content.vb: >-
+      <NetworkMessage>
+
+      Public Structure ServerLoadingProgressMessage
+  attributes:
+  - type: Mirage.NetworkMessageAttribute
+    ctor: Mirage.NetworkMessageAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Networking.ServerLoadingProgressMessage.LoadingMessage
+  commentId: F:NuclearOption.Networking.ServerLoadingProgressMessage.LoadingMessage
+  id: LoadingMessage
+  parent: NuclearOption.Networking.ServerLoadingProgressMessage
+  langs:
+  - csharp
+  - vb
+  name: LoadingMessage
+  nameWithType: ServerLoadingProgressMessage.LoadingMessage
+  fullName: NuclearOption.Networking.ServerLoadingProgressMessage.LoadingMessage
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public string LoadingMessage
+    return:
+      type: System.String
+    content.vb: Public LoadingMessage As String
+references:
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

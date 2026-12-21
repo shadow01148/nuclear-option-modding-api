@@ -1,0 +1,226 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.DebugScripts.DebugVis
+  commentId: T:NuclearOption.DebugScripts.DebugVis
+  id: DebugVis
+  parent: NuclearOption.DebugScripts
+  children:
+  - NuclearOption.DebugScripts.DebugVis.AddMarker(UnityEngine.GameObject)
+  - NuclearOption.DebugScripts.DebugVis.CleanupMarkers
+  - NuclearOption.DebugScripts.DebugVis.Create``1(``0@,``0,UnityEngine.Transform)
+  - NuclearOption.DebugScripts.DebugVis.Enabled
+  langs:
+  - csharp
+  - vb
+  name: DebugVis
+  nameWithType: DebugVis
+  fullName: NuclearOption.DebugScripts.DebugVis
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DebugScripts
+  syntax:
+    content: public static class DebugVis
+    content.vb: Public Module DebugVis
+  inheritance:
+  - System.Object
+- uid: NuclearOption.DebugScripts.DebugVis.Create``1(``0@,``0,UnityEngine.Transform)
+  commentId: M:NuclearOption.DebugScripts.DebugVis.Create``1(``0@,``0,UnityEngine.Transform)
+  id: Create``1(``0@,``0,UnityEngine.Transform)
+  parent: NuclearOption.DebugScripts.DebugVis
+  langs:
+  - csharp
+  - vb
+  name: Create<T>(ref T, T, Transform)
+  nameWithType: DebugVis.Create<T>(ref T, T, Transform)
+  fullName: NuclearOption.DebugScripts.DebugVis.Create<T>(ref T, T, UnityEngine.Transform)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DebugScripts
+  syntax:
+    content: 'public static bool Create<T>(ref T field, T prefab, Transform parent = null) where T : Object'
+    parameters:
+    - id: field
+      type: '{T}'
+    - id: prefab
+      type: '{T}'
+    - id: parent
+      type: UnityEngine.Transform
+    typeParameters:
+    - id: T
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function Create(Of T As [Object])(field As T, prefab As T, parent As Transform = Nothing) As Boolean
+  overload: NuclearOption.DebugScripts.DebugVis.Create*
+  nameWithType.vb: DebugVis.Create(Of T)(T, T, Transform)
+  fullName.vb: NuclearOption.DebugScripts.DebugVis.Create(Of T)(T, T, UnityEngine.Transform)
+  name.vb: Create(Of T)(T, T, Transform)
+- uid: NuclearOption.DebugScripts.DebugVis.AddMarker(UnityEngine.GameObject)
+  commentId: M:NuclearOption.DebugScripts.DebugVis.AddMarker(UnityEngine.GameObject)
+  id: AddMarker(UnityEngine.GameObject)
+  parent: NuclearOption.DebugScripts.DebugVis
+  langs:
+  - csharp
+  - vb
+  name: AddMarker(GameObject)
+  nameWithType: DebugVis.AddMarker(GameObject)
+  fullName: NuclearOption.DebugScripts.DebugVis.AddMarker(UnityEngine.GameObject)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DebugScripts
+  syntax:
+    content: public static void AddMarker(GameObject go)
+    parameters:
+    - id: go
+      type: UnityEngine.GameObject
+    content.vb: Public Shared Sub AddMarker(go As GameObject)
+  overload: NuclearOption.DebugScripts.DebugVis.AddMarker*
+- uid: NuclearOption.DebugScripts.DebugVis.CleanupMarkers
+  commentId: M:NuclearOption.DebugScripts.DebugVis.CleanupMarkers
+  id: CleanupMarkers
+  parent: NuclearOption.DebugScripts.DebugVis
+  langs:
+  - csharp
+  - vb
+  name: CleanupMarkers()
+  nameWithType: DebugVis.CleanupMarkers()
+  fullName: NuclearOption.DebugScripts.DebugVis.CleanupMarkers()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DebugScripts
+  syntax:
+    content: public static void CleanupMarkers()
+    content.vb: Public Shared Sub CleanupMarkers()
+  overload: NuclearOption.DebugScripts.DebugVis.CleanupMarkers*
+- uid: NuclearOption.DebugScripts.DebugVis.Enabled
+  commentId: P:NuclearOption.DebugScripts.DebugVis.Enabled
+  id: Enabled
+  parent: NuclearOption.DebugScripts.DebugVis
+  langs:
+  - csharp
+  - vb
+  name: Enabled
+  nameWithType: DebugVis.Enabled
+  fullName: NuclearOption.DebugScripts.DebugVis.Enabled
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DebugScripts
+  syntax:
+    content: public static bool Enabled { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ReadOnly Property Enabled As Boolean
+  overload: NuclearOption.DebugScripts.DebugVis.Enabled*
+references:
+- uid: NuclearOption.DebugScripts
+  commentId: N:NuclearOption.DebugScripts
+  isExternal: true
+  name: NuclearOption.DebugScripts
+  nameWithType: NuclearOption.DebugScripts
+  fullName: NuclearOption.DebugScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DebugScripts
+    name: DebugScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DebugScripts
+    name: DebugScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.DebugScripts.DebugVis.Create*
+  commentId: Overload:NuclearOption.DebugScripts.DebugVis.Create
+  isExternal: true
+  href: NuclearOption.DebugScripts.DebugVis.html#NuclearOption_DebugScripts_DebugVis_Create__1___0____0_UnityEngine_Transform_
+  name: Create
+  nameWithType: DebugVis.Create
+  fullName: NuclearOption.DebugScripts.DebugVis.Create
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.DebugScripts.DebugVis.AddMarker*
+  commentId: Overload:NuclearOption.DebugScripts.DebugVis.AddMarker
+  isExternal: true
+  href: NuclearOption.DebugScripts.DebugVis.html#NuclearOption_DebugScripts_DebugVis_AddMarker_UnityEngine_GameObject_
+  name: AddMarker
+  nameWithType: DebugVis.AddMarker
+  fullName: NuclearOption.DebugScripts.DebugVis.AddMarker
+- uid: UnityEngine.GameObject
+  commentId: T:UnityEngine.GameObject
+  parent: UnityEngine
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: NuclearOption.DebugScripts.DebugVis.CleanupMarkers*
+  commentId: Overload:NuclearOption.DebugScripts.DebugVis.CleanupMarkers
+  isExternal: true
+  href: NuclearOption.DebugScripts.DebugVis.html#NuclearOption_DebugScripts_DebugVis_CleanupMarkers
+  name: CleanupMarkers
+  nameWithType: DebugVis.CleanupMarkers
+  fullName: NuclearOption.DebugScripts.DebugVis.CleanupMarkers
+- uid: NuclearOption.DebugScripts.DebugVis.Enabled*
+  commentId: Overload:NuclearOption.DebugScripts.DebugVis.Enabled
+  isExternal: true
+  href: NuclearOption.DebugScripts.DebugVis.html#NuclearOption_DebugScripts_DebugVis_Enabled
+  name: Enabled
+  nameWithType: DebugVis.Enabled
+  fullName: NuclearOption.DebugScripts.DebugVis.Enabled

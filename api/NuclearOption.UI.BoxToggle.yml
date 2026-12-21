@@ -1,0 +1,864 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.UI.BoxToggle
+  commentId: T:NuclearOption.UI.BoxToggle
+  id: BoxToggle
+  parent: NuclearOption.UI
+  children:
+  - NuclearOption.UI.BoxToggle.#ctor
+  - NuclearOption.UI.BoxToggle.EaseInOut(System.Single)
+  - NuclearOption.UI.BoxToggle.PlayEffect(System.Boolean)
+  langs:
+  - csharp
+  - vb
+  name: BoxToggle
+  nameWithType: BoxToggle
+  fullName: NuclearOption.UI.BoxToggle
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: >-
+      [AddComponentMenu("UI/BoxToggle", 531)]
+
+      [RequireComponent(typeof(RectTransform))]
+
+      public class BoxToggle : BaseToggle
+    content.vb: >-
+      <AddComponentMenu("UI/BoxToggle", 531)>
+
+      <RequireComponent(GetType(RectTransform))>
+
+      Public Class BoxToggle Inherits BaseToggle
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - UnityEngine.EventSystems.UIBehaviour
+  - UnityEngine.UI.Selectable
+  - NuclearOption.UI.BaseToggle
+  inheritedMembers:
+  - NuclearOption.UI.BaseToggle.graphic
+  - NuclearOption.UI.BaseToggle.onValueChanged
+  - NuclearOption.UI.BaseToggle.m_IsOn
+  - NuclearOption.UI.BaseToggle.Rebuild(UnityEngine.UI.CanvasUpdate)
+  - NuclearOption.UI.BaseToggle.LayoutComplete
+  - NuclearOption.UI.BaseToggle.GraphicUpdateComplete
+  - NuclearOption.UI.BaseToggle.OnEnable
+  - NuclearOption.UI.BaseToggle.OnDidApplyAnimationProperties
+  - NuclearOption.UI.BaseToggle.SetIsOnWithoutNotify(System.Boolean)
+  - NuclearOption.UI.BaseToggle.Start
+  - NuclearOption.UI.BaseToggle.OnPointerClick(UnityEngine.EventSystems.PointerEventData)
+  - NuclearOption.UI.BaseToggle.OnSubmit(UnityEngine.EventSystems.BaseEventData)
+  - NuclearOption.UI.BaseToggle.isOn
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  attributes:
+  - type: UnityEngine.AddComponentMenu
+    ctor: UnityEngine.AddComponentMenu.#ctor(System.String,System.Int32)
+    arguments:
+    - type: System.String
+      value: UI/BoxToggle
+    - type: System.Int32
+      value: 531
+- uid: NuclearOption.UI.BoxToggle.PlayEffect(System.Boolean)
+  commentId: M:NuclearOption.UI.BoxToggle.PlayEffect(System.Boolean)
+  id: PlayEffect(System.Boolean)
+  parent: NuclearOption.UI.BoxToggle
+  langs:
+  - csharp
+  - vb
+  name: PlayEffect(bool)
+  nameWithType: BoxToggle.PlayEffect(bool)
+  fullName: NuclearOption.UI.BoxToggle.PlayEffect(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: protected override void PlayEffect(bool instant)
+    parameters:
+    - id: instant
+      type: System.Boolean
+    content.vb: Protected Overrides Sub PlayEffect(instant As Boolean)
+  overridden: NuclearOption.UI.BaseToggle.PlayEffect(System.Boolean)
+  overload: NuclearOption.UI.BoxToggle.PlayEffect*
+  nameWithType.vb: BoxToggle.PlayEffect(Boolean)
+  fullName.vb: NuclearOption.UI.BoxToggle.PlayEffect(Boolean)
+  name.vb: PlayEffect(Boolean)
+- uid: NuclearOption.UI.BoxToggle.EaseInOut(System.Single)
+  commentId: M:NuclearOption.UI.BoxToggle.EaseInOut(System.Single)
+  id: EaseInOut(System.Single)
+  parent: NuclearOption.UI.BoxToggle
+  langs:
+  - csharp
+  - vb
+  name: EaseInOut(float)
+  nameWithType: BoxToggle.EaseInOut(float)
+  fullName: NuclearOption.UI.BoxToggle.EaseInOut(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public static float EaseInOut(float t)
+    parameters:
+    - id: t
+      type: System.Single
+    return:
+      type: System.Single
+    content.vb: Public Shared Function EaseInOut(t As Single) As Single
+  overload: NuclearOption.UI.BoxToggle.EaseInOut*
+  nameWithType.vb: BoxToggle.EaseInOut(Single)
+  fullName.vb: NuclearOption.UI.BoxToggle.EaseInOut(Single)
+  name.vb: EaseInOut(Single)
+- uid: NuclearOption.UI.BoxToggle.#ctor
+  commentId: M:NuclearOption.UI.BoxToggle.#ctor
+  id: '#ctor'
+  parent: NuclearOption.UI.BoxToggle
+  langs:
+  - csharp
+  - vb
+  name: BoxToggle()
+  nameWithType: BoxToggle.BoxToggle()
+  fullName: NuclearOption.UI.BoxToggle.BoxToggle()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public BoxToggle()
+    content.vb: Public Sub New()
+  overload: NuclearOption.UI.BoxToggle.#ctor*
+  nameWithType.vb: BoxToggle.New()
+  fullName.vb: NuclearOption.UI.BoxToggle.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.UI
+  commentId: N:NuclearOption.UI
+  isExternal: true
+  name: NuclearOption.UI
+  nameWithType: NuclearOption.UI
+  fullName: NuclearOption.UI
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.EventSystems.UIBehaviour
+  commentId: T:UnityEngine.EventSystems.UIBehaviour
+  parent: UnityEngine.EventSystems
+  isExternal: true
+  name: UIBehaviour
+  nameWithType: UIBehaviour
+  fullName: UnityEngine.EventSystems.UIBehaviour
+- uid: UnityEngine.UI.Selectable
+  commentId: T:UnityEngine.UI.Selectable
+  parent: UnityEngine.UI
+  isExternal: true
+  name: Selectable
+  nameWithType: Selectable
+  fullName: UnityEngine.UI.Selectable
+- uid: NuclearOption.UI.BaseToggle
+  commentId: T:NuclearOption.UI.BaseToggle
+  parent: NuclearOption.UI
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html
+  name: BaseToggle
+  nameWithType: BaseToggle
+  fullName: NuclearOption.UI.BaseToggle
+- uid: NuclearOption.UI.BaseToggle.graphic
+  commentId: F:NuclearOption.UI.BaseToggle.graphic
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_graphic
+  name: graphic
+  nameWithType: BaseToggle.graphic
+  fullName: NuclearOption.UI.BaseToggle.graphic
+- uid: NuclearOption.UI.BaseToggle.onValueChanged
+  commentId: F:NuclearOption.UI.BaseToggle.onValueChanged
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_onValueChanged
+  name: onValueChanged
+  nameWithType: BaseToggle.onValueChanged
+  fullName: NuclearOption.UI.BaseToggle.onValueChanged
+- uid: NuclearOption.UI.BaseToggle.m_IsOn
+  commentId: F:NuclearOption.UI.BaseToggle.m_IsOn
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_m_IsOn
+  name: m_IsOn
+  nameWithType: BaseToggle.m_IsOn
+  fullName: NuclearOption.UI.BaseToggle.m_IsOn
+- uid: NuclearOption.UI.BaseToggle.Rebuild(UnityEngine.UI.CanvasUpdate)
+  commentId: M:NuclearOption.UI.BaseToggle.Rebuild(UnityEngine.UI.CanvasUpdate)
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_Rebuild_UnityEngine_UI_CanvasUpdate_
+  name: Rebuild(CanvasUpdate)
+  nameWithType: BaseToggle.Rebuild(CanvasUpdate)
+  fullName: NuclearOption.UI.BaseToggle.Rebuild(UnityEngine.UI.CanvasUpdate)
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.Rebuild(UnityEngine.UI.CanvasUpdate)
+    name: Rebuild
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_Rebuild_UnityEngine_UI_CanvasUpdate_
+  - name: (
+  - uid: UnityEngine.UI.CanvasUpdate
+    name: CanvasUpdate
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.Rebuild(UnityEngine.UI.CanvasUpdate)
+    name: Rebuild
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_Rebuild_UnityEngine_UI_CanvasUpdate_
+  - name: (
+  - uid: UnityEngine.UI.CanvasUpdate
+    name: CanvasUpdate
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.LayoutComplete
+  commentId: M:NuclearOption.UI.BaseToggle.LayoutComplete
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_LayoutComplete
+  name: LayoutComplete()
+  nameWithType: BaseToggle.LayoutComplete()
+  fullName: NuclearOption.UI.BaseToggle.LayoutComplete()
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.LayoutComplete
+    name: LayoutComplete
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_LayoutComplete
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.LayoutComplete
+    name: LayoutComplete
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_LayoutComplete
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.GraphicUpdateComplete
+  commentId: M:NuclearOption.UI.BaseToggle.GraphicUpdateComplete
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_GraphicUpdateComplete
+  name: GraphicUpdateComplete()
+  nameWithType: BaseToggle.GraphicUpdateComplete()
+  fullName: NuclearOption.UI.BaseToggle.GraphicUpdateComplete()
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.GraphicUpdateComplete
+    name: GraphicUpdateComplete
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_GraphicUpdateComplete
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.GraphicUpdateComplete
+    name: GraphicUpdateComplete
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_GraphicUpdateComplete
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.OnEnable
+  commentId: M:NuclearOption.UI.BaseToggle.OnEnable
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnEnable
+  name: OnEnable()
+  nameWithType: BaseToggle.OnEnable()
+  fullName: NuclearOption.UI.BaseToggle.OnEnable()
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.OnEnable
+    name: OnEnable
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnEnable
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.OnEnable
+    name: OnEnable
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnEnable
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.OnDidApplyAnimationProperties
+  commentId: M:NuclearOption.UI.BaseToggle.OnDidApplyAnimationProperties
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnDidApplyAnimationProperties
+  name: OnDidApplyAnimationProperties()
+  nameWithType: BaseToggle.OnDidApplyAnimationProperties()
+  fullName: NuclearOption.UI.BaseToggle.OnDidApplyAnimationProperties()
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.OnDidApplyAnimationProperties
+    name: OnDidApplyAnimationProperties
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnDidApplyAnimationProperties
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.OnDidApplyAnimationProperties
+    name: OnDidApplyAnimationProperties
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnDidApplyAnimationProperties
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.SetIsOnWithoutNotify(System.Boolean)
+  commentId: M:NuclearOption.UI.BaseToggle.SetIsOnWithoutNotify(System.Boolean)
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_SetIsOnWithoutNotify_System_Boolean_
+  name: SetIsOnWithoutNotify(bool)
+  nameWithType: BaseToggle.SetIsOnWithoutNotify(bool)
+  fullName: NuclearOption.UI.BaseToggle.SetIsOnWithoutNotify(bool)
+  nameWithType.vb: BaseToggle.SetIsOnWithoutNotify(Boolean)
+  fullName.vb: NuclearOption.UI.BaseToggle.SetIsOnWithoutNotify(Boolean)
+  name.vb: SetIsOnWithoutNotify(Boolean)
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.SetIsOnWithoutNotify(System.Boolean)
+    name: SetIsOnWithoutNotify
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_SetIsOnWithoutNotify_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.SetIsOnWithoutNotify(System.Boolean)
+    name: SetIsOnWithoutNotify
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_SetIsOnWithoutNotify_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.Start
+  commentId: M:NuclearOption.UI.BaseToggle.Start
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_Start
+  name: Start()
+  nameWithType: BaseToggle.Start()
+  fullName: NuclearOption.UI.BaseToggle.Start()
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.Start
+    name: Start
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_Start
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.Start
+    name: Start
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_Start
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.OnPointerClick(UnityEngine.EventSystems.PointerEventData)
+  commentId: M:NuclearOption.UI.BaseToggle.OnPointerClick(UnityEngine.EventSystems.PointerEventData)
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnPointerClick_UnityEngine_EventSystems_PointerEventData_
+  name: OnPointerClick(PointerEventData)
+  nameWithType: BaseToggle.OnPointerClick(PointerEventData)
+  fullName: NuclearOption.UI.BaseToggle.OnPointerClick(UnityEngine.EventSystems.PointerEventData)
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.OnPointerClick(UnityEngine.EventSystems.PointerEventData)
+    name: OnPointerClick
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnPointerClick_UnityEngine_EventSystems_PointerEventData_
+  - name: (
+  - uid: UnityEngine.EventSystems.PointerEventData
+    name: PointerEventData
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.OnPointerClick(UnityEngine.EventSystems.PointerEventData)
+    name: OnPointerClick
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnPointerClick_UnityEngine_EventSystems_PointerEventData_
+  - name: (
+  - uid: UnityEngine.EventSystems.PointerEventData
+    name: PointerEventData
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.OnSubmit(UnityEngine.EventSystems.BaseEventData)
+  commentId: M:NuclearOption.UI.BaseToggle.OnSubmit(UnityEngine.EventSystems.BaseEventData)
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnSubmit_UnityEngine_EventSystems_BaseEventData_
+  name: OnSubmit(BaseEventData)
+  nameWithType: BaseToggle.OnSubmit(BaseEventData)
+  fullName: NuclearOption.UI.BaseToggle.OnSubmit(UnityEngine.EventSystems.BaseEventData)
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.OnSubmit(UnityEngine.EventSystems.BaseEventData)
+    name: OnSubmit
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnSubmit_UnityEngine_EventSystems_BaseEventData_
+  - name: (
+  - uid: UnityEngine.EventSystems.BaseEventData
+    name: BaseEventData
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.OnSubmit(UnityEngine.EventSystems.BaseEventData)
+    name: OnSubmit
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_OnSubmit_UnityEngine_EventSystems_BaseEventData_
+  - name: (
+  - uid: UnityEngine.EventSystems.BaseEventData
+    name: BaseEventData
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.BaseToggle.isOn
+  commentId: P:NuclearOption.UI.BaseToggle.isOn
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_isOn
+  name: isOn
+  nameWithType: BaseToggle.isOn
+  fullName: NuclearOption.UI.BaseToggle.isOn
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.EventSystems
+  commentId: N:UnityEngine.EventSystems
+  isExternal: true
+  name: UnityEngine.EventSystems
+  nameWithType: UnityEngine.EventSystems
+  fullName: UnityEngine.EventSystems
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+- uid: UnityEngine.UI
+  commentId: N:UnityEngine.UI
+  isExternal: true
+  name: UnityEngine.UI
+  nameWithType: UnityEngine.UI
+  fullName: UnityEngine.UI
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.UI.BaseToggle.PlayEffect(System.Boolean)
+  commentId: M:NuclearOption.UI.BaseToggle.PlayEffect(System.Boolean)
+  parent: NuclearOption.UI.BaseToggle
+  isExternal: true
+  href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_PlayEffect_System_Boolean_
+  name: PlayEffect(bool)
+  nameWithType: BaseToggle.PlayEffect(bool)
+  fullName: NuclearOption.UI.BaseToggle.PlayEffect(bool)
+  nameWithType.vb: BaseToggle.PlayEffect(Boolean)
+  fullName.vb: NuclearOption.UI.BaseToggle.PlayEffect(Boolean)
+  name.vb: PlayEffect(Boolean)
+  spec.csharp:
+  - uid: NuclearOption.UI.BaseToggle.PlayEffect(System.Boolean)
+    name: PlayEffect
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_PlayEffect_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.UI.BaseToggle.PlayEffect(System.Boolean)
+    name: PlayEffect
+    isExternal: true
+    href: NuclearOption.UI.BaseToggle.html#NuclearOption_UI_BaseToggle_PlayEffect_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.BoxToggle.PlayEffect*
+  commentId: Overload:NuclearOption.UI.BoxToggle.PlayEffect
+  isExternal: true
+  href: NuclearOption.UI.BoxToggle.html#NuclearOption_UI_BoxToggle_PlayEffect_System_Boolean_
+  name: PlayEffect
+  nameWithType: BoxToggle.PlayEffect
+  fullName: NuclearOption.UI.BoxToggle.PlayEffect
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.UI.BoxToggle.EaseInOut*
+  commentId: Overload:NuclearOption.UI.BoxToggle.EaseInOut
+  isExternal: true
+  href: NuclearOption.UI.BoxToggle.html#NuclearOption_UI_BoxToggle_EaseInOut_System_Single_
+  name: EaseInOut
+  nameWithType: BoxToggle.EaseInOut
+  fullName: NuclearOption.UI.BoxToggle.EaseInOut
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.UI.BoxToggle.#ctor*
+  commentId: Overload:NuclearOption.UI.BoxToggle.#ctor
+  isExternal: true
+  href: NuclearOption.UI.BoxToggle.html#NuclearOption_UI_BoxToggle__ctor
+  name: BoxToggle
+  nameWithType: BoxToggle.BoxToggle
+  fullName: NuclearOption.UI.BoxToggle.BoxToggle
+  nameWithType.vb: BoxToggle.New
+  fullName.vb: NuclearOption.UI.BoxToggle.New
+  name.vb: New

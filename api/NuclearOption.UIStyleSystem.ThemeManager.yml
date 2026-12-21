@@ -1,0 +1,794 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.UIStyleSystem.ThemeManager
+  commentId: T:NuclearOption.UIStyleSystem.ThemeManager
+  id: ThemeManager
+  parent: NuclearOption.UIStyleSystem
+  children:
+  - NuclearOption.UIStyleSystem.ThemeManager.Active
+  - NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings(System.Boolean)
+  - NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId
+  - NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup
+  - NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex
+  - NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex(System.Int32)
+  - NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames
+  - NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager(System.Boolean)
+  - NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup
+  - NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged
+  - NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup(System.String)
+  - NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup
+  - NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs(System.String)
+  - NuclearOption.UIStyleSystem.ThemeManager.StyleLabels
+  - NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup(System.String)
+  - NuclearOption.UIStyleSystem.ThemeManager.ThemeGroupChanged
+  - NuclearOption.UIStyleSystem.ThemeManager.Vanilla
+  langs:
+  - csharp
+  - vb
+  name: ThemeManager
+  nameWithType: ThemeManager
+  fullName: NuclearOption.UIStyleSystem.ThemeManager
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static class ThemeManager
+    content.vb: Public Module ThemeManager
+  inheritance:
+  - System.Object
+- uid: NuclearOption.UIStyleSystem.ThemeManager.StyleLabels
+  commentId: F:NuclearOption.UIStyleSystem.ThemeManager.StyleLabels
+  id: StyleLabels
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: StyleLabels
+  nameWithType: ThemeManager.StyleLabels
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.StyleLabels
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static readonly Dictionary<ThemeManager.ThemeContext, Dictionary<string, StyleLabel>> StyleLabels
+    return:
+      type: System.Collections.Generic.Dictionary{NuclearOption.UIStyleSystem.ThemeManager.ThemeContext,System.Collections.Generic.Dictionary{System.String,NuclearOption.UIStyleSystem.StyleLabel}}
+    content.vb: Public Shared ReadOnly StyleLabels As Dictionary(Of ThemeManager.ThemeContext, Dictionary(Of String, StyleLabel))
+- uid: NuclearOption.UIStyleSystem.ThemeManager.ThemeGroupChanged
+  commentId: F:NuclearOption.UIStyleSystem.ThemeManager.ThemeGroupChanged
+  id: ThemeGroupChanged
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: ThemeGroupChanged
+  nameWithType: ThemeManager.ThemeGroupChanged
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.ThemeGroupChanged
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static readonly SafeEvent ThemeGroupChanged
+    return:
+      type: NuclearOption.SafeEvent
+    content.vb: Public Shared ReadOnly ThemeGroupChanged As SafeEvent
+- uid: NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager(System.Boolean)
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager(System.Boolean)
+  id: InitThemeManager(System.Boolean)
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: InitThemeManager(bool)
+  nameWithType: ThemeManager.InitThemeManager(bool)
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void InitThemeManager(bool editorMode = false)
+    parameters:
+    - id: editorMode
+      type: System.Boolean
+    content.vb: Public Shared Sub InitThemeManager(editorMode As Boolean = False)
+  overload: NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager*
+  nameWithType.vb: ThemeManager.InitThemeManager(Boolean)
+  fullName.vb: NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager(Boolean)
+  name.vb: InitThemeManager(Boolean)
+- uid: NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup(System.String)
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup(System.String)
+  id: SwitchToThemeGroup(System.String)
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: SwitchToThemeGroup(string)
+  nameWithType: ThemeManager.SwitchToThemeGroup(string)
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void SwitchToThemeGroup(string themeGroupId)
+    parameters:
+    - id: themeGroupId
+      type: System.String
+    content.vb: Public Shared Sub SwitchToThemeGroup(themeGroupId As String)
+  overload: NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup*
+  nameWithType.vb: ThemeManager.SwitchToThemeGroup(String)
+  fullName.vb: NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup(String)
+  name.vb: SwitchToThemeGroup(String)
+- uid: NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs(System.String)
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs(System.String)
+  id: SetPlayerPrefs(System.String)
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: SetPlayerPrefs(string)
+  nameWithType: ThemeManager.SetPlayerPrefs(string)
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void SetPlayerPrefs(string themeGroupId)
+    parameters:
+    - id: themeGroupId
+      type: System.String
+    content.vb: Public Shared Sub SetPlayerPrefs(themeGroupId As String)
+  overload: NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs*
+  nameWithType.vb: ThemeManager.SetPlayerPrefs(String)
+  fullName.vb: NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs(String)
+  name.vb: SetPlayerPrefs(String)
+- uid: NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings(System.Boolean)
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings(System.Boolean)
+  id: ApplyThemeGroupSettings(System.Boolean)
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: ApplyThemeGroupSettings(bool)
+  nameWithType: ThemeManager.ApplyThemeGroupSettings(bool)
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void ApplyThemeGroupSettings(bool editorMode = false)
+    parameters:
+    - id: editorMode
+      type: System.Boolean
+    content.vb: Public Shared Sub ApplyThemeGroupSettings(editorMode As Boolean = False)
+  overload: NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings*
+  nameWithType.vb: ThemeManager.ApplyThemeGroupSettings(Boolean)
+  fullName.vb: NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings(Boolean)
+  name.vb: ApplyThemeGroupSettings(Boolean)
+- uid: NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup
+  id: LoadVanillaThemeGroup
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: LoadVanillaThemeGroup()
+  nameWithType: ThemeManager.LoadVanillaThemeGroup()
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void LoadVanillaThemeGroup()
+    content.vb: Public Shared Sub LoadVanillaThemeGroup()
+  overload: NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged
+  id: NotifyThemeGroupChanged
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: NotifyThemeGroupChanged()
+  nameWithType: ThemeManager.NotifyThemeGroupChanged()
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void NotifyThemeGroupChanged()
+    content.vb: Public Shared Sub NotifyThemeGroupChanged()
+  overload: NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup(System.String)
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup(System.String)
+  id: RenameActiveThemeGroup(System.String)
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: RenameActiveThemeGroup(string)
+  nameWithType: ThemeManager.RenameActiveThemeGroup(string)
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void RenameActiveThemeGroup(string newName)
+    parameters:
+    - id: newName
+      type: System.String
+    content.vb: Public Shared Sub RenameActiveThemeGroup(newName As String)
+  overload: NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup*
+  nameWithType.vb: ThemeManager.RenameActiveThemeGroup(String)
+  fullName.vb: NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup(String)
+  name.vb: RenameActiveThemeGroup(String)
+- uid: NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup
+  id: DeleteActiveThemeGroup
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: DeleteActiveThemeGroup()
+  nameWithType: ThemeManager.DeleteActiveThemeGroup()
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void DeleteActiveThemeGroup()
+    content.vb: Public Shared Sub DeleteActiveThemeGroup()
+  overload: NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup
+  id: SaveActiveThemeGroup
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: SaveActiveThemeGroup()
+  nameWithType: ThemeManager.SaveActiveThemeGroup()
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static void SaveActiveThemeGroup()
+    content.vb: Public Shared Sub SaveActiveThemeGroup()
+  overload: NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId
+  id: CopyActiveThemeGroupWithNewId
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: CopyActiveThemeGroupWithNewId()
+  nameWithType: ThemeManager.CopyActiveThemeGroupWithNewId()
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static string CopyActiveThemeGroupWithNewId()
+    return:
+      type: System.String
+    content.vb: Public Shared Function CopyActiveThemeGroupWithNewId() As String
+  overload: NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex(System.Int32)
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex(System.Int32)
+  id: GetThemeGroupByIndex(System.Int32)
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: GetThemeGroupByIndex(int)
+  nameWithType: ThemeManager.GetThemeGroupByIndex(int)
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static ThemeGroup GetThemeGroupByIndex(int index)
+    parameters:
+    - id: index
+      type: System.Int32
+    return:
+      type: NuclearOption.UIStyleSystem.ThemeGroup
+    content.vb: Public Shared Function GetThemeGroupByIndex(index As Integer) As ThemeGroup
+  overload: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex*
+  nameWithType.vb: ThemeManager.GetThemeGroupByIndex(Integer)
+  fullName.vb: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex(Integer)
+  name.vb: GetThemeGroupByIndex(Integer)
+- uid: NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex
+  id: GetCurrentThemeGroupIndex
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: GetCurrentThemeGroupIndex()
+  nameWithType: ThemeManager.GetCurrentThemeGroupIndex()
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static int GetCurrentThemeGroupIndex()
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function GetCurrentThemeGroupIndex() As Integer
+  overload: NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames
+  commentId: M:NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames
+  id: GetThemeGroupNames
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: GetThemeGroupNames()
+  nameWithType: ThemeManager.GetThemeGroupNames()
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static List<string> GetThemeGroupNames()
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Shared Function GetThemeGroupNames() As List(Of String)
+  overload: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.Active
+  commentId: P:NuclearOption.UIStyleSystem.ThemeManager.Active
+  id: Active
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: Active
+  nameWithType: ThemeManager.Active
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.Active
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static ThemeGroup Active { get; }
+    parameters: []
+    return:
+      type: NuclearOption.UIStyleSystem.ThemeGroup
+    content.vb: Public Shared ReadOnly Property Active As ThemeGroup
+  overload: NuclearOption.UIStyleSystem.ThemeManager.Active*
+- uid: NuclearOption.UIStyleSystem.ThemeManager.Vanilla
+  commentId: P:NuclearOption.UIStyleSystem.ThemeManager.Vanilla
+  id: Vanilla
+  parent: NuclearOption.UIStyleSystem.ThemeManager
+  langs:
+  - csharp
+  - vb
+  name: Vanilla
+  nameWithType: ThemeManager.Vanilla
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.Vanilla
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static ThemeGroup Vanilla { get; }
+    parameters: []
+    return:
+      type: NuclearOption.UIStyleSystem.ThemeGroup
+    content.vb: Public Shared ReadOnly Property Vanilla As ThemeGroup
+  overload: NuclearOption.UIStyleSystem.ThemeManager.Vanilla*
+references:
+- uid: NuclearOption.UIStyleSystem
+  commentId: N:NuclearOption.UIStyleSystem
+  isExternal: true
+  name: NuclearOption.UIStyleSystem
+  nameWithType: NuclearOption.UIStyleSystem
+  fullName: NuclearOption.UIStyleSystem
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UIStyleSystem
+    name: UIStyleSystem
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UIStyleSystem
+    name: UIStyleSystem
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.Dictionary{NuclearOption.UIStyleSystem.ThemeManager.ThemeContext,System.Collections.Generic.Dictionary{System.String,NuclearOption.UIStyleSystem.StyleLabel}}
+  commentId: T:System.Collections.Generic.Dictionary{NuclearOption.UIStyleSystem.ThemeManager.ThemeContext,System.Collections.Generic.Dictionary{System.String,NuclearOption.UIStyleSystem.StyleLabel}}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.Dictionary`2
+  href: NuclearOption.UIStyleSystem.ThemeManager.html
+  name: Dictionary<ThemeManager.ThemeContext, Dictionary<string, StyleLabel>>
+  nameWithType: Dictionary<ThemeManager.ThemeContext, Dictionary<string, StyleLabel>>
+  fullName: System.Collections.Generic.Dictionary<NuclearOption.UIStyleSystem.ThemeManager.ThemeContext, System.Collections.Generic.Dictionary<string, NuclearOption.UIStyleSystem.StyleLabel>>
+  nameWithType.vb: Dictionary(Of ThemeManager.ThemeContext, Dictionary(Of String, StyleLabel))
+  fullName.vb: System.Collections.Generic.Dictionary(Of NuclearOption.UIStyleSystem.ThemeManager.ThemeContext, System.Collections.Generic.Dictionary(Of String, NuclearOption.UIStyleSystem.StyleLabel))
+  name.vb: Dictionary(Of ThemeManager.ThemeContext, Dictionary(Of String, StyleLabel))
+  spec.csharp:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.UIStyleSystem.ThemeManager
+    name: ThemeManager
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+    name: ThemeContext
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.UIStyleSystem.StyleLabel
+    name: StyleLabel
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.StyleLabel.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.UIStyleSystem.ThemeManager
+    name: ThemeManager
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+    name: ThemeContext
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.UIStyleSystem.StyleLabel
+    name: StyleLabel
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.StyleLabel.html
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.Dictionary`2
+  commentId: T:System.Collections.Generic.Dictionary`2
+  isExternal: true
+  name: Dictionary<TKey, TValue>
+  nameWithType: Dictionary<TKey, TValue>
+  fullName: System.Collections.Generic.Dictionary<TKey, TValue>
+  nameWithType.vb: Dictionary(Of TKey, TValue)
+  fullName.vb: System.Collections.Generic.Dictionary(Of TKey, TValue)
+  name.vb: Dictionary(Of TKey, TValue)
+  spec.csharp:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: <
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.SafeEvent
+  commentId: T:NuclearOption.SafeEvent
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.SafeEvent.html
+  name: SafeEvent
+  nameWithType: SafeEvent
+  fullName: NuclearOption.SafeEvent
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_InitThemeManager_System_Boolean_
+  name: InitThemeManager
+  nameWithType: ThemeManager.InitThemeManager
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.InitThemeManager
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_SwitchToThemeGroup_System_String_
+  name: SwitchToThemeGroup
+  nameWithType: ThemeManager.SwitchToThemeGroup
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.SwitchToThemeGroup
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_SetPlayerPrefs_System_String_
+  name: SetPlayerPrefs
+  nameWithType: ThemeManager.SetPlayerPrefs
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.SetPlayerPrefs
+- uid: NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_ApplyThemeGroupSettings_System_Boolean_
+  name: ApplyThemeGroupSettings
+  nameWithType: ThemeManager.ApplyThemeGroupSettings
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.ApplyThemeGroupSettings
+- uid: NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_LoadVanillaThemeGroup
+  name: LoadVanillaThemeGroup
+  nameWithType: ThemeManager.LoadVanillaThemeGroup
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.LoadVanillaThemeGroup
+- uid: NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_NotifyThemeGroupChanged
+  name: NotifyThemeGroupChanged
+  nameWithType: ThemeManager.NotifyThemeGroupChanged
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.NotifyThemeGroupChanged
+- uid: NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_RenameActiveThemeGroup_System_String_
+  name: RenameActiveThemeGroup
+  nameWithType: ThemeManager.RenameActiveThemeGroup
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.RenameActiveThemeGroup
+- uid: NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_DeleteActiveThemeGroup
+  name: DeleteActiveThemeGroup
+  nameWithType: ThemeManager.DeleteActiveThemeGroup
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.DeleteActiveThemeGroup
+- uid: NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_SaveActiveThemeGroup
+  name: SaveActiveThemeGroup
+  nameWithType: ThemeManager.SaveActiveThemeGroup
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.SaveActiveThemeGroup
+- uid: NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_CopyActiveThemeGroupWithNewId
+  name: CopyActiveThemeGroupWithNewId
+  nameWithType: ThemeManager.CopyActiveThemeGroupWithNewId
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.CopyActiveThemeGroupWithNewId
+- uid: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_GetThemeGroupByIndex_System_Int32_
+  name: GetThemeGroupByIndex
+  nameWithType: ThemeManager.GetThemeGroupByIndex
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupByIndex
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.UIStyleSystem.ThemeGroup
+  commentId: T:NuclearOption.UIStyleSystem.ThemeGroup
+  parent: NuclearOption.UIStyleSystem
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeGroup.html
+  name: ThemeGroup
+  nameWithType: ThemeGroup
+  fullName: NuclearOption.UIStyleSystem.ThemeGroup
+- uid: NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_GetCurrentThemeGroupIndex
+  name: GetCurrentThemeGroupIndex
+  nameWithType: ThemeManager.GetCurrentThemeGroupIndex
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.GetCurrentThemeGroupIndex
+- uid: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_GetThemeGroupNames
+  name: GetThemeGroupNames
+  nameWithType: ThemeManager.GetThemeGroupNames
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.GetThemeGroupNames
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.UIStyleSystem.ThemeManager.Active*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.Active
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_Active
+  name: Active
+  nameWithType: ThemeManager.Active
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.Active
+- uid: NuclearOption.UIStyleSystem.ThemeManager.Vanilla*
+  commentId: Overload:NuclearOption.UIStyleSystem.ThemeManager.Vanilla
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html#NuclearOption_UIStyleSystem_ThemeManager_Vanilla
+  name: Vanilla
+  nameWithType: ThemeManager.Vanilla
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.Vanilla

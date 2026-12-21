@@ -1,0 +1,709 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModScripts.WorkshopUploadItem
+  commentId: T:NuclearOption.ModScripts.WorkshopUploadItem
+  id: WorkshopUploadItem
+  parent: NuclearOption.ModScripts
+  children:
+  - NuclearOption.ModScripts.WorkshopUploadItem.#ctor(System.Collections.Generic.IReadOnlyList{System.String},NuclearOption.Workshop.SubscribedItemType,System.String,System.String)
+  - NuclearOption.ModScripts.WorkshopUploadItem.AutoTags
+  - NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId
+  - NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging
+  - NuclearOption.ModScripts.WorkshopUploadItem.CustomTags
+  - NuclearOption.ModScripts.WorkshopUploadItem.Description
+  - NuclearOption.ModScripts.WorkshopUploadItem.DisplayName
+  - NuclearOption.ModScripts.WorkshopUploadItem.Folder
+  - NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags
+  - NuclearOption.ModScripts.WorkshopUploadItem.ImagePath
+  - NuclearOption.ModScripts.WorkshopUploadItem.ModRequired
+  - NuclearOption.ModScripts.WorkshopUploadItem.Public
+  - NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson
+  - NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem
+  - NuclearOption.ModScripts.WorkshopUploadItem.Type
+  - NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId
+  langs:
+  - csharp
+  - vb
+  name: WorkshopUploadItem
+  nameWithType: WorkshopUploadItem
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: 'public class WorkshopUploadItem : IWorkshopCreateCallbacks'
+    content.vb: Public Class WorkshopUploadItem Implements IWorkshopCreateCallbacks
+  inheritance:
+  - System.Object
+  implements:
+  - NuclearOption.ModScripts.IWorkshopCreateCallbacks
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.AutoTags
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.AutoTags
+  id: AutoTags
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: AutoTags
+  nameWithType: WorkshopUploadItem.AutoTags
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.AutoTags
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public readonly IReadOnlyList<string> AutoTags
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: Public ReadOnly AutoTags As IReadOnlyList(Of String)
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.CustomTags
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.CustomTags
+  id: CustomTags
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: CustomTags
+  nameWithType: WorkshopUploadItem.CustomTags
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.CustomTags
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public readonly List<string> CustomTags
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public ReadOnly CustomTags As List(Of String)
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.ModRequired
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.ModRequired
+  id: ModRequired
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: ModRequired
+  nameWithType: WorkshopUploadItem.ModRequired
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.ModRequired
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public bool ModRequired
+    return:
+      type: System.Boolean
+    content.vb: Public ModRequired As Boolean
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.Type
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.Type
+  id: Type
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: Type
+  nameWithType: WorkshopUploadItem.Type
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.Type
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public readonly SubscribedItemType Type
+    return:
+      type: NuclearOption.Workshop.SubscribedItemType
+    content.vb: Public ReadOnly Type As SubscribedItemType
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.Folder
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.Folder
+  id: Folder
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: Folder
+  nameWithType: WorkshopUploadItem.Folder
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.Folder
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public readonly string Folder
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Folder As String
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.DisplayName
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.DisplayName
+  id: DisplayName
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: DisplayName
+  nameWithType: WorkshopUploadItem.DisplayName
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.DisplayName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public readonly string DisplayName
+    return:
+      type: System.String
+    content.vb: Public ReadOnly DisplayName As String
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.Description
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.Description
+  id: Description
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: Description
+  nameWithType: WorkshopUploadItem.Description
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.Description
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public string Description
+    return:
+      type: System.String
+    content.vb: Public Description As String
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.ImagePath
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.ImagePath
+  id: ImagePath
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: ImagePath
+  nameWithType: WorkshopUploadItem.ImagePath
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.ImagePath
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public string ImagePath
+    return:
+      type: System.String
+    content.vb: Public ImagePath As String
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.Public
+  commentId: F:NuclearOption.ModScripts.WorkshopUploadItem.Public
+  id: Public
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: Public
+  nameWithType: WorkshopUploadItem.Public
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.Public
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public bool Public
+    return:
+      type: System.Boolean
+    content.vb: Public [Public] As Boolean
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.#ctor(System.Collections.Generic.IReadOnlyList{System.String},NuclearOption.Workshop.SubscribedItemType,System.String,System.String)
+  commentId: M:NuclearOption.ModScripts.WorkshopUploadItem.#ctor(System.Collections.Generic.IReadOnlyList{System.String},NuclearOption.Workshop.SubscribedItemType,System.String,System.String)
+  id: '#ctor(System.Collections.Generic.IReadOnlyList{System.String},NuclearOption.Workshop.SubscribedItemType,System.String,System.String)'
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: WorkshopUploadItem(IReadOnlyList<string>, SubscribedItemType, string, string)
+  nameWithType: WorkshopUploadItem.WorkshopUploadItem(IReadOnlyList<string>, SubscribedItemType, string, string)
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.WorkshopUploadItem(System.Collections.Generic.IReadOnlyList<string>, NuclearOption.Workshop.SubscribedItemType, string, string)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public WorkshopUploadItem(IReadOnlyList<string> autoTags, SubscribedItemType type, string folder, string displayName)
+    parameters:
+    - id: autoTags
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    - id: type
+      type: NuclearOption.Workshop.SubscribedItemType
+    - id: folder
+      type: System.String
+    - id: displayName
+      type: System.String
+    content.vb: Public Sub New(autoTags As IReadOnlyList(Of String), type As SubscribedItemType, folder As String, displayName As String)
+  overload: NuclearOption.ModScripts.WorkshopUploadItem.#ctor*
+  nameWithType.vb: WorkshopUploadItem.New(IReadOnlyList(Of String), SubscribedItemType, String, String)
+  fullName.vb: NuclearOption.ModScripts.WorkshopUploadItem.New(System.Collections.Generic.IReadOnlyList(Of String), NuclearOption.Workshop.SubscribedItemType, String, String)
+  name.vb: New(IReadOnlyList(Of String), SubscribedItemType, String, String)
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags
+  commentId: M:NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags
+  id: GetAllTags
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: GetAllTags()
+  nameWithType: WorkshopUploadItem.GetAllTags()
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public List<string> GetAllTags()
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Function GetAllTags() As List(Of String)
+  overload: NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags*
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem
+  commentId: M:NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem
+  id: ToSteamItem
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: ToSteamItem()
+  nameWithType: WorkshopUploadItem.ToSteamItem()
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public SteamWorkshopItem ToSteamItem()
+    return:
+      type: NuclearOption.Workshop.SteamWorkshopItem
+    content.vb: Public Function ToSteamItem() As SteamWorkshopItem
+  overload: NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem*
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson
+  commentId: M:NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson
+  id: SaveWorkshopJson
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: SaveWorkshopJson()
+  nameWithType: WorkshopUploadItem.SaveWorkshopJson()
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public void SaveWorkshopJson()
+    content.vb: Public Sub SaveWorkshopJson()
+  overload: NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson*
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId
+  commentId: M:NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId
+  id: ClearSteamId
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: ClearSteamId()
+  nameWithType: WorkshopUploadItem.ClearSteamId()
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public void ClearSteamId()
+    content.vb: Public Sub ClearSteamId()
+  overload: NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId*
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging
+  commentId: M:NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging
+  id: CreateStaging
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: CreateStaging()
+  nameWithType: WorkshopUploadItem.CreateStaging()
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  example: []
+  syntax:
+    content: public WorkshopStaging CreateStaging()
+    return:
+      type: NuclearOption.Workshop.WorkshopStaging
+    content.vb: Public Function CreateStaging() As WorkshopStaging
+  overload: NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging*
+  implements:
+  - NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId
+  commentId: P:NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId
+  id: WorkshopId
+  parent: NuclearOption.ModScripts.WorkshopUploadItem
+  langs:
+  - csharp
+  - vb
+  name: WorkshopId
+  nameWithType: WorkshopUploadItem.WorkshopId
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public PublishedFileId_t WorkshopId { get; }
+    parameters: []
+    return:
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public ReadOnly Property WorkshopId As PublishedFileId_t
+  overload: NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId*
+references:
+- uid: NuclearOption.ModScripts
+  commentId: N:NuclearOption.ModScripts
+  isExternal: true
+  name: NuclearOption.ModScripts
+  nameWithType: NuclearOption.ModScripts
+  fullName: NuclearOption.ModScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  commentId: T:NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  parent: NuclearOption.ModScripts
+  isExternal: true
+  href: NuclearOption.ModScripts.IWorkshopCreateCallbacks.html
+  name: IWorkshopCreateCallbacks
+  nameWithType: IWorkshopCreateCallbacks
+  fullName: NuclearOption.ModScripts.IWorkshopCreateCallbacks
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Workshop.SubscribedItemType
+  commentId: T:NuclearOption.Workshop.SubscribedItemType
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.SubscribedItemType.html
+  name: SubscribedItemType
+  nameWithType: SubscribedItemType
+  fullName: NuclearOption.Workshop.SubscribedItemType
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.#ctor*
+  commentId: Overload:NuclearOption.ModScripts.WorkshopUploadItem.#ctor
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html#NuclearOption_ModScripts_WorkshopUploadItem__ctor_System_Collections_Generic_IReadOnlyList_System_String__NuclearOption_Workshop_SubscribedItemType_System_String_System_String_
+  name: WorkshopUploadItem
+  nameWithType: WorkshopUploadItem.WorkshopUploadItem
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.WorkshopUploadItem
+  nameWithType.vb: WorkshopUploadItem.New
+  fullName.vb: NuclearOption.ModScripts.WorkshopUploadItem.New
+  name.vb: New
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags*
+  commentId: Overload:NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html#NuclearOption_ModScripts_WorkshopUploadItem_GetAllTags
+  name: GetAllTags
+  nameWithType: WorkshopUploadItem.GetAllTags
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.GetAllTags
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem*
+  commentId: Overload:NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html#NuclearOption_ModScripts_WorkshopUploadItem_ToSteamItem
+  name: ToSteamItem
+  nameWithType: WorkshopUploadItem.ToSteamItem
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.ToSteamItem
+- uid: NuclearOption.Workshop.SteamWorkshopItem
+  commentId: T:NuclearOption.Workshop.SteamWorkshopItem
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html
+  name: SteamWorkshopItem
+  nameWithType: SteamWorkshopItem
+  fullName: NuclearOption.Workshop.SteamWorkshopItem
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson*
+  commentId: Overload:NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html#NuclearOption_ModScripts_WorkshopUploadItem_SaveWorkshopJson
+  name: SaveWorkshopJson
+  nameWithType: WorkshopUploadItem.SaveWorkshopJson
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.SaveWorkshopJson
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId*
+  commentId: Overload:NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html#NuclearOption_ModScripts_WorkshopUploadItem_ClearSteamId
+  name: ClearSteamId
+  nameWithType: WorkshopUploadItem.ClearSteamId
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.ClearSteamId
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging*
+  commentId: Overload:NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html#NuclearOption_ModScripts_WorkshopUploadItem_CreateStaging
+  name: CreateStaging
+  nameWithType: WorkshopUploadItem.CreateStaging
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.CreateStaging
+- uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+  commentId: M:NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+  parent: NuclearOption.ModScripts.IWorkshopCreateCallbacks
+  isExternal: true
+  href: NuclearOption.ModScripts.IWorkshopCreateCallbacks.html#NuclearOption_ModScripts_IWorkshopCreateCallbacks_CreateStaging
+  name: CreateStaging()
+  nameWithType: IWorkshopCreateCallbacks.CreateStaging()
+  fullName: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging()
+  spec.csharp:
+  - uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+    name: CreateStaging
+    isExternal: true
+    href: NuclearOption.ModScripts.IWorkshopCreateCallbacks.html#NuclearOption_ModScripts_IWorkshopCreateCallbacks_CreateStaging
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.ModScripts.IWorkshopCreateCallbacks.CreateStaging
+    name: CreateStaging
+    isExternal: true
+    href: NuclearOption.ModScripts.IWorkshopCreateCallbacks.html#NuclearOption_ModScripts_IWorkshopCreateCallbacks_CreateStaging
+  - name: (
+  - name: )
+- uid: NuclearOption.Workshop.WorkshopStaging
+  commentId: T:NuclearOption.Workshop.WorkshopStaging
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopStaging.html
+  name: WorkshopStaging
+  nameWithType: WorkshopStaging
+  fullName: NuclearOption.Workshop.WorkshopStaging
+- uid: NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId*
+  commentId: Overload:NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html#NuclearOption_ModScripts_WorkshopUploadItem_WorkshopId
+  name: WorkshopId
+  nameWithType: WorkshopUploadItem.WorkshopId
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem.WorkshopId
+- uid: Steamworks.PublishedFileId_t
+  commentId: T:Steamworks.PublishedFileId_t
+  parent: Steamworks
+  isExternal: true
+  name: PublishedFileId_t
+  nameWithType: PublishedFileId_t
+  fullName: Steamworks.PublishedFileId_t
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks

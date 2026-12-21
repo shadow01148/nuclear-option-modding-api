@@ -1,0 +1,920 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  commentId: T:NuclearOption.MissionEditorScripts.DataDrawerHelper
+  id: DataDrawerHelper
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown(NuclearOption.MissionEditorScripts.DataDrawer,System.String,System.String,System.Action{System.String})
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Objective})
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Outcome})
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase})
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},System.Boolean,System.Func{NuclearOption.SavedMission.SavedUnit,System.Boolean})
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup})
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList``1(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{``0},System.String,System.Func{System.Collections.Generic.IEnumerable{``0}},System.Action{System.Int32})
+  - NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings(NuclearOption.MissionEditorScripts.DataDrawer,NuclearOption.SavedMission.RandomExecutionSettings,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: DataDrawerHelper
+  nameWithType: DataDrawerHelper
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static class DataDrawerHelper
+    content.vb: Public Module DataDrawerHelper
+  inheritance:
+  - System.Object
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList``1(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{``0},System.String,System.Func{System.Collections.Generic.IEnumerable{``0}},System.Action{System.Int32})
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList``1(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{``0},System.String,System.Func{System.Collections.Generic.IEnumerable{``0}},System.Action{System.Int32})
+  id: DrawList``1(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{``0},System.String,System.Func{System.Collections.Generic.IEnumerable{``0}},System.Action{System.Int32})
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawList<T>(DataDrawer, int, List<T>, string, Func<IEnumerable<T>>, Action<int>)
+  nameWithType: DataDrawerHelper.DrawList<T>(DataDrawer, int, List<T>, string, Func<IEnumerable<T>>, Action<int>)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList<T>(NuclearOption.MissionEditorScripts.DataDrawer, int, System.Collections.Generic.List<T>, string, System.Func<System.Collections.Generic.IEnumerable<T>>, System.Action<int>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public static ReferenceList DrawList<T>(this DataDrawer drawer, int height, List<T> list, string typeName, Func<IEnumerable<T>> getAllOptions, Action<int> readonlyListEditCallback = null) where T : ISaveableReference'
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: height
+      type: System.Int32
+    - id: list
+      type: System.Collections.Generic.List{{T}}
+    - id: typeName
+      type: System.String
+    - id: getAllOptions
+      type: System.Func{System.Collections.Generic.IEnumerable{{T}}}
+    - id: readonlyListEditCallback
+      type: System.Action{System.Int32}
+    typeParameters:
+    - id: T
+    return:
+      type: NuclearOption.MissionEditorScripts.ReferenceList
+    content.vb: Public Shared Function DrawList(Of T As ISaveableReference)(drawer As DataDrawer, height As Integer, list As List(Of T), typeName As String, getAllOptions As Func(Of IEnumerable(Of T)), readonlyListEditCallback As Action(Of Integer) = Nothing) As ReferenceList
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList*
+  nameWithType.vb: DataDrawerHelper.DrawList(Of T)(DataDrawer, Integer, List(Of T), String, Func(Of IEnumerable(Of T)), Action(Of Integer))
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(Of T)(NuclearOption.MissionEditorScripts.DataDrawer, Integer, System.Collections.Generic.List(Of T), String, System.Func(Of System.Collections.Generic.IEnumerable(Of T)), System.Action(Of Integer))
+  name.vb: DrawList(Of T)(DataDrawer, Integer, List(Of T), String, Func(Of IEnumerable(Of T)), Action(Of Integer))
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Objective})
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Objective})
+  id: DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Objective})
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawList(DataDrawer, int, List<Objective>)
+  nameWithType: DataDrawerHelper.DrawList(DataDrawer, int, List<Objective>)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, int, System.Collections.Generic.List<NuclearOption.SavedMission.Objective>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static ReferenceList DrawList(this DataDrawer drawer, int height, List<Objective> list)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: height
+      type: System.Int32
+    - id: list
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.Objective}
+    return:
+      type: NuclearOption.MissionEditorScripts.ReferenceList
+    content.vb: Public Shared Function DrawList(drawer As DataDrawer, height As Integer, list As List(Of Objective)) As ReferenceList
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList*
+  nameWithType.vb: DataDrawerHelper.DrawList(DataDrawer, Integer, List(Of Objective))
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, Integer, System.Collections.Generic.List(Of NuclearOption.SavedMission.Objective))
+  name.vb: DrawList(DataDrawer, Integer, List(Of Objective))
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Outcome})
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Outcome})
+  id: DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.Outcome})
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawList(DataDrawer, int, List<Outcome>)
+  nameWithType: DataDrawerHelper.DrawList(DataDrawer, int, List<Outcome>)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, int, System.Collections.Generic.List<NuclearOption.SavedMission.Outcome>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static ReferenceList DrawList(this DataDrawer drawer, int height, List<Outcome> list)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: height
+      type: System.Int32
+    - id: list
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.Outcome}
+    return:
+      type: NuclearOption.MissionEditorScripts.ReferenceList
+    content.vb: Public Shared Function DrawList(drawer As DataDrawer, height As Integer, list As List(Of Outcome)) As ReferenceList
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList*
+  nameWithType.vb: DataDrawerHelper.DrawList(DataDrawer, Integer, List(Of Outcome))
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, Integer, System.Collections.Generic.List(Of NuclearOption.SavedMission.Outcome))
+  name.vb: DrawList(DataDrawer, Integer, List(Of Outcome))
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},System.Boolean,System.Func{NuclearOption.SavedMission.SavedUnit,System.Boolean})
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},System.Boolean,System.Func{NuclearOption.SavedMission.SavedUnit,System.Boolean})
+  id: DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit},System.Boolean,System.Func{NuclearOption.SavedMission.SavedUnit,System.Boolean})
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawList(DataDrawer, int, List<SavedUnit>, bool, Func<SavedUnit, bool>)
+  nameWithType: DataDrawerHelper.DrawList(DataDrawer, int, List<SavedUnit>, bool, Func<SavedUnit, bool>)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, int, System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>, bool, System.Func<NuclearOption.SavedMission.SavedUnit, bool>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static ReferenceList DrawList(this DataDrawer drawer, int height, List<SavedUnit> list, bool includeBuiltIn, Func<SavedUnit, bool> filter = null)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: height
+      type: System.Int32
+    - id: list
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+    - id: includeBuiltIn
+      type: System.Boolean
+    - id: filter
+      type: System.Func{NuclearOption.SavedMission.SavedUnit,System.Boolean}
+    return:
+      type: NuclearOption.MissionEditorScripts.ReferenceList
+    content.vb: Public Shared Function DrawList(drawer As DataDrawer, height As Integer, list As List(Of SavedUnit), includeBuiltIn As Boolean, filter As Func(Of SavedUnit, Boolean) = Nothing) As ReferenceList
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList*
+  nameWithType.vb: DataDrawerHelper.DrawList(DataDrawer, Integer, List(Of SavedUnit), Boolean, Func(Of SavedUnit, Boolean))
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, Integer, System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit), Boolean, System.Func(Of NuclearOption.SavedMission.SavedUnit, Boolean))
+  name.vb: DrawList(DataDrawer, Integer, List(Of SavedUnit), Boolean, Func(Of SavedUnit, Boolean))
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase})
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase})
+  id: DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase})
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawList(DataDrawer, int, List<SavedAirbase>)
+  nameWithType: DataDrawerHelper.DrawList(DataDrawer, int, List<SavedAirbase>)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, int, System.Collections.Generic.List<NuclearOption.SavedMission.SavedAirbase>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static ReferenceList DrawList(this DataDrawer drawer, int height, List<SavedAirbase> list)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: height
+      type: System.Int32
+    - id: list
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase}
+    return:
+      type: NuclearOption.MissionEditorScripts.ReferenceList
+    content.vb: Public Shared Function DrawList(drawer As DataDrawer, height As Integer, list As List(Of SavedAirbase)) As ReferenceList
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList*
+  nameWithType.vb: DataDrawerHelper.DrawList(DataDrawer, Integer, List(Of SavedAirbase))
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, Integer, System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedAirbase))
+  name.vb: DrawList(DataDrawer, Integer, List(Of SavedAirbase))
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup})
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup})
+  id: DrawList(NuclearOption.MissionEditorScripts.DataDrawer,System.Int32,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup})
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawList(DataDrawer, int, List<SavedUnitGroup>)
+  nameWithType: DataDrawerHelper.DrawList(DataDrawer, int, List<SavedUnitGroup>)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, int, System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnitGroup>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static ReferenceList DrawList(this DataDrawer drawer, int height, List<SavedUnitGroup> list)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: height
+      type: System.Int32
+    - id: list
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup}
+    return:
+      type: NuclearOption.MissionEditorScripts.ReferenceList
+    content.vb: Public Shared Function DrawList(drawer As DataDrawer, height As Integer, list As List(Of SavedUnitGroup)) As ReferenceList
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList*
+  nameWithType.vb: DataDrawerHelper.DrawList(DataDrawer, Integer, List(Of SavedUnitGroup))
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList(NuclearOption.MissionEditorScripts.DataDrawer, Integer, System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnitGroup))
+  name.vb: DrawList(DataDrawer, Integer, List(Of SavedUnitGroup))
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown(NuclearOption.MissionEditorScripts.DataDrawer,System.String,System.String,System.Action{System.String})
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown(NuclearOption.MissionEditorScripts.DataDrawer,System.String,System.String,System.Action{System.String})
+  id: DrawFactionDropdown(NuclearOption.MissionEditorScripts.DataDrawer,System.String,System.String,System.Action{System.String})
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawFactionDropdown(DataDrawer, string, string, Action<string>)
+  nameWithType: DataDrawerHelper.DrawFactionDropdown(DataDrawer, string, string, Action<string>)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown(NuclearOption.MissionEditorScripts.DataDrawer, string, string, System.Action<string>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static DropdownDataField DrawFactionDropdown(this DataDrawer drawer, string label, string value, Action<string> setValue)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: label
+      type: System.String
+    - id: value
+      type: System.String
+    - id: setValue
+      type: System.Action{System.String}
+    return:
+      type: NuclearOption.MissionEditorScripts.DropdownDataField
+    content.vb: Public Shared Function DrawFactionDropdown(drawer As DataDrawer, label As String, value As String, setValue As Action(Of String)) As DropdownDataField
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown*
+  nameWithType.vb: DataDrawerHelper.DrawFactionDropdown(DataDrawer, String, String, Action(Of String))
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown(NuclearOption.MissionEditorScripts.DataDrawer, String, String, System.Action(Of String))
+  name.vb: DrawFactionDropdown(DataDrawer, String, String, Action(Of String))
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings(NuclearOption.MissionEditorScripts.DataDrawer,NuclearOption.SavedMission.RandomExecutionSettings,System.Int32)
+  commentId: M:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings(NuclearOption.MissionEditorScripts.DataDrawer,NuclearOption.SavedMission.RandomExecutionSettings,System.Int32)
+  id: DrawRandomExecutionSettings(NuclearOption.MissionEditorScripts.DataDrawer,NuclearOption.SavedMission.RandomExecutionSettings,System.Int32)
+  isExtensionMethod: true
+  parent: NuclearOption.MissionEditorScripts.DataDrawerHelper
+  langs:
+  - csharp
+  - vb
+  name: DrawRandomExecutionSettings(DataDrawer, RandomExecutionSettings, int)
+  nameWithType: DataDrawerHelper.DrawRandomExecutionSettings(DataDrawer, RandomExecutionSettings, int)
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings(NuclearOption.MissionEditorScripts.DataDrawer, NuclearOption.SavedMission.RandomExecutionSettings, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static RandomExecutionSettingsUIFields DrawRandomExecutionSettings(this DataDrawer drawer, RandomExecutionSettings settings, int totalItemCount)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    - id: settings
+      type: NuclearOption.SavedMission.RandomExecutionSettings
+    - id: totalItemCount
+      type: System.Int32
+    return:
+      type: NuclearOption.MissionEditorScripts.RandomExecutionSettingsUIFields
+    content.vb: Public Shared Function DrawRandomExecutionSettings(drawer As DataDrawer, settings As RandomExecutionSettings, totalItemCount As Integer) As RandomExecutionSettingsUIFields
+  overload: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings*
+  nameWithType.vb: DataDrawerHelper.DrawRandomExecutionSettings(DataDrawer, RandomExecutionSettings, Integer)
+  fullName.vb: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings(NuclearOption.MissionEditorScripts.DataDrawer, NuclearOption.SavedMission.RandomExecutionSettings, Integer)
+  name.vb: DrawRandomExecutionSettings(DataDrawer, RandomExecutionSettings, Integer)
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList*
+  commentId: Overload:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataDrawerHelper.html#NuclearOption_MissionEditorScripts_DataDrawerHelper_DrawList__1_NuclearOption_MissionEditorScripts_DataDrawer_System_Int32_System_Collections_Generic_List___0__System_String_System_Func_System_Collections_Generic_IEnumerable___0___System_Action_System_Int32__
+  name: DrawList
+  nameWithType: DataDrawerHelper.DrawList
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawList
+- uid: NuclearOption.MissionEditorScripts.DataDrawer
+  commentId: T:NuclearOption.MissionEditorScripts.DataDrawer
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataDrawer.html
+  name: DataDrawer
+  nameWithType: DataDrawer
+  fullName: NuclearOption.MissionEditorScripts.DataDrawer
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Collections.Generic.List{{T}}
+  commentId: T:System.Collections.Generic.List{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Func{System.Collections.Generic.IEnumerable{{T}}}
+  commentId: T:System.Func{System.Collections.Generic.IEnumerable{``0}}
+  parent: System
+  definition: System.Func`1
+  name: Func<IEnumerable<T>>
+  nameWithType: Func<IEnumerable<T>>
+  fullName: System.Func<System.Collections.Generic.IEnumerable<T>>
+  nameWithType.vb: Func(Of IEnumerable(Of T))
+  fullName.vb: System.Func(Of System.Collections.Generic.IEnumerable(Of T))
+  name.vb: Func(Of IEnumerable(Of T))
+  spec.csharp:
+  - uid: System.Func`1
+    name: Func
+    isExternal: true
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`1
+    name: Func
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: System.Action{System.Int32}
+  commentId: T:System.Action{System.Int32}
+  parent: System
+  definition: System.Action`1
+  name: Action<int>
+  nameWithType: Action<int>
+  fullName: System.Action<int>
+  nameWithType.vb: Action(Of Integer)
+  fullName.vb: System.Action(Of Integer)
+  name.vb: Action(Of Integer)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ReferenceList
+  commentId: T:NuclearOption.MissionEditorScripts.ReferenceList
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferenceList.html
+  name: ReferenceList
+  nameWithType: ReferenceList
+  fullName: NuclearOption.MissionEditorScripts.ReferenceList
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Func`1
+  commentId: T:System.Func`1
+  isExternal: true
+  name: Func<TResult>
+  nameWithType: Func<TResult>
+  fullName: System.Func<TResult>
+  nameWithType.vb: Func(Of TResult)
+  fullName.vb: System.Func(Of TResult)
+  name.vb: Func(Of TResult)
+  spec.csharp:
+  - uid: System.Func`1
+    name: Func
+    isExternal: true
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`1
+    name: Func
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.Objective}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.Objective}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.Objective.html
+  name: List<Objective>
+  nameWithType: List<Objective>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.Objective>
+  nameWithType.vb: List(Of Objective)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.Objective)
+  name.vb: List(Of Objective)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.Outcome}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.Outcome}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.Outcome.html
+  name: List<Outcome>
+  nameWithType: List<Outcome>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.Outcome>
+  nameWithType.vb: List(Of Outcome)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.Outcome)
+  name.vb: List(Of Outcome)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.Outcome
+    name: Outcome
+    isExternal: true
+    href: NuclearOption.SavedMission.Outcome.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.Outcome
+    name: Outcome
+    isExternal: true
+    href: NuclearOption.SavedMission.Outcome.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: List<SavedUnit>
+  nameWithType: List<SavedUnit>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>
+  nameWithType.vb: List(Of SavedUnit)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit)
+  name.vb: List(Of SavedUnit)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Func{NuclearOption.SavedMission.SavedUnit,System.Boolean}
+  commentId: T:System.Func{NuclearOption.SavedMission.SavedUnit,System.Boolean}
+  parent: System
+  definition: System.Func`2
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: Func<SavedUnit, bool>
+  nameWithType: Func<SavedUnit, bool>
+  fullName: System.Func<NuclearOption.SavedMission.SavedUnit, bool>
+  nameWithType.vb: Func(Of SavedUnit, Boolean)
+  fullName.vb: System.Func(Of NuclearOption.SavedMission.SavedUnit, Boolean)
+  name.vb: Func(Of SavedUnit, Boolean)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: System.Func`2
+  commentId: T:System.Func`2
+  isExternal: true
+  name: Func<T, TResult>
+  nameWithType: Func<T, TResult>
+  fullName: System.Func<T, TResult>
+  nameWithType.vb: Func(Of T, TResult)
+  fullName.vb: System.Func(Of T, TResult)
+  name.vb: Func(Of T, TResult)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedAirbase.html
+  name: List<SavedAirbase>
+  nameWithType: List<SavedAirbase>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedAirbase>
+  nameWithType.vb: List(Of SavedAirbase)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedAirbase)
+  name.vb: List(Of SavedAirbase)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedUnitGroup.html
+  name: List<SavedUnitGroup>
+  nameWithType: List<SavedUnitGroup>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnitGroup>
+  nameWithType.vb: List(Of SavedUnitGroup)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnitGroup)
+  name.vb: List(Of SavedUnitGroup)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown*
+  commentId: Overload:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataDrawerHelper.html#NuclearOption_MissionEditorScripts_DataDrawerHelper_DrawFactionDropdown_NuclearOption_MissionEditorScripts_DataDrawer_System_String_System_String_System_Action_System_String__
+  name: DrawFactionDropdown
+  nameWithType: DataDrawerHelper.DrawFactionDropdown
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawFactionDropdown
+- uid: System.Action{System.String}
+  commentId: T:System.Action{System.String}
+  parent: System
+  definition: System.Action`1
+  name: Action<string>
+  nameWithType: Action<string>
+  fullName: System.Action<string>
+  nameWithType.vb: Action(Of String)
+  fullName.vb: System.Action(Of String)
+  name.vb: Action(Of String)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DropdownDataField
+  commentId: T:NuclearOption.MissionEditorScripts.DropdownDataField
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DropdownDataField.html
+  name: DropdownDataField
+  nameWithType: DropdownDataField
+  fullName: NuclearOption.MissionEditorScripts.DropdownDataField
+- uid: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings*
+  commentId: Overload:NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataDrawerHelper.html#NuclearOption_MissionEditorScripts_DataDrawerHelper_DrawRandomExecutionSettings_NuclearOption_MissionEditorScripts_DataDrawer_NuclearOption_SavedMission_RandomExecutionSettings_System_Int32_
+  name: DrawRandomExecutionSettings
+  nameWithType: DataDrawerHelper.DrawRandomExecutionSettings
+  fullName: NuclearOption.MissionEditorScripts.DataDrawerHelper.DrawRandomExecutionSettings
+- uid: NuclearOption.SavedMission.RandomExecutionSettings
+  commentId: T:NuclearOption.SavedMission.RandomExecutionSettings
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html
+  name: RandomExecutionSettings
+  nameWithType: RandomExecutionSettings
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings
+- uid: NuclearOption.MissionEditorScripts.RandomExecutionSettingsUIFields
+  commentId: T:NuclearOption.MissionEditorScripts.RandomExecutionSettingsUIFields
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RandomExecutionSettingsUIFields.html
+  name: RandomExecutionSettingsUIFields
+  nameWithType: RandomExecutionSettingsUIFields
+  fullName: NuclearOption.MissionEditorScripts.RandomExecutionSettingsUIFields
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true

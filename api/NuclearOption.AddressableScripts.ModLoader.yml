@@ -1,0 +1,897 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.AddressableScripts.ModLoader
+  commentId: T:NuclearOption.AddressableScripts.ModLoader
+  id: ModLoader
+  parent: NuclearOption.AddressableScripts
+  children:
+  - NuclearOption.AddressableScripts.ModLoader.#ctor
+  - NuclearOption.AddressableScripts.ModLoader.AssetType
+  - NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.Label
+  - NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  - NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  - NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+  - NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+  - NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+  - NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+  langs:
+  - csharp
+  - vb
+  name: ModLoader
+  nameWithType: ModLoader
+  fullName: NuclearOption.AddressableScripts.ModLoader
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public abstract class ModLoader
+    content.vb: Public MustInherit Class ModLoader
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - NuclearOption.AddressableScripts.ModLoader`2
+- uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+  id: WriteMetaData``1(System.String,``0)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: WriteMetaData<TMeta>(string, TMeta)
+  nameWithType: ModLoader.WriteMetaData<TMeta>(string, TMeta)
+  fullName: NuclearOption.AddressableScripts.ModLoader.WriteMetaData<TMeta>(string, TMeta)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: 'public static void WriteMetaData<TMeta>(string folder, TMeta meta) where TMeta : struct, IMetaData'
+    parameters:
+    - id: folder
+      type: System.String
+    - id: meta
+      type: '{TMeta}'
+    typeParameters:
+    - id: TMeta
+    content.vb: Public Shared Sub WriteMetaData(Of TMeta As {Structure, IMetaData})(folder As String, meta As TMeta)
+  overload: NuclearOption.AddressableScripts.ModLoader.WriteMetaData*
+  nameWithType.vb: ModLoader.WriteMetaData(Of TMeta)(String, TMeta)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.WriteMetaData(Of TMeta)(String, TMeta)
+  name.vb: WriteMetaData(Of TMeta)(String, TMeta)
+- uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+  id: ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: ReadMetaData<TMeta>(SubscribedItem)
+  nameWithType: ModLoader.ReadMetaData<TMeta>(SubscribedItem)
+  fullName: NuclearOption.AddressableScripts.ModLoader.ReadMetaData<TMeta>(NuclearOption.Workshop.SubscribedItem)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: 'public static TMeta? ReadMetaData<TMeta>(SubscribedItem steamItem) where TMeta : struct, IMetaData'
+    parameters:
+    - id: steamItem
+      type: NuclearOption.Workshop.SubscribedItem
+    typeParameters:
+    - id: TMeta
+    return:
+      type: System.Nullable{{TMeta}}
+    content.vb: Public Shared Function ReadMetaData(Of TMeta As {Structure, IMetaData})(steamItem As SubscribedItem) As TMeta?
+  overload: NuclearOption.AddressableScripts.ModLoader.ReadMetaData*
+  nameWithType.vb: ModLoader.ReadMetaData(Of TMeta)(SubscribedItem)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.ReadMetaData(Of TMeta)(NuclearOption.Workshop.SubscribedItem)
+  name.vb: ReadMetaData(Of TMeta)(SubscribedItem)
+- uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+  id: ReadMetaData``1(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: ReadMetaData<TMeta>(string)
+  nameWithType: ModLoader.ReadMetaData<TMeta>(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.ReadMetaData<TMeta>(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: 'public static TMeta? ReadMetaData<TMeta>(string folder) where TMeta : struct, IMetaData'
+    parameters:
+    - id: folder
+      type: System.String
+    typeParameters:
+    - id: TMeta
+    return:
+      type: System.Nullable{{TMeta}}
+    content.vb: Public Shared Function ReadMetaData(Of TMeta As {Structure, IMetaData})(folder As String) As TMeta?
+  overload: NuclearOption.AddressableScripts.ModLoader.ReadMetaData*
+  nameWithType.vb: ModLoader.ReadMetaData(Of TMeta)(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.ReadMetaData(Of TMeta)(String)
+  name.vb: ReadMetaData(Of TMeta)(String)
+- uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+  id: ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: ReadMetaData<TMeta>(PublishedFileId_t, string)
+  nameWithType: ModLoader.ReadMetaData<TMeta>(PublishedFileId_t, string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.ReadMetaData<TMeta>(Steamworks.PublishedFileId_t, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: 'public static TMeta? ReadMetaData<TMeta>(PublishedFileId_t id, string folder) where TMeta : struct, IMetaData'
+    parameters:
+    - id: id
+      type: Steamworks.PublishedFileId_t
+    - id: folder
+      type: System.String
+    typeParameters:
+    - id: TMeta
+    return:
+      type: System.Nullable{{TMeta}}
+    content.vb: Public Shared Function ReadMetaData(Of TMeta As {Structure, IMetaData})(id As PublishedFileId_t, folder As String) As TMeta?
+  overload: NuclearOption.AddressableScripts.ModLoader.ReadMetaData*
+  nameWithType.vb: ModLoader.ReadMetaData(Of TMeta)(PublishedFileId_t, String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.ReadMetaData(Of TMeta)(Steamworks.PublishedFileId_t, String)
+  name.vb: ReadMetaData(Of TMeta)(PublishedFileId_t, String)
+- uid: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+  id: GetCatalogPath(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: GetCatalogPath(string)
+  nameWithType: ModLoader.GetCatalogPath(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public abstract UniTask<string> GetCatalogPath(string folderName)
+    parameters:
+    - id: folderName
+      type: System.String
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.String}
+    content.vb: Public MustOverride Function GetCatalogPath(folderName As String) As UniTask(Of String)
+  overload: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath*
+  nameWithType.vb: ModLoader.GetCatalogPath(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(String)
+  name.vb: GetCatalogPath(String)
+- uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+  id: GetAddressableKey(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: GetAddressableKey(string)
+  nameWithType: ModLoader.GetAddressableKey(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: protected UniTask<IResourceLocation> GetAddressableKey(string catalogFolder)
+    parameters:
+    - id: catalogFolder
+      type: System.String
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation}
+    content.vb: Protected Function GetAddressableKey(catalogFolder As String) As UniTask(Of IResourceLocation)
+  overload: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey*
+  nameWithType.vb: ModLoader.GetAddressableKey(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(String)
+  name.vb: GetAddressableKey(String)
+- uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+  id: GetAddressableKeyFullLoad(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: GetAddressableKeyFullLoad(string)
+  nameWithType: ModLoader.GetAddressableKeyFullLoad(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: protected UniTask<IResourceLocation> GetAddressableKeyFullLoad(string catalogFolder)
+    parameters:
+    - id: catalogFolder
+      type: System.String
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation}
+    content.vb: Protected Function GetAddressableKeyFullLoad(catalogFolder As String) As UniTask(Of IResourceLocation)
+  overload: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad*
+  nameWithType.vb: ModLoader.GetAddressableKeyFullLoad(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(String)
+  name.vb: GetAddressableKeyFullLoad(String)
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+  id: LoadAsset``1(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: LoadAsset<TData>(string)
+  nameWithType: ModLoader.LoadAsset<TData>(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAsset<TData>(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public UniTask<AsyncOperationHandle<TData>> LoadAsset<TData>(string folder)
+    parameters:
+    - id: folder
+      type: System.String
+    typeParameters:
+    - id: TData
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle{{TData}}}
+    content.vb: Public Function LoadAsset(Of TData)(folder As String) As UniTask(Of AsyncOperationHandle(Of TData))
+  overload: NuclearOption.AddressableScripts.ModLoader.LoadAsset*
+  nameWithType.vb: ModLoader.LoadAsset(Of TData)(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAsset(Of TData)(String)
+  name.vb: LoadAsset(Of TData)(String)
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  id: LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: LoadAsset<TData>(AssetReferenceT<TData>)
+  nameWithType: ModLoader.LoadAsset<TData>(AssetReferenceT<TData>)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAsset<TData>(UnityEngine.AddressableAssets.AssetReferenceT<TData>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: 'public static UniTask<AsyncOperationHandle<TData>> LoadAsset<TData>(AssetReferenceT<TData> obj) where TData : Object'
+    parameters:
+    - id: obj
+      type: UnityEngine.AddressableAssets.AssetReferenceT{{TData}}
+    typeParameters:
+    - id: TData
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle{{TData}}}
+    content.vb: Public Shared Function LoadAsset(Of TData As [Object])(obj As AssetReferenceT(Of TData)) As UniTask(Of AsyncOperationHandle(Of TData))
+  overload: NuclearOption.AddressableScripts.ModLoader.LoadAsset*
+  nameWithType.vb: ModLoader.LoadAsset(Of TData)(AssetReferenceT(Of TData))
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAsset(Of TData)(UnityEngine.AddressableAssets.AssetReferenceT(Of TData))
+  name.vb: LoadAsset(Of TData)(AssetReferenceT(Of TData))
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  id: LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: LoadAssetFromLocation<TData>(IResourceLocation)
+  nameWithType: ModLoader.LoadAssetFromLocation<TData>(IResourceLocation)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation<TData>(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public static UniTask<AsyncOperationHandle<TData>> LoadAssetFromLocation<TData>(IResourceLocation location)
+    parameters:
+    - id: location
+      type: UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+    typeParameters:
+    - id: TData
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle{{TData}}}
+    content.vb: Public Shared Function LoadAssetFromLocation(Of TData)(location As IResourceLocation) As UniTask(Of AsyncOperationHandle(Of TData))
+  overload: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation*
+  nameWithType.vb: ModLoader.LoadAssetFromLocation(Of TData)(IResourceLocation)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation(Of TData)(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  name.vb: LoadAssetFromLocation(Of TData)(IResourceLocation)
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+  id: LoadAssetFromObject``1(System.Object)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: LoadAssetFromObject<TData>(object)
+  nameWithType: ModLoader.LoadAssetFromObject<TData>(object)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject<TData>(object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public static UniTask<AsyncOperationHandle<TData>> LoadAssetFromObject<TData>(object obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    typeParameters:
+    - id: TData
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle{{TData}}}
+    content.vb: Public Shared Function LoadAssetFromObject(Of TData)(obj As Object) As UniTask(Of AsyncOperationHandle(Of TData))
+  overload: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject*
+  nameWithType.vb: ModLoader.LoadAssetFromObject(Of TData)(Object)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject(Of TData)(Object)
+  name.vb: LoadAssetFromObject(Of TData)(Object)
+- uid: NuclearOption.AddressableScripts.ModLoader.#ctor
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.#ctor
+  id: '#ctor'
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: ModLoader()
+  nameWithType: ModLoader.ModLoader()
+  fullName: NuclearOption.AddressableScripts.ModLoader.ModLoader()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: protected ModLoader()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.AddressableScripts.ModLoader.#ctor*
+  nameWithType.vb: ModLoader.New()
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.New()
+  name.vb: New()
+- uid: NuclearOption.AddressableScripts.ModLoader.Label
+  commentId: P:NuclearOption.AddressableScripts.ModLoader.Label
+  id: Label
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: Label
+  nameWithType: ModLoader.Label
+  fullName: NuclearOption.AddressableScripts.ModLoader.Label
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public abstract string Label { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public MustOverride ReadOnly Property Label As String
+  overload: NuclearOption.AddressableScripts.ModLoader.Label*
+- uid: NuclearOption.AddressableScripts.ModLoader.AssetType
+  commentId: P:NuclearOption.AddressableScripts.ModLoader.AssetType
+  id: AssetType
+  parent: NuclearOption.AddressableScripts.ModLoader
+  langs:
+  - csharp
+  - vb
+  name: AssetType
+  nameWithType: ModLoader.AssetType
+  fullName: NuclearOption.AddressableScripts.ModLoader.AssetType
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public abstract Type AssetType { get; }
+    parameters: []
+    return:
+      type: System.Type
+    content.vb: Public MustOverride ReadOnly Property AssetType As Type
+  overload: NuclearOption.AddressableScripts.ModLoader.AssetType*
+references:
+- uid: NuclearOption.AddressableScripts
+  commentId: N:NuclearOption.AddressableScripts
+  isExternal: true
+  name: NuclearOption.AddressableScripts
+  nameWithType: NuclearOption.AddressableScripts
+  fullName: NuclearOption.AddressableScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.AddressableScripts
+    name: AddressableScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.AddressableScripts
+    name: AddressableScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.WriteMetaData
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_WriteMetaData__1_System_String___0_
+  name: WriteMetaData
+  nameWithType: ModLoader.WriteMetaData
+  fullName: NuclearOption.AddressableScripts.ModLoader.WriteMetaData
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: '{TMeta}'
+  commentId: '!:TMeta'
+  definition: TMeta
+  name: TMeta
+  nameWithType: TMeta
+  fullName: TMeta
+- uid: TMeta
+  commentId: '!:TMeta'
+  name: TMeta
+  nameWithType: TMeta
+  fullName: TMeta
+- uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.ReadMetaData
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_NuclearOption_Workshop_SubscribedItem_
+  name: ReadMetaData
+  nameWithType: ModLoader.ReadMetaData
+  fullName: NuclearOption.AddressableScripts.ModLoader.ReadMetaData
+- uid: NuclearOption.Workshop.SubscribedItem
+  commentId: T:NuclearOption.Workshop.SubscribedItem
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.SubscribedItem.html
+  name: SubscribedItem
+  nameWithType: SubscribedItem
+  fullName: NuclearOption.Workshop.SubscribedItem
+- uid: System.Nullable{{TMeta}}
+  commentId: T:System.Nullable{``0}
+  parent: System
+  definition: System.Nullable`1
+  name: TMeta?
+  nameWithType: TMeta?
+  fullName: TMeta?
+  spec.csharp:
+  - name: TMeta
+  - name: '?'
+  spec.vb:
+  - name: TMeta
+  - name: '?'
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Steamworks.PublishedFileId_t
+  commentId: T:Steamworks.PublishedFileId_t
+  parent: Steamworks
+  isExternal: true
+  name: PublishedFileId_t
+  nameWithType: PublishedFileId_t
+  fullName: Steamworks.PublishedFileId_t
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.GetCatalogPath
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetCatalogPath_System_String_
+  name: GetCatalogPath
+  nameWithType: ModLoader.GetCatalogPath
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath
+- uid: Cysharp.Threading.Tasks.UniTask{System.String}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{System.String}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<string>
+  nameWithType: UniTask<string>
+  fullName: Cysharp.Threading.Tasks.UniTask<string>
+  nameWithType.vb: UniTask(Of String)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of String)
+  name.vb: UniTask(Of String)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.GetAddressableKey
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKey_System_String_
+  name: GetAddressableKey
+  nameWithType: ModLoader.GetAddressableKey
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey
+- uid: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<IResourceLocation>
+  nameWithType: UniTask<IResourceLocation>
+  fullName: Cysharp.Threading.Tasks.UniTask<UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation>
+  nameWithType.vb: UniTask(Of IResourceLocation)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  name.vb: UniTask(Of IResourceLocation)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+    name: IResourceLocation
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+    name: IResourceLocation
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKeyFullLoad_System_String_
+  name: GetAddressableKeyFullLoad
+  nameWithType: ModLoader.GetAddressableKeyFullLoad
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.LoadAsset
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_System_String_
+  name: LoadAsset
+  nameWithType: ModLoader.LoadAsset
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAsset
+- uid: Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle{{TData}}}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle{``0}}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<AsyncOperationHandle<TData>>
+  nameWithType: UniTask<AsyncOperationHandle<TData>>
+  fullName: Cysharp.Threading.Tasks.UniTask<UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle<TData>>
+  nameWithType.vb: UniTask(Of AsyncOperationHandle(Of TData))
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle(Of TData))
+  name.vb: UniTask(Of AsyncOperationHandle(Of TData))
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1
+    name: AsyncOperationHandle
+    isExternal: true
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1
+    name: AsyncOperationHandle
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: )
+- uid: UnityEngine.AddressableAssets.AssetReferenceT{{TData}}
+  commentId: T:UnityEngine.AddressableAssets.AssetReferenceT{``0}
+  parent: UnityEngine.AddressableAssets
+  definition: UnityEngine.AddressableAssets.AssetReferenceT`1
+  name: AssetReferenceT<TData>
+  nameWithType: AssetReferenceT<TData>
+  fullName: UnityEngine.AddressableAssets.AssetReferenceT<TData>
+  nameWithType.vb: AssetReferenceT(Of TData)
+  fullName.vb: UnityEngine.AddressableAssets.AssetReferenceT(Of TData)
+  name.vb: AssetReferenceT(Of TData)
+  spec.csharp:
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: <
+  - name: TData
+  - name: '>'
+  spec.vb:
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+- uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+  commentId: T:UnityEngine.AddressableAssets.AssetReferenceT`1
+  isExternal: true
+  name: AssetReferenceT<TObject>
+  nameWithType: AssetReferenceT<TObject>
+  fullName: UnityEngine.AddressableAssets.AssetReferenceT<TObject>
+  nameWithType.vb: AssetReferenceT(Of TObject)
+  fullName.vb: UnityEngine.AddressableAssets.AssetReferenceT(Of TObject)
+  name.vb: AssetReferenceT(Of TObject)
+  spec.csharp:
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: <
+  - name: TObject
+  - name: '>'
+  spec.vb:
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TObject
+  - name: )
+- uid: UnityEngine.AddressableAssets
+  commentId: N:UnityEngine.AddressableAssets
+  isExternal: true
+  name: UnityEngine.AddressableAssets
+  nameWithType: UnityEngine.AddressableAssets
+  fullName: UnityEngine.AddressableAssets
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.AddressableAssets
+    name: AddressableAssets
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.AddressableAssets
+    name: AddressableAssets
+    isExternal: true
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromLocation__1_UnityEngine_ResourceManagement_ResourceLocations_IResourceLocation_
+  name: LoadAssetFromLocation
+  nameWithType: ModLoader.LoadAssetFromLocation
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation
+- uid: UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+  commentId: T:UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+  parent: UnityEngine.ResourceManagement.ResourceLocations
+  isExternal: true
+  name: IResourceLocation
+  nameWithType: IResourceLocation
+  fullName: UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+- uid: UnityEngine.ResourceManagement.ResourceLocations
+  commentId: N:UnityEngine.ResourceManagement.ResourceLocations
+  isExternal: true
+  name: UnityEngine.ResourceManagement.ResourceLocations
+  nameWithType: UnityEngine.ResourceManagement.ResourceLocations
+  fullName: UnityEngine.ResourceManagement.ResourceLocations
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.ResourceManagement
+    name: ResourceManagement
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.ResourceManagement.ResourceLocations
+    name: ResourceLocations
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.ResourceManagement
+    name: ResourceManagement
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.ResourceManagement.ResourceLocations
+    name: ResourceLocations
+    isExternal: true
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromObject__1_System_Object_
+  name: LoadAssetFromObject
+  nameWithType: ModLoader.LoadAssetFromObject
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject
+- uid: NuclearOption.AddressableScripts.ModLoader.#ctor*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.#ctor
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader__ctor
+  name: ModLoader
+  nameWithType: ModLoader.ModLoader
+  fullName: NuclearOption.AddressableScripts.ModLoader.ModLoader
+  nameWithType.vb: ModLoader.New
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.New
+  name.vb: New
+- uid: NuclearOption.AddressableScripts.ModLoader.Label*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.Label
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_Label
+  name: Label
+  nameWithType: ModLoader.Label
+  fullName: NuclearOption.AddressableScripts.ModLoader.Label
+- uid: NuclearOption.AddressableScripts.ModLoader.AssetType*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader.AssetType
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_AssetType
+  name: AssetType
+  nameWithType: ModLoader.AssetType
+  fullName: NuclearOption.AddressableScripts.ModLoader.AssetType
+- uid: System.Type
+  commentId: T:System.Type
+  parent: System
+  isExternal: true
+  name: Type
+  nameWithType: Type
+  fullName: System.Type

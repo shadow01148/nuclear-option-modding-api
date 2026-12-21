@@ -1,0 +1,714 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  commentId: T:NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  id: UnitGroupBrowser
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.#ctor
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList
+  - NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  langs:
+  - csharp
+  - vb
+  name: UnitGroupBrowser
+  nameWithType: UnitGroupBrowser
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class UnitGroupBrowser : MonoBehaviour, ISidePanel'
+    content.vb: Public Class UnitGroupBrowser Inherits MonoBehaviour Implements ISidePanel
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  implements:
+  - NuclearOption.MissionEditorScripts.ISidePanel
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh
+  id: PanelRefresh
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: PanelRefresh()
+  nameWithType: UnitGroupBrowser.PanelRefresh()
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public void PanelRefresh()
+    content.vb: Public Sub PanelRefresh()
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh*
+  implements:
+  - NuclearOption.MissionEditorScripts.ISidePanel.PanelRefresh
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  id: SelectGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: SelectGroup(SavedUnitGroup)
+  nameWithType: UnitGroupBrowser.SelectGroup(SavedUnitGroup)
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SelectGroup(SavedUnitGroup group)
+    parameters:
+    - id: group
+      type: NuclearOption.SavedMission.SavedUnitGroup
+    content.vb: Public Sub SelectGroup(group As SavedUnitGroup)
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup*
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList
+  id: RefreshGroupMembersList
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: RefreshGroupMembersList()
+  nameWithType: UnitGroupBrowser.RefreshGroupMembersList()
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void RefreshGroupMembersList()
+    content.vb: Public Sub RefreshGroupMembersList()
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList*
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup
+  id: Button_AddSelectedUnitsToGroup
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: Button_AddSelectedUnitsToGroup()
+  nameWithType: UnitGroupBrowser.Button_AddSelectedUnitsToGroup()
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Button_AddSelectedUnitsToGroup()
+    content.vb: Public Sub Button_AddSelectedUnitsToGroup()
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup*
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick
+  id: Button_Disband_OnClick
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: Button_Disband_OnClick()
+  nameWithType: UnitGroupBrowser.Button_Disband_OnClick()
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Button_Disband_OnClick()
+    content.vb: Public Sub Button_Disband_OnClick()
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick*
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  id: DisbandGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: DisbandGroup(SavedUnitGroup)
+  nameWithType: UnitGroupBrowser.DisbandGroup(SavedUnitGroup)
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup(NuclearOption.SavedMission.SavedUnitGroup)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void DisbandGroup(SavedUnitGroup group)
+    parameters:
+    - id: group
+      type: NuclearOption.SavedMission.SavedUnitGroup
+    content.vb: Public Sub DisbandGroup(group As SavedUnitGroup)
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup*
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick
+  id: Button_SelectUnits_OnClick
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: Button_SelectUnits_OnClick()
+  nameWithType: UnitGroupBrowser.Button_SelectUnits_OnClick()
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Button_SelectUnits_OnClick()
+    content.vb: Public Sub Button_SelectUnits_OnClick()
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick*
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick
+  id: Button_Create_OnClick
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: Button_Create_OnClick()
+  nameWithType: UnitGroupBrowser.Button_Create_OnClick()
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Button_Create_OnClick()
+    content.vb: Public Sub Button_Create_OnClick()
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick*
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.UnitGroupBrowser.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: UnitGroupBrowser()
+  nameWithType: UnitGroupBrowser.UnitGroupBrowser()
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.UnitGroupBrowser()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public UnitGroupBrowser()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.#ctor*
+  nameWithType.vb: UnitGroupBrowser.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitGroupBrowser.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel
+  commentId: P:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel
+  id: Panel
+  parent: NuclearOption.MissionEditorScripts.UnitGroupBrowser
+  langs:
+  - csharp
+  - vb
+  name: Panel
+  nameWithType: UnitGroupBrowser.Panel
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public SidePanel Panel { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.MissionEditorScripts.SidePanel
+    content.vb: Public Property Panel As SidePanel
+  overload: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel*
+  implements:
+  - NuclearOption.MissionEditorScripts.ISidePanel.Panel
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: NuclearOption.MissionEditorScripts.ISidePanel
+  commentId: T:NuclearOption.MissionEditorScripts.ISidePanel
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ISidePanel.html
+  name: ISidePanel
+  nameWithType: ISidePanel
+  fullName: NuclearOption.MissionEditorScripts.ISidePanel
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_PanelRefresh
+  name: PanelRefresh
+  nameWithType: UnitGroupBrowser.PanelRefresh
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.PanelRefresh
+- uid: NuclearOption.MissionEditorScripts.ISidePanel.PanelRefresh
+  commentId: M:NuclearOption.MissionEditorScripts.ISidePanel.PanelRefresh
+  parent: NuclearOption.MissionEditorScripts.ISidePanel
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ISidePanel.html#NuclearOption_MissionEditorScripts_ISidePanel_PanelRefresh
+  name: PanelRefresh()
+  nameWithType: ISidePanel.PanelRefresh()
+  fullName: NuclearOption.MissionEditorScripts.ISidePanel.PanelRefresh()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.ISidePanel.PanelRefresh
+    name: PanelRefresh
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ISidePanel.html#NuclearOption_MissionEditorScripts_ISidePanel_PanelRefresh
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.ISidePanel.PanelRefresh
+    name: PanelRefresh
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ISidePanel.html#NuclearOption_MissionEditorScripts_ISidePanel_PanelRefresh
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_SelectGroup_NuclearOption_SavedMission_SavedUnitGroup_
+  name: SelectGroup
+  nameWithType: UnitGroupBrowser.SelectGroup
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.SelectGroup
+- uid: NuclearOption.SavedMission.SavedUnitGroup
+  commentId: T:NuclearOption.SavedMission.SavedUnitGroup
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnitGroup.html
+  name: SavedUnitGroup
+  nameWithType: SavedUnitGroup
+  fullName: NuclearOption.SavedMission.SavedUnitGroup
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_RefreshGroupMembersList
+  name: RefreshGroupMembersList
+  nameWithType: UnitGroupBrowser.RefreshGroupMembersList
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.RefreshGroupMembersList
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_Button_AddSelectedUnitsToGroup
+  name: Button_AddSelectedUnitsToGroup
+  nameWithType: UnitGroupBrowser.Button_AddSelectedUnitsToGroup
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_AddSelectedUnitsToGroup
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_Button_Disband_OnClick
+  name: Button_Disband_OnClick
+  nameWithType: UnitGroupBrowser.Button_Disband_OnClick
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Disband_OnClick
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_DisbandGroup_NuclearOption_SavedMission_SavedUnitGroup_
+  name: DisbandGroup
+  nameWithType: UnitGroupBrowser.DisbandGroup
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.DisbandGroup
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_Button_SelectUnits_OnClick
+  name: Button_SelectUnits_OnClick
+  nameWithType: UnitGroupBrowser.Button_SelectUnits_OnClick
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_SelectUnits_OnClick
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_Button_Create_OnClick
+  name: Button_Create_OnClick
+  nameWithType: UnitGroupBrowser.Button_Create_OnClick
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Button_Create_OnClick
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser__ctor
+  name: UnitGroupBrowser
+  nameWithType: UnitGroupBrowser.UnitGroupBrowser
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.UnitGroupBrowser
+  nameWithType.vb: UnitGroupBrowser.New
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitGroupBrowser.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitGroupBrowser.html#NuclearOption_MissionEditorScripts_UnitGroupBrowser_Panel
+  name: Panel
+  nameWithType: UnitGroupBrowser.Panel
+  fullName: NuclearOption.MissionEditorScripts.UnitGroupBrowser.Panel
+- uid: NuclearOption.MissionEditorScripts.ISidePanel.Panel
+  commentId: P:NuclearOption.MissionEditorScripts.ISidePanel.Panel
+  parent: NuclearOption.MissionEditorScripts.ISidePanel
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ISidePanel.html#NuclearOption_MissionEditorScripts_ISidePanel_Panel
+  name: Panel
+  nameWithType: ISidePanel.Panel
+  fullName: NuclearOption.MissionEditorScripts.ISidePanel.Panel
+- uid: NuclearOption.MissionEditorScripts.SidePanel
+  commentId: T:NuclearOption.MissionEditorScripts.SidePanel
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SidePanel.html
+  name: SidePanel
+  nameWithType: SidePanel
+  fullName: NuclearOption.MissionEditorScripts.SidePanel

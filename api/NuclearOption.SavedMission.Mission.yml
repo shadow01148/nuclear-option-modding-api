@@ -1,0 +1,2074 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  id: Mission
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.Mission.#ctor
+  - NuclearOption.SavedMission.Mission.#ctor(System.String,System.Boolean)
+  - NuclearOption.SavedMission.Mission.AfterLoad(NuclearOption.SavedMission.MissionKey)
+  - NuclearOption.SavedMission.Mission.AfterLoad(System.String)
+  - NuclearOption.SavedMission.Mission.airbases
+  - NuclearOption.SavedMission.Mission.aircraft
+  - NuclearOption.SavedMission.Mission.BeforeSave
+  - NuclearOption.SavedMission.Mission.buildings
+  - NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase
+  - NuclearOption.SavedMission.Mission.containers
+  - NuclearOption.SavedMission.Mission.EnsureFactionExists(Faction,NuclearOption.SavedMission.MissionFaction@)
+  - NuclearOption.SavedMission.Mission.environment
+  - NuclearOption.SavedMission.Mission.factions
+  - NuclearOption.SavedMission.Mission.GetFactionFromHq(FactionHQ,NuclearOption.SavedMission.MissionFaction@)
+  - NuclearOption.SavedMission.Mission.HasFullLoaded
+  - NuclearOption.SavedMission.Mission.JsonVersion
+  - NuclearOption.SavedMission.Mission.LoadErrors
+  - NuclearOption.SavedMission.Mission.LoadKey
+  - NuclearOption.SavedMission.Mission.MapKey
+  - NuclearOption.SavedMission.Mission.missiles
+  - NuclearOption.SavedMission.Mission.missionSettings
+  - NuclearOption.SavedMission.Mission.Name
+  - NuclearOption.SavedMission.Mission.NewMissionConfig
+  - NuclearOption.SavedMission.Mission.NullMission
+  - NuclearOption.SavedMission.Mission.ObjectiveGraphLayout
+  - NuclearOption.SavedMission.Mission.objectives
+  - NuclearOption.SavedMission.Mission.OnSceneLoaded(MissionManager)
+  - NuclearOption.SavedMission.Mission.outcomes
+  - NuclearOption.SavedMission.Mission.pilots
+  - NuclearOption.SavedMission.Mission.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  - NuclearOption.SavedMission.Mission.RuntimeObjectives
+  - NuclearOption.SavedMission.Mission.SaveErrors
+  - NuclearOption.SavedMission.Mission.scenery
+  - NuclearOption.SavedMission.Mission.ships
+  - NuclearOption.SavedMission.Mission.SpawnCustomAirbase(NuclearOption.SavedMission.SavedAirbase,Mirage.ServerObjectManager)
+  - NuclearOption.SavedMission.Mission.TryGetFaction(System.String,NuclearOption.SavedMission.MissionFaction@)
+  - NuclearOption.SavedMission.Mission.TryGetSavedGroup(System.String,NuclearOption.SavedMission.SavedUnitGroup@)
+  - NuclearOption.SavedMission.Mission.unitGroups
+  - NuclearOption.SavedMission.Mission.vehicles
+  langs:
+  - csharp
+  - vb
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: >-
+      [NetworkMessage]
+
+      public class Mission
+    content.vb: >-
+      <NetworkMessage>
+
+      Public Class Mission
+  inheritance:
+  - System.Object
+  extensionMethods:
+  - NuclearOption.SavedMission.Mission.NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedAirbase)
+  - NuclearOption.SavedMission.Mission.NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.SavedMission.Mission.NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  attributes:
+  - type: Mirage.NetworkMessageAttribute
+    ctor: Mirage.NetworkMessageAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SavedMission.Mission.NullMission
+  commentId: F:NuclearOption.SavedMission.Mission.NullMission
+  id: NullMission
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: NullMission
+  nameWithType: Mission.NullMission
+  fullName: NuclearOption.SavedMission.Mission.NullMission
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static readonly Mission NullMission
+    return:
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Shared ReadOnly NullMission As Mission
+- uid: NuclearOption.SavedMission.Mission.JsonVersion
+  commentId: F:NuclearOption.SavedMission.Mission.JsonVersion
+  id: JsonVersion
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: JsonVersion
+  nameWithType: Mission.JsonVersion
+  fullName: NuclearOption.SavedMission.Mission.JsonVersion
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public int JsonVersion
+    return:
+      type: System.Int32
+    content.vb: Public JsonVersion As Integer
+- uid: NuclearOption.SavedMission.Mission.MapKey
+  commentId: F:NuclearOption.SavedMission.Mission.MapKey
+  id: MapKey
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: MapKey
+  nameWithType: Mission.MapKey
+  fullName: NuclearOption.SavedMission.Mission.MapKey
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public MapKey MapKey
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: Public MapKey As MapKey
+- uid: NuclearOption.SavedMission.Mission.missionSettings
+  commentId: F:NuclearOption.SavedMission.Mission.missionSettings
+  id: missionSettings
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: missionSettings
+  nameWithType: Mission.missionSettings
+  fullName: NuclearOption.SavedMission.Mission.missionSettings
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public MissionSettings missionSettings
+    return:
+      type: NuclearOption.SavedMission.MissionSettings
+    content.vb: Public missionSettings As MissionSettings
+- uid: NuclearOption.SavedMission.Mission.environment
+  commentId: F:NuclearOption.SavedMission.Mission.environment
+  id: environment
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: environment
+  nameWithType: Mission.environment
+  fullName: NuclearOption.SavedMission.Mission.environment
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public MissionEnvironment environment
+    return:
+      type: NuclearOption.SavedMission.MissionEnvironment
+    content.vb: Public environment As MissionEnvironment
+- uid: NuclearOption.SavedMission.Mission.aircraft
+  commentId: F:NuclearOption.SavedMission.Mission.aircraft
+  id: aircraft
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: aircraft
+  nameWithType: Mission.aircraft
+  fullName: NuclearOption.SavedMission.Mission.aircraft
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedAircraft> aircraft
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedAircraft}
+    content.vb: Public aircraft As List(Of SavedAircraft)
+- uid: NuclearOption.SavedMission.Mission.vehicles
+  commentId: F:NuclearOption.SavedMission.Mission.vehicles
+  id: vehicles
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: vehicles
+  nameWithType: Mission.vehicles
+  fullName: NuclearOption.SavedMission.Mission.vehicles
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedVehicle> vehicles
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedVehicle}
+    content.vb: Public vehicles As List(Of SavedVehicle)
+- uid: NuclearOption.SavedMission.Mission.ships
+  commentId: F:NuclearOption.SavedMission.Mission.ships
+  id: ships
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: ships
+  nameWithType: Mission.ships
+  fullName: NuclearOption.SavedMission.Mission.ships
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedShip> ships
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedShip}
+    content.vb: Public ships As List(Of SavedShip)
+- uid: NuclearOption.SavedMission.Mission.buildings
+  commentId: F:NuclearOption.SavedMission.Mission.buildings
+  id: buildings
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: buildings
+  nameWithType: Mission.buildings
+  fullName: NuclearOption.SavedMission.Mission.buildings
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedBuilding> buildings
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedBuilding}
+    content.vb: Public buildings As List(Of SavedBuilding)
+- uid: NuclearOption.SavedMission.Mission.scenery
+  commentId: F:NuclearOption.SavedMission.Mission.scenery
+  id: scenery
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: scenery
+  nameWithType: Mission.scenery
+  fullName: NuclearOption.SavedMission.Mission.scenery
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedScenery> scenery
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedScenery}
+    content.vb: Public scenery As List(Of SavedScenery)
+- uid: NuclearOption.SavedMission.Mission.containers
+  commentId: F:NuclearOption.SavedMission.Mission.containers
+  id: containers
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: containers
+  nameWithType: Mission.containers
+  fullName: NuclearOption.SavedMission.Mission.containers
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedContainer> containers
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedContainer}
+    content.vb: Public containers As List(Of SavedContainer)
+- uid: NuclearOption.SavedMission.Mission.missiles
+  commentId: F:NuclearOption.SavedMission.Mission.missiles
+  id: missiles
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: missiles
+  nameWithType: Mission.missiles
+  fullName: NuclearOption.SavedMission.Mission.missiles
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedMissile> missiles
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedMissile}
+    content.vb: Public missiles As List(Of SavedMissile)
+- uid: NuclearOption.SavedMission.Mission.pilots
+  commentId: F:NuclearOption.SavedMission.Mission.pilots
+  id: pilots
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: pilots
+  nameWithType: Mission.pilots
+  fullName: NuclearOption.SavedMission.Mission.pilots
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedPilot> pilots
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedPilot}
+    content.vb: Public pilots As List(Of SavedPilot)
+- uid: NuclearOption.SavedMission.Mission.factions
+  commentId: F:NuclearOption.SavedMission.Mission.factions
+  id: factions
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: factions
+  nameWithType: Mission.factions
+  fullName: NuclearOption.SavedMission.Mission.factions
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<MissionFaction> factions
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.MissionFaction}
+    content.vb: Public factions As List(Of MissionFaction)
+- uid: NuclearOption.SavedMission.Mission.airbases
+  commentId: F:NuclearOption.SavedMission.Mission.airbases
+  id: airbases
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: airbases
+  nameWithType: Mission.airbases
+  fullName: NuclearOption.SavedMission.Mission.airbases
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedAirbase> airbases
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase}
+    content.vb: Public airbases As List(Of SavedAirbase)
+- uid: NuclearOption.SavedMission.Mission.unitGroups
+  commentId: F:NuclearOption.SavedMission.Mission.unitGroups
+  id: unitGroups
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: unitGroups
+  nameWithType: Mission.unitGroups
+  fullName: NuclearOption.SavedMission.Mission.unitGroups
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedUnitGroup> unitGroups
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup}
+    content.vb: Public unitGroups As List(Of SavedUnitGroup)
+- uid: NuclearOption.SavedMission.Mission.objectives
+  commentId: F:NuclearOption.SavedMission.Mission.objectives
+  id: objectives
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: objectives
+  nameWithType: Mission.objectives
+  fullName: NuclearOption.SavedMission.Mission.objectives
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedObjective> objectives
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedObjective}
+    content.vb: Public objectives As List(Of SavedObjective)
+- uid: NuclearOption.SavedMission.Mission.outcomes
+  commentId: F:NuclearOption.SavedMission.Mission.outcomes
+  id: outcomes
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: outcomes
+  nameWithType: Mission.outcomes
+  fullName: NuclearOption.SavedMission.Mission.outcomes
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<SavedOutcome> outcomes
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.SavedOutcome}
+    content.vb: Public outcomes As List(Of SavedOutcome)
+- uid: NuclearOption.SavedMission.Mission.Name
+  commentId: F:NuclearOption.SavedMission.Mission.Name
+  id: Name
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: Mission.Name
+  fullName: NuclearOption.SavedMission.Mission.Name
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public string Name
+    return:
+      type: System.String
+    content.vb: Public Name As String
+- uid: NuclearOption.SavedMission.Mission.RuntimeObjectives
+  commentId: F:NuclearOption.SavedMission.Mission.RuntimeObjectives
+  id: RuntimeObjectives
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: RuntimeObjectives
+  nameWithType: Mission.RuntimeObjectives
+  fullName: NuclearOption.SavedMission.Mission.RuntimeObjectives
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public MissionObjectives RuntimeObjectives
+    return:
+      type: NuclearOption.SavedMission.MissionObjectives
+    content.vb: Public RuntimeObjectives As MissionObjectives
+- uid: NuclearOption.SavedMission.Mission.LoadKey
+  commentId: F:NuclearOption.SavedMission.Mission.LoadKey
+  id: LoadKey
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: LoadKey
+  nameWithType: Mission.LoadKey
+  fullName: NuclearOption.SavedMission.Mission.LoadKey
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public MissionKey? LoadKey
+    return:
+      type: System.Nullable{NuclearOption.SavedMission.MissionKey}
+    content.vb: Public LoadKey As MissionKey?
+- uid: NuclearOption.SavedMission.Mission.NewMissionConfig
+  commentId: F:NuclearOption.SavedMission.Mission.NewMissionConfig
+  id: NewMissionConfig
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: NewMissionConfig
+  nameWithType: Mission.NewMissionConfig
+  fullName: NuclearOption.SavedMission.Mission.NewMissionConfig
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public NewMissionConfig? NewMissionConfig
+    return:
+      type: System.Nullable{NewMissionConfig}
+    content.vb: Public NewMissionConfig As NewMissionConfig?
+- uid: NuclearOption.SavedMission.Mission.LoadErrors
+  commentId: F:NuclearOption.SavedMission.Mission.LoadErrors
+  id: LoadErrors
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: LoadErrors
+  nameWithType: Mission.LoadErrors
+  fullName: NuclearOption.SavedMission.Mission.LoadErrors
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public LoadErrors LoadErrors
+    return:
+      type: NuclearOption.SavedMission.LoadErrors
+    content.vb: Public LoadErrors As LoadErrors
+- uid: NuclearOption.SavedMission.Mission.SaveErrors
+  commentId: F:NuclearOption.SavedMission.Mission.SaveErrors
+  id: SaveErrors
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: SaveErrors
+  nameWithType: Mission.SaveErrors
+  fullName: NuclearOption.SavedMission.Mission.SaveErrors
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public LoadErrors SaveErrors
+    return:
+      type: NuclearOption.SavedMission.LoadErrors
+    content.vb: Public SaveErrors As LoadErrors
+- uid: NuclearOption.SavedMission.Mission.ObjectiveGraphLayout
+  commentId: F:NuclearOption.SavedMission.Mission.ObjectiveGraphLayout
+  id: ObjectiveGraphLayout
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: ObjectiveGraphLayout
+  nameWithType: Mission.ObjectiveGraphLayout
+  fullName: NuclearOption.SavedMission.Mission.ObjectiveGraphLayout
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public GraphLayoutJson ObjectiveGraphLayout
+    return:
+      type: NuclearOption.NodeGraph.GraphLayoutJson
+    content.vb: Public ObjectiveGraphLayout As GraphLayoutJson
+- uid: NuclearOption.SavedMission.Mission.#ctor
+  commentId: M:NuclearOption.SavedMission.Mission.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: Mission()
+  nameWithType: Mission.Mission()
+  fullName: NuclearOption.SavedMission.Mission.Mission()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public Mission()
+    content.vb: Public Sub New()
+  overload: NuclearOption.SavedMission.Mission.#ctor*
+  nameWithType.vb: Mission.New()
+  fullName.vb: NuclearOption.SavedMission.Mission.New()
+  name.vb: New()
+- uid: NuclearOption.SavedMission.Mission.#ctor(System.String,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.Mission.#ctor(System.String,System.Boolean)
+  id: '#ctor(System.String,System.Boolean)'
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: Mission(string, bool)
+  nameWithType: Mission.Mission(string, bool)
+  fullName: NuclearOption.SavedMission.Mission.Mission(string, bool)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public Mission(string name, bool skipAfterLoad = false)
+    parameters:
+    - id: name
+      type: System.String
+    - id: skipAfterLoad
+      type: System.Boolean
+    content.vb: Public Sub New(name As String, skipAfterLoad As Boolean = False)
+  overload: NuclearOption.SavedMission.Mission.#ctor*
+  nameWithType.vb: Mission.New(String, Boolean)
+  fullName.vb: NuclearOption.SavedMission.Mission.New(String, Boolean)
+  name.vb: New(String, Boolean)
+- uid: NuclearOption.SavedMission.Mission.AfterLoad(System.String)
+  commentId: M:NuclearOption.SavedMission.Mission.AfterLoad(System.String)
+  id: AfterLoad(System.String)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: AfterLoad(string)
+  nameWithType: Mission.AfterLoad(string)
+  fullName: NuclearOption.SavedMission.Mission.AfterLoad(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void AfterLoad(string name)
+    parameters:
+    - id: name
+      type: System.String
+    content.vb: Public Sub AfterLoad(name As String)
+  overload: NuclearOption.SavedMission.Mission.AfterLoad*
+  nameWithType.vb: Mission.AfterLoad(String)
+  fullName.vb: NuclearOption.SavedMission.Mission.AfterLoad(String)
+  name.vb: AfterLoad(String)
+- uid: NuclearOption.SavedMission.Mission.AfterLoad(NuclearOption.SavedMission.MissionKey)
+  commentId: M:NuclearOption.SavedMission.Mission.AfterLoad(NuclearOption.SavedMission.MissionKey)
+  id: AfterLoad(NuclearOption.SavedMission.MissionKey)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: AfterLoad(MissionKey)
+  nameWithType: Mission.AfterLoad(MissionKey)
+  fullName: NuclearOption.SavedMission.Mission.AfterLoad(NuclearOption.SavedMission.MissionKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void AfterLoad(MissionKey key)
+    parameters:
+    - id: key
+      type: NuclearOption.SavedMission.MissionKey
+    content.vb: Public Sub AfterLoad(key As MissionKey)
+  overload: NuclearOption.SavedMission.Mission.AfterLoad*
+- uid: NuclearOption.SavedMission.Mission.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.Mission.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  id: ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: ReferenceReplaced(ISaveableReference, ISaveableReference)
+  nameWithType: Mission.ReferenceReplaced(ISaveableReference, ISaveableReference)
+  fullName: NuclearOption.SavedMission.Mission.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference, NuclearOption.SavedMission.ISaveableReference)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void ReferenceReplaced(ISaveableReference oldRef, ISaveableReference newRef)
+    parameters:
+    - id: oldRef
+      type: NuclearOption.SavedMission.ISaveableReference
+    - id: newRef
+      type: NuclearOption.SavedMission.ISaveableReference
+    content.vb: Public Sub ReferenceReplaced(oldRef As ISaveableReference, newRef As ISaveableReference)
+  overload: NuclearOption.SavedMission.Mission.ReferenceReplaced*
+- uid: NuclearOption.SavedMission.Mission.OnSceneLoaded(MissionManager)
+  commentId: M:NuclearOption.SavedMission.Mission.OnSceneLoaded(MissionManager)
+  id: OnSceneLoaded(MissionManager)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: OnSceneLoaded(MissionManager)
+  nameWithType: Mission.OnSceneLoaded(MissionManager)
+  fullName: NuclearOption.SavedMission.Mission.OnSceneLoaded(MissionManager)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void OnSceneLoaded(MissionManager manager)
+    parameters:
+    - id: manager
+      type: MissionManager
+    content.vb: Public Sub OnSceneLoaded(manager As MissionManager)
+  overload: NuclearOption.SavedMission.Mission.OnSceneLoaded*
+- uid: NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase
+  commentId: M:NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase
+  id: ClientAddBuildingsToAirbase
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: ClientAddBuildingsToAirbase()
+  nameWithType: Mission.ClientAddBuildingsToAirbase()
+  fullName: NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void ClientAddBuildingsToAirbase()
+    content.vb: Public Shared Sub ClientAddBuildingsToAirbase()
+  overload: NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase*
+- uid: NuclearOption.SavedMission.Mission.BeforeSave
+  commentId: M:NuclearOption.SavedMission.Mission.BeforeSave
+  id: BeforeSave
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: BeforeSave()
+  nameWithType: Mission.BeforeSave()
+  fullName: NuclearOption.SavedMission.Mission.BeforeSave()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void BeforeSave()
+    content.vb: Public Sub BeforeSave()
+  overload: NuclearOption.SavedMission.Mission.BeforeSave*
+- uid: NuclearOption.SavedMission.Mission.EnsureFactionExists(Faction,NuclearOption.SavedMission.MissionFaction@)
+  commentId: M:NuclearOption.SavedMission.Mission.EnsureFactionExists(Faction,NuclearOption.SavedMission.MissionFaction@)
+  id: EnsureFactionExists(Faction,NuclearOption.SavedMission.MissionFaction@)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: EnsureFactionExists(Faction, out MissionFaction)
+  nameWithType: Mission.EnsureFactionExists(Faction, out MissionFaction)
+  fullName: NuclearOption.SavedMission.Mission.EnsureFactionExists(Faction, out NuclearOption.SavedMission.MissionFaction)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void EnsureFactionExists(Faction faction, out MissionFaction missionFaction)
+    parameters:
+    - id: faction
+      type: Faction
+    - id: missionFaction
+      type: NuclearOption.SavedMission.MissionFaction
+    content.vb: Public Sub EnsureFactionExists(faction As Faction, missionFaction As MissionFaction)
+  overload: NuclearOption.SavedMission.Mission.EnsureFactionExists*
+  nameWithType.vb: Mission.EnsureFactionExists(Faction, MissionFaction)
+  fullName.vb: NuclearOption.SavedMission.Mission.EnsureFactionExists(Faction, NuclearOption.SavedMission.MissionFaction)
+  name.vb: EnsureFactionExists(Faction, MissionFaction)
+- uid: NuclearOption.SavedMission.Mission.GetFactionFromHq(FactionHQ,NuclearOption.SavedMission.MissionFaction@)
+  commentId: M:NuclearOption.SavedMission.Mission.GetFactionFromHq(FactionHQ,NuclearOption.SavedMission.MissionFaction@)
+  id: GetFactionFromHq(FactionHQ,NuclearOption.SavedMission.MissionFaction@)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: GetFactionFromHq(FactionHQ, out MissionFaction)
+  nameWithType: Mission.GetFactionFromHq(FactionHQ, out MissionFaction)
+  fullName: NuclearOption.SavedMission.Mission.GetFactionFromHq(FactionHQ, out NuclearOption.SavedMission.MissionFaction)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void GetFactionFromHq(FactionHQ factionHQ, out MissionFaction missionFaction)
+    parameters:
+    - id: factionHQ
+      type: FactionHQ
+    - id: missionFaction
+      type: NuclearOption.SavedMission.MissionFaction
+    content.vb: Public Sub GetFactionFromHq(factionHQ As FactionHQ, missionFaction As MissionFaction)
+  overload: NuclearOption.SavedMission.Mission.GetFactionFromHq*
+  nameWithType.vb: Mission.GetFactionFromHq(FactionHQ, MissionFaction)
+  fullName.vb: NuclearOption.SavedMission.Mission.GetFactionFromHq(FactionHQ, NuclearOption.SavedMission.MissionFaction)
+  name.vb: GetFactionFromHq(FactionHQ, MissionFaction)
+- uid: NuclearOption.SavedMission.Mission.TryGetFaction(System.String,NuclearOption.SavedMission.MissionFaction@)
+  commentId: M:NuclearOption.SavedMission.Mission.TryGetFaction(System.String,NuclearOption.SavedMission.MissionFaction@)
+  id: TryGetFaction(System.String,NuclearOption.SavedMission.MissionFaction@)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: TryGetFaction(string, out MissionFaction)
+  nameWithType: Mission.TryGetFaction(string, out MissionFaction)
+  fullName: NuclearOption.SavedMission.Mission.TryGetFaction(string, out NuclearOption.SavedMission.MissionFaction)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public bool TryGetFaction(string name, out MissionFaction faction)
+    parameters:
+    - id: name
+      type: System.String
+    - id: faction
+      type: NuclearOption.SavedMission.MissionFaction
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetFaction(name As String, faction As MissionFaction) As Boolean
+  overload: NuclearOption.SavedMission.Mission.TryGetFaction*
+  nameWithType.vb: Mission.TryGetFaction(String, MissionFaction)
+  fullName.vb: NuclearOption.SavedMission.Mission.TryGetFaction(String, NuclearOption.SavedMission.MissionFaction)
+  name.vb: TryGetFaction(String, MissionFaction)
+- uid: NuclearOption.SavedMission.Mission.TryGetSavedGroup(System.String,NuclearOption.SavedMission.SavedUnitGroup@)
+  commentId: M:NuclearOption.SavedMission.Mission.TryGetSavedGroup(System.String,NuclearOption.SavedMission.SavedUnitGroup@)
+  id: TryGetSavedGroup(System.String,NuclearOption.SavedMission.SavedUnitGroup@)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: TryGetSavedGroup(string, out SavedUnitGroup)
+  nameWithType: Mission.TryGetSavedGroup(string, out SavedUnitGroup)
+  fullName: NuclearOption.SavedMission.Mission.TryGetSavedGroup(string, out NuclearOption.SavedMission.SavedUnitGroup)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public bool TryGetSavedGroup(string groupUniqueName, out SavedUnitGroup savedGroup)
+    parameters:
+    - id: groupUniqueName
+      type: System.String
+    - id: savedGroup
+      type: NuclearOption.SavedMission.SavedUnitGroup
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetSavedGroup(groupUniqueName As String, savedGroup As SavedUnitGroup) As Boolean
+  overload: NuclearOption.SavedMission.Mission.TryGetSavedGroup*
+  nameWithType.vb: Mission.TryGetSavedGroup(String, SavedUnitGroup)
+  fullName.vb: NuclearOption.SavedMission.Mission.TryGetSavedGroup(String, NuclearOption.SavedMission.SavedUnitGroup)
+  name.vb: TryGetSavedGroup(String, SavedUnitGroup)
+- uid: NuclearOption.SavedMission.Mission.SpawnCustomAirbase(NuclearOption.SavedMission.SavedAirbase,Mirage.ServerObjectManager)
+  commentId: M:NuclearOption.SavedMission.Mission.SpawnCustomAirbase(NuclearOption.SavedMission.SavedAirbase,Mirage.ServerObjectManager)
+  id: SpawnCustomAirbase(NuclearOption.SavedMission.SavedAirbase,Mirage.ServerObjectManager)
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: SpawnCustomAirbase(SavedAirbase, ServerObjectManager)
+  nameWithType: Mission.SpawnCustomAirbase(SavedAirbase, ServerObjectManager)
+  fullName: NuclearOption.SavedMission.Mission.SpawnCustomAirbase(NuclearOption.SavedMission.SavedAirbase, Mirage.ServerObjectManager)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public Airbase SpawnCustomAirbase(SavedAirbase saved, ServerObjectManager som)
+    parameters:
+    - id: saved
+      type: NuclearOption.SavedMission.SavedAirbase
+    - id: som
+      type: Mirage.ServerObjectManager
+    return:
+      type: Airbase
+    content.vb: Public Function SpawnCustomAirbase(saved As SavedAirbase, som As ServerObjectManager) As Airbase
+  overload: NuclearOption.SavedMission.Mission.SpawnCustomAirbase*
+- uid: NuclearOption.SavedMission.Mission.HasFullLoaded
+  commentId: P:NuclearOption.SavedMission.Mission.HasFullLoaded
+  id: HasFullLoaded
+  parent: NuclearOption.SavedMission.Mission
+  langs:
+  - csharp
+  - vb
+  name: HasFullLoaded
+  nameWithType: Mission.HasFullLoaded
+  fullName: NuclearOption.SavedMission.Mission.HasFullLoaded
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public bool HasFullLoaded { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property HasFullLoaded As Boolean
+  overload: NuclearOption.SavedMission.Mission.HasFullLoaded*
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.SavedMission.Mission.NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedAirbase)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  parent: NuclearOption.SavedMission.SaveHelper
+  definition: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedAirbase_
+  name: MakeUnique(Mission, SavedAirbase)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedAirbase)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedAirbase)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedAirbase_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedAirbase_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: )
+- uid: NuclearOption.SavedMission.Mission.NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.SavedMission.SaveHelper
+  definition: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnit_
+  name: MakeUnique(Mission, SavedUnit)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedUnit)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnit)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnit_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnit_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+- uid: NuclearOption.SavedMission.Mission.NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  parent: NuclearOption.SavedMission.SaveHelper
+  definition: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnitGroup_System_Collections_Generic_List_NuclearOption_SavedMission_SavedUnit__
+  name: MakeUnique(Mission, SavedUnitGroup, List<SavedUnit>)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedUnitGroup, List<SavedUnit>)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnitGroup, System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>)
+  nameWithType.vb: SaveHelper.MakeUnique(Mission, SavedUnitGroup, List(Of SavedUnit))
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnitGroup, System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit))
+  name.vb: MakeUnique(Mission, SavedUnitGroup, List(Of SavedUnit))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnitGroup_System_Collections_Generic_List_NuclearOption_SavedMission_SavedUnit__
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnitGroup_System_Collections_Generic_List_NuclearOption_SavedMission_SavedUnit__
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedAirbase_
+  name: MakeUnique(Mission, SavedAirbase)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedAirbase)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedAirbase)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedAirbase_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedAirbase)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedAirbase_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: )
+- uid: NuclearOption.SavedMission.SaveHelper
+  commentId: T:NuclearOption.SavedMission.SaveHelper
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html
+  name: SaveHelper
+  nameWithType: SaveHelper
+  fullName: NuclearOption.SavedMission.SaveHelper
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnit_
+  name: MakeUnique(Mission, SavedUnit)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedUnit)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnit)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnit_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnit)
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnit_
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+- uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  commentId: M:NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnitGroup_System_Collections_Generic_List_NuclearOption_SavedMission_SavedUnit__
+  name: MakeUnique(Mission, SavedUnitGroup, List<SavedUnit>)
+  nameWithType: SaveHelper.MakeUnique(Mission, SavedUnitGroup, List<SavedUnit>)
+  fullName: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnitGroup, System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnit>)
+  nameWithType.vb: SaveHelper.MakeUnique(Mission, SavedUnitGroup, List(Of SavedUnit))
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.SavedUnitGroup, System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnit))
+  name.vb: MakeUnique(Mission, SavedUnitGroup, List(Of SavedUnit))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnitGroup_System_Collections_Generic_List_NuclearOption_SavedMission_SavedUnit__
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.MakeUnique(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.SavedUnitGroup,System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnit})
+    name: MakeUnique
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_MakeUnique_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_SavedUnitGroup_System_Collections_Generic_List_NuclearOption_SavedMission_SavedUnit__
+  - name: (
+  - uid: NuclearOption.SavedMission.Mission
+    name: Mission
+    isExternal: true
+    href: NuclearOption.SavedMission.Mission.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.SceneLoading.MapKey
+  commentId: T:NuclearOption.SceneLoading.MapKey
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey
+  nameWithType: MapKey
+  fullName: NuclearOption.SceneLoading.MapKey
+- uid: NuclearOption.SceneLoading
+  commentId: N:NuclearOption.SceneLoading
+  isExternal: true
+  name: NuclearOption.SceneLoading
+  nameWithType: NuclearOption.SceneLoading
+  fullName: NuclearOption.SceneLoading
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+- uid: NuclearOption.SavedMission.MissionSettings
+  commentId: T:NuclearOption.SavedMission.MissionSettings
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSettings.html
+  name: MissionSettings
+  nameWithType: MissionSettings
+  fullName: NuclearOption.SavedMission.MissionSettings
+- uid: NuclearOption.SavedMission.MissionEnvironment
+  commentId: T:NuclearOption.SavedMission.MissionEnvironment
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionEnvironment.html
+  name: MissionEnvironment
+  nameWithType: MissionEnvironment
+  fullName: NuclearOption.SavedMission.MissionEnvironment
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedAircraft}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedAircraft}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedAircraft.html
+  name: List<SavedAircraft>
+  nameWithType: List<SavedAircraft>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedAircraft>
+  nameWithType.vb: List(Of SavedAircraft)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedAircraft)
+  name.vb: List(Of SavedAircraft)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedAircraft
+    name: SavedAircraft
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAircraft.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedAircraft
+    name: SavedAircraft
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAircraft.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedVehicle}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedVehicle}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedVehicle.html
+  name: List<SavedVehicle>
+  nameWithType: List<SavedVehicle>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedVehicle>
+  nameWithType.vb: List(Of SavedVehicle)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedVehicle)
+  name.vb: List(Of SavedVehicle)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedVehicle
+    name: SavedVehicle
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedVehicle.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedVehicle
+    name: SavedVehicle
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedVehicle.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedShip}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedShip}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedShip.html
+  name: List<SavedShip>
+  nameWithType: List<SavedShip>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedShip>
+  nameWithType.vb: List(Of SavedShip)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedShip)
+  name.vb: List(Of SavedShip)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedShip
+    name: SavedShip
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedShip.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedShip
+    name: SavedShip
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedShip.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedBuilding}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedBuilding}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedBuilding.html
+  name: List<SavedBuilding>
+  nameWithType: List<SavedBuilding>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedBuilding>
+  nameWithType.vb: List(Of SavedBuilding)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedBuilding)
+  name.vb: List(Of SavedBuilding)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedBuilding
+    name: SavedBuilding
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedBuilding.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedBuilding
+    name: SavedBuilding
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedBuilding.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedScenery}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedScenery}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedScenery.html
+  name: List<SavedScenery>
+  nameWithType: List<SavedScenery>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedScenery>
+  nameWithType.vb: List(Of SavedScenery)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedScenery)
+  name.vb: List(Of SavedScenery)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedScenery
+    name: SavedScenery
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedScenery.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedScenery
+    name: SavedScenery
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedScenery.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedContainer}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedContainer}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedContainer.html
+  name: List<SavedContainer>
+  nameWithType: List<SavedContainer>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedContainer>
+  nameWithType.vb: List(Of SavedContainer)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedContainer)
+  name.vb: List(Of SavedContainer)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedContainer
+    name: SavedContainer
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedContainer.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedContainer
+    name: SavedContainer
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedContainer.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedMissile}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedMissile}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedMissile.html
+  name: List<SavedMissile>
+  nameWithType: List<SavedMissile>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedMissile>
+  nameWithType.vb: List(Of SavedMissile)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedMissile)
+  name.vb: List(Of SavedMissile)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedMissile
+    name: SavedMissile
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMissile.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedMissile
+    name: SavedMissile
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMissile.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedPilot}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedPilot}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedPilot.html
+  name: List<SavedPilot>
+  nameWithType: List<SavedPilot>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedPilot>
+  nameWithType.vb: List(Of SavedPilot)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedPilot)
+  name.vb: List(Of SavedPilot)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedPilot
+    name: SavedPilot
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedPilot.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedPilot
+    name: SavedPilot
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedPilot.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.MissionFaction}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.MissionFaction}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.MissionFaction.html
+  name: List<MissionFaction>
+  nameWithType: List<MissionFaction>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.MissionFaction>
+  nameWithType.vb: List(Of MissionFaction)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.MissionFaction)
+  name.vb: List(Of MissionFaction)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.MissionFaction
+    name: MissionFaction
+    isExternal: true
+    href: NuclearOption.SavedMission.MissionFaction.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.MissionFaction
+    name: MissionFaction
+    isExternal: true
+    href: NuclearOption.SavedMission.MissionFaction.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedAirbase}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedAirbase.html
+  name: List<SavedAirbase>
+  nameWithType: List<SavedAirbase>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedAirbase>
+  nameWithType.vb: List(Of SavedAirbase)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedAirbase)
+  name.vb: List(Of SavedAirbase)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedAirbase
+    name: SavedAirbase
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedAirbase.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedUnitGroup}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedUnitGroup.html
+  name: List<SavedUnitGroup>
+  nameWithType: List<SavedUnitGroup>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedUnitGroup>
+  nameWithType.vb: List(Of SavedUnitGroup)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedUnitGroup)
+  name.vb: List(Of SavedUnitGroup)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnitGroup
+    name: SavedUnitGroup
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnitGroup.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedObjective}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedObjective}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedObjective.html
+  name: List<SavedObjective>
+  nameWithType: List<SavedObjective>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedObjective>
+  nameWithType.vb: List(Of SavedObjective)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedObjective)
+  name.vb: List(Of SavedObjective)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedObjective
+    name: SavedObjective
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedObjective.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedObjective
+    name: SavedObjective
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedObjective.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.SavedOutcome}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.SavedOutcome}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.SavedOutcome.html
+  name: List<SavedOutcome>
+  nameWithType: List<SavedOutcome>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.SavedOutcome>
+  nameWithType.vb: List(Of SavedOutcome)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.SavedOutcome)
+  name.vb: List(Of SavedOutcome)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedOutcome
+    name: SavedOutcome
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedOutcome.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedOutcome
+    name: SavedOutcome
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedOutcome.html
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SavedMission.MissionObjectives
+  commentId: T:NuclearOption.SavedMission.MissionObjectives
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionObjectives.html
+  name: MissionObjectives
+  nameWithType: MissionObjectives
+  fullName: NuclearOption.SavedMission.MissionObjectives
+- uid: System.Nullable{NuclearOption.SavedMission.MissionKey}
+  commentId: T:System.Nullable{NuclearOption.SavedMission.MissionKey}
+  parent: System
+  definition: System.Nullable`1
+  href: NuclearOption.SavedMission.MissionKey.html
+  name: MissionKey?
+  nameWithType: MissionKey?
+  fullName: NuclearOption.SavedMission.MissionKey?
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.MissionKey
+    name: MissionKey
+    isExternal: true
+    href: NuclearOption.SavedMission.MissionKey.html
+  - name: '?'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.MissionKey
+    name: MissionKey
+    isExternal: true
+    href: NuclearOption.SavedMission.MissionKey.html
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Nullable{NewMissionConfig}
+  commentId: T:System.Nullable{NewMissionConfig}
+  parent: System
+  definition: System.Nullable`1
+  name: NewMissionConfig?
+  nameWithType: NewMissionConfig?
+  fullName: NewMissionConfig?
+  spec.csharp:
+  - uid: NewMissionConfig
+    name: NewMissionConfig
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: NewMissionConfig
+    name: NewMissionConfig
+    isExternal: true
+  - name: '?'
+- uid: NuclearOption.SavedMission.LoadErrors
+  commentId: T:NuclearOption.SavedMission.LoadErrors
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.LoadErrors.html
+  name: LoadErrors
+  nameWithType: LoadErrors
+  fullName: NuclearOption.SavedMission.LoadErrors
+- uid: NuclearOption.NodeGraph.GraphLayoutJson
+  commentId: T:NuclearOption.NodeGraph.GraphLayoutJson
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html
+  name: GraphLayoutJson
+  nameWithType: GraphLayoutJson
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: NuclearOption.SavedMission.Mission.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.Mission.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission__ctor
+  name: Mission
+  nameWithType: Mission.Mission
+  fullName: NuclearOption.SavedMission.Mission.Mission
+  nameWithType.vb: Mission.New
+  fullName.vb: NuclearOption.SavedMission.Mission.New
+  name.vb: New
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SavedMission.Mission.AfterLoad*
+  commentId: Overload:NuclearOption.SavedMission.Mission.AfterLoad
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_AfterLoad_System_String_
+  name: AfterLoad
+  nameWithType: Mission.AfterLoad
+  fullName: NuclearOption.SavedMission.Mission.AfterLoad
+- uid: NuclearOption.SavedMission.MissionKey
+  commentId: T:NuclearOption.SavedMission.MissionKey
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionKey.html
+  name: MissionKey
+  nameWithType: MissionKey
+  fullName: NuclearOption.SavedMission.MissionKey
+- uid: NuclearOption.SavedMission.Mission.ReferenceReplaced*
+  commentId: Overload:NuclearOption.SavedMission.Mission.ReferenceReplaced
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_ReferenceReplaced_NuclearOption_SavedMission_ISaveableReference_NuclearOption_SavedMission_ISaveableReference_
+  name: ReferenceReplaced
+  nameWithType: Mission.ReferenceReplaced
+  fullName: NuclearOption.SavedMission.Mission.ReferenceReplaced
+- uid: NuclearOption.SavedMission.ISaveableReference
+  commentId: T:NuclearOption.SavedMission.ISaveableReference
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ISaveableReference.html
+  name: ISaveableReference
+  nameWithType: ISaveableReference
+  fullName: NuclearOption.SavedMission.ISaveableReference
+- uid: NuclearOption.SavedMission.Mission.OnSceneLoaded*
+  commentId: Overload:NuclearOption.SavedMission.Mission.OnSceneLoaded
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_OnSceneLoaded_MissionManager_
+  name: OnSceneLoaded
+  nameWithType: Mission.OnSceneLoaded
+  fullName: NuclearOption.SavedMission.Mission.OnSceneLoaded
+- uid: MissionManager
+  commentId: T:MissionManager
+  isExternal: true
+  name: MissionManager
+  nameWithType: MissionManager
+  fullName: MissionManager
+- uid: NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase*
+  commentId: Overload:NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_ClientAddBuildingsToAirbase
+  name: ClientAddBuildingsToAirbase
+  nameWithType: Mission.ClientAddBuildingsToAirbase
+  fullName: NuclearOption.SavedMission.Mission.ClientAddBuildingsToAirbase
+- uid: NuclearOption.SavedMission.Mission.BeforeSave*
+  commentId: Overload:NuclearOption.SavedMission.Mission.BeforeSave
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_BeforeSave
+  name: BeforeSave
+  nameWithType: Mission.BeforeSave
+  fullName: NuclearOption.SavedMission.Mission.BeforeSave
+- uid: NuclearOption.SavedMission.Mission.EnsureFactionExists*
+  commentId: Overload:NuclearOption.SavedMission.Mission.EnsureFactionExists
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_EnsureFactionExists_Faction_NuclearOption_SavedMission_MissionFaction__
+  name: EnsureFactionExists
+  nameWithType: Mission.EnsureFactionExists
+  fullName: NuclearOption.SavedMission.Mission.EnsureFactionExists
+- uid: Faction
+  commentId: T:Faction
+  isExternal: true
+  name: Faction
+  nameWithType: Faction
+  fullName: Faction
+- uid: NuclearOption.SavedMission.MissionFaction
+  commentId: T:NuclearOption.SavedMission.MissionFaction
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionFaction.html
+  name: MissionFaction
+  nameWithType: MissionFaction
+  fullName: NuclearOption.SavedMission.MissionFaction
+- uid: NuclearOption.SavedMission.Mission.GetFactionFromHq*
+  commentId: Overload:NuclearOption.SavedMission.Mission.GetFactionFromHq
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_GetFactionFromHq_FactionHQ_NuclearOption_SavedMission_MissionFaction__
+  name: GetFactionFromHq
+  nameWithType: Mission.GetFactionFromHq
+  fullName: NuclearOption.SavedMission.Mission.GetFactionFromHq
+- uid: FactionHQ
+  commentId: T:FactionHQ
+  isExternal: true
+  name: FactionHQ
+  nameWithType: FactionHQ
+  fullName: FactionHQ
+- uid: NuclearOption.SavedMission.Mission.TryGetFaction*
+  commentId: Overload:NuclearOption.SavedMission.Mission.TryGetFaction
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_TryGetFaction_System_String_NuclearOption_SavedMission_MissionFaction__
+  name: TryGetFaction
+  nameWithType: Mission.TryGetFaction
+  fullName: NuclearOption.SavedMission.Mission.TryGetFaction
+- uid: NuclearOption.SavedMission.Mission.TryGetSavedGroup*
+  commentId: Overload:NuclearOption.SavedMission.Mission.TryGetSavedGroup
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_TryGetSavedGroup_System_String_NuclearOption_SavedMission_SavedUnitGroup__
+  name: TryGetSavedGroup
+  nameWithType: Mission.TryGetSavedGroup
+  fullName: NuclearOption.SavedMission.Mission.TryGetSavedGroup
+- uid: NuclearOption.SavedMission.SavedUnitGroup
+  commentId: T:NuclearOption.SavedMission.SavedUnitGroup
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnitGroup.html
+  name: SavedUnitGroup
+  nameWithType: SavedUnitGroup
+  fullName: NuclearOption.SavedMission.SavedUnitGroup
+- uid: NuclearOption.SavedMission.Mission.SpawnCustomAirbase*
+  commentId: Overload:NuclearOption.SavedMission.Mission.SpawnCustomAirbase
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_SpawnCustomAirbase_NuclearOption_SavedMission_SavedAirbase_Mirage_ServerObjectManager_
+  name: SpawnCustomAirbase
+  nameWithType: Mission.SpawnCustomAirbase
+  fullName: NuclearOption.SavedMission.Mission.SpawnCustomAirbase
+- uid: NuclearOption.SavedMission.SavedAirbase
+  commentId: T:NuclearOption.SavedMission.SavedAirbase
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedAirbase.html
+  name: SavedAirbase
+  nameWithType: SavedAirbase
+  fullName: NuclearOption.SavedMission.SavedAirbase
+- uid: Mirage.ServerObjectManager
+  commentId: T:Mirage.ServerObjectManager
+  parent: Mirage
+  isExternal: true
+  name: ServerObjectManager
+  nameWithType: ServerObjectManager
+  fullName: Mirage.ServerObjectManager
+- uid: Airbase
+  commentId: T:Airbase
+  isExternal: true
+  name: Airbase
+  nameWithType: Airbase
+  fullName: Airbase
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NuclearOption.SavedMission.Mission.HasFullLoaded*
+  commentId: Overload:NuclearOption.SavedMission.Mission.HasFullLoaded
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html#NuclearOption_SavedMission_Mission_HasFullLoaded
+  name: HasFullLoaded
+  nameWithType: Mission.HasFullLoaded
+  fullName: NuclearOption.SavedMission.Mission.HasFullLoaded

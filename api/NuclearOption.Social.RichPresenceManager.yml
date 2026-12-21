@@ -1,0 +1,959 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Social.RichPresenceManager
+  commentId: T:NuclearOption.Social.RichPresenceManager
+  id: RichPresenceManager
+  parent: NuclearOption.Social
+  children:
+  - NuclearOption.Social.RichPresenceManager.#ctor
+  - NuclearOption.Social.RichPresenceManager.Awake
+  - NuclearOption.Social.RichPresenceManager.SetActivity(NuclearOption.Social.PresenceActivity)
+  - NuclearOption.Social.RichPresenceManager.SetAirbase(System.String,NuclearOption.Social.PresenceActivity)
+  - NuclearOption.Social.RichPresenceManager.SetAircraft(AircraftDefinition,NuclearOption.Social.PresenceActivity)
+  - NuclearOption.Social.RichPresenceManager.SetFaction(System.String,NuclearOption.Social.PresenceActivity)
+  - NuclearOption.Social.RichPresenceManager.SetIsHost(System.Boolean)
+  - NuclearOption.Social.RichPresenceManager.SetLobby(Steamworks.CSteamID)
+  - NuclearOption.Social.RichPresenceManager.SetMission(NuclearOption.SavedMission.Mission)
+  - NuclearOption.Social.RichPresenceManager.SetPlayerCount(System.Int32,System.Nullable{System.Int32})
+  - NuclearOption.Social.RichPresenceManager.SetState(GameState)
+  - NuclearOption.Social.RichPresenceManager.TriggerUpdate
+  langs:
+  - csharp
+  - vb
+  name: RichPresenceManager
+  nameWithType: RichPresenceManager
+  fullName: NuclearOption.Social.RichPresenceManager
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: 'public class RichPresenceManager : SceneSingleton<RichPresenceManager>'
+    content.vb: Public Class RichPresenceManager Inherits SceneSingleton(Of RichPresenceManager)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.Social.RichPresenceManager}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Social.RichPresenceManager.Awake
+  commentId: M:NuclearOption.Social.RichPresenceManager.Awake
+  id: Awake
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: RichPresenceManager.Awake()
+  fullName: NuclearOption.Social.RichPresenceManager.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.Social.RichPresenceManager}.Awake
+  overload: NuclearOption.Social.RichPresenceManager.Awake*
+- uid: NuclearOption.Social.RichPresenceManager.SetState(GameState)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetState(GameState)
+  id: SetState(GameState)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetState(GameState)
+  nameWithType: RichPresenceManager.SetState(GameState)
+  fullName: NuclearOption.Social.RichPresenceManager.SetState(GameState)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetState(GameState context)
+    parameters:
+    - id: context
+      type: GameState
+    content.vb: Public Shared Sub SetState(context As GameState)
+  overload: NuclearOption.Social.RichPresenceManager.SetState*
+- uid: NuclearOption.Social.RichPresenceManager.SetMission(NuclearOption.SavedMission.Mission)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetMission(NuclearOption.SavedMission.Mission)
+  id: SetMission(NuclearOption.SavedMission.Mission)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetMission(Mission)
+  nameWithType: RichPresenceManager.SetMission(Mission)
+  fullName: NuclearOption.Social.RichPresenceManager.SetMission(NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetMission(Mission mission)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Shared Sub SetMission(mission As Mission)
+  overload: NuclearOption.Social.RichPresenceManager.SetMission*
+- uid: NuclearOption.Social.RichPresenceManager.SetIsHost(System.Boolean)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetIsHost(System.Boolean)
+  id: SetIsHost(System.Boolean)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetIsHost(bool)
+  nameWithType: RichPresenceManager.SetIsHost(bool)
+  fullName: NuclearOption.Social.RichPresenceManager.SetIsHost(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetIsHost(bool isHost)
+    parameters:
+    - id: isHost
+      type: System.Boolean
+    content.vb: Public Shared Sub SetIsHost(isHost As Boolean)
+  overload: NuclearOption.Social.RichPresenceManager.SetIsHost*
+  nameWithType.vb: RichPresenceManager.SetIsHost(Boolean)
+  fullName.vb: NuclearOption.Social.RichPresenceManager.SetIsHost(Boolean)
+  name.vb: SetIsHost(Boolean)
+- uid: NuclearOption.Social.RichPresenceManager.SetActivity(NuclearOption.Social.PresenceActivity)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetActivity(NuclearOption.Social.PresenceActivity)
+  id: SetActivity(NuclearOption.Social.PresenceActivity)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetActivity(PresenceActivity)
+  nameWithType: RichPresenceManager.SetActivity(PresenceActivity)
+  fullName: NuclearOption.Social.RichPresenceManager.SetActivity(NuclearOption.Social.PresenceActivity)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetActivity(PresenceActivity activity)
+    parameters:
+    - id: activity
+      type: NuclearOption.Social.PresenceActivity
+    content.vb: Public Shared Sub SetActivity(activity As PresenceActivity)
+  overload: NuclearOption.Social.RichPresenceManager.SetActivity*
+- uid: NuclearOption.Social.RichPresenceManager.SetAircraft(AircraftDefinition,NuclearOption.Social.PresenceActivity)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetAircraft(AircraftDefinition,NuclearOption.Social.PresenceActivity)
+  id: SetAircraft(AircraftDefinition,NuclearOption.Social.PresenceActivity)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetAircraft(AircraftDefinition, PresenceActivity)
+  nameWithType: RichPresenceManager.SetAircraft(AircraftDefinition, PresenceActivity)
+  fullName: NuclearOption.Social.RichPresenceManager.SetAircraft(AircraftDefinition, NuclearOption.Social.PresenceActivity)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetAircraft(AircraftDefinition definition, PresenceActivity activity)
+    parameters:
+    - id: definition
+      type: AircraftDefinition
+    - id: activity
+      type: NuclearOption.Social.PresenceActivity
+    content.vb: Public Shared Sub SetAircraft(definition As AircraftDefinition, activity As PresenceActivity)
+  overload: NuclearOption.Social.RichPresenceManager.SetAircraft*
+- uid: NuclearOption.Social.RichPresenceManager.SetAirbase(System.String,NuclearOption.Social.PresenceActivity)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetAirbase(System.String,NuclearOption.Social.PresenceActivity)
+  id: SetAirbase(System.String,NuclearOption.Social.PresenceActivity)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetAirbase(string, PresenceActivity)
+  nameWithType: RichPresenceManager.SetAirbase(string, PresenceActivity)
+  fullName: NuclearOption.Social.RichPresenceManager.SetAirbase(string, NuclearOption.Social.PresenceActivity)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetAirbase(string airbase, PresenceActivity activity)
+    parameters:
+    - id: airbase
+      type: System.String
+    - id: activity
+      type: NuclearOption.Social.PresenceActivity
+    content.vb: Public Shared Sub SetAirbase(airbase As String, activity As PresenceActivity)
+  overload: NuclearOption.Social.RichPresenceManager.SetAirbase*
+  nameWithType.vb: RichPresenceManager.SetAirbase(String, PresenceActivity)
+  fullName.vb: NuclearOption.Social.RichPresenceManager.SetAirbase(String, NuclearOption.Social.PresenceActivity)
+  name.vb: SetAirbase(String, PresenceActivity)
+- uid: NuclearOption.Social.RichPresenceManager.SetFaction(System.String,NuclearOption.Social.PresenceActivity)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetFaction(System.String,NuclearOption.Social.PresenceActivity)
+  id: SetFaction(System.String,NuclearOption.Social.PresenceActivity)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetFaction(string, PresenceActivity)
+  nameWithType: RichPresenceManager.SetFaction(string, PresenceActivity)
+  fullName: NuclearOption.Social.RichPresenceManager.SetFaction(string, NuclearOption.Social.PresenceActivity)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetFaction(string faction, PresenceActivity activity)
+    parameters:
+    - id: faction
+      type: System.String
+    - id: activity
+      type: NuclearOption.Social.PresenceActivity
+    content.vb: Public Shared Sub SetFaction(faction As String, activity As PresenceActivity)
+  overload: NuclearOption.Social.RichPresenceManager.SetFaction*
+  nameWithType.vb: RichPresenceManager.SetFaction(String, PresenceActivity)
+  fullName.vb: NuclearOption.Social.RichPresenceManager.SetFaction(String, NuclearOption.Social.PresenceActivity)
+  name.vb: SetFaction(String, PresenceActivity)
+- uid: NuclearOption.Social.RichPresenceManager.SetLobby(Steamworks.CSteamID)
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetLobby(Steamworks.CSteamID)
+  id: SetLobby(Steamworks.CSteamID)
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetLobby(CSteamID)
+  nameWithType: RichPresenceManager.SetLobby(CSteamID)
+  fullName: NuclearOption.Social.RichPresenceManager.SetLobby(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetLobby(CSteamID partyId)
+    parameters:
+    - id: partyId
+      type: Steamworks.CSteamID
+    content.vb: Public Shared Sub SetLobby(partyId As CSteamID)
+  overload: NuclearOption.Social.RichPresenceManager.SetLobby*
+- uid: NuclearOption.Social.RichPresenceManager.SetPlayerCount(System.Int32,System.Nullable{System.Int32})
+  commentId: M:NuclearOption.Social.RichPresenceManager.SetPlayerCount(System.Int32,System.Nullable{System.Int32})
+  id: SetPlayerCount(System.Int32,System.Nullable{System.Int32})
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: SetPlayerCount(int, int?)
+  nameWithType: RichPresenceManager.SetPlayerCount(int, int?)
+  fullName: NuclearOption.Social.RichPresenceManager.SetPlayerCount(int, int?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void SetPlayerCount(int current, int? max = null)
+    parameters:
+    - id: current
+      type: System.Int32
+    - id: max
+      type: System.Nullable{System.Int32}
+    content.vb: Public Shared Sub SetPlayerCount(current As Integer, max As Integer? = Nothing)
+  overload: NuclearOption.Social.RichPresenceManager.SetPlayerCount*
+  nameWithType.vb: RichPresenceManager.SetPlayerCount(Integer, Integer?)
+  fullName.vb: NuclearOption.Social.RichPresenceManager.SetPlayerCount(Integer, Integer?)
+  name.vb: SetPlayerCount(Integer, Integer?)
+- uid: NuclearOption.Social.RichPresenceManager.TriggerUpdate
+  commentId: M:NuclearOption.Social.RichPresenceManager.TriggerUpdate
+  id: TriggerUpdate
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: TriggerUpdate()
+  nameWithType: RichPresenceManager.TriggerUpdate()
+  fullName: NuclearOption.Social.RichPresenceManager.TriggerUpdate()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public static void TriggerUpdate()
+    content.vb: Public Shared Sub TriggerUpdate()
+  overload: NuclearOption.Social.RichPresenceManager.TriggerUpdate*
+- uid: NuclearOption.Social.RichPresenceManager.#ctor
+  commentId: M:NuclearOption.Social.RichPresenceManager.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Social.RichPresenceManager
+  langs:
+  - csharp
+  - vb
+  name: RichPresenceManager()
+  nameWithType: RichPresenceManager.RichPresenceManager()
+  fullName: NuclearOption.Social.RichPresenceManager.RichPresenceManager()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Social
+  syntax:
+    content: public RichPresenceManager()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Social.RichPresenceManager.#ctor*
+  nameWithType.vb: RichPresenceManager.New()
+  fullName.vb: NuclearOption.Social.RichPresenceManager.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.Social
+  commentId: N:NuclearOption.Social
+  isExternal: true
+  name: NuclearOption.Social
+  nameWithType: NuclearOption.Social
+  fullName: NuclearOption.Social
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Social
+    name: Social
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Social
+    name: Social
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.Social.RichPresenceManager}
+  commentId: T:SceneSingleton{NuclearOption.Social.RichPresenceManager}
+  definition: SceneSingleton`1
+  href: NuclearOption.Social.RichPresenceManager.html
+  name: SceneSingleton<RichPresenceManager>
+  nameWithType: SceneSingleton<RichPresenceManager>
+  fullName: SceneSingleton<NuclearOption.Social.RichPresenceManager>
+  nameWithType.vb: SceneSingleton(Of RichPresenceManager)
+  fullName.vb: SceneSingleton(Of NuclearOption.Social.RichPresenceManager)
+  name.vb: SceneSingleton(Of RichPresenceManager)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Social.RichPresenceManager
+    name: RichPresenceManager
+    isExternal: true
+    href: NuclearOption.Social.RichPresenceManager.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Social.RichPresenceManager
+    name: RichPresenceManager
+    isExternal: true
+    href: NuclearOption.Social.RichPresenceManager.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: SceneSingleton{NuclearOption.Social.RichPresenceManager}.Awake
+  commentId: M:SceneSingleton{NuclearOption.Social.RichPresenceManager}.Awake
+  parent: SceneSingleton{NuclearOption.Social.RichPresenceManager}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<RichPresenceManager>.Awake()
+  fullName: SceneSingleton<NuclearOption.Social.RichPresenceManager>.Awake()
+  nameWithType.vb: SceneSingleton(Of RichPresenceManager).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.Social.RichPresenceManager).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.Social.RichPresenceManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.Social.RichPresenceManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Social.RichPresenceManager.Awake*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.Awake
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_Awake
+  name: Awake
+  nameWithType: RichPresenceManager.Awake
+  fullName: NuclearOption.Social.RichPresenceManager.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Social.RichPresenceManager.SetState*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetState
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetState_GameState_
+  name: SetState
+  nameWithType: RichPresenceManager.SetState
+  fullName: NuclearOption.Social.RichPresenceManager.SetState
+- uid: GameState
+  commentId: T:GameState
+  isExternal: true
+  name: GameState
+  nameWithType: GameState
+  fullName: GameState
+- uid: NuclearOption.Social.RichPresenceManager.SetMission*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetMission
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetMission_NuclearOption_SavedMission_Mission_
+  name: SetMission
+  nameWithType: RichPresenceManager.SetMission
+  fullName: NuclearOption.Social.RichPresenceManager.SetMission
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.Social.RichPresenceManager.SetIsHost*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetIsHost
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetIsHost_System_Boolean_
+  name: SetIsHost
+  nameWithType: RichPresenceManager.SetIsHost
+  fullName: NuclearOption.Social.RichPresenceManager.SetIsHost
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Social.RichPresenceManager.SetActivity*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetActivity
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetActivity_NuclearOption_Social_PresenceActivity_
+  name: SetActivity
+  nameWithType: RichPresenceManager.SetActivity
+  fullName: NuclearOption.Social.RichPresenceManager.SetActivity
+- uid: NuclearOption.Social.PresenceActivity
+  commentId: T:NuclearOption.Social.PresenceActivity
+  parent: NuclearOption.Social
+  isExternal: true
+  href: NuclearOption.Social.PresenceActivity.html
+  name: PresenceActivity
+  nameWithType: PresenceActivity
+  fullName: NuclearOption.Social.PresenceActivity
+- uid: NuclearOption.Social.RichPresenceManager.SetAircraft*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetAircraft
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetAircraft_AircraftDefinition_NuclearOption_Social_PresenceActivity_
+  name: SetAircraft
+  nameWithType: RichPresenceManager.SetAircraft
+  fullName: NuclearOption.Social.RichPresenceManager.SetAircraft
+- uid: AircraftDefinition
+  commentId: T:AircraftDefinition
+  isExternal: true
+  name: AircraftDefinition
+  nameWithType: AircraftDefinition
+  fullName: AircraftDefinition
+- uid: NuclearOption.Social.RichPresenceManager.SetAirbase*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetAirbase
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetAirbase_System_String_NuclearOption_Social_PresenceActivity_
+  name: SetAirbase
+  nameWithType: RichPresenceManager.SetAirbase
+  fullName: NuclearOption.Social.RichPresenceManager.SetAirbase
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Social.RichPresenceManager.SetFaction*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetFaction
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetFaction_System_String_NuclearOption_Social_PresenceActivity_
+  name: SetFaction
+  nameWithType: RichPresenceManager.SetFaction
+  fullName: NuclearOption.Social.RichPresenceManager.SetFaction
+- uid: NuclearOption.Social.RichPresenceManager.SetLobby*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetLobby
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetLobby_Steamworks_CSteamID_
+  name: SetLobby
+  nameWithType: RichPresenceManager.SetLobby
+  fullName: NuclearOption.Social.RichPresenceManager.SetLobby
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.Social.RichPresenceManager.SetPlayerCount*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.SetPlayerCount
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_SetPlayerCount_System_Int32_System_Nullable_System_Int32__
+  name: SetPlayerCount
+  nameWithType: RichPresenceManager.SetPlayerCount
+  fullName: NuclearOption.Social.RichPresenceManager.SetPlayerCount
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Social.RichPresenceManager.TriggerUpdate*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.TriggerUpdate
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager_TriggerUpdate
+  name: TriggerUpdate
+  nameWithType: RichPresenceManager.TriggerUpdate
+  fullName: NuclearOption.Social.RichPresenceManager.TriggerUpdate
+- uid: NuclearOption.Social.RichPresenceManager.#ctor*
+  commentId: Overload:NuclearOption.Social.RichPresenceManager.#ctor
+  isExternal: true
+  href: NuclearOption.Social.RichPresenceManager.html#NuclearOption_Social_RichPresenceManager__ctor
+  name: RichPresenceManager
+  nameWithType: RichPresenceManager.RichPresenceManager
+  fullName: NuclearOption.Social.RichPresenceManager.RichPresenceManager
+  nameWithType.vb: RichPresenceManager.New
+  fullName.vb: NuclearOption.Social.RichPresenceManager.New
+  name.vb: New

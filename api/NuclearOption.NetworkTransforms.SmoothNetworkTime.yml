@@ -1,0 +1,375 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  commentId: T:NuclearOption.NetworkTransforms.SmoothNetworkTime
+  id: SmoothNetworkTime
+  parent: NuclearOption.NetworkTransforms
+  children:
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.#ctor
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale(System.Double,System.Double@,Mirage.ExponentialMovingAverage,System.Single,System.Single@,System.Boolean@)
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset(System.Single)
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage(System.Double,System.Double,System.Single,System.Boolean@)
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues(System.Double,System.Double)
+  - NuclearOption.NetworkTransforms.SmoothNetworkTime.Update(System.Single)
+  langs:
+  - csharp
+  - vb
+  name: SmoothNetworkTime
+  nameWithType: SmoothNetworkTime
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public class SmoothNetworkTime
+    content.vb: Public Class SmoothNetworkTime
+  inheritance:
+  - System.Object
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset(System.Single)
+  commentId: M:NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset(System.Single)
+  id: GetExtrapolationOffset(System.Single)
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: GetExtrapolationOffset(float)
+  nameWithType: SmoothNetworkTime.GetExtrapolationOffset(float)
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public double GetExtrapolationOffset(float max = 3.4028235E+38)
+    parameters:
+    - id: max
+      type: System.Single
+    return:
+      type: System.Double
+    content.vb: Public Function GetExtrapolationOffset(max As Single = 3.4028235E+38) As Double
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset*
+  nameWithType.vb: SmoothNetworkTime.GetExtrapolationOffset(Single)
+  fullName.vb: NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset(Single)
+  name.vb: GetExtrapolationOffset(Single)
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.#ctor
+  commentId: M:NuclearOption.NetworkTransforms.SmoothNetworkTime.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: SmoothNetworkTime()
+  nameWithType: SmoothNetworkTime.SmoothNetworkTime()
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.SmoothNetworkTime()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public SmoothNetworkTime()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.#ctor*
+  nameWithType.vb: SmoothNetworkTime.New()
+  fullName.vb: NuclearOption.NetworkTransforms.SmoothNetworkTime.New()
+  name.vb: New()
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.Update(System.Single)
+  commentId: M:NuclearOption.NetworkTransforms.SmoothNetworkTime.Update(System.Single)
+  id: Update(System.Single)
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: Update(float)
+  nameWithType: SmoothNetworkTime.Update(float)
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.Update(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public void Update(float deltaTime)
+    parameters:
+    - id: deltaTime
+      type: System.Single
+    content.vb: Public Sub Update(deltaTime As Single)
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.Update*
+  nameWithType.vb: SmoothNetworkTime.Update(Single)
+  fullName.vb: NuclearOption.NetworkTransforms.SmoothNetworkTime.Update(Single)
+  name.vb: Update(Single)
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues(System.Double,System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues(System.Double,System.Double)
+  id: ResetValues(System.Double,System.Double)
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: ResetValues(double, double)
+  nameWithType: SmoothNetworkTime.ResetValues(double, double)
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues(double, double)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public void ResetValues(double targetTime, double extrapolationOffset)
+    parameters:
+    - id: targetTime
+      type: System.Double
+    - id: extrapolationOffset
+      type: System.Double
+    content.vb: Public Sub ResetValues(targetTime As Double, extrapolationOffset As Double)
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues*
+  nameWithType.vb: SmoothNetworkTime.ResetValues(Double, Double)
+  fullName.vb: NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues(Double, Double)
+  name.vb: ResetValues(Double, Double)
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage(System.Double,System.Double,System.Single,System.Boolean@)
+  commentId: M:NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage(System.Double,System.Double,System.Single,System.Boolean@)
+  id: OnMessage(System.Double,System.Double,System.Single,System.Boolean@)
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: OnMessage(double, double, float, out bool)
+  nameWithType: SmoothNetworkTime.OnMessage(double, double, float, out bool)
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage(double, double, float, out bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public void OnMessage(double targetTime, double extrapolationOffset, float snapThreshold, out bool snap)
+    parameters:
+    - id: targetTime
+      type: System.Double
+    - id: extrapolationOffset
+      type: System.Double
+    - id: snapThreshold
+      type: System.Single
+    - id: snap
+      type: System.Boolean
+    content.vb: Public Sub OnMessage(targetTime As Double, extrapolationOffset As Double, snapThreshold As Single, snap As Boolean)
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage*
+  nameWithType.vb: SmoothNetworkTime.OnMessage(Double, Double, Single, Boolean)
+  fullName.vb: NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage(Double, Double, Single, Boolean)
+  name.vb: OnMessage(Double, Double, Single, Boolean)
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale(System.Double,System.Double@,Mirage.ExponentialMovingAverage,System.Single,System.Single@,System.Boolean@)
+  commentId: M:NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale(System.Double,System.Double@,Mirage.ExponentialMovingAverage,System.Single,System.Single@,System.Boolean@)
+  id: AdjustTimeScale(System.Double,System.Double@,Mirage.ExponentialMovingAverage,System.Single,System.Single@,System.Boolean@)
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: AdjustTimeScale(double, ref double, ExponentialMovingAverage, float, out float, out bool)
+  nameWithType: SmoothNetworkTime.AdjustTimeScale(double, ref double, ExponentialMovingAverage, float, out float, out bool)
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale(double, ref double, Mirage.ExponentialMovingAverage, float, out float, out bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public static void AdjustTimeScale(double target, ref double current, ExponentialMovingAverage diffAvg, float snapThreshold, out float timescale, out bool snap)
+    parameters:
+    - id: target
+      type: System.Double
+    - id: current
+      type: System.Double
+    - id: diffAvg
+      type: Mirage.ExponentialMovingAverage
+    - id: snapThreshold
+      type: System.Single
+    - id: timescale
+      type: System.Single
+    - id: snap
+      type: System.Boolean
+    content.vb: Public Shared Sub AdjustTimeScale(target As Double, current As Double, diffAvg As ExponentialMovingAverage, snapThreshold As Single, timescale As Single, snap As Boolean)
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale*
+  nameWithType.vb: SmoothNetworkTime.AdjustTimeScale(Double, Double, ExponentialMovingAverage, Single, Single, Boolean)
+  fullName.vb: NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale(Double, Double, Mirage.ExponentialMovingAverage, Single, Single, Boolean)
+  name.vb: AdjustTimeScale(Double, Double, ExponentialMovingAverage, Single, Single, Boolean)
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped
+  commentId: P:NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped
+  id: ExtrapolationOffsetUnclamped
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: ExtrapolationOffsetUnclamped
+  nameWithType: SmoothNetworkTime.ExtrapolationOffsetUnclamped
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public double ExtrapolationOffsetUnclamped { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public ReadOnly Property ExtrapolationOffsetUnclamped As Double
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped*
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime
+  commentId: P:NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime
+  id: InterpolationTime
+  parent: NuclearOption.NetworkTransforms.SmoothNetworkTime
+  langs:
+  - csharp
+  - vb
+  name: InterpolationTime
+  nameWithType: SmoothNetworkTime.InterpolationTime
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public double InterpolationTime { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public ReadOnly Property InterpolationTime As Double
+  overload: NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime*
+references:
+- uid: NuclearOption.NetworkTransforms
+  commentId: N:NuclearOption.NetworkTransforms
+  isExternal: true
+  name: NuclearOption.NetworkTransforms
+  nameWithType: NuclearOption.NetworkTransforms
+  fullName: NuclearOption.NetworkTransforms
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime_GetExtrapolationOffset_System_Single_
+  name: GetExtrapolationOffset
+  nameWithType: SmoothNetworkTime.GetExtrapolationOffset
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.GetExtrapolationOffset
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.#ctor*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.#ctor
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime__ctor
+  name: SmoothNetworkTime
+  nameWithType: SmoothNetworkTime.SmoothNetworkTime
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.SmoothNetworkTime
+  nameWithType.vb: SmoothNetworkTime.New
+  fullName.vb: NuclearOption.NetworkTransforms.SmoothNetworkTime.New
+  name.vb: New
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.Update*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.Update
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime_Update_System_Single_
+  name: Update
+  nameWithType: SmoothNetworkTime.Update
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.Update
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime_ResetValues_System_Double_System_Double_
+  name: ResetValues
+  nameWithType: SmoothNetworkTime.ResetValues
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.ResetValues
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime_OnMessage_System_Double_System_Double_System_Single_System_Boolean__
+  name: OnMessage
+  nameWithType: SmoothNetworkTime.OnMessage
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.OnMessage
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime_AdjustTimeScale_System_Double_System_Double__Mirage_ExponentialMovingAverage_System_Single_System_Single__System_Boolean__
+  name: AdjustTimeScale
+  nameWithType: SmoothNetworkTime.AdjustTimeScale
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.AdjustTimeScale
+- uid: Mirage.ExponentialMovingAverage
+  commentId: T:Mirage.ExponentialMovingAverage
+  parent: Mirage
+  isExternal: true
+  name: ExponentialMovingAverage
+  nameWithType: ExponentialMovingAverage
+  fullName: Mirage.ExponentialMovingAverage
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime_ExtrapolationOffsetUnclamped
+  name: ExtrapolationOffsetUnclamped
+  nameWithType: SmoothNetworkTime.ExtrapolationOffsetUnclamped
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.ExtrapolationOffsetUnclamped
+- uid: NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime*
+  commentId: Overload:NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SmoothNetworkTime.html#NuclearOption_NetworkTransforms_SmoothNetworkTime_InterpolationTime
+  name: InterpolationTime
+  nameWithType: SmoothNetworkTime.InterpolationTime
+  fullName: NuclearOption.NetworkTransforms.SmoothNetworkTime.InterpolationTime

@@ -1,0 +1,226 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  commentId: T:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  id: ChatAutocompleteEngine.CommandSuggestion
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.Command
+  - NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand(NuclearOption.Chat.ChatCommandDescriptor)
+  - NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory(NuclearOption.Chat.ChatHistoryEntry)
+  - NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.History
+  - NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.IsHistory
+  langs:
+  - csharp
+  - vb
+  name: ChatAutocompleteEngine.CommandSuggestion
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly struct ChatAutocompleteEngine.CommandSuggestion
+    content.vb: Public Structure ChatAutocompleteEngine.CommandSuggestion
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.Command
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.Command
+  id: Command
+  parent: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  langs:
+  - csharp
+  - vb
+  name: Command
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion.Command
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.Command
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly ChatCommandDescriptor Command
+    return:
+      type: NuclearOption.Chat.ChatCommandDescriptor
+    content.vb: Public ReadOnly Command As ChatCommandDescriptor
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.IsHistory
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.IsHistory
+  id: IsHistory
+  parent: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  langs:
+  - csharp
+  - vb
+  name: IsHistory
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion.IsHistory
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.IsHistory
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly bool IsHistory
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly IsHistory As Boolean
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.History
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.History
+  id: History
+  parent: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  langs:
+  - csharp
+  - vb
+  name: History
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion.History
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.History
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly ChatHistoryEntry History
+    return:
+      type: NuclearOption.Chat.ChatHistoryEntry
+    content.vb: Public ReadOnly History As ChatHistoryEntry
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand(NuclearOption.Chat.ChatCommandDescriptor)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand(NuclearOption.Chat.ChatCommandDescriptor)
+  id: FromCommand(NuclearOption.Chat.ChatCommandDescriptor)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  langs:
+  - csharp
+  - vb
+  name: FromCommand(ChatCommandDescriptor)
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion.FromCommand(ChatCommandDescriptor)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand(NuclearOption.Chat.ChatCommandDescriptor)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static ChatAutocompleteEngine.CommandSuggestion FromCommand(ChatCommandDescriptor command)
+    parameters:
+    - id: command
+      type: NuclearOption.Chat.ChatCommandDescriptor
+    return:
+      type: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+    content.vb: Public Shared Function FromCommand(command As ChatCommandDescriptor) As ChatAutocompleteEngine.CommandSuggestion
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory(NuclearOption.Chat.ChatHistoryEntry)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory(NuclearOption.Chat.ChatHistoryEntry)
+  id: FromHistory(NuclearOption.Chat.ChatHistoryEntry)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  langs:
+  - csharp
+  - vb
+  name: FromHistory(ChatHistoryEntry)
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion.FromHistory(ChatHistoryEntry)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory(NuclearOption.Chat.ChatHistoryEntry)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static ChatAutocompleteEngine.CommandSuggestion FromHistory(ChatHistoryEntry entry)
+    parameters:
+    - id: entry
+      type: NuclearOption.Chat.ChatHistoryEntry
+    return:
+      type: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+    content.vb: Public Shared Function FromHistory(entry As ChatHistoryEntry) As ChatAutocompleteEngine.CommandSuggestion
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory*
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: NuclearOption.Chat.ChatCommandDescriptor
+  commentId: T:NuclearOption.Chat.ChatCommandDescriptor
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandDescriptor.html
+  name: ChatCommandDescriptor
+  nameWithType: ChatCommandDescriptor
+  fullName: NuclearOption.Chat.ChatCommandDescriptor
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Chat.ChatHistoryEntry
+  commentId: T:NuclearOption.Chat.ChatHistoryEntry
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatHistoryEntry.html
+  name: ChatHistoryEntry
+  nameWithType: ChatHistoryEntry
+  fullName: NuclearOption.Chat.ChatHistoryEntry
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.html#NuclearOption_Chat_ChatAutocompleteEngine_CommandSuggestion_FromCommand_NuclearOption_Chat_ChatCommandDescriptor_
+  name: FromCommand
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion.FromCommand
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromCommand
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  commentId: T:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  name: ChatAutocompleteEngine.CommandSuggestion
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+  spec.csharp:
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine
+    name: ChatAutocompleteEngine
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  - name: .
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+    name: CommandSuggestion
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.html
+  spec.vb:
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine
+    name: ChatAutocompleteEngine
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  - name: .
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+    name: CommandSuggestion
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.html
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.html#NuclearOption_Chat_ChatAutocompleteEngine_CommandSuggestion_FromHistory_NuclearOption_Chat_ChatHistoryEntry_
+  name: FromHistory
+  nameWithType: ChatAutocompleteEngine.CommandSuggestion.FromHistory
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.FromHistory

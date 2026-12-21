@@ -1,0 +1,1190 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  commentId: T:NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  id: CompleteOrderList`1
+  parent: NuclearOption.SavedMission.Objectives
+  children:
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.#ctor(System.Collections.Generic.List{`0},NuclearOption.SavedMission.CompleteOrder,System.Single,System.Action)
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ForeachNotComplete(System.Action{`0})
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.GetCompletePercent
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkCompleted(NuclearOption.SavedMission.Objectives.CompleteOrderList{`0}.CheckItem)
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkedComplete
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ToCheck
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateNetworkList
+  - NuclearOption.SavedMission.Objectives.CompleteOrderList`1.WriteNetworkData(System.Collections.Generic.List{System.Int32})
+  langs:
+  - csharp
+  - vb
+  name: CompleteOrderList<T>
+  nameWithType: CompleteOrderList<T>
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  syntax:
+    content: 'public class CompleteOrderList<T> : IObjectiveList<T>'
+    typeParameters:
+    - id: T
+    content.vb: Public Class CompleteOrderList(Of T) Implements IObjectiveList(Of T)
+  inheritance:
+  - System.Object
+  implements:
+  - NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}
+  nameWithType.vb: CompleteOrderList(Of T)
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T)
+  name.vb: CompleteOrderList(Of T)
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ToCheck
+  commentId: F:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ToCheck
+  id: ToCheck
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: ToCheck
+  nameWithType: CompleteOrderList<T>.ToCheck
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.ToCheck
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  syntax:
+    content: public readonly List<CompleteOrderList<T>.CheckItem> ToCheck
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem}
+    content.vb: Public ReadOnly ToCheck As List(Of CompleteOrderList(Of T).CheckItem)
+  nameWithType.vb: CompleteOrderList(Of T).ToCheck
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).ToCheck
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.#ctor(System.Collections.Generic.List{`0},NuclearOption.SavedMission.CompleteOrder,System.Single,System.Action)
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.#ctor(System.Collections.Generic.List{`0},NuclearOption.SavedMission.CompleteOrder,System.Single,System.Action)
+  id: '#ctor(System.Collections.Generic.List{`0},NuclearOption.SavedMission.CompleteOrder,System.Single,System.Action)'
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: CompleteOrderList(List<T>, CompleteOrder, float, Action)
+  nameWithType: CompleteOrderList<T>.CompleteOrderList(List<T>, CompleteOrder, float, Action)
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.CompleteOrderList(System.Collections.Generic.List<T>, NuclearOption.SavedMission.CompleteOrder, float, System.Action)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  syntax:
+    content: public CompleteOrderList(List<T> allItems, CompleteOrder completeOrder, float completeSomePercent, Action itemCompleted)
+    parameters:
+    - id: allItems
+      type: System.Collections.Generic.List{{T}}
+    - id: completeOrder
+      type: NuclearOption.SavedMission.CompleteOrder
+    - id: completeSomePercent
+      type: System.Single
+    - id: itemCompleted
+      type: System.Action
+    content.vb: Public Sub New(allItems As List(Of T), completeOrder As CompleteOrder, completeSomePercent As Single, itemCompleted As Action)
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.#ctor*
+  nameWithType.vb: CompleteOrderList(Of T).New(List(Of T), CompleteOrder, Single, Action)
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).New(System.Collections.Generic.List(Of T), NuclearOption.SavedMission.CompleteOrder, Single, System.Action)
+  name.vb: New(List(Of T), CompleteOrder, Single, Action)
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.GetCompletePercent
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.GetCompletePercent
+  id: GetCompletePercent
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: GetCompletePercent()
+  nameWithType: CompleteOrderList<T>.GetCompletePercent()
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.GetCompletePercent()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  example: []
+  syntax:
+    content: public float GetCompletePercent()
+    return:
+      type: System.Single
+    content.vb: Public Function GetCompletePercent() As Single
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.GetCompletePercent*
+  implements:
+  - NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.GetCompletePercent
+  nameWithType.vb: CompleteOrderList(Of T).GetCompletePercent()
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).GetCompletePercent()
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateNetworkList
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateNetworkList
+  id: UpdateNetworkList
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: UpdateNetworkList()
+  nameWithType: CompleteOrderList<T>.UpdateNetworkList()
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.UpdateNetworkList()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  example: []
+  syntax:
+    content: public List<int> UpdateNetworkList()
+    return:
+      type: System.Collections.Generic.List{System.Int32}
+    content.vb: Public Function UpdateNetworkList() As List(Of Integer)
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateNetworkList*
+  implements:
+  - NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.UpdateNetworkList
+  nameWithType.vb: CompleteOrderList(Of T).UpdateNetworkList()
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).UpdateNetworkList()
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.WriteNetworkData(System.Collections.Generic.List{System.Int32})
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.WriteNetworkData(System.Collections.Generic.List{System.Int32})
+  id: WriteNetworkData(System.Collections.Generic.List{System.Int32})
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: WriteNetworkData(List<int>)
+  nameWithType: CompleteOrderList<T>.WriteNetworkData(List<int>)
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.WriteNetworkData(System.Collections.Generic.List<int>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  syntax:
+    content: public void WriteNetworkData(List<int> data)
+    parameters:
+    - id: data
+      type: System.Collections.Generic.List{System.Int32}
+    content.vb: Public Sub WriteNetworkData(data As List(Of Integer))
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.WriteNetworkData*
+  nameWithType.vb: CompleteOrderList(Of T).WriteNetworkData(List(Of Integer))
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).WriteNetworkData(System.Collections.Generic.List(Of Integer))
+  name.vb: WriteNetworkData(List(Of Integer))
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  id: ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: ReadNetworkData(List<int>)
+  nameWithType: CompleteOrderList<T>.ReadNetworkData(List<int>)
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.ReadNetworkData(System.Collections.Generic.List<int>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  example: []
+  syntax:
+    content: public void ReadNetworkData(List<int> data)
+    parameters:
+    - id: data
+      type: System.Collections.Generic.List{System.Int32}
+    content.vb: Public Sub ReadNetworkData(data As List(Of Integer))
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ReadNetworkData*
+  implements:
+  - NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  nameWithType.vb: CompleteOrderList(Of T).ReadNetworkData(List(Of Integer))
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).ReadNetworkData(System.Collections.Generic.List(Of Integer))
+  name.vb: ReadNetworkData(List(Of Integer))
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  id: UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: UpdateAndCheck(CheckCallback<T>)
+  nameWithType: CompleteOrderList<T>.UpdateAndCheck(CheckCallback<T>)
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  example: []
+  syntax:
+    content: public bool UpdateAndCheck(CheckCallback<T> check)
+    parameters:
+    - id: check
+      type: NuclearOption.SavedMission.Objectives.CheckCallback{{T}}
+    return:
+      type: System.Boolean
+    content.vb: Public Function UpdateAndCheck(check As CheckCallback(Of T)) As Boolean
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateAndCheck*
+  implements:
+  - NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{{T}})
+  nameWithType.vb: CompleteOrderList(Of T).UpdateAndCheck(CheckCallback(Of T))
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback(Of T))
+  name.vb: UpdateAndCheck(CheckCallback(Of T))
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkCompleted(NuclearOption.SavedMission.Objectives.CompleteOrderList{`0}.CheckItem)
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkCompleted(NuclearOption.SavedMission.Objectives.CompleteOrderList{`0}.CheckItem)
+  id: MarkCompleted(NuclearOption.SavedMission.Objectives.CompleteOrderList{`0}.CheckItem)
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: MarkCompleted(CheckItem)
+  nameWithType: CompleteOrderList<T>.MarkCompleted(CompleteOrderList<T>.CheckItem)
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.MarkCompleted(NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.CheckItem)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  syntax:
+    content: public void MarkCompleted(CompleteOrderList<T>.CheckItem toCheck)
+    parameters:
+    - id: toCheck
+      type: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem
+    content.vb: Public Sub MarkCompleted(toCheck As CompleteOrderList(Of T).CheckItem)
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkCompleted*
+  nameWithType.vb: CompleteOrderList(Of T).MarkCompleted(CompleteOrderList(Of T).CheckItem)
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).MarkCompleted(NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).CheckItem)
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ForeachNotComplete(System.Action{`0})
+  commentId: M:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ForeachNotComplete(System.Action{`0})
+  id: ForeachNotComplete(System.Action{`0})
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: ForeachNotComplete(Action<T>)
+  nameWithType: CompleteOrderList<T>.ForeachNotComplete(Action<T>)
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.ForeachNotComplete(System.Action<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  example: []
+  syntax:
+    content: public void ForeachNotComplete(Action<T> callback)
+    parameters:
+    - id: callback
+      type: System.Action{{T}}
+    content.vb: Public Sub ForeachNotComplete(callback As Action(Of T))
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ForeachNotComplete*
+  implements:
+  - NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.ForeachNotComplete(System.Action{{T}})
+  nameWithType.vb: CompleteOrderList(Of T).ForeachNotComplete(Action(Of T))
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).ForeachNotComplete(System.Action(Of T))
+  name.vb: ForeachNotComplete(Action(Of T))
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkedComplete
+  commentId: P:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkedComplete
+  id: MarkedComplete
+  parent: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+  langs:
+  - csharp
+  - vb
+  name: MarkedComplete
+  nameWithType: CompleteOrderList<T>.MarkedComplete
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.MarkedComplete
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.Objectives
+  syntax:
+    content: public bool MarkedComplete { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property MarkedComplete As Boolean
+  overload: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkedComplete*
+  nameWithType.vb: CompleteOrderList(Of T).MarkedComplete
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).MarkedComplete
+references:
+- uid: NuclearOption.SavedMission.Objectives
+  commentId: N:NuclearOption.SavedMission.Objectives
+  isExternal: true
+  name: NuclearOption.SavedMission.Objectives
+  nameWithType: NuclearOption.SavedMission.Objectives
+  fullName: NuclearOption.SavedMission.Objectives
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission.Objectives
+    name: Objectives
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission.Objectives
+    name: Objectives
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}
+  commentId: T:NuclearOption.SavedMission.Objectives.IObjectiveList{`0}
+  parent: NuclearOption.SavedMission.Objectives
+  definition: NuclearOption.SavedMission.Objectives.IObjectiveList`1
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html
+  name: IObjectiveList<T>
+  nameWithType: IObjectiveList<T>
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>
+  nameWithType.vb: IObjectiveList(Of T)
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T)
+  name.vb: IObjectiveList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1
+    name: IObjectiveList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1
+    name: IObjectiveList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1
+  commentId: T:NuclearOption.SavedMission.Objectives.IObjectiveList`1
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html
+  name: IObjectiveList<T>
+  nameWithType: IObjectiveList<T>
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>
+  nameWithType.vb: IObjectiveList(Of T)
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T)
+  name.vb: IObjectiveList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1
+    name: IObjectiveList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1
+    name: IObjectiveList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html
+  name: List<CompleteOrderList<T>.CheckItem>
+  nameWithType: List<CompleteOrderList<T>.CheckItem>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.CheckItem>
+  nameWithType.vb: List(Of CompleteOrderList(Of T).CheckItem)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).CheckItem)
+  name.vb: List(Of CompleteOrderList(Of T).CheckItem)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+    name: CompleteOrderList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: .
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem
+    name: CheckItem
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.CheckItem.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+    name: CompleteOrderList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: .
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem
+    name: CheckItem
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.CheckItem.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1__ctor_System_Collections_Generic_List__0__NuclearOption_SavedMission_CompleteOrder_System_Single_System_Action_
+  name: CompleteOrderList
+  nameWithType: CompleteOrderList<T>.CompleteOrderList
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.CompleteOrderList
+  nameWithType.vb: CompleteOrderList(Of T).New
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).New
+  name.vb: New
+- uid: System.Collections.Generic.List{{T}}
+  commentId: T:System.Collections.Generic.List{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.CompleteOrder
+  commentId: T:NuclearOption.SavedMission.CompleteOrder
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.CompleteOrder.html
+  name: CompleteOrder
+  nameWithType: CompleteOrder
+  fullName: NuclearOption.SavedMission.CompleteOrder
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Action
+  commentId: T:System.Action
+  parent: System
+  isExternal: true
+  name: Action
+  nameWithType: Action
+  fullName: System.Action
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.GetCompletePercent*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.GetCompletePercent
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_GetCompletePercent
+  name: GetCompletePercent
+  nameWithType: CompleteOrderList<T>.GetCompletePercent
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.GetCompletePercent
+  nameWithType.vb: CompleteOrderList(Of T).GetCompletePercent
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).GetCompletePercent
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.GetCompletePercent
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.GetCompletePercent
+  parent: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}
+  definition: NuclearOption.SavedMission.Objectives.IObjectiveList`1.GetCompletePercent
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_GetCompletePercent
+  name: GetCompletePercent()
+  nameWithType: IObjectiveList<T>.GetCompletePercent()
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.GetCompletePercent()
+  nameWithType.vb: IObjectiveList(Of T).GetCompletePercent()
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).GetCompletePercent()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.GetCompletePercent
+    name: GetCompletePercent
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_GetCompletePercent
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.GetCompletePercent
+    name: GetCompletePercent
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_GetCompletePercent
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.GetCompletePercent
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList`1.GetCompletePercent
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_GetCompletePercent
+  name: GetCompletePercent()
+  nameWithType: IObjectiveList<T>.GetCompletePercent()
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.GetCompletePercent()
+  nameWithType.vb: IObjectiveList(Of T).GetCompletePercent()
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).GetCompletePercent()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.GetCompletePercent
+    name: GetCompletePercent
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_GetCompletePercent
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.GetCompletePercent
+    name: GetCompletePercent
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_GetCompletePercent
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateNetworkList*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateNetworkList
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_UpdateNetworkList
+  name: UpdateNetworkList
+  nameWithType: CompleteOrderList<T>.UpdateNetworkList
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.UpdateNetworkList
+  nameWithType.vb: CompleteOrderList(Of T).UpdateNetworkList
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).UpdateNetworkList
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.UpdateNetworkList
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.UpdateNetworkList
+  parent: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}
+  definition: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateNetworkList
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateNetworkList
+  name: UpdateNetworkList()
+  nameWithType: IObjectiveList<T>.UpdateNetworkList()
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.UpdateNetworkList()
+  nameWithType.vb: IObjectiveList(Of T).UpdateNetworkList()
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).UpdateNetworkList()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.UpdateNetworkList
+    name: UpdateNetworkList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateNetworkList
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.UpdateNetworkList
+    name: UpdateNetworkList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateNetworkList
+  - name: (
+  - name: )
+- uid: System.Collections.Generic.List{System.Int32}
+  commentId: T:System.Collections.Generic.List{System.Int32}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<int>
+  nameWithType: List<int>
+  fullName: System.Collections.Generic.List<int>
+  nameWithType.vb: List(Of Integer)
+  fullName.vb: System.Collections.Generic.List(Of Integer)
+  name.vb: List(Of Integer)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateNetworkList
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateNetworkList
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateNetworkList
+  name: UpdateNetworkList()
+  nameWithType: IObjectiveList<T>.UpdateNetworkList()
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.UpdateNetworkList()
+  nameWithType.vb: IObjectiveList(Of T).UpdateNetworkList()
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).UpdateNetworkList()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateNetworkList
+    name: UpdateNetworkList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateNetworkList
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateNetworkList
+    name: UpdateNetworkList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateNetworkList
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.WriteNetworkData*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.WriteNetworkData
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_WriteNetworkData_System_Collections_Generic_List_System_Int32__
+  name: WriteNetworkData
+  nameWithType: CompleteOrderList<T>.WriteNetworkData
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.WriteNetworkData
+  nameWithType.vb: CompleteOrderList(Of T).WriteNetworkData
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).WriteNetworkData
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ReadNetworkData*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ReadNetworkData
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_ReadNetworkData_System_Collections_Generic_List_System_Int32__
+  name: ReadNetworkData
+  nameWithType: CompleteOrderList<T>.ReadNetworkData
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.ReadNetworkData
+  nameWithType.vb: CompleteOrderList(Of T).ReadNetworkData
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).ReadNetworkData
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  parent: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}
+  definition: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ReadNetworkData_System_Collections_Generic_List_System_Int32__
+  name: ReadNetworkData(List<int>)
+  nameWithType: IObjectiveList<T>.ReadNetworkData(List<int>)
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.ReadNetworkData(System.Collections.Generic.List<int>)
+  nameWithType.vb: IObjectiveList(Of T).ReadNetworkData(List(Of Integer))
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).ReadNetworkData(System.Collections.Generic.List(Of Integer))
+  name.vb: ReadNetworkData(List(Of Integer))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+    name: ReadNetworkData
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ReadNetworkData_System_Collections_Generic_List_System_Int32__
+  - name: (
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+    name: ReadNetworkData
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ReadNetworkData_System_Collections_Generic_List_System_Int32__
+  - name: (
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ReadNetworkData_System_Collections_Generic_List_System_Int32__
+  name: ReadNetworkData(List<int>)
+  nameWithType: IObjectiveList<T>.ReadNetworkData(List<int>)
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.ReadNetworkData(System.Collections.Generic.List<int>)
+  nameWithType.vb: IObjectiveList(Of T).ReadNetworkData(List(Of Integer))
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).ReadNetworkData(System.Collections.Generic.List(Of Integer))
+  name.vb: ReadNetworkData(List(Of Integer))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+    name: ReadNetworkData
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ReadNetworkData_System_Collections_Generic_List_System_Int32__
+  - name: (
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ReadNetworkData(System.Collections.Generic.List{System.Int32})
+    name: ReadNetworkData
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ReadNetworkData_System_Collections_Generic_List_System_Int32__
+  - name: (
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateAndCheck*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.UpdateAndCheck
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_UpdateAndCheck_NuclearOption_SavedMission_Objectives_CheckCallback__0__
+  name: UpdateAndCheck
+  nameWithType: CompleteOrderList<T>.UpdateAndCheck
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.UpdateAndCheck
+  nameWithType.vb: CompleteOrderList(Of T).UpdateAndCheck
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).UpdateAndCheck
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{{T}})
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  parent: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}
+  definition: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateAndCheck_NuclearOption_SavedMission_Objectives_CheckCallback__0__
+  name: UpdateAndCheck(CheckCallback<T>)
+  nameWithType: IObjectiveList<T>.UpdateAndCheck(CheckCallback<T>)
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback<T>)
+  nameWithType.vb: IObjectiveList(Of T).UpdateAndCheck(CheckCallback(Of T))
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback(Of T))
+  name.vb: UpdateAndCheck(CheckCallback(Of T))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+    name: UpdateAndCheck
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateAndCheck_NuclearOption_SavedMission_Objectives_CheckCallback__0__
+  - name: (
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+    name: UpdateAndCheck
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateAndCheck_NuclearOption_SavedMission_Objectives_CheckCallback__0__
+  - name: (
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.CheckCallback{{T}}
+  commentId: T:NuclearOption.SavedMission.Objectives.CheckCallback{`0}
+  parent: NuclearOption.SavedMission.Objectives
+  definition: NuclearOption.SavedMission.Objectives.CheckCallback`1
+  href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  name: CheckCallback<T>
+  nameWithType: CheckCallback<T>
+  fullName: NuclearOption.SavedMission.Objectives.CheckCallback<T>
+  nameWithType.vb: CheckCallback(Of T)
+  fullName.vb: NuclearOption.SavedMission.Objectives.CheckCallback(Of T)
+  name.vb: CheckCallback(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateAndCheck_NuclearOption_SavedMission_Objectives_CheckCallback__0__
+  name: UpdateAndCheck(CheckCallback<T>)
+  nameWithType: IObjectiveList<T>.UpdateAndCheck(CheckCallback<T>)
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback<T>)
+  nameWithType.vb: IObjectiveList(Of T).UpdateAndCheck(CheckCallback(Of T))
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback(Of T))
+  name.vb: UpdateAndCheck(CheckCallback(Of T))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+    name: UpdateAndCheck
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateAndCheck_NuclearOption_SavedMission_Objectives_CheckCallback__0__
+  - name: (
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.UpdateAndCheck(NuclearOption.SavedMission.Objectives.CheckCallback{`0})
+    name: UpdateAndCheck
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_UpdateAndCheck_NuclearOption_SavedMission_Objectives_CheckCallback__0__
+  - name: (
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+  commentId: T:NuclearOption.SavedMission.Objectives.CheckCallback`1
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  name: CheckCallback<T>
+  nameWithType: CheckCallback<T>
+  fullName: NuclearOption.SavedMission.Objectives.CheckCallback<T>
+  nameWithType.vb: CheckCallback(Of T)
+  fullName.vb: NuclearOption.SavedMission.Objectives.CheckCallback(Of T)
+  name.vb: CheckCallback(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.CheckCallback`1
+    name: CheckCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CheckCallback-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkCompleted*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkCompleted
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_MarkCompleted_NuclearOption_SavedMission_Objectives_CompleteOrderList__0__CheckItem_
+  name: MarkCompleted
+  nameWithType: CompleteOrderList<T>.MarkCompleted
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.MarkCompleted
+  nameWithType.vb: CompleteOrderList(Of T).MarkCompleted
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).MarkCompleted
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem
+  commentId: T:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem
+  parent: NuclearOption.SavedMission.Objectives
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html
+  name: CompleteOrderList<T>.CheckItem
+  nameWithType: CompleteOrderList<T>.CheckItem
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.CheckItem
+  nameWithType.vb: CompleteOrderList(Of T).CheckItem
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).CheckItem
+  name.vb: CompleteOrderList(Of T).CheckItem
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+    name: CompleteOrderList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: .
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem
+    name: CheckItem
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.CheckItem.html
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1
+    name: CompleteOrderList
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: .
+  - uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.CheckItem
+    name: CheckItem
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.CheckItem.html
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ForeachNotComplete*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.ForeachNotComplete
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_ForeachNotComplete_System_Action__0__
+  name: ForeachNotComplete
+  nameWithType: CompleteOrderList<T>.ForeachNotComplete
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.ForeachNotComplete
+  nameWithType.vb: CompleteOrderList(Of T).ForeachNotComplete
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).ForeachNotComplete
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}.ForeachNotComplete(System.Action{{T}})
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.ForeachNotComplete(System.Action{`0})
+  parent: NuclearOption.SavedMission.Objectives.IObjectiveList{{T}}
+  definition: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ForeachNotComplete(System.Action{`0})
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ForeachNotComplete_System_Action__0__
+  name: ForeachNotComplete(Action<T>)
+  nameWithType: IObjectiveList<T>.ForeachNotComplete(Action<T>)
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.ForeachNotComplete(System.Action<T>)
+  nameWithType.vb: IObjectiveList(Of T).ForeachNotComplete(Action(Of T))
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).ForeachNotComplete(System.Action(Of T))
+  name.vb: ForeachNotComplete(Action(Of T))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.ForeachNotComplete(System.Action{`0})
+    name: ForeachNotComplete
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ForeachNotComplete_System_Action__0__
+  - name: (
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList{`0}.ForeachNotComplete(System.Action{`0})
+    name: ForeachNotComplete
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ForeachNotComplete_System_Action__0__
+  - name: (
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: System.Action{{T}}
+  commentId: T:System.Action{`0}
+  parent: System
+  definition: System.Action`1
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ForeachNotComplete(System.Action{`0})
+  commentId: M:NuclearOption.SavedMission.Objectives.IObjectiveList`1.ForeachNotComplete(System.Action{`0})
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ForeachNotComplete_System_Action__0__
+  name: ForeachNotComplete(Action<T>)
+  nameWithType: IObjectiveList<T>.ForeachNotComplete(Action<T>)
+  fullName: NuclearOption.SavedMission.Objectives.IObjectiveList<T>.ForeachNotComplete(System.Action<T>)
+  nameWithType.vb: IObjectiveList(Of T).ForeachNotComplete(Action(Of T))
+  fullName.vb: NuclearOption.SavedMission.Objectives.IObjectiveList(Of T).ForeachNotComplete(System.Action(Of T))
+  name.vb: ForeachNotComplete(Action(Of T))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ForeachNotComplete(System.Action{`0})
+    name: ForeachNotComplete
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ForeachNotComplete_System_Action__0__
+  - name: (
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Objectives.IObjectiveList`1.ForeachNotComplete(System.Action{`0})
+    name: ForeachNotComplete
+    isExternal: true
+    href: NuclearOption.SavedMission.Objectives.IObjectiveList-1.html#NuclearOption_SavedMission_Objectives_IObjectiveList_1_ForeachNotComplete_System_Action__0__
+  - name: (
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkedComplete*
+  commentId: Overload:NuclearOption.SavedMission.Objectives.CompleteOrderList`1.MarkedComplete
+  isExternal: true
+  href: NuclearOption.SavedMission.Objectives.CompleteOrderList-1.html#NuclearOption_SavedMission_Objectives_CompleteOrderList_1_MarkedComplete
+  name: MarkedComplete
+  nameWithType: CompleteOrderList<T>.MarkedComplete
+  fullName: NuclearOption.SavedMission.Objectives.CompleteOrderList<T>.MarkedComplete
+  nameWithType.vb: CompleteOrderList(Of T).MarkedComplete
+  fullName.vb: NuclearOption.SavedMission.Objectives.CompleteOrderList(Of T).MarkedComplete

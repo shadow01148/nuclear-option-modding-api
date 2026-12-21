@@ -1,0 +1,966 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState
+  commentId: T:NuclearOption.PhysicalHUD.PhysicalHUDSlingState
+  id: PhysicalHUDSlingState
+  parent: NuclearOption.PhysicalHUD
+  children:
+  - NuclearOption.PhysicalHUD.PhysicalHUDSlingState.#ctor
+  - NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes
+  - NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+  - NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+  langs:
+  - csharp
+  - vb
+  name: PhysicalHUDSlingState
+  nameWithType: PhysicalHUDSlingState
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: 'public class PhysicalHUDSlingState : PhysicalHUDWeaponState'
+    content.vb: Public Class PhysicalHUDSlingState Inherits PhysicalHUDWeaponState
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - HUDWeaponState
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  inheritedMembers:
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.targetDesignator
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text)
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text[])
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnEnable
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnDisable
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.UpdateLineQuad(UnityEngine.MeshRenderer,UnityEngine.Vector3,UnityEngine.Vector3,System.Single,System.Single)
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.CanUpdateText
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.MainCam
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.mainCam
+  - NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.hudCenter
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+  id: SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDSlingState
+  langs:
+  - csharp
+  - vb
+  name: SetHUDWeaponState(MeshRenderer, Aircraft, WeaponStation)
+  nameWithType: PhysicalHUDSlingState.SetHUDWeaponState(MeshRenderer, Aircraft, WeaponStation)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState(UnityEngine.MeshRenderer, Aircraft, WeaponStation)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: public override void SetHUDWeaponState(MeshRenderer targetDesignator, Aircraft aircraft, WeaponStation weaponStation)
+    parameters:
+    - id: targetDesignator
+      type: UnityEngine.MeshRenderer
+    - id: aircraft
+      type: Aircraft
+    - id: weaponStation
+      type: WeaponStation
+    content.vb: Public Overrides Sub SetHUDWeaponState(targetDesignator As MeshRenderer, aircraft As Aircraft, weaponStation As WeaponStation)
+  overridden: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+  id: UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDSlingState
+  langs:
+  - csharp
+  - vb
+  name: UpdateWeaponDisplay(Aircraft, List<Unit>)
+  nameWithType: PhysicalHUDSlingState.UpdateWeaponDisplay(Aircraft, List<Unit>)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay(Aircraft, System.Collections.Generic.List<Unit>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: public override void UpdateWeaponDisplay(Aircraft aircraft, List<Unit> targetList)
+    parameters:
+    - id: aircraft
+      type: Aircraft
+    - id: targetList
+      type: System.Collections.Generic.List{Unit}
+    content.vb: Public Overrides Sub UpdateWeaponDisplay(aircraft As Aircraft, targetList As List(Of Unit))
+  overridden: HUDWeaponState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay*
+  nameWithType.vb: PhysicalHUDSlingState.UpdateWeaponDisplay(Aircraft, List(Of Unit))
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay(Aircraft, System.Collections.Generic.List(Of Unit))
+  name.vb: UpdateWeaponDisplay(Aircraft, List(Of Unit))
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes
+  id: RefreshTextSizes
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDSlingState
+  langs:
+  - csharp
+  - vb
+  name: RefreshTextSizes()
+  nameWithType: PhysicalHUDSlingState.RefreshTextSizes()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: protected override void RefreshTextSizes()
+    content.vb: Protected Overrides Sub RefreshTextSizes()
+  overridden: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.RefreshTextSizes
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.#ctor
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.#ctor
+  id: '#ctor'
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDSlingState
+  langs:
+  - csharp
+  - vb
+  name: PhysicalHUDSlingState()
+  nameWithType: PhysicalHUDSlingState.PhysicalHUDSlingState()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.PhysicalHUDSlingState()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public PhysicalHUDSlingState()
+    content.vb: Public Sub New()
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.#ctor*
+  nameWithType.vb: PhysicalHUDSlingState.New()
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.PhysicalHUD
+  commentId: N:NuclearOption.PhysicalHUD
+  isExternal: true
+  name: NuclearOption.PhysicalHUD
+  nameWithType: NuclearOption.PhysicalHUD
+  fullName: NuclearOption.PhysicalHUD
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.PhysicalHUD
+    name: PhysicalHUD
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.PhysicalHUD
+    name: PhysicalHUD
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: HUDWeaponState
+  commentId: T:HUDWeaponState
+  isExternal: true
+  name: HUDWeaponState
+  nameWithType: HUDWeaponState
+  fullName: HUDWeaponState
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  commentId: T:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html
+  name: PhysicalHUDWeaponState
+  nameWithType: PhysicalHUDWeaponState
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.targetDesignator
+  commentId: F:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.targetDesignator
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_targetDesignator
+  name: targetDesignator
+  nameWithType: PhysicalHUDWeaponState.targetDesignator
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.targetDesignator
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_ApplyTextSize_TMPro_TMP_Text_
+  name: ApplyTextSize(TMP_Text)
+  nameWithType: PhysicalHUDWeaponState.ApplyTextSize(TMP_Text)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text)
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text)
+    name: ApplyTextSize
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_ApplyTextSize_TMPro_TMP_Text_
+  - name: (
+  - uid: TMPro.TMP_Text
+    name: TMP_Text
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text)
+    name: ApplyTextSize
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_ApplyTextSize_TMPro_TMP_Text_
+  - name: (
+  - uid: TMPro.TMP_Text
+    name: TMP_Text
+    isExternal: true
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text[])
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text[])
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_ApplyTextSize_TMPro_TMP_Text___
+  name: ApplyTextSize(params TMP_Text[])
+  nameWithType: PhysicalHUDWeaponState.ApplyTextSize(params TMP_Text[])
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(params TMPro.TMP_Text[])
+  nameWithType.vb: PhysicalHUDWeaponState.ApplyTextSize(ParamArray TMP_Text())
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(ParamArray TMPro.TMP_Text())
+  name.vb: ApplyTextSize(ParamArray TMP_Text())
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text[])
+    name: ApplyTextSize
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_ApplyTextSize_TMPro_TMP_Text___
+  - name: (
+  - name: params
+  - name: " "
+  - uid: TMPro.TMP_Text
+    name: TMP_Text
+    isExternal: true
+  - name: '['
+  - name: ']'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.ApplyTextSize(TMPro.TMP_Text[])
+    name: ApplyTextSize
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_ApplyTextSize_TMPro_TMP_Text___
+  - name: (
+  - name: ParamArray
+  - name: " "
+  - uid: TMPro.TMP_Text
+    name: TMP_Text
+    isExternal: true
+  - name: (
+  - name: )
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnEnable
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnEnable
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_OnEnable
+  name: OnEnable()
+  nameWithType: PhysicalHUDWeaponState.OnEnable()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnEnable()
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnEnable
+    name: OnEnable
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_OnEnable
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnEnable
+    name: OnEnable
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_OnEnable
+  - name: (
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnDisable
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnDisable
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_OnDisable
+  name: OnDisable()
+  nameWithType: PhysicalHUDWeaponState.OnDisable()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnDisable()
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnDisable
+    name: OnDisable
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_OnDisable
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.OnDisable
+    name: OnDisable
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_OnDisable
+  - name: (
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.UpdateLineQuad(UnityEngine.MeshRenderer,UnityEngine.Vector3,UnityEngine.Vector3,System.Single,System.Single)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.UpdateLineQuad(UnityEngine.MeshRenderer,UnityEngine.Vector3,UnityEngine.Vector3,System.Single,System.Single)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_UpdateLineQuad_UnityEngine_MeshRenderer_UnityEngine_Vector3_UnityEngine_Vector3_System_Single_System_Single_
+  name: UpdateLineQuad(MeshRenderer, Vector3, Vector3, float, float)
+  nameWithType: PhysicalHUDWeaponState.UpdateLineQuad(MeshRenderer, Vector3, Vector3, float, float)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.UpdateLineQuad(UnityEngine.MeshRenderer, UnityEngine.Vector3, UnityEngine.Vector3, float, float)
+  nameWithType.vb: PhysicalHUDWeaponState.UpdateLineQuad(MeshRenderer, Vector3, Vector3, Single, Single)
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.UpdateLineQuad(UnityEngine.MeshRenderer, UnityEngine.Vector3, UnityEngine.Vector3, Single, Single)
+  name.vb: UpdateLineQuad(MeshRenderer, Vector3, Vector3, Single, Single)
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.UpdateLineQuad(UnityEngine.MeshRenderer,UnityEngine.Vector3,UnityEngine.Vector3,System.Single,System.Single)
+    name: UpdateLineQuad
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_UpdateLineQuad_UnityEngine_MeshRenderer_UnityEngine_Vector3_UnityEngine_Vector3_System_Single_System_Single_
+  - name: (
+  - uid: UnityEngine.MeshRenderer
+    name: MeshRenderer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector3
+    name: Vector3
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector3
+    name: Vector3
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.UpdateLineQuad(UnityEngine.MeshRenderer,UnityEngine.Vector3,UnityEngine.Vector3,System.Single,System.Single)
+    name: UpdateLineQuad
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_UpdateLineQuad_UnityEngine_MeshRenderer_UnityEngine_Vector3_UnityEngine_Vector3_System_Single_System_Single_
+  - name: (
+  - uid: UnityEngine.MeshRenderer
+    name: MeshRenderer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector3
+    name: Vector3
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector3
+    name: Vector3
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.CanUpdateText
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.CanUpdateText
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_CanUpdateText
+  name: CanUpdateText
+  nameWithType: PhysicalHUDWeaponState.CanUpdateText
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.CanUpdateText
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.MainCam
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.MainCam
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_MainCam
+  name: MainCam
+  nameWithType: PhysicalHUDWeaponState.MainCam
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.MainCam
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.mainCam
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.mainCam
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_mainCam
+  name: mainCam
+  nameWithType: PhysicalHUDWeaponState.mainCam
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.mainCam
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.hudCenter
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.hudCenter
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_hudCenter
+  name: hudCenter
+  nameWithType: PhysicalHUDWeaponState.hudCenter
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.hudCenter
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_SetHUDWeaponState_UnityEngine_MeshRenderer_Aircraft_WeaponStation_
+  name: SetHUDWeaponState(MeshRenderer, Aircraft, WeaponStation)
+  nameWithType: PhysicalHUDWeaponState.SetHUDWeaponState(MeshRenderer, Aircraft, WeaponStation)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.SetHUDWeaponState(UnityEngine.MeshRenderer, Aircraft, WeaponStation)
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+    name: SetHUDWeaponState
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_SetHUDWeaponState_UnityEngine_MeshRenderer_Aircraft_WeaponStation_
+  - name: (
+  - uid: UnityEngine.MeshRenderer
+    name: MeshRenderer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: Aircraft
+    name: Aircraft
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: WeaponStation
+    name: WeaponStation
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.SetHUDWeaponState(UnityEngine.MeshRenderer,Aircraft,WeaponStation)
+    name: SetHUDWeaponState
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_SetHUDWeaponState_UnityEngine_MeshRenderer_Aircraft_WeaponStation_
+  - name: (
+  - uid: UnityEngine.MeshRenderer
+    name: MeshRenderer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: Aircraft
+    name: Aircraft
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: WeaponStation
+    name: WeaponStation
+    isExternal: true
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.html#NuclearOption_PhysicalHUD_PhysicalHUDSlingState_SetHUDWeaponState_UnityEngine_MeshRenderer_Aircraft_WeaponStation_
+  name: SetHUDWeaponState
+  nameWithType: PhysicalHUDSlingState.SetHUDWeaponState
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.SetHUDWeaponState
+- uid: UnityEngine.MeshRenderer
+  commentId: T:UnityEngine.MeshRenderer
+  parent: UnityEngine
+  isExternal: true
+  name: MeshRenderer
+  nameWithType: MeshRenderer
+  fullName: UnityEngine.MeshRenderer
+- uid: Aircraft
+  commentId: T:Aircraft
+  isExternal: true
+  name: Aircraft
+  nameWithType: Aircraft
+  fullName: Aircraft
+- uid: WeaponStation
+  commentId: T:WeaponStation
+  isExternal: true
+  name: WeaponStation
+  nameWithType: WeaponStation
+  fullName: WeaponStation
+- uid: HUDWeaponState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+  commentId: M:HUDWeaponState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+  parent: HUDWeaponState
+  isExternal: true
+  name: UpdateWeaponDisplay(Aircraft, List<Unit>)
+  nameWithType: HUDWeaponState.UpdateWeaponDisplay(Aircraft, List<Unit>)
+  fullName: HUDWeaponState.UpdateWeaponDisplay(Aircraft, System.Collections.Generic.List<Unit>)
+  nameWithType.vb: HUDWeaponState.UpdateWeaponDisplay(Aircraft, List(Of Unit))
+  fullName.vb: HUDWeaponState.UpdateWeaponDisplay(Aircraft, System.Collections.Generic.List(Of Unit))
+  name.vb: UpdateWeaponDisplay(Aircraft, List(Of Unit))
+  spec.csharp:
+  - uid: HUDWeaponState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+    name: UpdateWeaponDisplay
+    isExternal: true
+  - name: (
+  - uid: Aircraft
+    name: Aircraft
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: HUDWeaponState.UpdateWeaponDisplay(Aircraft,System.Collections.Generic.List{Unit})
+    name: UpdateWeaponDisplay
+    isExternal: true
+  - name: (
+  - uid: Aircraft
+    name: Aircraft
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: )
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.html#NuclearOption_PhysicalHUD_PhysicalHUDSlingState_UpdateWeaponDisplay_Aircraft_System_Collections_Generic_List_Unit__
+  name: UpdateWeaponDisplay
+  nameWithType: PhysicalHUDSlingState.UpdateWeaponDisplay
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.UpdateWeaponDisplay
+- uid: System.Collections.Generic.List{Unit}
+  commentId: T:System.Collections.Generic.List{Unit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<Unit>
+  nameWithType: List<Unit>
+  fullName: System.Collections.Generic.List<Unit>
+  nameWithType.vb: List(Of Unit)
+  fullName.vb: System.Collections.Generic.List(Of Unit)
+  name.vb: List(Of Unit)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.RefreshTextSizes
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.RefreshTextSizes
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_RefreshTextSizes
+  name: RefreshTextSizes()
+  nameWithType: PhysicalHUDWeaponState.RefreshTextSizes()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.RefreshTextSizes()
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.RefreshTextSizes
+    name: RefreshTextSizes
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_RefreshTextSizes
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.RefreshTextSizes
+    name: RefreshTextSizes
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDWeaponState.html#NuclearOption_PhysicalHUD_PhysicalHUDWeaponState_RefreshTextSizes
+  - name: (
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.html#NuclearOption_PhysicalHUD_PhysicalHUDSlingState_RefreshTextSizes
+  name: RefreshTextSizes
+  nameWithType: PhysicalHUDSlingState.RefreshTextSizes
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.RefreshTextSizes
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.#ctor*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDSlingState.#ctor
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.html#NuclearOption_PhysicalHUD_PhysicalHUDSlingState__ctor
+  name: PhysicalHUDSlingState
+  nameWithType: PhysicalHUDSlingState.PhysicalHUDSlingState
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.PhysicalHUDSlingState
+  nameWithType.vb: PhysicalHUDSlingState.New
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDSlingState.New
+  name.vb: New

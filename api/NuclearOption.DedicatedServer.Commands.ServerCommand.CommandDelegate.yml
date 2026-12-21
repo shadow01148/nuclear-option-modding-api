@@ -1,0 +1,298 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  commentId: T:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  id: ServerCommand.CommandDelegate
+  parent: NuclearOption.DedicatedServer.Commands
+  children:
+  - NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.#ctor(System.Object,System.IntPtr)
+  - NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[],System.AsyncCallback,System.Object)
+  - NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke(System.IAsyncResult)
+  - NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  langs:
+  - csharp
+  - vb
+  name: ServerCommand.CommandDelegate
+  nameWithType: ServerCommand.CommandDelegate
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  type: Delegate
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public delegate CommandResponse ServerCommand.CommandDelegate(ServerRemoteCommands server, string[] arguments)
+    parameters:
+    - id: server
+      type: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+    - id: arguments
+      type: System.String[]
+    return:
+      type: NuclearOption.ModdingApi.CommandResponse
+    content.vb: Public Delegate Function ServerCommand.CommandDelegate(server As ServerRemoteCommands, arguments As String()) As CommandResponse
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.#ctor(System.Object,System.IntPtr)
+  commentId: M:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.#ctor(System.Object,System.IntPtr)
+  id: '#ctor(System.Object,System.IntPtr)'
+  parent: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  langs:
+  - csharp
+  - vb
+  name: CommandDelegate(object, IntPtr)
+  nameWithType: ServerCommand.CommandDelegate.CommandDelegate(object, IntPtr)
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.CommandDelegate(object, System.IntPtr)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public CommandDelegate(object @object, IntPtr method)
+    parameters:
+    - id: object
+      type: System.Object
+    - id: method
+      type: System.IntPtr
+    content.vb: Public Sub New([object] As Object, method As IntPtr)
+  overload: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.#ctor*
+  nameWithType.vb: ServerCommand.CommandDelegate.New(Object, IntPtr)
+  fullName.vb: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.New(Object, System.IntPtr)
+  name.vb: New(Object, IntPtr)
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  commentId: M:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  id: Invoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  parent: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  langs:
+  - csharp
+  - vb
+  name: Invoke(ServerRemoteCommands, string[])
+  nameWithType: ServerCommand.CommandDelegate.Invoke(ServerRemoteCommands, string[])
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands, string[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public virtual CommandResponse Invoke(ServerRemoteCommands server, string[] arguments)
+    parameters:
+    - id: server
+      type: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+    - id: arguments
+      type: System.String[]
+    return:
+      type: NuclearOption.ModdingApi.CommandResponse
+    content.vb: Public Overridable Function Invoke(server As ServerRemoteCommands, arguments As String()) As CommandResponse
+  overload: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke*
+  nameWithType.vb: ServerCommand.CommandDelegate.Invoke(ServerRemoteCommands, String())
+  fullName.vb: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands, String())
+  name.vb: Invoke(ServerRemoteCommands, String())
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[],System.AsyncCallback,System.Object)
+  commentId: M:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[],System.AsyncCallback,System.Object)
+  id: BeginInvoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[],System.AsyncCallback,System.Object)
+  parent: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  langs:
+  - csharp
+  - vb
+  name: BeginInvoke(ServerRemoteCommands, string[], AsyncCallback, object)
+  nameWithType: ServerCommand.CommandDelegate.BeginInvoke(ServerRemoteCommands, string[], AsyncCallback, object)
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands, string[], System.AsyncCallback, object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public virtual IAsyncResult BeginInvoke(ServerRemoteCommands server, string[] arguments, AsyncCallback callback, object @object)
+    parameters:
+    - id: server
+      type: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+    - id: arguments
+      type: System.String[]
+    - id: callback
+      type: System.AsyncCallback
+    - id: object
+      type: System.Object
+    return:
+      type: System.IAsyncResult
+    content.vb: Public Overridable Function BeginInvoke(server As ServerRemoteCommands, arguments As String(), callback As AsyncCallback, [object] As Object) As IAsyncResult
+  overload: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke*
+  nameWithType.vb: ServerCommand.CommandDelegate.BeginInvoke(ServerRemoteCommands, String(), AsyncCallback, Object)
+  fullName.vb: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands, String(), System.AsyncCallback, Object)
+  name.vb: BeginInvoke(ServerRemoteCommands, String(), AsyncCallback, Object)
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke(System.IAsyncResult)
+  commentId: M:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke(System.IAsyncResult)
+  id: EndInvoke(System.IAsyncResult)
+  parent: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  langs:
+  - csharp
+  - vb
+  name: EndInvoke(IAsyncResult)
+  nameWithType: ServerCommand.CommandDelegate.EndInvoke(IAsyncResult)
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke(System.IAsyncResult)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public virtual CommandResponse EndInvoke(IAsyncResult result)
+    parameters:
+    - id: result
+      type: System.IAsyncResult
+    return:
+      type: NuclearOption.ModdingApi.CommandResponse
+    content.vb: Public Overridable Function EndInvoke(result As IAsyncResult) As CommandResponse
+  overload: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke*
+references:
+- uid: NuclearOption.DedicatedServer.Commands
+  commentId: N:NuclearOption.DedicatedServer.Commands
+  isExternal: true
+  name: NuclearOption.DedicatedServer.Commands
+  nameWithType: NuclearOption.DedicatedServer.Commands
+  fullName: NuclearOption.DedicatedServer.Commands
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer.Commands
+    name: Commands
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer.Commands
+    name: Commands
+    isExternal: true
+- uid: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+  commentId: T:NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+  parent: NuclearOption.DedicatedServer.Commands
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands.html
+  name: ServerRemoteCommands
+  nameWithType: ServerRemoteCommands
+  fullName: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.ModdingApi.CommandResponse
+  commentId: T:NuclearOption.ModdingApi.CommandResponse
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.CommandResponse.html
+  name: CommandResponse
+  nameWithType: CommandResponse
+  fullName: NuclearOption.ModdingApi.CommandResponse
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.#ctor*
+  commentId: Overload:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.#ctor
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.html#NuclearOption_DedicatedServer_Commands_ServerCommand_CommandDelegate__ctor_System_Object_System_IntPtr_
+  name: CommandDelegate
+  nameWithType: ServerCommand.CommandDelegate.CommandDelegate
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.CommandDelegate
+  nameWithType.vb: ServerCommand.CommandDelegate.New
+  fullName.vb: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.New
+  name.vb: New
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IntPtr
+  commentId: T:System.IntPtr
+  parent: System
+  isExternal: true
+  name: IntPtr
+  nameWithType: IntPtr
+  fullName: System.IntPtr
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke*
+  commentId: Overload:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.html#NuclearOption_DedicatedServer_Commands_ServerCommand_CommandDelegate_Invoke_NuclearOption_DedicatedServer_Commands_ServerRemoteCommands_System_String___
+  name: Invoke
+  nameWithType: ServerCommand.CommandDelegate.Invoke
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.Invoke
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke*
+  commentId: Overload:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.html#NuclearOption_DedicatedServer_Commands_ServerCommand_CommandDelegate_BeginInvoke_NuclearOption_DedicatedServer_Commands_ServerRemoteCommands_System_String___System_AsyncCallback_System_Object_
+  name: BeginInvoke
+  nameWithType: ServerCommand.CommandDelegate.BeginInvoke
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.BeginInvoke
+- uid: System.AsyncCallback
+  commentId: T:System.AsyncCallback
+  parent: System
+  isExternal: true
+  name: AsyncCallback
+  nameWithType: AsyncCallback
+  fullName: System.AsyncCallback
+- uid: System.IAsyncResult
+  commentId: T:System.IAsyncResult
+  parent: System
+  isExternal: true
+  name: IAsyncResult
+  nameWithType: IAsyncResult
+  fullName: System.IAsyncResult
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke*
+  commentId: Overload:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.html#NuclearOption_DedicatedServer_Commands_ServerCommand_CommandDelegate_EndInvoke_System_IAsyncResult_
+  name: EndInvoke
+  nameWithType: ServerCommand.CommandDelegate.EndInvoke
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.EndInvoke

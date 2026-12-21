@@ -1,0 +1,254 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.ValueWrapperExtension
+  commentId: T:NuclearOption.SavedMission.ValueWrapperExtension
+  id: ValueWrapperExtension
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  langs:
+  - csharp
+  - vb
+  name: ValueWrapperExtension
+  nameWithType: ValueWrapperExtension
+  fullName: NuclearOption.SavedMission.ValueWrapperExtension
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static class ValueWrapperExtension
+    content.vb: Public Module ValueWrapperExtension
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  commentId: M:NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  id: Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.ValueWrapperExtension
+  langs:
+  - csharp
+  - vb
+  name: Setup<TWrapper, TValue>(IDataField<TValue>, string, TValue, Action<TValue>)
+  nameWithType: ValueWrapperExtension.Setup<TWrapper, TValue>(IDataField<TValue>, string, TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapperExtension.Setup<TWrapper, TValue>(NuclearOption.MissionEditorScripts.IDataField<TValue>, string, TValue, System.Action<TValue>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public static void Setup<TWrapper, TValue>(this IDataField<TValue> field, string label, TValue value, Action<TValue> callback) where TWrapper : ValueWrapper<TValue>, new()'
+    parameters:
+    - id: field
+      type: NuclearOption.MissionEditorScripts.IDataField{{TValue}}
+    - id: label
+      type: System.String
+    - id: value
+      type: '{TValue}'
+    - id: callback
+      type: System.Action{{TValue}}
+    typeParameters:
+    - id: TWrapper
+    - id: TValue
+    content.vb: Public Shared Sub Setup(Of TWrapper As {ValueWrapper(Of TValue), New}, TValue)(field As IDataField(Of TValue), label As String, value As TValue, callback As Action(Of TValue))
+  overload: NuclearOption.SavedMission.ValueWrapperExtension.Setup*
+  nameWithType.vb: ValueWrapperExtension.Setup(Of TWrapper, TValue)(IDataField(Of TValue), String, TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperExtension.Setup(Of TWrapper, TValue)(NuclearOption.MissionEditorScripts.IDataField(Of TValue), String, TValue, System.Action(Of TValue))
+  name.vb: Setup(Of TWrapper, TValue)(IDataField(Of TValue), String, TValue, Action(Of TValue))
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.ValueWrapperExtension.Setup*
+  commentId: Overload:NuclearOption.SavedMission.ValueWrapperExtension.Setup
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperExtension.html#NuclearOption_SavedMission_ValueWrapperExtension_Setup__2_NuclearOption_MissionEditorScripts_IDataField___1__System_String___1_System_Action___1__
+  name: Setup
+  nameWithType: ValueWrapperExtension.Setup
+  fullName: NuclearOption.SavedMission.ValueWrapperExtension.Setup
+- uid: NuclearOption.MissionEditorScripts.IDataField{{TValue}}
+  commentId: T:NuclearOption.MissionEditorScripts.IDataField{``1}
+  parent: NuclearOption.MissionEditorScripts
+  definition: NuclearOption.MissionEditorScripts.IDataField`1
+  href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  name: IDataField<TValue>
+  nameWithType: IDataField<TValue>
+  fullName: NuclearOption.MissionEditorScripts.IDataField<TValue>
+  nameWithType.vb: IDataField(Of TValue)
+  fullName.vb: NuclearOption.MissionEditorScripts.IDataField(Of TValue)
+  name.vb: IDataField(Of TValue)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: <
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: '{TValue}'
+  commentId: '!:TValue'
+  definition: TValue
+  name: TValue
+  nameWithType: TValue
+  fullName: TValue
+- uid: System.Action{{TValue}}
+  commentId: T:System.Action{``1}
+  parent: System
+  definition: System.Action`1
+  name: Action<TValue>
+  nameWithType: Action<TValue>
+  fullName: System.Action<TValue>
+  nameWithType.vb: Action(Of TValue)
+  fullName.vb: System.Action(Of TValue)
+  name.vb: Action(Of TValue)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.IDataField`1
+  commentId: T:NuclearOption.MissionEditorScripts.IDataField`1
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  name: IDataField<T>
+  nameWithType: IDataField<T>
+  fullName: NuclearOption.MissionEditorScripts.IDataField<T>
+  nameWithType.vb: IDataField(Of T)
+  fullName.vb: NuclearOption.MissionEditorScripts.IDataField(Of T)
+  name.vb: IDataField(Of T)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: TValue
+  name: TValue
+  nameWithType: TValue
+  fullName: TValue
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )

@@ -1,0 +1,479 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.SavedCargoMount
+  commentId: T:NuclearOption.SavedMission.SavedCargoMount
+  id: SavedCargoMount
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.SavedCargoMount.#ctor
+  - NuclearOption.SavedMission.SavedCargoMount.Cargo
+  - NuclearOption.SavedMission.SavedCargoMount.Clone
+  - NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount(HardpointSet)
+  - NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum
+  langs:
+  - csharp
+  - vb
+  name: SavedCargoMount
+  nameWithType: SavedCargoMount
+  fullName: NuclearOption.SavedMission.SavedCargoMount
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public class SavedCargoMount : SavedMount'
+    content.vb: Public Class SavedCargoMount Inherits SavedMount
+  inheritance:
+  - System.Object
+  - NuclearOption.SavedMission.SavedMount
+  inheritedMembers:
+  - NuclearOption.SavedMission.SavedMount.Empty
+  - NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  - NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+- uid: NuclearOption.SavedMission.SavedCargoMount.Cargo
+  commentId: F:NuclearOption.SavedMission.SavedCargoMount.Cargo
+  id: Cargo
+  parent: NuclearOption.SavedMission.SavedCargoMount
+  langs:
+  - csharp
+  - vb
+  name: Cargo
+  nameWithType: SavedCargoMount.Cargo
+  fullName: NuclearOption.SavedMission.SavedCargoMount.Cargo
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<string> Cargo
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Cargo As List(Of String)
+- uid: NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount(HardpointSet)
+  commentId: M:NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount(HardpointSet)
+  id: GetWeaponMount(HardpointSet)
+  parent: NuclearOption.SavedMission.SavedCargoMount
+  langs:
+  - csharp
+  - vb
+  name: GetWeaponMount(HardpointSet)
+  nameWithType: SavedCargoMount.GetWeaponMount(HardpointSet)
+  fullName: NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount(HardpointSet)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public override Loadout.Mount GetWeaponMount(HardpointSet hardpointSet)
+    parameters:
+    - id: hardpointSet
+      type: HardpointSet
+    return:
+      type: NuclearOption.SavedMission.Loadout.Mount
+    content.vb: Public Overrides Function GetWeaponMount(hardpointSet As HardpointSet) As Loadout.Mount
+  overridden: NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  overload: NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount*
+- uid: NuclearOption.SavedMission.SavedCargoMount.Clone
+  commentId: M:NuclearOption.SavedMission.SavedCargoMount.Clone
+  id: Clone
+  parent: NuclearOption.SavedMission.SavedCargoMount
+  langs:
+  - csharp
+  - vb
+  name: Clone()
+  nameWithType: SavedCargoMount.Clone()
+  fullName: NuclearOption.SavedMission.SavedCargoMount.Clone()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public override object Clone()
+    return:
+      type: System.Object
+    content.vb: Public Overrides Function Clone() As Object
+  overridden: NuclearOption.SavedMission.SavedMount.Clone
+  overload: NuclearOption.SavedMission.SavedCargoMount.Clone*
+- uid: NuclearOption.SavedMission.SavedCargoMount.#ctor
+  commentId: M:NuclearOption.SavedMission.SavedCargoMount.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SavedMission.SavedCargoMount
+  langs:
+  - csharp
+  - vb
+  name: SavedCargoMount()
+  nameWithType: SavedCargoMount.SavedCargoMount()
+  fullName: NuclearOption.SavedMission.SavedCargoMount.SavedCargoMount()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public SavedCargoMount()
+    content.vb: Public Sub New()
+  overload: NuclearOption.SavedMission.SavedCargoMount.#ctor*
+  nameWithType.vb: SavedCargoMount.New()
+  fullName.vb: NuclearOption.SavedMission.SavedCargoMount.New()
+  name.vb: New()
+- uid: NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum
+  commentId: P:NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum
+  id: MountTypeEnum
+  parent: NuclearOption.SavedMission.SavedCargoMount
+  langs:
+  - csharp
+  - vb
+  name: MountTypeEnum
+  nameWithType: SavedCargoMount.MountTypeEnum
+  fullName: NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public override MountType MountTypeEnum { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SavedMission.MountType
+    content.vb: Public Overrides ReadOnly Property MountTypeEnum As MountType
+  overridden: NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  overload: NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum*
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.SavedMission.SavedMount
+  commentId: T:NuclearOption.SavedMission.SavedMount
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html
+  name: SavedMount
+  nameWithType: SavedMount
+  fullName: NuclearOption.SavedMission.SavedMount
+- uid: NuclearOption.SavedMission.SavedMount.Empty
+  commentId: F:NuclearOption.SavedMission.SavedMount.Empty
+  parent: NuclearOption.SavedMission.SavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_Empty
+  name: Empty
+  nameWithType: SavedMount.Empty
+  fullName: NuclearOption.SavedMission.SavedMount.Empty
+- uid: NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  commentId: M:NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  parent: NuclearOption.SavedMission.SavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromWeaponMount_WeaponMount_
+  name: FromWeaponMount(WeaponMount)
+  nameWithType: SavedMount.FromWeaponMount(WeaponMount)
+  fullName: NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+    name: FromWeaponMount
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromWeaponMount_WeaponMount_
+  - name: (
+  - uid: WeaponMount
+    name: WeaponMount
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+    name: FromWeaponMount
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromWeaponMount_WeaponMount_
+  - name: (
+  - uid: WeaponMount
+    name: WeaponMount
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  commentId: M:NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  parent: NuclearOption.SavedMission.SavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromMount_NuclearOption_SavedMission_Loadout_Mount_
+  name: FromMount(Mount)
+  nameWithType: SavedMount.FromMount(Loadout.Mount)
+  fullName: NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+    name: FromMount
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromMount_NuclearOption_SavedMission_Loadout_Mount_
+  - name: (
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+    name: FromMount
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromMount_NuclearOption_SavedMission_Loadout_Mount_
+  - name: (
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  commentId: M:NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  parent: NuclearOption.SavedMission.SavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_GetWeaponMount_HardpointSet_
+  name: GetWeaponMount(HardpointSet)
+  nameWithType: SavedMount.GetWeaponMount(HardpointSet)
+  fullName: NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+    name: GetWeaponMount
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_GetWeaponMount_HardpointSet_
+  - name: (
+  - uid: HardpointSet
+    name: HardpointSet
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+    name: GetWeaponMount
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_GetWeaponMount_HardpointSet_
+  - name: (
+  - uid: HardpointSet
+    name: HardpointSet
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount*
+  commentId: Overload:NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedCargoMount.html#NuclearOption_SavedMission_SavedCargoMount_GetWeaponMount_HardpointSet_
+  name: GetWeaponMount
+  nameWithType: SavedCargoMount.GetWeaponMount
+  fullName: NuclearOption.SavedMission.SavedCargoMount.GetWeaponMount
+- uid: HardpointSet
+  commentId: T:HardpointSet
+  isExternal: true
+  name: HardpointSet
+  nameWithType: HardpointSet
+  fullName: HardpointSet
+- uid: NuclearOption.SavedMission.Loadout.Mount
+  commentId: T:NuclearOption.SavedMission.Loadout.Mount
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Loadout.html
+  name: Loadout.Mount
+  nameWithType: Loadout.Mount
+  fullName: NuclearOption.SavedMission.Loadout.Mount
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Loadout
+    name: Loadout
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.html
+  - name: .
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Loadout
+    name: Loadout
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.html
+  - name: .
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+- uid: NuclearOption.SavedMission.SavedMount.Clone
+  commentId: M:NuclearOption.SavedMission.SavedMount.Clone
+  parent: NuclearOption.SavedMission.SavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_Clone
+  name: Clone()
+  nameWithType: SavedMount.Clone()
+  fullName: NuclearOption.SavedMission.SavedMount.Clone()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SavedMount.Clone
+    name: Clone
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_Clone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SavedMount.Clone
+    name: Clone
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_Clone
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.SavedCargoMount.Clone*
+  commentId: Overload:NuclearOption.SavedMission.SavedCargoMount.Clone
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedCargoMount.html#NuclearOption_SavedMission_SavedCargoMount_Clone
+  name: Clone
+  nameWithType: SavedCargoMount.Clone
+  fullName: NuclearOption.SavedMission.SavedCargoMount.Clone
+- uid: NuclearOption.SavedMission.SavedCargoMount.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.SavedCargoMount.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedCargoMount.html#NuclearOption_SavedMission_SavedCargoMount__ctor
+  name: SavedCargoMount
+  nameWithType: SavedCargoMount.SavedCargoMount
+  fullName: NuclearOption.SavedMission.SavedCargoMount.SavedCargoMount
+  nameWithType.vb: SavedCargoMount.New
+  fullName.vb: NuclearOption.SavedMission.SavedCargoMount.New
+  name.vb: New
+- uid: NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  commentId: P:NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  parent: NuclearOption.SavedMission.SavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_MountTypeEnum
+  name: MountTypeEnum
+  nameWithType: SavedMount.MountTypeEnum
+  fullName: NuclearOption.SavedMission.SavedMount.MountTypeEnum
+- uid: NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum*
+  commentId: Overload:NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedCargoMount.html#NuclearOption_SavedMission_SavedCargoMount_MountTypeEnum
+  name: MountTypeEnum
+  nameWithType: SavedCargoMount.MountTypeEnum
+  fullName: NuclearOption.SavedMission.SavedCargoMount.MountTypeEnum
+- uid: NuclearOption.SavedMission.MountType
+  commentId: T:NuclearOption.SavedMission.MountType
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MountType.html
+  name: MountType
+  nameWithType: MountType
+  fullName: NuclearOption.SavedMission.MountType

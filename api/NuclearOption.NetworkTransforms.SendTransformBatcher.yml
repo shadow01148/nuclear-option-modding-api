@@ -1,0 +1,667 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher
+  commentId: T:NuclearOption.NetworkTransforms.SendTransformBatcher
+  id: SendTransformBatcher
+  parent: NuclearOption.NetworkTransforms
+  children:
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.#ctor
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.clientAuthDebugStream
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera(UnityEngine.Vector3)
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.LineRendererPrefab
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers
+  - NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime
+  langs:
+  - csharp
+  - vb
+  name: SendTransformBatcher
+  nameWithType: SendTransformBatcher
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: 'public class SendTransformBatcher : MonoBehaviour'
+    content.vb: Public Class SendTransformBatcher Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.clientAuthDebugStream
+  commentId: F:NuclearOption.NetworkTransforms.SendTransformBatcher.clientAuthDebugStream
+  id: clientAuthDebugStream
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: clientAuthDebugStream
+  nameWithType: SendTransformBatcher.clientAuthDebugStream
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.clientAuthDebugStream
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public ClientAuthStream clientAuthDebugStream
+    return:
+      type: NuclearOption.NetworkTransforms.ClientAuthStream
+    content.vb: Public clientAuthDebugStream As ClientAuthStream
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.LineRendererPrefab
+  commentId: F:NuclearOption.NetworkTransforms.SendTransformBatcher.LineRendererPrefab
+  id: LineRendererPrefab
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: LineRendererPrefab
+  nameWithType: SendTransformBatcher.LineRendererPrefab
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.LineRendererPrefab
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: >-
+      [Header("Debug Settings")]
+
+      public LineRenderer LineRendererPrefab
+    return:
+      type: UnityEngine.LineRenderer
+    content.vb: >-
+      <Header("Debug Settings")>
+
+      Public LineRendererPrefab As LineRenderer
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Debug Settings
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera(UnityEngine.Vector3)
+  commentId: M:NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera(UnityEngine.Vector3)
+  id: IsCloseToCamera(UnityEngine.Vector3)
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: IsCloseToCamera(Vector3)
+  nameWithType: SendTransformBatcher.IsCloseToCamera(Vector3)
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera(UnityEngine.Vector3)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public bool IsCloseToCamera(Vector3 position)
+    parameters:
+    - id: position
+      type: UnityEngine.Vector3
+    return:
+      type: System.Boolean
+    content.vb: Public Function IsCloseToCamera(position As Vector3) As Boolean
+  overload: NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera*
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.#ctor
+  commentId: M:NuclearOption.NetworkTransforms.SendTransformBatcher.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: SendTransformBatcher()
+  nameWithType: SendTransformBatcher.SendTransformBatcher()
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.SendTransformBatcher()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public SendTransformBatcher()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NetworkTransforms.SendTransformBatcher.#ctor*
+  nameWithType.vb: SendTransformBatcher.New()
+  fullName.vb: NuclearOption.NetworkTransforms.SendTransformBatcher.New()
+  name.vb: New()
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers
+  commentId: P:NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers
+  id: NoPlayers
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: NoPlayers
+  nameWithType: SendTransformBatcher.NoPlayers
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public bool NoPlayers { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property NoPlayers As Boolean
+  overload: NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers*
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime
+  commentId: P:NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime
+  id: LocalSnapshotTime
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: LocalSnapshotTime
+  nameWithType: SendTransformBatcher.LocalSnapshotTime
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public double LocalSnapshotTime { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public ReadOnly Property LocalSnapshotTime As Double
+  overload: NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime*
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime
+  commentId: P:NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime
+  id: ServerSmoothTime
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: ServerSmoothTime
+  nameWithType: SendTransformBatcher.ServerSmoothTime
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public double ServerSmoothTime { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public ReadOnly Property ServerSmoothTime As Double
+  overload: NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime*
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation
+  commentId: P:NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation
+  id: MaxExtrapolation
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: MaxExtrapolation
+  nameWithType: SendTransformBatcher.MaxExtrapolation
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public float MaxExtrapolation { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property MaxExtrapolation As Single
+  overload: NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation*
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset
+  commentId: P:NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset
+  id: Debug_extrapolationOffset
+  parent: NuclearOption.NetworkTransforms.SendTransformBatcher
+  langs:
+  - csharp
+  - vb
+  name: Debug_extrapolationOffset
+  nameWithType: SendTransformBatcher.Debug_extrapolationOffset
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public double Debug_extrapolationOffset { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public ReadOnly Property Debug_extrapolationOffset As Double
+  overload: NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset*
+references:
+- uid: NuclearOption.NetworkTransforms
+  commentId: N:NuclearOption.NetworkTransforms
+  isExternal: true
+  name: NuclearOption.NetworkTransforms
+  nameWithType: NuclearOption.NetworkTransforms
+  fullName: NuclearOption.NetworkTransforms
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.NetworkTransforms.ClientAuthStream
+  commentId: T:NuclearOption.NetworkTransforms.ClientAuthStream
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthStream.html
+  name: ClientAuthStream
+  nameWithType: ClientAuthStream
+  fullName: NuclearOption.NetworkTransforms.ClientAuthStream
+- uid: UnityEngine.LineRenderer
+  commentId: T:UnityEngine.LineRenderer
+  parent: UnityEngine
+  isExternal: true
+  name: LineRenderer
+  nameWithType: LineRenderer
+  fullName: UnityEngine.LineRenderer
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera*
+  commentId: Overload:NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcher.html#NuclearOption_NetworkTransforms_SendTransformBatcher_IsCloseToCamera_UnityEngine_Vector3_
+  name: IsCloseToCamera
+  nameWithType: SendTransformBatcher.IsCloseToCamera
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.IsCloseToCamera
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.#ctor*
+  commentId: Overload:NuclearOption.NetworkTransforms.SendTransformBatcher.#ctor
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcher.html#NuclearOption_NetworkTransforms_SendTransformBatcher__ctor
+  name: SendTransformBatcher
+  nameWithType: SendTransformBatcher.SendTransformBatcher
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.SendTransformBatcher
+  nameWithType.vb: SendTransformBatcher.New
+  fullName.vb: NuclearOption.NetworkTransforms.SendTransformBatcher.New
+  name.vb: New
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers*
+  commentId: Overload:NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcher.html#NuclearOption_NetworkTransforms_SendTransformBatcher_NoPlayers
+  name: NoPlayers
+  nameWithType: SendTransformBatcher.NoPlayers
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.NoPlayers
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime*
+  commentId: Overload:NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcher.html#NuclearOption_NetworkTransforms_SendTransformBatcher_LocalSnapshotTime
+  name: LocalSnapshotTime
+  nameWithType: SendTransformBatcher.LocalSnapshotTime
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.LocalSnapshotTime
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime*
+  commentId: Overload:NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcher.html#NuclearOption_NetworkTransforms_SendTransformBatcher_ServerSmoothTime
+  name: ServerSmoothTime
+  nameWithType: SendTransformBatcher.ServerSmoothTime
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.ServerSmoothTime
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation*
+  commentId: Overload:NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcher.html#NuclearOption_NetworkTransforms_SendTransformBatcher_MaxExtrapolation
+  name: MaxExtrapolation
+  nameWithType: SendTransformBatcher.MaxExtrapolation
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.MaxExtrapolation
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset*
+  commentId: Overload:NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcher.html#NuclearOption_NetworkTransforms_SendTransformBatcher_Debug_extrapolationOffset
+  name: Debug_extrapolationOffset
+  nameWithType: SendTransformBatcher.Debug_extrapolationOffset
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcher.Debug_extrapolationOffset

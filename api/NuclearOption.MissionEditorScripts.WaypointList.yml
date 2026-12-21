@@ -1,0 +1,778 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.WaypointList
+  commentId: T:NuclearOption.MissionEditorScripts.WaypointList
+  id: WaypointList
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.WaypointList.#ctor
+  - NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint
+  - NuclearOption.MissionEditorScripts.WaypointList.GetObjectives
+  - NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint(NuclearOption.MissionEditorScripts.WaypointEntry)
+  - NuclearOption.MissionEditorScripts.WaypointList.Setup(NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect{NuclearOption.SavedMission.SavedUnit})
+  - NuclearOption.MissionEditorScripts.WaypointList.Setup(System.Collections.Generic.IReadOnlyList{NuclearOption.SavedMission.VehicleWaypoint})
+  langs:
+  - csharp
+  - vb
+  name: WaypointList
+  nameWithType: WaypointList
+  fullName: NuclearOption.MissionEditorScripts.WaypointList
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class WaypointList : MonoBehaviour'
+    content.vb: Public Class WaypointList Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.WaypointList.Setup(NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect{NuclearOption.SavedMission.SavedUnit})
+  commentId: M:NuclearOption.MissionEditorScripts.WaypointList.Setup(NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect{NuclearOption.SavedMission.SavedUnit})
+  id: Setup(NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect{NuclearOption.SavedMission.SavedUnit})
+  parent: NuclearOption.MissionEditorScripts.WaypointList
+  langs:
+  - csharp
+  - vb
+  name: Setup(MultiSelect<SavedUnit>)
+  nameWithType: WaypointList.Setup(MultiSelect<SavedUnit>)
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.Setup(NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect<NuclearOption.SavedMission.SavedUnit>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Setup(MultiSelect<SavedUnit> targets)
+    parameters:
+    - id: targets
+      type: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect{NuclearOption.SavedMission.SavedUnit}
+    content.vb: Public Sub Setup(targets As MultiSelect(Of SavedUnit))
+  overload: NuclearOption.MissionEditorScripts.WaypointList.Setup*
+  nameWithType.vb: WaypointList.Setup(MultiSelect(Of SavedUnit))
+  fullName.vb: NuclearOption.MissionEditorScripts.WaypointList.Setup(NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect(Of NuclearOption.SavedMission.SavedUnit))
+  name.vb: Setup(MultiSelect(Of SavedUnit))
+- uid: NuclearOption.MissionEditorScripts.WaypointList.Setup(System.Collections.Generic.IReadOnlyList{NuclearOption.SavedMission.VehicleWaypoint})
+  commentId: M:NuclearOption.MissionEditorScripts.WaypointList.Setup(System.Collections.Generic.IReadOnlyList{NuclearOption.SavedMission.VehicleWaypoint})
+  id: Setup(System.Collections.Generic.IReadOnlyList{NuclearOption.SavedMission.VehicleWaypoint})
+  parent: NuclearOption.MissionEditorScripts.WaypointList
+  langs:
+  - csharp
+  - vb
+  name: Setup(IReadOnlyList<VehicleWaypoint>)
+  nameWithType: WaypointList.Setup(IReadOnlyList<VehicleWaypoint>)
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.Setup(System.Collections.Generic.IReadOnlyList<NuclearOption.SavedMission.VehicleWaypoint>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Setup(IReadOnlyList<VehicleWaypoint> waypoints)
+    parameters:
+    - id: waypoints
+      type: System.Collections.Generic.IReadOnlyList{NuclearOption.SavedMission.VehicleWaypoint}
+    content.vb: Public Sub Setup(waypoints As IReadOnlyList(Of VehicleWaypoint))
+  overload: NuclearOption.MissionEditorScripts.WaypointList.Setup*
+  nameWithType.vb: WaypointList.Setup(IReadOnlyList(Of VehicleWaypoint))
+  fullName.vb: NuclearOption.MissionEditorScripts.WaypointList.Setup(System.Collections.Generic.IReadOnlyList(Of NuclearOption.SavedMission.VehicleWaypoint))
+  name.vb: Setup(IReadOnlyList(Of VehicleWaypoint))
+- uid: NuclearOption.MissionEditorScripts.WaypointList.GetObjectives
+  commentId: M:NuclearOption.MissionEditorScripts.WaypointList.GetObjectives
+  id: GetObjectives
+  parent: NuclearOption.MissionEditorScripts.WaypointList
+  langs:
+  - csharp
+  - vb
+  name: GetObjectives()
+  nameWithType: WaypointList.GetObjectives()
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.GetObjectives()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public List<string> GetObjectives()
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Function GetObjectives() As List(Of String)
+  overload: NuclearOption.MissionEditorScripts.WaypointList.GetObjectives*
+- uid: NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint
+  commentId: M:NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint
+  id: AddWaypoint
+  parent: NuclearOption.MissionEditorScripts.WaypointList
+  langs:
+  - csharp
+  - vb
+  name: AddWaypoint()
+  nameWithType: WaypointList.AddWaypoint()
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void AddWaypoint()
+    content.vb: Public Sub AddWaypoint()
+  overload: NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint*
+- uid: NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint(NuclearOption.MissionEditorScripts.WaypointEntry)
+  commentId: M:NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint(NuclearOption.MissionEditorScripts.WaypointEntry)
+  id: RemoveWayPoint(NuclearOption.MissionEditorScripts.WaypointEntry)
+  parent: NuclearOption.MissionEditorScripts.WaypointList
+  langs:
+  - csharp
+  - vb
+  name: RemoveWayPoint(WaypointEntry)
+  nameWithType: WaypointList.RemoveWayPoint(WaypointEntry)
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint(NuclearOption.MissionEditorScripts.WaypointEntry)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void RemoveWayPoint(WaypointEntry entry)
+    parameters:
+    - id: entry
+      type: NuclearOption.MissionEditorScripts.WaypointEntry
+    content.vb: Public Sub RemoveWayPoint(entry As WaypointEntry)
+  overload: NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint*
+- uid: NuclearOption.MissionEditorScripts.WaypointList.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.WaypointList.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.WaypointList
+  langs:
+  - csharp
+  - vb
+  name: WaypointList()
+  nameWithType: WaypointList.WaypointList()
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.WaypointList()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public WaypointList()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.WaypointList.#ctor*
+  nameWithType.vb: WaypointList.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.WaypointList.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.MissionEditorScripts.WaypointList.Setup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.WaypointList.Setup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.WaypointList.html#NuclearOption_MissionEditorScripts_WaypointList_Setup_NuclearOption_MissionEditorScripts_MultiSelect_MultiSelect_NuclearOption_SavedMission_SavedUnit__
+  name: Setup
+  nameWithType: WaypointList.Setup
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.Setup
+- uid: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect{NuclearOption.SavedMission.SavedUnit}
+  commentId: T:NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect{NuclearOption.SavedMission.SavedUnit}
+  parent: NuclearOption.MissionEditorScripts.MultiSelect
+  definition: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect`1
+  href: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect-1.html
+  name: MultiSelect<SavedUnit>
+  nameWithType: MultiSelect<SavedUnit>
+  fullName: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect<NuclearOption.SavedMission.SavedUnit>
+  nameWithType.vb: MultiSelect(Of SavedUnit)
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect(Of NuclearOption.SavedMission.SavedUnit)
+  name.vb: MultiSelect(Of SavedUnit)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect`1
+    name: MultiSelect
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect-1.html
+  - name: <
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect`1
+    name: MultiSelect
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect`1
+  commentId: T:NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect`1
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect-1.html
+  name: MultiSelect<TObject>
+  nameWithType: MultiSelect<TObject>
+  fullName: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect<TObject>
+  nameWithType.vb: MultiSelect(Of TObject)
+  fullName.vb: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect(Of TObject)
+  name.vb: MultiSelect(Of TObject)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect`1
+    name: MultiSelect
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect-1.html
+  - name: <
+  - name: TObject
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect`1
+    name: MultiSelect
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.MultiSelect.MultiSelect-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TObject
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.MultiSelect
+  commentId: N:NuclearOption.MissionEditorScripts.MultiSelect
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts.MultiSelect
+  nameWithType: NuclearOption.MissionEditorScripts.MultiSelect
+  fullName: NuclearOption.MissionEditorScripts.MultiSelect
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.MultiSelect
+    name: MultiSelect
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.MultiSelect
+    name: MultiSelect
+    isExternal: true
+- uid: System.Collections.Generic.IReadOnlyList{NuclearOption.SavedMission.VehicleWaypoint}
+  commentId: T:System.Collections.Generic.IReadOnlyList{NuclearOption.SavedMission.VehicleWaypoint}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: NuclearOption.SavedMission.VehicleWaypoint.html
+  name: IReadOnlyList<VehicleWaypoint>
+  nameWithType: IReadOnlyList<VehicleWaypoint>
+  fullName: System.Collections.Generic.IReadOnlyList<NuclearOption.SavedMission.VehicleWaypoint>
+  nameWithType.vb: IReadOnlyList(Of VehicleWaypoint)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of NuclearOption.SavedMission.VehicleWaypoint)
+  name.vb: IReadOnlyList(Of VehicleWaypoint)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.VehicleWaypoint
+    name: VehicleWaypoint
+    isExternal: true
+    href: NuclearOption.SavedMission.VehicleWaypoint.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.VehicleWaypoint
+    name: VehicleWaypoint
+    isExternal: true
+    href: NuclearOption.SavedMission.VehicleWaypoint.html
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.MissionEditorScripts.WaypointList.GetObjectives*
+  commentId: Overload:NuclearOption.MissionEditorScripts.WaypointList.GetObjectives
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.WaypointList.html#NuclearOption_MissionEditorScripts_WaypointList_GetObjectives
+  name: GetObjectives
+  nameWithType: WaypointList.GetObjectives
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.GetObjectives
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint*
+  commentId: Overload:NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.WaypointList.html#NuclearOption_MissionEditorScripts_WaypointList_AddWaypoint
+  name: AddWaypoint
+  nameWithType: WaypointList.AddWaypoint
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.AddWaypoint
+- uid: NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint*
+  commentId: Overload:NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.WaypointList.html#NuclearOption_MissionEditorScripts_WaypointList_RemoveWayPoint_NuclearOption_MissionEditorScripts_WaypointEntry_
+  name: RemoveWayPoint
+  nameWithType: WaypointList.RemoveWayPoint
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.RemoveWayPoint
+- uid: NuclearOption.MissionEditorScripts.WaypointEntry
+  commentId: T:NuclearOption.MissionEditorScripts.WaypointEntry
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.WaypointEntry.html
+  name: WaypointEntry
+  nameWithType: WaypointEntry
+  fullName: NuclearOption.MissionEditorScripts.WaypointEntry
+- uid: NuclearOption.MissionEditorScripts.WaypointList.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.WaypointList.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.WaypointList.html#NuclearOption_MissionEditorScripts_WaypointList__ctor
+  name: WaypointList
+  nameWithType: WaypointList.WaypointList
+  fullName: NuclearOption.MissionEditorScripts.WaypointList.WaypointList
+  nameWithType.vb: WaypointList.New
+  fullName.vb: NuclearOption.MissionEditorScripts.WaypointList.New
+  name.vb: New

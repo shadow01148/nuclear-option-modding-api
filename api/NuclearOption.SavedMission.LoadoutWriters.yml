@@ -1,0 +1,334 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.LoadoutWriters
+  commentId: T:NuclearOption.SavedMission.LoadoutWriters
+  id: LoadoutWriters
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.LoadoutWriters.ReadLoadout(Mirage.Serialization.NetworkReader)
+  - NuclearOption.SavedMission.LoadoutWriters.ReadMount(Mirage.Serialization.NetworkReader)
+  - NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount(Mirage.Serialization.NetworkReader)
+  - NuclearOption.SavedMission.LoadoutWriters.WriteLoadout(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout)
+  - NuclearOption.SavedMission.LoadoutWriters.WriteMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout.Mount)
+  - NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.SavedMount)
+  langs:
+  - csharp
+  - vb
+  name: LoadoutWriters
+  nameWithType: LoadoutWriters
+  fullName: NuclearOption.SavedMission.LoadoutWriters
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static class LoadoutWriters
+    content.vb: Public Module LoadoutWriters
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.LoadoutWriters.WriteLoadout(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout)
+  commentId: M:NuclearOption.SavedMission.LoadoutWriters.WriteLoadout(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout)
+  id: WriteLoadout(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.LoadoutWriters
+  langs:
+  - csharp
+  - vb
+  name: WriteLoadout(NetworkWriter, Loadout)
+  nameWithType: LoadoutWriters.WriteLoadout(NetworkWriter, Loadout)
+  fullName: NuclearOption.SavedMission.LoadoutWriters.WriteLoadout(Mirage.Serialization.NetworkWriter, NuclearOption.SavedMission.Loadout)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void WriteLoadout(this NetworkWriter writer, Loadout loadout)
+    parameters:
+    - id: writer
+      type: Mirage.Serialization.NetworkWriter
+    - id: loadout
+      type: NuclearOption.SavedMission.Loadout
+    content.vb: Public Shared Sub WriteLoadout(writer As NetworkWriter, loadout As Loadout)
+  overload: NuclearOption.SavedMission.LoadoutWriters.WriteLoadout*
+- uid: NuclearOption.SavedMission.LoadoutWriters.ReadLoadout(Mirage.Serialization.NetworkReader)
+  commentId: M:NuclearOption.SavedMission.LoadoutWriters.ReadLoadout(Mirage.Serialization.NetworkReader)
+  id: ReadLoadout(Mirage.Serialization.NetworkReader)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.LoadoutWriters
+  langs:
+  - csharp
+  - vb
+  name: ReadLoadout(NetworkReader)
+  nameWithType: LoadoutWriters.ReadLoadout(NetworkReader)
+  fullName: NuclearOption.SavedMission.LoadoutWriters.ReadLoadout(Mirage.Serialization.NetworkReader)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static Loadout ReadLoadout(this NetworkReader reader)
+    parameters:
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    return:
+      type: NuclearOption.SavedMission.Loadout
+    content.vb: Public Shared Function ReadLoadout(reader As NetworkReader) As Loadout
+  overload: NuclearOption.SavedMission.LoadoutWriters.ReadLoadout*
+- uid: NuclearOption.SavedMission.LoadoutWriters.WriteMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout.Mount)
+  commentId: M:NuclearOption.SavedMission.LoadoutWriters.WriteMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout.Mount)
+  id: WriteMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Loadout.Mount)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.LoadoutWriters
+  langs:
+  - csharp
+  - vb
+  name: WriteMount(NetworkWriter, Mount)
+  nameWithType: LoadoutWriters.WriteMount(NetworkWriter, Loadout.Mount)
+  fullName: NuclearOption.SavedMission.LoadoutWriters.WriteMount(Mirage.Serialization.NetworkWriter, NuclearOption.SavedMission.Loadout.Mount)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void WriteMount(this NetworkWriter writer, Loadout.Mount mount)
+    parameters:
+    - id: writer
+      type: Mirage.Serialization.NetworkWriter
+    - id: mount
+      type: NuclearOption.SavedMission.Loadout.Mount
+    content.vb: Public Shared Sub WriteMount(writer As NetworkWriter, mount As Loadout.Mount)
+  overload: NuclearOption.SavedMission.LoadoutWriters.WriteMount*
+- uid: NuclearOption.SavedMission.LoadoutWriters.ReadMount(Mirage.Serialization.NetworkReader)
+  commentId: M:NuclearOption.SavedMission.LoadoutWriters.ReadMount(Mirage.Serialization.NetworkReader)
+  id: ReadMount(Mirage.Serialization.NetworkReader)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.LoadoutWriters
+  langs:
+  - csharp
+  - vb
+  name: ReadMount(NetworkReader)
+  nameWithType: LoadoutWriters.ReadMount(NetworkReader)
+  fullName: NuclearOption.SavedMission.LoadoutWriters.ReadMount(Mirage.Serialization.NetworkReader)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static Loadout.Mount ReadMount(this NetworkReader reader)
+    parameters:
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    return:
+      type: NuclearOption.SavedMission.Loadout.Mount
+    content.vb: Public Shared Function ReadMount(reader As NetworkReader) As Loadout.Mount
+  overload: NuclearOption.SavedMission.LoadoutWriters.ReadMount*
+- uid: NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.SavedMount)
+  commentId: M:NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.SavedMount)
+  id: WriteSavedMount(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.SavedMount)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.LoadoutWriters
+  langs:
+  - csharp
+  - vb
+  name: WriteSavedMount(NetworkWriter, SavedMount)
+  nameWithType: LoadoutWriters.WriteSavedMount(NetworkWriter, SavedMount)
+  fullName: NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount(Mirage.Serialization.NetworkWriter, NuclearOption.SavedMission.SavedMount)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void WriteSavedMount(this NetworkWriter writer, SavedMount mount)
+    parameters:
+    - id: writer
+      type: Mirage.Serialization.NetworkWriter
+    - id: mount
+      type: NuclearOption.SavedMission.SavedMount
+    content.vb: Public Shared Sub WriteSavedMount(writer As NetworkWriter, mount As SavedMount)
+  overload: NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount*
+- uid: NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount(Mirage.Serialization.NetworkReader)
+  commentId: M:NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount(Mirage.Serialization.NetworkReader)
+  id: ReadSavedMount(Mirage.Serialization.NetworkReader)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.LoadoutWriters
+  langs:
+  - csharp
+  - vb
+  name: ReadSavedMount(NetworkReader)
+  nameWithType: LoadoutWriters.ReadSavedMount(NetworkReader)
+  fullName: NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount(Mirage.Serialization.NetworkReader)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static SavedMount ReadSavedMount(this NetworkReader reader)
+    parameters:
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    return:
+      type: NuclearOption.SavedMission.SavedMount
+    content.vb: Public Shared Function ReadSavedMount(reader As NetworkReader) As SavedMount
+  overload: NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount*
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.LoadoutWriters.WriteLoadout*
+  commentId: Overload:NuclearOption.SavedMission.LoadoutWriters.WriteLoadout
+  isExternal: true
+  href: NuclearOption.SavedMission.LoadoutWriters.html#NuclearOption_SavedMission_LoadoutWriters_WriteLoadout_Mirage_Serialization_NetworkWriter_NuclearOption_SavedMission_Loadout_
+  name: WriteLoadout
+  nameWithType: LoadoutWriters.WriteLoadout
+  fullName: NuclearOption.SavedMission.LoadoutWriters.WriteLoadout
+- uid: Mirage.Serialization.NetworkWriter
+  commentId: T:Mirage.Serialization.NetworkWriter
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkWriter
+  nameWithType: NetworkWriter
+  fullName: Mirage.Serialization.NetworkWriter
+- uid: NuclearOption.SavedMission.Loadout
+  commentId: T:NuclearOption.SavedMission.Loadout
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Loadout.html
+  name: Loadout
+  nameWithType: Loadout
+  fullName: NuclearOption.SavedMission.Loadout
+- uid: Mirage.Serialization
+  commentId: N:Mirage.Serialization
+  isExternal: true
+  name: Mirage.Serialization
+  nameWithType: Mirage.Serialization
+  fullName: Mirage.Serialization
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+- uid: NuclearOption.SavedMission.LoadoutWriters.ReadLoadout*
+  commentId: Overload:NuclearOption.SavedMission.LoadoutWriters.ReadLoadout
+  isExternal: true
+  href: NuclearOption.SavedMission.LoadoutWriters.html#NuclearOption_SavedMission_LoadoutWriters_ReadLoadout_Mirage_Serialization_NetworkReader_
+  name: ReadLoadout
+  nameWithType: LoadoutWriters.ReadLoadout
+  fullName: NuclearOption.SavedMission.LoadoutWriters.ReadLoadout
+- uid: Mirage.Serialization.NetworkReader
+  commentId: T:Mirage.Serialization.NetworkReader
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkReader
+  nameWithType: NetworkReader
+  fullName: Mirage.Serialization.NetworkReader
+- uid: NuclearOption.SavedMission.LoadoutWriters.WriteMount*
+  commentId: Overload:NuclearOption.SavedMission.LoadoutWriters.WriteMount
+  isExternal: true
+  href: NuclearOption.SavedMission.LoadoutWriters.html#NuclearOption_SavedMission_LoadoutWriters_WriteMount_Mirage_Serialization_NetworkWriter_NuclearOption_SavedMission_Loadout_Mount_
+  name: WriteMount
+  nameWithType: LoadoutWriters.WriteMount
+  fullName: NuclearOption.SavedMission.LoadoutWriters.WriteMount
+- uid: NuclearOption.SavedMission.Loadout.Mount
+  commentId: T:NuclearOption.SavedMission.Loadout.Mount
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Loadout.html
+  name: Loadout.Mount
+  nameWithType: Loadout.Mount
+  fullName: NuclearOption.SavedMission.Loadout.Mount
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Loadout
+    name: Loadout
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.html
+  - name: .
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Loadout
+    name: Loadout
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.html
+  - name: .
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+- uid: NuclearOption.SavedMission.LoadoutWriters.ReadMount*
+  commentId: Overload:NuclearOption.SavedMission.LoadoutWriters.ReadMount
+  isExternal: true
+  href: NuclearOption.SavedMission.LoadoutWriters.html#NuclearOption_SavedMission_LoadoutWriters_ReadMount_Mirage_Serialization_NetworkReader_
+  name: ReadMount
+  nameWithType: LoadoutWriters.ReadMount
+  fullName: NuclearOption.SavedMission.LoadoutWriters.ReadMount
+- uid: NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount*
+  commentId: Overload:NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.LoadoutWriters.html#NuclearOption_SavedMission_LoadoutWriters_WriteSavedMount_Mirage_Serialization_NetworkWriter_NuclearOption_SavedMission_SavedMount_
+  name: WriteSavedMount
+  nameWithType: LoadoutWriters.WriteSavedMount
+  fullName: NuclearOption.SavedMission.LoadoutWriters.WriteSavedMount
+- uid: NuclearOption.SavedMission.SavedMount
+  commentId: T:NuclearOption.SavedMission.SavedMount
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html
+  name: SavedMount
+  nameWithType: SavedMount
+  fullName: NuclearOption.SavedMission.SavedMount
+- uid: NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount*
+  commentId: Overload:NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount
+  isExternal: true
+  href: NuclearOption.SavedMission.LoadoutWriters.html#NuclearOption_SavedMission_LoadoutWriters_ReadSavedMount_Mirage_Serialization_NetworkReader_
+  name: ReadSavedMount
+  nameWithType: LoadoutWriters.ReadSavedMount
+  fullName: NuclearOption.SavedMission.LoadoutWriters.ReadSavedMount

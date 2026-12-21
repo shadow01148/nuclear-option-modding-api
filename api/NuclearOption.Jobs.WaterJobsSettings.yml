@@ -1,0 +1,708 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.WaterJobsSettings
+  commentId: T:NuclearOption.Jobs.WaterJobsSettings
+  id: WaterJobsSettings
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.WaterJobsSettings.#ctor(JobPerf)
+  - NuclearOption.Jobs.WaterJobsSettings.BATCH_SIZE
+  - NuclearOption.Jobs.WaterJobsSettings.DisposeAll
+  - NuclearOption.Jobs.WaterJobsSettings.fields
+  - NuclearOption.Jobs.WaterJobsSettings.FinishJob
+  - NuclearOption.Jobs.WaterJobsSettings.Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  - NuclearOption.Jobs.WaterJobsSettings.Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  - NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  - NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  - NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update
+  - NuclearOption.Jobs.WaterJobsSettings.transformAccess
+  - NuclearOption.Jobs.WaterJobsSettings.transformValues
+  langs:
+  - csharp
+  - vb
+  name: WaterJobsSettings
+  nameWithType: WaterJobsSettings
+  fullName: NuclearOption.Jobs.WaterJobsSettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public class WaterJobsSettings
+    content.vb: Public Class WaterJobsSettings
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Jobs.WaterJobsSettings.BATCH_SIZE
+  commentId: F:NuclearOption.Jobs.WaterJobsSettings.BATCH_SIZE
+  id: BATCH_SIZE
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: BATCH_SIZE
+  nameWithType: WaterJobsSettings.BATCH_SIZE
+  fullName: NuclearOption.Jobs.WaterJobsSettings.BATCH_SIZE
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const int BATCH_SIZE = 32
+    return:
+      type: System.Int32
+    content.vb: Public Const BATCH_SIZE As Integer = 32
+- uid: NuclearOption.Jobs.WaterJobsSettings.transformAccess
+  commentId: F:NuclearOption.Jobs.WaterJobsSettings.transformAccess
+  id: transformAccess
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: transformAccess
+  nameWithType: WaterJobsSettings.transformAccess
+  fullName: NuclearOption.Jobs.WaterJobsSettings.transformAccess
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public TransformAccessArray transformAccess
+    return:
+      type: UnityEngine.Jobs.TransformAccessArray
+    content.vb: Public transformAccess As TransformAccessArray
+- uid: NuclearOption.Jobs.WaterJobsSettings.fields
+  commentId: F:NuclearOption.Jobs.WaterJobsSettings.fields
+  id: fields
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: fields
+  nameWithType: WaterJobsSettings.fields
+  fullName: NuclearOption.Jobs.WaterJobsSettings.fields
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<Ptr<ShipPartFields>> fields
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ShipPartFields}}
+    content.vb: Public fields As NativeArray(Of Ptr(Of ShipPartFields))
+- uid: NuclearOption.Jobs.WaterJobsSettings.transformValues
+  commentId: F:NuclearOption.Jobs.WaterJobsSettings.transformValues
+  id: transformValues
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: transformValues
+  nameWithType: WaterJobsSettings.transformValues
+  fullName: NuclearOption.Jobs.WaterJobsSettings.transformValues
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<JobTransformValues> transformValues
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+    content.vb: Public transformValues As NativeArray(Of JobTransformValues)
+- uid: NuclearOption.Jobs.WaterJobsSettings.#ctor(JobPerf)
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.#ctor(JobPerf)
+  id: '#ctor(JobPerf)'
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: WaterJobsSettings(JobPerf)
+  nameWithType: WaterJobsSettings.WaterJobsSettings(JobPerf)
+  fullName: NuclearOption.Jobs.WaterJobsSettings.WaterJobsSettings(JobPerf)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public WaterJobsSettings(JobPerf jobPerf)
+    parameters:
+    - id: jobPerf
+      type: JobPerf
+    content.vb: Public Sub New(jobPerf As JobPerf)
+  overload: NuclearOption.Jobs.WaterJobsSettings.#ctor*
+  nameWithType.vb: WaterJobsSettings.New(JobPerf)
+  fullName.vb: NuclearOption.Jobs.WaterJobsSettings.New(JobPerf)
+  name.vb: New(JobPerf)
+- uid: NuclearOption.Jobs.WaterJobsSettings.DisposeAll
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.DisposeAll
+  id: DisposeAll
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: DisposeAll()
+  nameWithType: WaterJobsSettings.DisposeAll()
+  fullName: NuclearOption.Jobs.WaterJobsSettings.DisposeAll()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void DisposeAll()
+    content.vb: Public Sub DisposeAll()
+  overload: NuclearOption.Jobs.WaterJobsSettings.DisposeAll*
+- uid: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  id: SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Added(JobUnitList<JobPart<ShipPart, ShipPartFields>>)
+  nameWithType: WaterJobsSettings.SetArgs_Added(JobUnitList<JobPart<ShipPart, ShipPartFields>>)
+  fullName: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ShipPart, NuclearOption.Jobs.ShipPartFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Added(JobUnitList<JobPart<ShipPart, ShipPartFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}}
+    content.vb: Public Sub SetArgs_Added(list As JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)))
+  overload: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added*
+  nameWithType.vb: WaterJobsSettings.SetArgs_Added(JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)))
+  fullName.vb: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ShipPart, NuclearOption.Jobs.ShipPartFields)))
+  name.vb: SetArgs_Added(JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)))
+- uid: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  id: SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}})
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Removed(JobUnitList<JobPart<ShipPart, ShipPartFields>>)
+  nameWithType: WaterJobsSettings.SetArgs_Removed(JobUnitList<JobPart<ShipPart, ShipPartFields>>)
+  fullName: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ShipPart, NuclearOption.Jobs.ShipPartFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Removed(JobUnitList<JobPart<ShipPart, ShipPartFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}}
+    content.vb: Public Sub SetArgs_Removed(list As JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)))
+  overload: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed*
+  nameWithType.vb: WaterJobsSettings.SetArgs_Removed(JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)))
+  fullName.vb: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ShipPart, NuclearOption.Jobs.ShipPartFields)))
+  name.vb: SetArgs_Removed(JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)))
+- uid: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update
+  id: SetArgs_Update
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Update()
+  nameWithType: WaterJobsSettings.SetArgs_Update()
+  fullName: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Update()
+    content.vb: Public Sub SetArgs_Update()
+  overload: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update*
+- uid: NuclearOption.Jobs.WaterJobsSettings.Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  id: Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: Schedule_1(JobUnitList<JobPart<ShipPart, ShipPartFields>>, Ptr<JobSharedFields>)
+  nameWithType: WaterJobsSettings.Schedule_1(JobUnitList<JobPart<ShipPart, ShipPartFields>>, Ptr<JobSharedFields>)
+  fullName: NuclearOption.Jobs.WaterJobsSettings.Schedule_1(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ShipPart, NuclearOption.Jobs.ShipPartFields>>, NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void Schedule_1(JobUnitList<JobPart<ShipPart, ShipPartFields>> shipParts, Ptr<JobSharedFields> shared)
+    parameters:
+    - id: shipParts
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}}
+    - id: shared
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: Public Sub Schedule_1(shipParts As JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)), [shared] As Ptr(Of JobSharedFields))
+  overload: NuclearOption.Jobs.WaterJobsSettings.Schedule_1*
+  nameWithType.vb: WaterJobsSettings.Schedule_1(JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)), Ptr(Of JobSharedFields))
+  fullName.vb: NuclearOption.Jobs.WaterJobsSettings.Schedule_1(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ShipPart, NuclearOption.Jobs.ShipPartFields)), NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields))
+  name.vb: Schedule_1(JobUnitList(Of JobPart(Of ShipPart, ShipPartFields)), Ptr(Of JobSharedFields))
+- uid: NuclearOption.Jobs.WaterJobsSettings.Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  id: Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: Schedule_2(Ptr<JobSharedFields>)
+  nameWithType: WaterJobsSettings.Schedule_2(Ptr<JobSharedFields>)
+  fullName: NuclearOption.Jobs.WaterJobsSettings.Schedule_2(NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void Schedule_2(Ptr<JobSharedFields> shared)
+    parameters:
+    - id: shared
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: Public Sub Schedule_2([shared] As Ptr(Of JobSharedFields))
+  overload: NuclearOption.Jobs.WaterJobsSettings.Schedule_2*
+  nameWithType.vb: WaterJobsSettings.Schedule_2(Ptr(Of JobSharedFields))
+  fullName.vb: NuclearOption.Jobs.WaterJobsSettings.Schedule_2(NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields))
+  name.vb: Schedule_2(Ptr(Of JobSharedFields))
+- uid: NuclearOption.Jobs.WaterJobsSettings.FinishJob
+  commentId: M:NuclearOption.Jobs.WaterJobsSettings.FinishJob
+  id: FinishJob
+  parent: NuclearOption.Jobs.WaterJobsSettings
+  langs:
+  - csharp
+  - vb
+  name: FinishJob()
+  nameWithType: WaterJobsSettings.FinishJob()
+  fullName: NuclearOption.Jobs.WaterJobsSettings.FinishJob()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void FinishJob()
+    content.vb: Public Sub FinishJob()
+  overload: NuclearOption.Jobs.WaterJobsSettings.FinishJob*
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: UnityEngine.Jobs.TransformAccessArray
+  commentId: T:UnityEngine.Jobs.TransformAccessArray
+  parent: UnityEngine.Jobs
+  isExternal: true
+  name: TransformAccessArray
+  nameWithType: TransformAccessArray
+  fullName: UnityEngine.Jobs.TransformAccessArray
+- uid: UnityEngine.Jobs
+  commentId: N:UnityEngine.Jobs
+  isExternal: true
+  name: UnityEngine.Jobs
+  nameWithType: UnityEngine.Jobs
+  fullName: UnityEngine.Jobs
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ShipPartFields}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ShipPartFields}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: NativeArray<Ptr<ShipPartFields>>
+  nameWithType: NativeArray<Ptr<ShipPartFields>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.Ptr<NuclearOption.Jobs.ShipPartFields>>
+  nameWithType.vb: NativeArray(Of Ptr(Of ShipPartFields))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.ShipPartFields))
+  name.vb: NativeArray(Of Ptr(Of ShipPartFields))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: )
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.JobTransformValues.html
+  name: NativeArray<JobTransformValues>
+  nameWithType: NativeArray<JobTransformValues>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.JobTransformValues>
+  nameWithType.vb: NativeArray(Of JobTransformValues)
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.JobTransformValues)
+  name.vb: NativeArray(Of JobTransformValues)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: )
+- uid: NuclearOption.Jobs.WaterJobsSettings.#ctor*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings__ctor_JobPerf_
+  name: WaterJobsSettings
+  nameWithType: WaterJobsSettings.WaterJobsSettings
+  fullName: NuclearOption.Jobs.WaterJobsSettings.WaterJobsSettings
+  nameWithType.vb: WaterJobsSettings.New
+  fullName.vb: NuclearOption.Jobs.WaterJobsSettings.New
+  name.vb: New
+- uid: JobPerf
+  commentId: T:JobPerf
+  isExternal: true
+  name: JobPerf
+  nameWithType: JobPerf
+  fullName: JobPerf
+- uid: NuclearOption.Jobs.WaterJobsSettings.DisposeAll*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.DisposeAll
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings_DisposeAll
+  name: DisposeAll
+  nameWithType: WaterJobsSettings.DisposeAll
+  fullName: NuclearOption.Jobs.WaterJobsSettings.DisposeAll
+- uid: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings_SetArgs_Added_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_ShipPart_NuclearOption_Jobs_ShipPartFields___
+  name: SetArgs_Added
+  nameWithType: WaterJobsSettings.SetArgs_Added
+  fullName: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Added
+- uid: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}}
+  commentId: T:NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobUnitList`1
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<JobPart<ShipPart, ShipPartFields>>
+  nameWithType: JobUnitList<JobPart<ShipPart, ShipPartFields>>
+  fullName: NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ShipPart, NuclearOption.Jobs.ShipPartFields>>
+  nameWithType.vb: JobUnitList(Of JobPart(Of ShipPart, ShipPartFields))
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ShipPart, NuclearOption.Jobs.ShipPartFields))
+  name.vb: JobUnitList(Of JobPart(Of ShipPart, ShipPartFields))
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: ShipPart
+    name: ShipPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ShipPart
+    name: ShipPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: )
+  - name: )
+- uid: NuclearOption.Jobs.JobUnitList`1
+  commentId: T:NuclearOption.Jobs.JobUnitList`1
+  isExternal: true
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<T>
+  nameWithType: JobUnitList<T>
+  fullName: NuclearOption.Jobs.JobUnitList<T>
+  nameWithType.vb: JobUnitList(Of T)
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of T)
+  name.vb: JobUnitList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings_SetArgs_Removed_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_ShipPart_NuclearOption_Jobs_ShipPartFields___
+  name: SetArgs_Removed
+  nameWithType: WaterJobsSettings.SetArgs_Removed
+  fullName: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Removed
+- uid: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings_SetArgs_Update
+  name: SetArgs_Update
+  nameWithType: WaterJobsSettings.SetArgs_Update
+  fullName: NuclearOption.Jobs.WaterJobsSettings.SetArgs_Update
+- uid: NuclearOption.Jobs.WaterJobsSettings.Schedule_1*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.Schedule_1
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings_Schedule_1_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_ShipPart_NuclearOption_Jobs_ShipPartFields___NuclearOption_Jobs_Ptr_NuclearOption_Jobs_JobSharedFields__
+  name: Schedule_1
+  nameWithType: WaterJobsSettings.Schedule_1
+  fullName: NuclearOption.Jobs.WaterJobsSettings.Schedule_1
+- uid: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  commentId: T:NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<JobSharedFields>
+  nameWithType: Ptr<JobSharedFields>
+  fullName: NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>
+  nameWithType.vb: Ptr(Of JobSharedFields)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields)
+  name.vb: Ptr(Of JobSharedFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.WaterJobsSettings.Schedule_2*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.Schedule_2
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings_Schedule_2_NuclearOption_Jobs_Ptr_NuclearOption_Jobs_JobSharedFields__
+  name: Schedule_2
+  nameWithType: WaterJobsSettings.Schedule_2
+  fullName: NuclearOption.Jobs.WaterJobsSettings.Schedule_2
+- uid: NuclearOption.Jobs.WaterJobsSettings.FinishJob*
+  commentId: Overload:NuclearOption.Jobs.WaterJobsSettings.FinishJob
+  isExternal: true
+  href: NuclearOption.Jobs.WaterJobsSettings.html#NuclearOption_Jobs_WaterJobsSettings_FinishJob
+  name: FinishJob
+  nameWithType: WaterJobsSettings.FinishJob
+  fullName: NuclearOption.Jobs.WaterJobsSettings.FinishJob

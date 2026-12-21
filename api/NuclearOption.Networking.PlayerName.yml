@@ -1,0 +1,417 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.PlayerName
+  commentId: T:NuclearOption.Networking.PlayerName
+  id: PlayerName
+  parent: NuclearOption.Networking
+  children:
+  - NuclearOption.Networking.PlayerName.#ctor(System.String,System.String,System.String)
+  - NuclearOption.Networking.PlayerName.ClientReportedSteamName
+  - NuclearOption.Networking.PlayerName.FallbackNoSteamId(System.String)
+  - NuclearOption.Networking.PlayerName.FallbackSteamID(Steamworks.CSteamID)
+  - NuclearOption.Networking.PlayerName.GetDisplayName(NuclearOption.Networking.PlayerNameContext)
+  - NuclearOption.Networking.PlayerName.RawSteamName
+  - NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches
+  - NuclearOption.Networking.PlayerName.RebuildCachedNames(System.Int32,System.String)
+  - NuclearOption.Networking.PlayerName.SanitizedName
+  - NuclearOption.Networking.PlayerName.ToString
+  langs:
+  - csharp
+  - vb
+  name: PlayerName
+  nameWithType: PlayerName
+  fullName: NuclearOption.Networking.PlayerName
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public class PlayerName
+    content.vb: Public Class PlayerName
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Networking.PlayerName.RawSteamName
+  commentId: F:NuclearOption.Networking.PlayerName.RawSteamName
+  id: RawSteamName
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: RawSteamName
+  nameWithType: PlayerName.RawSteamName
+  fullName: NuclearOption.Networking.PlayerName.RawSteamName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public readonly string RawSteamName
+    return:
+      type: System.String
+    content.vb: Public ReadOnly RawSteamName As String
+- uid: NuclearOption.Networking.PlayerName.SanitizedName
+  commentId: F:NuclearOption.Networking.PlayerName.SanitizedName
+  id: SanitizedName
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: SanitizedName
+  nameWithType: PlayerName.SanitizedName
+  fullName: NuclearOption.Networking.PlayerName.SanitizedName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public readonly string SanitizedName
+    return:
+      type: System.String
+    content.vb: Public ReadOnly SanitizedName As String
+- uid: NuclearOption.Networking.PlayerName.ClientReportedSteamName
+  commentId: F:NuclearOption.Networking.PlayerName.ClientReportedSteamName
+  id: ClientReportedSteamName
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: ClientReportedSteamName
+  nameWithType: PlayerName.ClientReportedSteamName
+  fullName: NuclearOption.Networking.PlayerName.ClientReportedSteamName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public readonly string ClientReportedSteamName
+    return:
+      type: System.String
+    content.vb: Public ReadOnly ClientReportedSteamName As String
+- uid: NuclearOption.Networking.PlayerName.#ctor(System.String,System.String,System.String)
+  commentId: M:NuclearOption.Networking.PlayerName.#ctor(System.String,System.String,System.String)
+  id: '#ctor(System.String,System.String,System.String)'
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: PlayerName(string, string, string)
+  nameWithType: PlayerName.PlayerName(string, string, string)
+  fullName: NuclearOption.Networking.PlayerName.PlayerName(string, string, string)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public PlayerName(string rawSteamName, string sanitizedName, string clientReportedSteamName = null)
+    parameters:
+    - id: rawSteamName
+      type: System.String
+    - id: sanitizedName
+      type: System.String
+    - id: clientReportedSteamName
+      type: System.String
+    content.vb: Public Sub New(rawSteamName As String, sanitizedName As String, clientReportedSteamName As String = Nothing)
+  overload: NuclearOption.Networking.PlayerName.#ctor*
+  nameWithType.vb: PlayerName.New(String, String, String)
+  fullName.vb: NuclearOption.Networking.PlayerName.New(String, String, String)
+  name.vb: New(String, String, String)
+- uid: NuclearOption.Networking.PlayerName.GetDisplayName(NuclearOption.Networking.PlayerNameContext)
+  commentId: M:NuclearOption.Networking.PlayerName.GetDisplayName(NuclearOption.Networking.PlayerNameContext)
+  id: GetDisplayName(NuclearOption.Networking.PlayerNameContext)
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: GetDisplayName(PlayerNameContext)
+  nameWithType: PlayerName.GetDisplayName(PlayerNameContext)
+  fullName: NuclearOption.Networking.PlayerName.GetDisplayName(NuclearOption.Networking.PlayerNameContext)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public string GetDisplayName(PlayerNameContext context)
+    parameters:
+    - id: context
+      type: NuclearOption.Networking.PlayerNameContext
+    return:
+      type: System.String
+    content.vb: Public Function GetDisplayName(context As PlayerNameContext) As String
+  overload: NuclearOption.Networking.PlayerName.GetDisplayName*
+- uid: NuclearOption.Networking.PlayerName.ToString
+  commentId: M:NuclearOption.Networking.PlayerName.ToString
+  id: ToString
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: PlayerName.ToString()
+  fullName: NuclearOption.Networking.PlayerName.ToString()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: NuclearOption.Networking.PlayerName.ToString*
+- uid: NuclearOption.Networking.PlayerName.RebuildCachedNames(System.Int32,System.String)
+  commentId: M:NuclearOption.Networking.PlayerName.RebuildCachedNames(System.Int32,System.String)
+  id: RebuildCachedNames(System.Int32,System.String)
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: RebuildCachedNames(int, string)
+  nameWithType: PlayerName.RebuildCachedNames(int, string)
+  fullName: NuclearOption.Networking.PlayerName.RebuildCachedNames(int, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void RebuildCachedNames(int playerIndex, string serverTag)
+    parameters:
+    - id: playerIndex
+      type: System.Int32
+    - id: serverTag
+      type: System.String
+    content.vb: Public Sub RebuildCachedNames(playerIndex As Integer, serverTag As String)
+  overload: NuclearOption.Networking.PlayerName.RebuildCachedNames*
+  nameWithType.vb: PlayerName.RebuildCachedNames(Integer, String)
+  fullName.vb: NuclearOption.Networking.PlayerName.RebuildCachedNames(Integer, String)
+  name.vb: RebuildCachedNames(Integer, String)
+- uid: NuclearOption.Networking.PlayerName.FallbackNoSteamId(System.String)
+  commentId: M:NuclearOption.Networking.PlayerName.FallbackNoSteamId(System.String)
+  id: FallbackNoSteamId(System.String)
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: FallbackNoSteamId(string)
+  nameWithType: PlayerName.FallbackNoSteamId(string)
+  fullName: NuclearOption.Networking.PlayerName.FallbackNoSteamId(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static PlayerName FallbackNoSteamId(string clientReportedName)
+    parameters:
+    - id: clientReportedName
+      type: System.String
+    return:
+      type: NuclearOption.Networking.PlayerName
+    content.vb: Public Shared Function FallbackNoSteamId(clientReportedName As String) As PlayerName
+  overload: NuclearOption.Networking.PlayerName.FallbackNoSteamId*
+  nameWithType.vb: PlayerName.FallbackNoSteamId(String)
+  fullName.vb: NuclearOption.Networking.PlayerName.FallbackNoSteamId(String)
+  name.vb: FallbackNoSteamId(String)
+- uid: NuclearOption.Networking.PlayerName.FallbackSteamID(Steamworks.CSteamID)
+  commentId: M:NuclearOption.Networking.PlayerName.FallbackSteamID(Steamworks.CSteamID)
+  id: FallbackSteamID(Steamworks.CSteamID)
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: FallbackSteamID(CSteamID)
+  nameWithType: PlayerName.FallbackSteamID(CSteamID)
+  fullName: NuclearOption.Networking.PlayerName.FallbackSteamID(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static PlayerName FallbackSteamID(CSteamID steamId)
+    parameters:
+    - id: steamId
+      type: Steamworks.CSteamID
+    return:
+      type: NuclearOption.Networking.PlayerName
+    content.vb: Public Shared Function FallbackSteamID(steamId As CSteamID) As PlayerName
+  overload: NuclearOption.Networking.PlayerName.FallbackSteamID*
+- uid: NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches
+  commentId: M:NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches
+  id: RebuildAllPlayerNameCaches
+  parent: NuclearOption.Networking.PlayerName
+  langs:
+  - csharp
+  - vb
+  name: RebuildAllPlayerNameCaches()
+  nameWithType: PlayerName.RebuildAllPlayerNameCaches()
+  fullName: NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static void RebuildAllPlayerNameCaches()
+    content.vb: Public Shared Sub RebuildAllPlayerNameCaches()
+  overload: NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches*
+references:
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Networking.PlayerName.#ctor*
+  commentId: Overload:NuclearOption.Networking.PlayerName.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html#NuclearOption_Networking_PlayerName__ctor_System_String_System_String_System_String_
+  name: PlayerName
+  nameWithType: PlayerName.PlayerName
+  fullName: NuclearOption.Networking.PlayerName.PlayerName
+  nameWithType.vb: PlayerName.New
+  fullName.vb: NuclearOption.Networking.PlayerName.New
+  name.vb: New
+- uid: NuclearOption.Networking.PlayerName.GetDisplayName*
+  commentId: Overload:NuclearOption.Networking.PlayerName.GetDisplayName
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html#NuclearOption_Networking_PlayerName_GetDisplayName_NuclearOption_Networking_PlayerNameContext_
+  name: GetDisplayName
+  nameWithType: PlayerName.GetDisplayName
+  fullName: NuclearOption.Networking.PlayerName.GetDisplayName
+- uid: NuclearOption.Networking.PlayerNameContext
+  commentId: T:NuclearOption.Networking.PlayerNameContext
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.PlayerNameContext.html
+  name: PlayerNameContext
+  nameWithType: PlayerNameContext
+  fullName: NuclearOption.Networking.PlayerNameContext
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Networking.PlayerName.ToString*
+  commentId: Overload:NuclearOption.Networking.PlayerName.ToString
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html#NuclearOption_Networking_PlayerName_ToString
+  name: ToString
+  nameWithType: PlayerName.ToString
+  fullName: NuclearOption.Networking.PlayerName.ToString
+- uid: NuclearOption.Networking.PlayerName.RebuildCachedNames*
+  commentId: Overload:NuclearOption.Networking.PlayerName.RebuildCachedNames
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html#NuclearOption_Networking_PlayerName_RebuildCachedNames_System_Int32_System_String_
+  name: RebuildCachedNames
+  nameWithType: PlayerName.RebuildCachedNames
+  fullName: NuclearOption.Networking.PlayerName.RebuildCachedNames
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Networking.PlayerName.FallbackNoSteamId*
+  commentId: Overload:NuclearOption.Networking.PlayerName.FallbackNoSteamId
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html#NuclearOption_Networking_PlayerName_FallbackNoSteamId_System_String_
+  name: FallbackNoSteamId
+  nameWithType: PlayerName.FallbackNoSteamId
+  fullName: NuclearOption.Networking.PlayerName.FallbackNoSteamId
+- uid: NuclearOption.Networking.PlayerName
+  commentId: T:NuclearOption.Networking.PlayerName
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html
+  name: PlayerName
+  nameWithType: PlayerName
+  fullName: NuclearOption.Networking.PlayerName
+- uid: NuclearOption.Networking.PlayerName.FallbackSteamID*
+  commentId: Overload:NuclearOption.Networking.PlayerName.FallbackSteamID
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html#NuclearOption_Networking_PlayerName_FallbackSteamID_Steamworks_CSteamID_
+  name: FallbackSteamID
+  nameWithType: PlayerName.FallbackSteamID
+  fullName: NuclearOption.Networking.PlayerName.FallbackSteamID
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches*
+  commentId: Overload:NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches
+  isExternal: true
+  href: NuclearOption.Networking.PlayerName.html#NuclearOption_Networking_PlayerName_RebuildAllPlayerNameCaches
+  name: RebuildAllPlayerNameCaches
+  nameWithType: PlayerName.RebuildAllPlayerNameCaches
+  fullName: NuclearOption.Networking.PlayerName.RebuildAllPlayerNameCaches

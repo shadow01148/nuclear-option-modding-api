@@ -1,0 +1,550 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NodeGraph.GraphLayoutJson
+  commentId: T:NuclearOption.NodeGraph.GraphLayoutJson
+  id: GraphLayoutJson
+  parent: NuclearOption.NodeGraph
+  children:
+  - NuclearOption.NodeGraph.GraphLayoutJson.#ctor
+  - NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash(NuclearOption.NodeGraph.GraphLayoutJson,System.String@)
+  - NuclearOption.NodeGraph.GraphLayoutJson.nodes
+  - NuclearOption.NodeGraph.GraphLayoutJson.panPosition
+  - NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(NuclearOption.NodeGraph.GraphLayoutJson,System.String)
+  - NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(System.String,System.String)
+  - NuclearOption.NodeGraph.GraphLayoutJson.SyncLayout
+  - NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition(NuclearOption.NodeGraph.NodeId,UnityEngine.Vector2@)
+  - NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  - NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  - NuclearOption.NodeGraph.GraphLayoutJson.zoom
+  langs:
+  - csharp
+  - vb
+  name: GraphLayoutJson
+  nameWithType: GraphLayoutJson
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public class GraphLayoutJson
+    content.vb: Public Class GraphLayoutJson
+  inheritance:
+  - System.Object
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.panPosition
+  commentId: F:NuclearOption.NodeGraph.GraphLayoutJson.panPosition
+  id: panPosition
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: panPosition
+  nameWithType: GraphLayoutJson.panPosition
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.panPosition
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public Vector2 panPosition
+    return:
+      type: UnityEngine.Vector2
+    content.vb: Public panPosition As Vector2
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.zoom
+  commentId: F:NuclearOption.NodeGraph.GraphLayoutJson.zoom
+  id: zoom
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: zoom
+  nameWithType: GraphLayoutJson.zoom
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.zoom
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public float zoom
+    return:
+      type: System.Single
+    content.vb: Public zoom As Single
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.nodes
+  commentId: F:NuclearOption.NodeGraph.GraphLayoutJson.nodes
+  id: nodes
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: nodes
+  nameWithType: GraphLayoutJson.nodes
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.nodes
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public List<GraphNodeLayoutJson> nodes
+    return:
+      type: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphNodeLayoutJson}
+    content.vb: Public nodes As List(Of GraphNodeLayoutJson)
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.SyncLayout
+  commentId: F:NuclearOption.NodeGraph.GraphLayoutJson.SyncLayout
+  id: SyncLayout
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: SyncLayout
+  nameWithType: GraphLayoutJson.SyncLayout
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.SyncLayout
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public Action SyncLayout
+    return:
+      type: System.Action
+    content.vb: Public SyncLayout As Action
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition(NuclearOption.NodeGraph.NodeId,UnityEngine.Vector2@)
+  commentId: M:NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition(NuclearOption.NodeGraph.NodeId,UnityEngine.Vector2@)
+  id: TryGetNodePosition(NuclearOption.NodeGraph.NodeId,UnityEngine.Vector2@)
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: TryGetNodePosition(NodeId, out Vector2)
+  nameWithType: GraphLayoutJson.TryGetNodePosition(NodeId, out Vector2)
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition(NuclearOption.NodeGraph.NodeId, out UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public bool TryGetNodePosition(NodeId nodeId, out Vector2 position)
+    parameters:
+    - id: nodeId
+      type: NuclearOption.NodeGraph.NodeId
+    - id: position
+      type: UnityEngine.Vector2
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetNodePosition(nodeId As NodeId, position As Vector2) As Boolean
+  overload: NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition*
+  nameWithType.vb: GraphLayoutJson.TryGetNodePosition(NodeId, Vector2)
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition(NuclearOption.NodeGraph.NodeId, UnityEngine.Vector2)
+  name.vb: TryGetNodePosition(NodeId, Vector2)
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash(NuclearOption.NodeGraph.GraphLayoutJson,System.String@)
+  commentId: M:NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash(NuclearOption.NodeGraph.GraphLayoutJson,System.String@)
+  id: GetJsonHash(NuclearOption.NodeGraph.GraphLayoutJson,System.String@)
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: GetJsonHash(GraphLayoutJson, out string)
+  nameWithType: GraphLayoutJson.GetJsonHash(GraphLayoutJson, out string)
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash(NuclearOption.NodeGraph.GraphLayoutJson, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public static int GetJsonHash(GraphLayoutJson layout, out string json)
+    parameters:
+    - id: layout
+      type: NuclearOption.NodeGraph.GraphLayoutJson
+    - id: json
+      type: System.String
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function GetJsonHash(layout As GraphLayoutJson, json As String) As Integer
+  overload: NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash*
+  nameWithType.vb: GraphLayoutJson.GetJsonHash(GraphLayoutJson, String)
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash(NuclearOption.NodeGraph.GraphLayoutJson, String)
+  name.vb: GetJsonHash(GraphLayoutJson, String)
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(NuclearOption.NodeGraph.GraphLayoutJson,System.String)
+  commentId: M:NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(NuclearOption.NodeGraph.GraphLayoutJson,System.String)
+  id: SaveToFile(NuclearOption.NodeGraph.GraphLayoutJson,System.String)
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: SaveToFile(GraphLayoutJson, string)
+  nameWithType: GraphLayoutJson.SaveToFile(GraphLayoutJson, string)
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(NuclearOption.NodeGraph.GraphLayoutJson, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public static void SaveToFile(GraphLayoutJson layout, string path)
+    parameters:
+    - id: layout
+      type: NuclearOption.NodeGraph.GraphLayoutJson
+    - id: path
+      type: System.String
+    content.vb: Public Shared Sub SaveToFile(layout As GraphLayoutJson, path As String)
+  overload: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile*
+  nameWithType.vb: GraphLayoutJson.SaveToFile(GraphLayoutJson, String)
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(NuclearOption.NodeGraph.GraphLayoutJson, String)
+  name.vb: SaveToFile(GraphLayoutJson, String)
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(System.String,System.String)
+  commentId: M:NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(System.String,System.String)
+  id: SaveToFile(System.String,System.String)
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: SaveToFile(string, string)
+  nameWithType: GraphLayoutJson.SaveToFile(string, string)
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(string, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public static void SaveToFile(string path, string json)
+    parameters:
+    - id: path
+      type: System.String
+    - id: json
+      type: System.String
+    content.vb: Public Shared Sub SaveToFile(path As String, json As String)
+  overload: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile*
+  nameWithType.vb: GraphLayoutJson.SaveToFile(String, String)
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile(String, String)
+  name.vb: SaveToFile(String, String)
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  commentId: M:NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  id: TryLoadLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: TryLoadLayout(string, out GraphLayoutJson)
+  nameWithType: GraphLayoutJson.TryLoadLayout(string, out GraphLayoutJson)
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout(string, out NuclearOption.NodeGraph.GraphLayoutJson)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public static bool TryLoadLayout(string path, out GraphLayoutJson metadata)
+    parameters:
+    - id: path
+      type: System.String
+    - id: metadata
+      type: NuclearOption.NodeGraph.GraphLayoutJson
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryLoadLayout(path As String, metadata As GraphLayoutJson) As Boolean
+  overload: NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout*
+  nameWithType.vb: GraphLayoutJson.TryLoadLayout(String, GraphLayoutJson)
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout(String, NuclearOption.NodeGraph.GraphLayoutJson)
+  name.vb: TryLoadLayout(String, GraphLayoutJson)
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  commentId: M:NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  id: TryParseLayout(System.String,NuclearOption.NodeGraph.GraphLayoutJson@)
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: TryParseLayout(string, out GraphLayoutJson)
+  nameWithType: GraphLayoutJson.TryParseLayout(string, out GraphLayoutJson)
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout(string, out NuclearOption.NodeGraph.GraphLayoutJson)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public static bool TryParseLayout(string json, out GraphLayoutJson metadata)
+    parameters:
+    - id: json
+      type: System.String
+    - id: metadata
+      type: NuclearOption.NodeGraph.GraphLayoutJson
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParseLayout(json As String, metadata As GraphLayoutJson) As Boolean
+  overload: NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout*
+  nameWithType.vb: GraphLayoutJson.TryParseLayout(String, GraphLayoutJson)
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout(String, NuclearOption.NodeGraph.GraphLayoutJson)
+  name.vb: TryParseLayout(String, GraphLayoutJson)
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.#ctor
+  commentId: M:NuclearOption.NodeGraph.GraphLayoutJson.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NodeGraph.GraphLayoutJson
+  langs:
+  - csharp
+  - vb
+  name: GraphLayoutJson()
+  nameWithType: GraphLayoutJson.GraphLayoutJson()
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.GraphLayoutJson()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphLayoutJson()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NodeGraph.GraphLayoutJson.#ctor*
+  nameWithType.vb: GraphLayoutJson.New()
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Vector2
+  commentId: T:UnityEngine.Vector2
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphNodeLayoutJson}
+  commentId: T:System.Collections.Generic.List{NuclearOption.NodeGraph.GraphNodeLayoutJson}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.NodeGraph.GraphNodeLayoutJson.html
+  name: List<GraphNodeLayoutJson>
+  nameWithType: List<GraphNodeLayoutJson>
+  fullName: System.Collections.Generic.List<NuclearOption.NodeGraph.GraphNodeLayoutJson>
+  nameWithType.vb: List(Of GraphNodeLayoutJson)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.NodeGraph.GraphNodeLayoutJson)
+  name.vb: List(Of GraphNodeLayoutJson)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.NodeGraph.GraphNodeLayoutJson
+    name: GraphNodeLayoutJson
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphNodeLayoutJson.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.NodeGraph.GraphNodeLayoutJson
+    name: GraphNodeLayoutJson
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphNodeLayoutJson.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Action
+  commentId: T:System.Action
+  parent: System
+  isExternal: true
+  name: Action
+  nameWithType: Action
+  fullName: System.Action
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition*
+  commentId: Overload:NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html#NuclearOption_NodeGraph_GraphLayoutJson_TryGetNodePosition_NuclearOption_NodeGraph_NodeId_UnityEngine_Vector2__
+  name: TryGetNodePosition
+  nameWithType: GraphLayoutJson.TryGetNodePosition
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.TryGetNodePosition
+- uid: NuclearOption.NodeGraph.NodeId
+  commentId: T:NuclearOption.NodeGraph.NodeId
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.NodeId.html
+  name: NodeId
+  nameWithType: NodeId
+  fullName: NuclearOption.NodeGraph.NodeId
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash*
+  commentId: Overload:NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html#NuclearOption_NodeGraph_GraphLayoutJson_GetJsonHash_NuclearOption_NodeGraph_GraphLayoutJson_System_String__
+  name: GetJsonHash
+  nameWithType: GraphLayoutJson.GetJsonHash
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.GetJsonHash
+- uid: NuclearOption.NodeGraph.GraphLayoutJson
+  commentId: T:NuclearOption.NodeGraph.GraphLayoutJson
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html
+  name: GraphLayoutJson
+  nameWithType: GraphLayoutJson
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile*
+  commentId: Overload:NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html#NuclearOption_NodeGraph_GraphLayoutJson_SaveToFile_NuclearOption_NodeGraph_GraphLayoutJson_System_String_
+  name: SaveToFile
+  nameWithType: GraphLayoutJson.SaveToFile
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.SaveToFile
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout*
+  commentId: Overload:NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html#NuclearOption_NodeGraph_GraphLayoutJson_TryLoadLayout_System_String_NuclearOption_NodeGraph_GraphLayoutJson__
+  name: TryLoadLayout
+  nameWithType: GraphLayoutJson.TryLoadLayout
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.TryLoadLayout
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout*
+  commentId: Overload:NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html#NuclearOption_NodeGraph_GraphLayoutJson_TryParseLayout_System_String_NuclearOption_NodeGraph_GraphLayoutJson__
+  name: TryParseLayout
+  nameWithType: GraphLayoutJson.TryParseLayout
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.TryParseLayout
+- uid: NuclearOption.NodeGraph.GraphLayoutJson.#ctor*
+  commentId: Overload:NuclearOption.NodeGraph.GraphLayoutJson.#ctor
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html#NuclearOption_NodeGraph_GraphLayoutJson__ctor
+  name: GraphLayoutJson
+  nameWithType: GraphLayoutJson.GraphLayoutJson
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson.GraphLayoutJson
+  nameWithType.vb: GraphLayoutJson.New
+  fullName.vb: NuclearOption.NodeGraph.GraphLayoutJson.New
+  name.vb: New

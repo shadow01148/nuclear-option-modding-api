@@ -1,0 +1,571 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SceneLoading.MapDetails
+  commentId: T:NuclearOption.SceneLoading.MapDetails
+  id: MapDetails
+  parent: NuclearOption.SceneLoading
+  children:
+  - NuclearOption.SceneLoading.MapDetails.#ctor
+  - NuclearOption.SceneLoading.MapDetails.AdditiveScene
+  - NuclearOption.SceneLoading.MapDetails.AlternativeJsonKey
+  - NuclearOption.SceneLoading.MapDetails.GetMissionTag(System.Int32)
+  - NuclearOption.SceneLoading.MapDetails.JsonKey
+  - NuclearOption.SceneLoading.MapDetails.MapImage
+  - NuclearOption.SceneLoading.MapDetails.MapName
+  - NuclearOption.SceneLoading.MapDetails.Matches(NuclearOption.SceneLoading.MapKey)
+  - NuclearOption.SceneLoading.MapDetails.RootScene
+  - NuclearOption.SceneLoading.MapDetails.TagColor
+  - NuclearOption.SceneLoading.MapDetails.WorkshopTag
+  langs:
+  - csharp
+  - vb
+  name: MapDetails
+  nameWithType: MapDetails
+  fullName: NuclearOption.SceneLoading.MapDetails
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "MapDetails", menuName = "ScriptableObjects/MapDetails", order = 997)]
+
+      public class MapDetails : ScriptableObject
+    content.vb: >-
+      <CreateAssetMenu(fileName:="MapDetails", menuName:="ScriptableObjects/MapDetails", order:=997)>
+
+      Public Class MapDetails Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: MapDetails
+    - name: menuName
+      type: System.String
+      value: ScriptableObjects/MapDetails
+    - name: order
+      type: System.Int32
+      value: 997
+- uid: NuclearOption.SceneLoading.MapDetails.JsonKey
+  commentId: F:NuclearOption.SceneLoading.MapDetails.JsonKey
+  id: JsonKey
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: JsonKey
+  nameWithType: MapDetails.JsonKey
+  fullName: NuclearOption.SceneLoading.MapDetails.JsonKey
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Header("Json Link")]
+
+      [Tooltip("Value saved in mission json, do not change")]
+
+      public MapKey JsonKey
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: >-
+      <Header("Json Link")>
+
+      <Tooltip("Value saved in mission json, do not change")>
+
+      Public JsonKey As MapKey
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Json Link
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Value saved in mission json, do not change
+- uid: NuclearOption.SceneLoading.MapDetails.AlternativeJsonKey
+  commentId: F:NuclearOption.SceneLoading.MapDetails.AlternativeJsonKey
+  id: AlternativeJsonKey
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: AlternativeJsonKey
+  nameWithType: MapDetails.AlternativeJsonKey
+  fullName: NuclearOption.SceneLoading.MapDetails.AlternativeJsonKey
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public string[] AlternativeJsonKey
+    return:
+      type: System.String[]
+    content.vb: Public AlternativeJsonKey As String()
+- uid: NuclearOption.SceneLoading.MapDetails.WorkshopTag
+  commentId: F:NuclearOption.SceneLoading.MapDetails.WorkshopTag
+  id: WorkshopTag
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: WorkshopTag
+  nameWithType: MapDetails.WorkshopTag
+  fullName: NuclearOption.SceneLoading.MapDetails.WorkshopTag
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Tooltip("Value used by Steam Workshop, do not change")]
+
+      public string WorkshopTag
+    return:
+      type: System.String
+    content.vb: >-
+      <Tooltip("Value used by Steam Workshop, do not change")>
+
+      Public WorkshopTag As String
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Value used by Steam Workshop, do not change
+- uid: NuclearOption.SceneLoading.MapDetails.TagColor
+  commentId: F:NuclearOption.SceneLoading.MapDetails.TagColor
+  id: TagColor
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: TagColor
+  nameWithType: MapDetails.TagColor
+  fullName: NuclearOption.SceneLoading.MapDetails.TagColor
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Header("Mission Picker Tag")]
+
+      public Color TagColor
+    return:
+      type: UnityEngine.Color
+    content.vb: >-
+      <Header("Mission Picker Tag")>
+
+      Public TagColor As Color
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Mission Picker Tag
+- uid: NuclearOption.SceneLoading.MapDetails.RootScene
+  commentId: F:NuclearOption.SceneLoading.MapDetails.RootScene
+  id: RootScene
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: RootScene
+  nameWithType: MapDetails.RootScene
+  fullName: NuclearOption.SceneLoading.MapDetails.RootScene
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Header("Map Loading")]
+
+      [Label("Main GameWorld scene, Must always be set", true)]
+
+      [Scene]
+
+      public string RootScene
+    return:
+      type: System.String
+    content.vb: >-
+      <Header("Map Loading")>
+
+      <Label("Main GameWorld scene, Must always be set", True)>
+
+      <Scene>
+
+      Public RootScene As String
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Map Loading
+  - type: JamesFrowen.LabelAttribute
+    ctor: JamesFrowen.LabelAttribute.#ctor(System.String,System.Boolean)
+    arguments:
+    - type: System.String
+      value: Main GameWorld scene, Must always be set
+    - type: System.Boolean
+      value: true
+  - type: Mirage.SceneAttribute
+    ctor: Mirage.SceneAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SceneLoading.MapDetails.AdditiveScene
+  commentId: F:NuclearOption.SceneLoading.MapDetails.AdditiveScene
+  id: AdditiveScene
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: AdditiveScene
+  nameWithType: MapDetails.AdditiveScene
+  fullName: NuclearOption.SceneLoading.MapDetails.AdditiveScene
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Label("Used to load map without hard reference to prefab", true)]
+
+      [Scene]
+
+      public string AdditiveScene
+    return:
+      type: System.String
+    content.vb: >-
+      <Label("Used to load map without hard reference to prefab", True)>
+
+      <Scene>
+
+      Public AdditiveScene As String
+  attributes:
+  - type: JamesFrowen.LabelAttribute
+    ctor: JamesFrowen.LabelAttribute.#ctor(System.String,System.Boolean)
+    arguments:
+    - type: System.String
+      value: Used to load map without hard reference to prefab
+    - type: System.Boolean
+      value: true
+  - type: Mirage.SceneAttribute
+    ctor: Mirage.SceneAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SceneLoading.MapDetails.MapName
+  commentId: F:NuclearOption.SceneLoading.MapDetails.MapName
+  id: MapName
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: MapName
+  nameWithType: MapDetails.MapName
+  fullName: NuclearOption.SceneLoading.MapDetails.MapName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Header("Map UI")]
+
+      public string MapName
+    return:
+      type: System.String
+    content.vb: >-
+      <Header("Map UI")>
+
+      Public MapName As String
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Map UI
+- uid: NuclearOption.SceneLoading.MapDetails.MapImage
+  commentId: F:NuclearOption.SceneLoading.MapDetails.MapImage
+  id: MapImage
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: MapImage
+  nameWithType: MapDetails.MapImage
+  fullName: NuclearOption.SceneLoading.MapDetails.MapImage
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public Sprite MapImage
+    return:
+      type: UnityEngine.Sprite
+    content.vb: Public MapImage As Sprite
+- uid: NuclearOption.SceneLoading.MapDetails.GetMissionTag(System.Int32)
+  commentId: M:NuclearOption.SceneLoading.MapDetails.GetMissionTag(System.Int32)
+  id: GetMissionTag(System.Int32)
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: GetMissionTag(int)
+  nameWithType: MapDetails.GetMissionTag(int)
+  fullName: NuclearOption.SceneLoading.MapDetails.GetMissionTag(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MissionTag GetMissionTag(int sortOrder = 9)
+    parameters:
+    - id: sortOrder
+      type: System.Int32
+    return:
+      type: NuclearOption.SavedMission.MissionTag
+    content.vb: Public Function GetMissionTag(sortOrder As Integer = 9) As MissionTag
+  overload: NuclearOption.SceneLoading.MapDetails.GetMissionTag*
+  nameWithType.vb: MapDetails.GetMissionTag(Integer)
+  fullName.vb: NuclearOption.SceneLoading.MapDetails.GetMissionTag(Integer)
+  name.vb: GetMissionTag(Integer)
+- uid: NuclearOption.SceneLoading.MapDetails.Matches(NuclearOption.SceneLoading.MapKey)
+  commentId: M:NuclearOption.SceneLoading.MapDetails.Matches(NuclearOption.SceneLoading.MapKey)
+  id: Matches(NuclearOption.SceneLoading.MapKey)
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: Matches(MapKey)
+  nameWithType: MapDetails.Matches(MapKey)
+  fullName: NuclearOption.SceneLoading.MapDetails.Matches(NuclearOption.SceneLoading.MapKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public bool Matches(MapKey key)
+    parameters:
+    - id: key
+      type: NuclearOption.SceneLoading.MapKey
+    return:
+      type: System.Boolean
+    content.vb: Public Function Matches(key As MapKey) As Boolean
+  overload: NuclearOption.SceneLoading.MapDetails.Matches*
+- uid: NuclearOption.SceneLoading.MapDetails.#ctor
+  commentId: M:NuclearOption.SceneLoading.MapDetails.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SceneLoading.MapDetails
+  langs:
+  - csharp
+  - vb
+  name: MapDetails()
+  nameWithType: MapDetails.MapDetails()
+  fullName: NuclearOption.SceneLoading.MapDetails.MapDetails()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MapDetails()
+    content.vb: Public Sub New()
+  overload: NuclearOption.SceneLoading.MapDetails.#ctor*
+  nameWithType.vb: MapDetails.New()
+  fullName.vb: NuclearOption.SceneLoading.MapDetails.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.SceneLoading
+  commentId: N:NuclearOption.SceneLoading
+  isExternal: true
+  name: NuclearOption.SceneLoading
+  nameWithType: NuclearOption.SceneLoading
+  fullName: NuclearOption.SceneLoading
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.SceneLoading.MapKey
+  commentId: T:NuclearOption.SceneLoading.MapKey
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey
+  nameWithType: MapKey
+  fullName: NuclearOption.SceneLoading.MapKey
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: UnityEngine.Color
+  commentId: T:UnityEngine.Color
+  parent: UnityEngine
+  isExternal: true
+  name: Color
+  nameWithType: Color
+  fullName: UnityEngine.Color
+- uid: UnityEngine.Sprite
+  commentId: T:UnityEngine.Sprite
+  parent: UnityEngine
+  isExternal: true
+  name: Sprite
+  nameWithType: Sprite
+  fullName: UnityEngine.Sprite
+- uid: NuclearOption.SceneLoading.MapDetails.GetMissionTag*
+  commentId: Overload:NuclearOption.SceneLoading.MapDetails.GetMissionTag
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapDetails.html#NuclearOption_SceneLoading_MapDetails_GetMissionTag_System_Int32_
+  name: GetMissionTag
+  nameWithType: MapDetails.GetMissionTag
+  fullName: NuclearOption.SceneLoading.MapDetails.GetMissionTag
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.SavedMission.MissionTag
+  commentId: T:NuclearOption.SavedMission.MissionTag
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionTag.html
+  name: MissionTag
+  nameWithType: MissionTag
+  fullName: NuclearOption.SavedMission.MissionTag
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.SceneLoading.MapDetails.Matches*
+  commentId: Overload:NuclearOption.SceneLoading.MapDetails.Matches
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapDetails.html#NuclearOption_SceneLoading_MapDetails_Matches_NuclearOption_SceneLoading_MapKey_
+  name: Matches
+  nameWithType: MapDetails.Matches
+  fullName: NuclearOption.SceneLoading.MapDetails.Matches
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SceneLoading.MapDetails.#ctor*
+  commentId: Overload:NuclearOption.SceneLoading.MapDetails.#ctor
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapDetails.html#NuclearOption_SceneLoading_MapDetails__ctor
+  name: MapDetails
+  nameWithType: MapDetails.MapDetails
+  fullName: NuclearOption.SceneLoading.MapDetails.MapDetails
+  nameWithType.vb: MapDetails.New
+  fullName.vb: NuclearOption.SceneLoading.MapDetails.New
+  name.vb: New

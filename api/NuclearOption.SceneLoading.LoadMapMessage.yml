@@ -1,0 +1,81 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SceneLoading.LoadMapMessage
+  commentId: T:NuclearOption.SceneLoading.LoadMapMessage
+  id: LoadMapMessage
+  parent: NuclearOption.SceneLoading
+  children:
+  - NuclearOption.SceneLoading.LoadMapMessage.Key
+  langs:
+  - csharp
+  - vb
+  name: LoadMapMessage
+  nameWithType: LoadMapMessage
+  fullName: NuclearOption.SceneLoading.LoadMapMessage
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [NetworkMessage]
+
+      public struct LoadMapMessage
+    content.vb: >-
+      <NetworkMessage>
+
+      Public Structure LoadMapMessage
+  attributes:
+  - type: Mirage.NetworkMessageAttribute
+    ctor: Mirage.NetworkMessageAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SceneLoading.LoadMapMessage.Key
+  commentId: F:NuclearOption.SceneLoading.LoadMapMessage.Key
+  id: Key
+  parent: NuclearOption.SceneLoading.LoadMapMessage
+  langs:
+  - csharp
+  - vb
+  name: Key
+  nameWithType: LoadMapMessage.Key
+  fullName: NuclearOption.SceneLoading.LoadMapMessage.Key
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MapKey Key
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: Public Key As MapKey
+references:
+- uid: NuclearOption.SceneLoading
+  commentId: N:NuclearOption.SceneLoading
+  isExternal: true
+  name: NuclearOption.SceneLoading
+  nameWithType: NuclearOption.SceneLoading
+  fullName: NuclearOption.SceneLoading
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+- uid: NuclearOption.SceneLoading.MapKey
+  commentId: T:NuclearOption.SceneLoading.MapKey
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey
+  nameWithType: MapKey
+  fullName: NuclearOption.SceneLoading.MapKey

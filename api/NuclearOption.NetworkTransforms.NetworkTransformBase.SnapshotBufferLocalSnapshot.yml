@@ -1,0 +1,744 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot
+  commentId: T:NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot
+  id: NetworkTransformBase.SnapshotBufferLocalSnapshot
+  parent: NuclearOption.NetworkTransforms
+  children:
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.#ctor
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(System.Double)
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(System.Double,System.Boolean,NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui@)
+  langs:
+  - csharp
+  - vb
+  name: NetworkTransformBase.SnapshotBufferLocalSnapshot
+  nameWithType: NetworkTransformBase.SnapshotBufferLocalSnapshot
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: 'public class NetworkTransformBase.SnapshotBufferLocalSnapshot : SnapshotBuffer<NetworkTransformBase.LocalSnapshot>, ISnapshotBuffer'
+    content.vb: Public Class NetworkTransformBase.SnapshotBufferLocalSnapshot Inherits SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot) Implements ISnapshotBuffer
+  inheritance:
+  - System.Object
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  implements:
+  - NuclearOption.NetworkTransforms.ISnapshotBuffer
+  inheritedMembers:
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.buffer
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Get(System.Int32)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetNullable(System.Int32)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Insert(System.Double,NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot,System.Boolean)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.RemoveOld(System.Double)
+  - NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Count
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(System.Double)
+  id: GetSnapshotForTime(System.Double)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot
+  langs:
+  - csharp
+  - vb
+  name: GetSnapshotForTime(double)
+  nameWithType: NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(double)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(double)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public NetworkTransformBase.ViewSnapshot GetSnapshotForTime(double snapshotTime)
+    parameters:
+    - id: snapshotTime
+      type: System.Double
+    return:
+      type: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+    content.vb: Public Function GetSnapshotForTime(snapshotTime As Double) As NetworkTransformBase.ViewSnapshot
+  overload: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime*
+  nameWithType.vb: NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(Double)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(Double)
+  name.vb: GetSnapshotForTime(Double)
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(System.Double,System.Boolean,NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui@)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(System.Double,System.Boolean,NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui@)
+  id: GetSnapshotForTime(System.Double,System.Boolean,NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui@)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot
+  langs:
+  - csharp
+  - vb
+  name: GetSnapshotForTime(double, bool, ref Gui)
+  nameWithType: NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(double, bool, ref SendTransformBatcherDebugger.Gui)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(double, bool, ref NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public NetworkTransformBase.ViewSnapshot GetSnapshotForTime(double snapshotTime, bool debugActive, ref SendTransformBatcherDebugger.Gui debugGui)
+    parameters:
+    - id: snapshotTime
+      type: System.Double
+    - id: debugActive
+      type: System.Boolean
+    - id: debugGui
+      type: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui
+    return:
+      type: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+    content.vb: Public Function GetSnapshotForTime(snapshotTime As Double, debugActive As Boolean, debugGui As SendTransformBatcherDebugger.Gui) As NetworkTransformBase.ViewSnapshot
+  overload: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime*
+  nameWithType.vb: NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(Double, Boolean, SendTransformBatcherDebugger.Gui)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime(Double, Boolean, NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui)
+  name.vb: GetSnapshotForTime(Double, Boolean, Gui)
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.#ctor
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot
+  langs:
+  - csharp
+  - vb
+  name: SnapshotBufferLocalSnapshot()
+  nameWithType: NetworkTransformBase.SnapshotBufferLocalSnapshot.SnapshotBufferLocalSnapshot()
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.SnapshotBufferLocalSnapshot()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public SnapshotBufferLocalSnapshot()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.#ctor*
+  nameWithType.vb: NetworkTransformBase.SnapshotBufferLocalSnapshot.New()
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.NetworkTransforms
+  commentId: N:NuclearOption.NetworkTransforms
+  isExternal: true
+  name: NuclearOption.NetworkTransforms
+  nameWithType: NuclearOption.NetworkTransforms
+  fullName: NuclearOption.NetworkTransforms
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  commentId: T:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  parent: NuclearOption.NetworkTransforms
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  name: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot)
+  name.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: <
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+    name: LocalSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+    name: LocalSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot.html
+  - name: )
+- uid: NuclearOption.NetworkTransforms.ISnapshotBuffer
+  commentId: T:NuclearOption.NetworkTransforms.ISnapshotBuffer
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ISnapshotBuffer.html
+  name: ISnapshotBuffer
+  nameWithType: ISnapshotBuffer
+  fullName: NuclearOption.NetworkTransforms.ISnapshotBuffer
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.buffer
+  commentId: F:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.buffer
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1.buffer
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_buffer
+  name: buffer
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.buffer
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.buffer
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).buffer
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).buffer
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Get(System.Int32)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Get(System.Int32)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Get_System_Int32_
+  name: Get(int)
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.Get(int)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.Get(int)
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).Get(Integer)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).Get(Integer)
+  name.vb: Get(Integer)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Get(System.Int32)
+    name: Get
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Get_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Get(System.Int32)
+    name: Get
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Get_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetNullable(System.Int32)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetNullable(System.Int32)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetNullable_System_Int32_
+  name: GetNullable(int)
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.GetNullable(int)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.GetNullable(int)
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).GetNullable(Integer)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).GetNullable(Integer)
+  name.vb: GetNullable(Integer)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetNullable(System.Int32)
+    name: GetNullable
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetNullable_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetNullable(System.Int32)
+    name: GetNullable
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetNullable_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetLastValues_NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__
+  name: GetLastValues(out TimedSnapshot, out TimedSnapshot)
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.GetLastValues(out SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.TimedSnapshot, out SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.TimedSnapshot)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.GetLastValues(out NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.TimedSnapshot, out NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.TimedSnapshot)
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).GetLastValues(SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).TimedSnapshot, SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).TimedSnapshot)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).TimedSnapshot, NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).TimedSnapshot)
+  name.vb: GetLastValues(TimedSnapshot, TimedSnapshot)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@)
+    name: GetLastValues
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetLastValues_NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__
+  - name: (
+  - name: out
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: ','
+  - name: " "
+  - name: out
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot@)
+    name: GetLastValues
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetLastValues_NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__
+  - name: (
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Insert(System.Double,NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot,System.Boolean)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Insert(System.Double,NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot,System.Boolean)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Insert_System_Double__0_System_Boolean_
+  name: Insert(double, LocalSnapshot, bool)
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.Insert(double, NetworkTransformBase.LocalSnapshot, bool)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.Insert(double, NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot, bool)
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).Insert(Double, NetworkTransformBase.LocalSnapshot, Boolean)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).Insert(Double, NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot, Boolean)
+  name.vb: Insert(Double, LocalSnapshot, Boolean)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Insert(System.Double,NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot,System.Boolean)
+    name: Insert
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Insert_System_Double__0_System_Boolean_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+    name: LocalSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Insert(System.Double,NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot,System.Boolean)
+    name: Insert
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Insert_System_Double__0_System_Boolean_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+    name: LocalSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.RemoveOld(System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.RemoveOld(System.Double)
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_RemoveOld_System_Double_
+  name: RemoveOld(double)
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.RemoveOld(double)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.RemoveOld(double)
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).RemoveOld(Double)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).RemoveOld(Double)
+  name.vb: RemoveOld(Double)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.RemoveOld(System.Double)
+    name: RemoveOld
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_RemoveOld_System_Double_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.RemoveOld(System.Double)
+    name: RemoveOld
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_RemoveOld_System_Double_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Count
+  commentId: P:NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}.Count
+  parent: NuclearOption.NetworkTransforms.SnapshotBuffer{NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot}
+  definition: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Count
+  name: Count
+  nameWithType: SnapshotBuffer<NetworkTransformBase.LocalSnapshot>.Count
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot>.Count
+  nameWithType.vb: SnapshotBuffer(Of NetworkTransformBase.LocalSnapshot).Count
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot).Count
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  commentId: T:NuclearOption.NetworkTransforms.SnapshotBuffer`1
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  name: SnapshotBuffer<T>
+  nameWithType: SnapshotBuffer<T>
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>
+  nameWithType.vb: SnapshotBuffer(Of T)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T)
+  name.vb: SnapshotBuffer(Of T)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1
+    name: SnapshotBuffer
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.buffer
+  commentId: F:NuclearOption.NetworkTransforms.SnapshotBuffer`1.buffer
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_buffer
+  name: buffer
+  nameWithType: SnapshotBuffer<T>.buffer
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.buffer
+  nameWithType.vb: SnapshotBuffer(Of T).buffer
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).buffer
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Get_System_Int32_
+  name: Get(int)
+  nameWithType: SnapshotBuffer<T>.Get(int)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Get(int)
+  nameWithType.vb: SnapshotBuffer(Of T).Get(Integer)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Get(Integer)
+  name.vb: Get(Integer)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+    name: Get
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Get_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Get(System.Int32)
+    name: Get
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Get_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetNullable_System_Int32_
+  name: GetNullable(int)
+  nameWithType: SnapshotBuffer<T>.GetNullable(int)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.GetNullable(int)
+  nameWithType.vb: SnapshotBuffer(Of T).GetNullable(Integer)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).GetNullable(Integer)
+  name.vb: GetNullable(Integer)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+    name: GetNullable
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetNullable_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetNullable(System.Int32)
+    name: GetNullable
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetNullable_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetLastValues_NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__
+  name: GetLastValues(out TimedSnapshot, out TimedSnapshot)
+  nameWithType: SnapshotBuffer<T>.GetLastValues(out SnapshotBuffer<T>.TimedSnapshot, out SnapshotBuffer<T>.TimedSnapshot)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.GetLastValues(out NuclearOption.NetworkTransforms.SnapshotBuffer<T>.TimedSnapshot, out NuclearOption.NetworkTransforms.SnapshotBuffer<T>.TimedSnapshot)
+  nameWithType.vb: SnapshotBuffer(Of T).GetLastValues(SnapshotBuffer(Of T).TimedSnapshot, SnapshotBuffer(Of T).TimedSnapshot)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).TimedSnapshot, NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).TimedSnapshot)
+  name.vb: GetLastValues(TimedSnapshot, TimedSnapshot)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+    name: GetLastValues
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetLastValues_NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__
+  - name: (
+  - name: out
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: ','
+  - name: " "
+  - name: out
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.GetLastValues(NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@,NuclearOption.NetworkTransforms.SnapshotBuffer{`0}.TimedSnapshot@)
+    name: GetLastValues
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_GetLastValues_NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__NuclearOption_NetworkTransforms_SnapshotBuffer__0__TimedSnapshot__
+  - name: (
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.TimedSnapshot
+    name: TimedSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.TimedSnapshot.html
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Insert_System_Double__0_System_Boolean_
+  name: Insert(double, T, bool)
+  nameWithType: SnapshotBuffer<T>.Insert(double, T, bool)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Insert(double, T, bool)
+  nameWithType.vb: SnapshotBuffer(Of T).Insert(Double, T, Boolean)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Insert(Double, T, Boolean)
+  name.vb: Insert(Double, T, Boolean)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+    name: Insert
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Insert_System_Double__0_System_Boolean_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Insert(System.Double,`0,System.Boolean)
+    name: Insert
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Insert_System_Double__0_System_Boolean_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_RemoveOld_System_Double_
+  name: RemoveOld(double)
+  nameWithType: SnapshotBuffer<T>.RemoveOld(double)
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.RemoveOld(double)
+  nameWithType.vb: SnapshotBuffer(Of T).RemoveOld(Double)
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).RemoveOld(Double)
+  name.vb: RemoveOld(Double)
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+    name: RemoveOld
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_RemoveOld_System_Double_
+  - name: (
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.RemoveOld(System.Double)
+    name: RemoveOld
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_RemoveOld_System_Double_
+  - name: (
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count
+  commentId: P:NuclearOption.NetworkTransforms.SnapshotBuffer`1.Count
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SnapshotBuffer-1.html#NuclearOption_NetworkTransforms_SnapshotBuffer_1_Count
+  name: Count
+  nameWithType: SnapshotBuffer<T>.Count
+  fullName: NuclearOption.NetworkTransforms.SnapshotBuffer<T>.Count
+  nameWithType.vb: SnapshotBuffer(Of T).Count
+  fullName.vb: NuclearOption.NetworkTransforms.SnapshotBuffer(Of T).Count
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime*
+  commentId: Overload:NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.html#NuclearOption_NetworkTransforms_NetworkTransformBase_SnapshotBufferLocalSnapshot_GetSnapshotForTime_System_Double_
+  name: GetSnapshotForTime
+  nameWithType: NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.GetSnapshotForTime
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+  commentId: T:NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  name: NetworkTransformBase.ViewSnapshot
+  nameWithType: NetworkTransformBase.ViewSnapshot
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+    name: ViewSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot.html
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot
+    name: ViewSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.ViewSnapshot.html
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui
+  commentId: T:NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.html
+  name: SendTransformBatcherDebugger.Gui
+  nameWithType: SendTransformBatcherDebugger.Gui
+  fullName: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger
+    name: SendTransformBatcherDebugger
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui
+    name: Gui
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui.html
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger
+    name: SendTransformBatcherDebugger
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui
+    name: Gui
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.SendTransformBatcherDebugger.Gui.html
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.#ctor*
+  commentId: Overload:NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.#ctor
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.html#NuclearOption_NetworkTransforms_NetworkTransformBase_SnapshotBufferLocalSnapshot__ctor
+  name: SnapshotBufferLocalSnapshot
+  nameWithType: NetworkTransformBase.SnapshotBufferLocalSnapshot.SnapshotBufferLocalSnapshot
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.SnapshotBufferLocalSnapshot
+  nameWithType.vb: NetworkTransformBase.SnapshotBufferLocalSnapshot.New
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.SnapshotBufferLocalSnapshot.New
+  name.vb: New

@@ -1,0 +1,1417 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.ChatAutocompleteEngine
+  commentId: T:NuclearOption.Chat.ChatAutocompleteEngine
+  id: ChatAutocompleteEngine
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.ChatAutocompleteEngine.#ctor
+  - NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument
+  - NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand
+  - NuclearOption.Chat.ChatAutocompleteEngine.AddHistory(System.String,System.String,System.String)
+  - NuclearOption.Chat.ChatAutocompleteEngine.ChoiceResults
+  - NuclearOption.Chat.ChatAutocompleteEngine.CommandResults
+  - NuclearOption.Chat.ChatAutocompleteEngine.Commands
+  - NuclearOption.Chat.ChatAutocompleteEngine.CommandVisible
+  - NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument
+  - NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand
+  - NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow
+  - NuclearOption.Chat.ChatAutocompleteEngine.History
+  - NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected
+  - NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped
+  - NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory
+  - NuclearOption.Chat.ChatAutocompleteEngine.MAX_HISTORY
+  - NuclearOption.Chat.ChatAutocompleteEngine.MoveNext
+  - NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious
+  - NuclearOption.Chat.ChatAutocompleteEngine.PlayerResults
+  - NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands
+  - NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken(System.String,System.Int32,System.Int32,System.String,System.Int32@)
+  - NuclearOption.Chat.ChatAutocompleteEngine.ResultCount
+  - NuclearOption.Chat.ChatAutocompleteEngine.RowCount
+  - NuclearOption.Chat.ChatAutocompleteEngine.ScanToken(System.String,System.Int32)
+  - NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex
+  - NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow
+  - NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow(System.Int32)
+  - NuclearOption.Chat.ChatAutocompleteEngine.State
+  - NuclearOption.Chat.ChatAutocompleteEngine.Token
+  - NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint(System.String,System.Text.StringBuilder)
+  - NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected(System.String@,System.Int32@)
+  - NuclearOption.Chat.ChatAutocompleteEngine.Update(System.String,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: ChatAutocompleteEngine
+  nameWithType: ChatAutocompleteEngine
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public class ChatAutocompleteEngine
+    content.vb: Public Class ChatAutocompleteEngine
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandVisible
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.CommandVisible
+  id: CommandVisible
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: CommandVisible
+  nameWithType: ChatAutocompleteEngine.CommandVisible
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandVisible
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public Func<ChatCommandDescriptor, bool> CommandVisible
+    return:
+      type: System.Func{NuclearOption.Chat.ChatCommandDescriptor,System.Boolean}
+    content.vb: Public CommandVisible As Func(Of ChatCommandDescriptor, Boolean)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.Commands
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.Commands
+  id: Commands
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: Commands
+  nameWithType: ChatAutocompleteEngine.Commands
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.Commands
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly List<ChatCommandDescriptor> Commands
+    return:
+      type: System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor}
+    content.vb: Public ReadOnly Commands As List(Of ChatCommandDescriptor)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandResults
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.CommandResults
+  id: CommandResults
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: CommandResults
+  nameWithType: ChatAutocompleteEngine.CommandResults
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CommandResults
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly List<ChatAutocompleteEngine.CommandSuggestion> CommandResults
+    return:
+      type: System.Collections.Generic.List{NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion}
+    content.vb: Public ReadOnly CommandResults As List(Of ChatAutocompleteEngine.CommandSuggestion)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.PlayerResults
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.PlayerResults
+  id: PlayerResults
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: PlayerResults
+  nameWithType: ChatAutocompleteEngine.PlayerResults
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.PlayerResults
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly List<Player> PlayerResults
+    return:
+      type: System.Collections.Generic.List{NuclearOption.Networking.Player}
+    content.vb: Public ReadOnly PlayerResults As List(Of Player)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.History
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.History
+  id: History
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: History
+  nameWithType: ChatAutocompleteEngine.History
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.History
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly List<ChatHistoryEntry> History
+    return:
+      type: System.Collections.Generic.List{NuclearOption.Chat.ChatHistoryEntry}
+    content.vb: Public ReadOnly History As List(Of ChatHistoryEntry)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ChoiceResults
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.ChoiceResults
+  id: ChoiceResults
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: ChoiceResults
+  nameWithType: ChatAutocompleteEngine.ChoiceResults
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ChoiceResults
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly List<string> ChoiceResults
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public ReadOnly ChoiceResults As List(Of String)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.MAX_HISTORY
+  commentId: F:NuclearOption.Chat.ChatAutocompleteEngine.MAX_HISTORY
+  id: MAX_HISTORY
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: MAX_HISTORY
+  nameWithType: ChatAutocompleteEngine.MAX_HISTORY
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.MAX_HISTORY
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const int MAX_HISTORY = 10
+    return:
+      type: System.Int32
+    content.vb: Public Const MAX_HISTORY As Integer = 10
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands
+  id: RefreshCommands
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: RefreshCommands()
+  nameWithType: ChatAutocompleteEngine.RefreshCommands()
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void RefreshCommands()
+    content.vb: Public Sub RefreshCommands()
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.AddHistory(System.String,System.String,System.String)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.AddHistory(System.String,System.String,System.String)
+  id: AddHistory(System.String,System.String,System.String)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: AddHistory(string, string, string)
+  nameWithType: ChatAutocompleteEngine.AddHistory(string, string, string)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.AddHistory(string, string, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void AddHistory(string text, string commandName, string rawArgs)
+    parameters:
+    - id: text
+      type: System.String
+    - id: commandName
+      type: System.String
+    - id: rawArgs
+      type: System.String
+    content.vb: Public Sub AddHistory(text As String, commandName As String, rawArgs As String)
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.AddHistory*
+  nameWithType.vb: ChatAutocompleteEngine.AddHistory(String, String, String)
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.AddHistory(String, String, String)
+  name.vb: AddHistory(String, String, String)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.Update(System.String,System.Int32)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.Update(System.String,System.Int32)
+  id: Update(System.String,System.Int32)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: Update(string, int)
+  nameWithType: ChatAutocompleteEngine.Update(string, int)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.Update(string, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool Update(string text, int caret)
+    parameters:
+    - id: text
+      type: System.String
+    - id: caret
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Function Update(text As String, caret As Integer) As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.Update*
+  nameWithType.vb: ChatAutocompleteEngine.Update(String, Integer)
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.Update(String, Integer)
+  name.vb: Update(String, Integer)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.MoveNext
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.MoveNext
+  id: MoveNext
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: MoveNext()
+  nameWithType: ChatAutocompleteEngine.MoveNext()
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.MoveNext()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void MoveNext()
+    content.vb: Public Sub MoveNext()
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.MoveNext*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious
+  id: MovePrevious
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: MovePrevious()
+  nameWithType: ChatAutocompleteEngine.MovePrevious()
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void MovePrevious()
+    content.vb: Public Sub MovePrevious()
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow(System.Int32)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow(System.Int32)
+  id: SetSelectedRow(System.Int32)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: SetSelectedRow(int)
+  nameWithType: ChatAutocompleteEngine.SetSelectedRow(int)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void SetSelectedRow(int row)
+    parameters:
+    - id: row
+      type: System.Int32
+    content.vb: Public Sub SetSelectedRow(row As Integer)
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow*
+  nameWithType.vb: ChatAutocompleteEngine.SetSelectedRow(Integer)
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow(Integer)
+  name.vb: SetSelectedRow(Integer)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected(System.String@,System.Int32@)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected(System.String@,System.Int32@)
+  id: TryApplySelected(System.String@,System.Int32@)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: TryApplySelected(out string, out int)
+  nameWithType: ChatAutocompleteEngine.TryApplySelected(out string, out int)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected(out string, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool TryApplySelected(out string newText, out int newCaret)
+    parameters:
+    - id: newText
+      type: System.String
+    - id: newCaret
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryApplySelected(newText As String, newCaret As Integer) As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected*
+  nameWithType.vb: ChatAutocompleteEngine.TryApplySelected(String, Integer)
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected(String, Integer)
+  name.vb: TryApplySelected(String, Integer)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped
+  id: IsSelectedAlreadyTyped
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: IsSelectedAlreadyTyped()
+  nameWithType: ChatAutocompleteEngine.IsSelectedAlreadyTyped()
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool IsSelectedAlreadyTyped()
+    return:
+      type: System.Boolean
+    content.vb: Public Function IsSelectedAlreadyTyped() As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint(System.String,System.Text.StringBuilder)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint(System.String,System.Text.StringBuilder)
+  id: TryAppendArgumentHint(System.String,System.Text.StringBuilder)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: TryAppendArgumentHint(string, StringBuilder)
+  nameWithType: ChatAutocompleteEngine.TryAppendArgumentHint(string, StringBuilder)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint(string, System.Text.StringBuilder)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool TryAppendArgumentHint(string text, StringBuilder sb)
+    parameters:
+    - id: text
+      type: System.String
+    - id: sb
+      type: System.Text.StringBuilder
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryAppendArgumentHint(text As String, sb As StringBuilder) As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint*
+  nameWithType.vb: ChatAutocompleteEngine.TryAppendArgumentHint(String, StringBuilder)
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint(String, System.Text.StringBuilder)
+  name.vb: TryAppendArgumentHint(String, StringBuilder)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ScanToken(System.String,System.Int32)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.ScanToken(System.String,System.Int32)
+  id: ScanToken(System.String,System.Int32)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: ScanToken(string, int)
+  nameWithType: ChatAutocompleteEngine.ScanToken(string, int)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ScanToken(string, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static ChatAutocompleteEngine.CaretToken ScanToken(string text, int caret)
+    parameters:
+    - id: text
+      type: System.String
+    - id: caret
+      type: System.Int32
+    return:
+      type: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken
+    content.vb: Public Shared Function ScanToken(text As String, caret As Integer) As ChatAutocompleteEngine.CaretToken
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.ScanToken*
+  nameWithType.vb: ChatAutocompleteEngine.ScanToken(String, Integer)
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.ScanToken(String, Integer)
+  name.vb: ScanToken(String, Integer)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken(System.String,System.Int32,System.Int32,System.String,System.Int32@)
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken(System.String,System.Int32,System.Int32,System.String,System.Int32@)
+  id: ReplaceToken(System.String,System.Int32,System.Int32,System.String,System.Int32@)
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: ReplaceToken(string, int, int, string, out int)
+  nameWithType: ChatAutocompleteEngine.ReplaceToken(string, int, int, string, out int)
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken(string, int, int, string, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static string ReplaceToken(string text, int start, int end, string replacement, out int caret)
+    parameters:
+    - id: text
+      type: System.String
+    - id: start
+      type: System.Int32
+    - id: end
+      type: System.Int32
+    - id: replacement
+      type: System.String
+    - id: caret
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function ReplaceToken(text As String, start As Integer, [end] As Integer, replacement As String, caret As Integer) As String
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken*
+  nameWithType.vb: ChatAutocompleteEngine.ReplaceToken(String, Integer, Integer, String, Integer)
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken(String, Integer, Integer, String, Integer)
+  name.vb: ReplaceToken(String, Integer, Integer, String, Integer)
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.#ctor
+  commentId: M:NuclearOption.Chat.ChatAutocompleteEngine.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: ChatAutocompleteEngine()
+  nameWithType: ChatAutocompleteEngine.ChatAutocompleteEngine()
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ChatAutocompleteEngine()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatAutocompleteEngine()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.#ctor*
+  nameWithType.vb: ChatAutocompleteEngine.New()
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.New()
+  name.vb: New()
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.State
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.State
+  id: State
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: State
+  nameWithType: ChatAutocompleteEngine.State
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.State
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatAutocompleteState State { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Chat.ChatAutocompleteState
+    content.vb: Public ReadOnly Property State As ChatAutocompleteState
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.State*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.Token
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.Token
+  id: Token
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: Token
+  nameWithType: ChatAutocompleteEngine.Token
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.Token
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatAutocompleteEngine.CaretToken Token { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken
+    content.vb: Public ReadOnly Property Token As ChatAutocompleteEngine.CaretToken
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.Token*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand
+  id: HasActiveCommand
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: HasActiveCommand
+  nameWithType: ChatAutocompleteEngine.HasActiveCommand
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool HasActiveCommand { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property HasActiveCommand As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand
+  id: ActiveCommand
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: ActiveCommand
+  nameWithType: ChatAutocompleteEngine.ActiveCommand
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatCommandDescriptor ActiveCommand { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Chat.ChatCommandDescriptor
+    content.vb: Public ReadOnly Property ActiveCommand As ChatCommandDescriptor
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument
+  id: HasActiveArgument
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: HasActiveArgument
+  nameWithType: ChatAutocompleteEngine.HasActiveArgument
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool HasActiveArgument { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property HasActiveArgument As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument
+  id: ActiveArgument
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: ActiveArgument
+  nameWithType: ChatAutocompleteEngine.ActiveArgument
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatCommandArgument ActiveArgument { get; }
+    parameters: []
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandArgument
+    content.vb: Public ReadOnly Property ActiveArgument As ChatCommandArgument
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow
+  id: HasEmptyRow
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: HasEmptyRow
+  nameWithType: ChatAutocompleteEngine.HasEmptyRow
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool HasEmptyRow { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property HasEmptyRow As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex
+  id: SelectedIndex
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: SelectedIndex
+  nameWithType: ChatAutocompleteEngine.SelectedIndex
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public int SelectedIndex { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property SelectedIndex As Integer
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow
+  id: SelectedRow
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: SelectedRow
+  nameWithType: ChatAutocompleteEngine.SelectedRow
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public int SelectedRow { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property SelectedRow As Integer
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected
+  id: IsEmptyRowSelected
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: IsEmptyRowSelected
+  nameWithType: ChatAutocompleteEngine.IsEmptyRowSelected
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool IsEmptyRowSelected { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsEmptyRowSelected As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ResultCount
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.ResultCount
+  id: ResultCount
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: ResultCount
+  nameWithType: ChatAutocompleteEngine.ResultCount
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ResultCount
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public int ResultCount { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property ResultCount As Integer
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.ResultCount*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.RowCount
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.RowCount
+  id: RowCount
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: RowCount
+  nameWithType: ChatAutocompleteEngine.RowCount
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.RowCount
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public int RowCount { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property RowCount As Integer
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.RowCount*
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory
+  commentId: P:NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory
+  id: IsSelectedHistory
+  parent: NuclearOption.Chat.ChatAutocompleteEngine
+  langs:
+  - csharp
+  - vb
+  name: IsSelectedHistory
+  nameWithType: ChatAutocompleteEngine.IsSelectedHistory
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool IsSelectedHistory { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsSelectedHistory As Boolean
+  overload: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory*
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Func{NuclearOption.Chat.ChatCommandDescriptor,System.Boolean}
+  commentId: T:System.Func{NuclearOption.Chat.ChatCommandDescriptor,System.Boolean}
+  parent: System
+  definition: System.Func`2
+  href: NuclearOption.Chat.ChatCommandDescriptor.html
+  name: Func<ChatCommandDescriptor, bool>
+  nameWithType: Func<ChatCommandDescriptor, bool>
+  fullName: System.Func<NuclearOption.Chat.ChatCommandDescriptor, bool>
+  nameWithType.vb: Func(Of ChatCommandDescriptor, Boolean)
+  fullName.vb: System.Func(Of NuclearOption.Chat.ChatCommandDescriptor, Boolean)
+  name.vb: Func(Of ChatCommandDescriptor, Boolean)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Chat.ChatCommandDescriptor
+    name: ChatCommandDescriptor
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandDescriptor.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Chat.ChatCommandDescriptor
+    name: ChatCommandDescriptor
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandDescriptor.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: System.Func`2
+  commentId: T:System.Func`2
+  isExternal: true
+  name: Func<T, TResult>
+  nameWithType: Func<T, TResult>
+  fullName: System.Func<T, TResult>
+  nameWithType.vb: Func(Of T, TResult)
+  fullName.vb: System.Func(Of T, TResult)
+  name.vb: Func(Of T, TResult)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Chat.ChatCommandDescriptor.html
+  name: List<ChatCommandDescriptor>
+  nameWithType: List<ChatCommandDescriptor>
+  fullName: System.Collections.Generic.List<NuclearOption.Chat.ChatCommandDescriptor>
+  nameWithType.vb: List(Of ChatCommandDescriptor)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Chat.ChatCommandDescriptor)
+  name.vb: List(Of ChatCommandDescriptor)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Chat.ChatCommandDescriptor
+    name: ChatCommandDescriptor
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandDescriptor.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Chat.ChatCommandDescriptor
+    name: ChatCommandDescriptor
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandDescriptor.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Collections.Generic.List{NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  name: List<ChatAutocompleteEngine.CommandSuggestion>
+  nameWithType: List<ChatAutocompleteEngine.CommandSuggestion>
+  fullName: System.Collections.Generic.List<NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion>
+  nameWithType.vb: List(Of ChatAutocompleteEngine.CommandSuggestion)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion)
+  name.vb: List(Of ChatAutocompleteEngine.CommandSuggestion)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine
+    name: ChatAutocompleteEngine
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  - name: .
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+    name: CommandSuggestion
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine
+    name: ChatAutocompleteEngine
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  - name: .
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion
+    name: CommandSuggestion
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.CommandSuggestion.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.Networking.Player}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Networking.Player}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Networking.Player.html
+  name: List<Player>
+  nameWithType: List<Player>
+  fullName: System.Collections.Generic.List<NuclearOption.Networking.Player>
+  nameWithType.vb: List(Of Player)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Networking.Player)
+  name.vb: List(Of Player)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Networking.Player
+    name: Player
+    isExternal: true
+    href: NuclearOption.Networking.Player.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.Player
+    name: Player
+    isExternal: true
+    href: NuclearOption.Networking.Player.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.Chat.ChatHistoryEntry}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Chat.ChatHistoryEntry}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Chat.ChatHistoryEntry.html
+  name: List<ChatHistoryEntry>
+  nameWithType: List<ChatHistoryEntry>
+  fullName: System.Collections.Generic.List<NuclearOption.Chat.ChatHistoryEntry>
+  nameWithType.vb: List(Of ChatHistoryEntry)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Chat.ChatHistoryEntry)
+  name.vb: List(Of ChatHistoryEntry)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Chat.ChatHistoryEntry
+    name: ChatHistoryEntry
+    isExternal: true
+    href: NuclearOption.Chat.ChatHistoryEntry.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Chat.ChatHistoryEntry
+    name: ChatHistoryEntry
+    isExternal: true
+    href: NuclearOption.Chat.ChatHistoryEntry.html
+  - name: )
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_RefreshCommands
+  name: RefreshCommands
+  nameWithType: ChatAutocompleteEngine.RefreshCommands
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.RefreshCommands
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.AddHistory*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.AddHistory
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_AddHistory_System_String_System_String_System_String_
+  name: AddHistory
+  nameWithType: ChatAutocompleteEngine.AddHistory
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.AddHistory
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.Update*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.Update
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_Update_System_String_System_Int32_
+  name: Update
+  nameWithType: ChatAutocompleteEngine.Update
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.Update
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.MoveNext*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.MoveNext
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_MoveNext
+  name: MoveNext
+  nameWithType: ChatAutocompleteEngine.MoveNext
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.MoveNext
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_MovePrevious
+  name: MovePrevious
+  nameWithType: ChatAutocompleteEngine.MovePrevious
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.MovePrevious
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_SetSelectedRow_System_Int32_
+  name: SetSelectedRow
+  nameWithType: ChatAutocompleteEngine.SetSelectedRow
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.SetSelectedRow
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_TryApplySelected_System_String__System_Int32__
+  name: TryApplySelected
+  nameWithType: ChatAutocompleteEngine.TryApplySelected
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.TryApplySelected
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_IsSelectedAlreadyTyped
+  name: IsSelectedAlreadyTyped
+  nameWithType: ChatAutocompleteEngine.IsSelectedAlreadyTyped
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedAlreadyTyped
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_TryAppendArgumentHint_System_String_System_Text_StringBuilder_
+  name: TryAppendArgumentHint
+  nameWithType: ChatAutocompleteEngine.TryAppendArgumentHint
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.TryAppendArgumentHint
+- uid: System.Text.StringBuilder
+  commentId: T:System.Text.StringBuilder
+  parent: System.Text
+  isExternal: true
+  name: StringBuilder
+  nameWithType: StringBuilder
+  fullName: System.Text.StringBuilder
+- uid: System.Text
+  commentId: N:System.Text
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Text
+  nameWithType: System.Text
+  fullName: System.Text
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Text
+    name: Text
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.text
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Text
+    name: Text
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.text
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ScanToken*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.ScanToken
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_ScanToken_System_String_System_Int32_
+  name: ScanToken
+  nameWithType: ChatAutocompleteEngine.ScanToken
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ScanToken
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken
+  commentId: T:NuclearOption.Chat.ChatAutocompleteEngine.CaretToken
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  name: ChatAutocompleteEngine.CaretToken
+  nameWithType: ChatAutocompleteEngine.CaretToken
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken
+  spec.csharp:
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine
+    name: ChatAutocompleteEngine
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  - name: .
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken
+    name: CaretToken
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken.html
+  spec.vb:
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine
+    name: ChatAutocompleteEngine
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.html
+  - name: .
+  - uid: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken
+    name: CaretToken
+    isExternal: true
+    href: NuclearOption.Chat.ChatAutocompleteEngine.CaretToken.html
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_ReplaceToken_System_String_System_Int32_System_Int32_System_String_System_Int32__
+  name: ReplaceToken
+  nameWithType: ChatAutocompleteEngine.ReplaceToken
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ReplaceToken
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.#ctor*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.#ctor
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine__ctor
+  name: ChatAutocompleteEngine
+  nameWithType: ChatAutocompleteEngine.ChatAutocompleteEngine
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ChatAutocompleteEngine
+  nameWithType.vb: ChatAutocompleteEngine.New
+  fullName.vb: NuclearOption.Chat.ChatAutocompleteEngine.New
+  name.vb: New
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.State*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.State
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_State
+  name: State
+  nameWithType: ChatAutocompleteEngine.State
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.State
+- uid: NuclearOption.Chat.ChatAutocompleteState
+  commentId: T:NuclearOption.Chat.ChatAutocompleteState
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteState.html
+  name: ChatAutocompleteState
+  nameWithType: ChatAutocompleteState
+  fullName: NuclearOption.Chat.ChatAutocompleteState
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.Token*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.Token
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_Token
+  name: Token
+  nameWithType: ChatAutocompleteEngine.Token
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.Token
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_HasActiveCommand
+  name: HasActiveCommand
+  nameWithType: ChatAutocompleteEngine.HasActiveCommand
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveCommand
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_ActiveCommand
+  name: ActiveCommand
+  nameWithType: ChatAutocompleteEngine.ActiveCommand
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ActiveCommand
+- uid: NuclearOption.Chat.ChatCommandDescriptor
+  commentId: T:NuclearOption.Chat.ChatCommandDescriptor
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandDescriptor.html
+  name: ChatCommandDescriptor
+  nameWithType: ChatCommandDescriptor
+  fullName: NuclearOption.Chat.ChatCommandDescriptor
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_HasActiveArgument
+  name: HasActiveArgument
+  nameWithType: ChatAutocompleteEngine.HasActiveArgument
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.HasActiveArgument
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_ActiveArgument
+  name: ActiveArgument
+  nameWithType: ChatAutocompleteEngine.ActiveArgument
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ActiveArgument
+- uid: NuclearOption.ModdingApi.ChatCommandArgument
+  commentId: T:NuclearOption.ModdingApi.ChatCommandArgument
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  name: ChatCommandArgument
+  nameWithType: ChatCommandArgument
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_HasEmptyRow
+  name: HasEmptyRow
+  nameWithType: ChatAutocompleteEngine.HasEmptyRow
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.HasEmptyRow
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_SelectedIndex
+  name: SelectedIndex
+  nameWithType: ChatAutocompleteEngine.SelectedIndex
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.SelectedIndex
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_SelectedRow
+  name: SelectedRow
+  nameWithType: ChatAutocompleteEngine.SelectedRow
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.SelectedRow
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_IsEmptyRowSelected
+  name: IsEmptyRowSelected
+  nameWithType: ChatAutocompleteEngine.IsEmptyRowSelected
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.IsEmptyRowSelected
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.ResultCount*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.ResultCount
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_ResultCount
+  name: ResultCount
+  nameWithType: ChatAutocompleteEngine.ResultCount
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.ResultCount
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.RowCount*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.RowCount
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_RowCount
+  name: RowCount
+  nameWithType: ChatAutocompleteEngine.RowCount
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.RowCount
+- uid: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory*
+  commentId: Overload:NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory
+  isExternal: true
+  href: NuclearOption.Chat.ChatAutocompleteEngine.html#NuclearOption_Chat_ChatAutocompleteEngine_IsSelectedHistory
+  name: IsSelectedHistory
+  nameWithType: ChatAutocompleteEngine.IsSelectedHistory
+  fullName: NuclearOption.Chat.ChatAutocompleteEngine.IsSelectedHistory

@@ -1,0 +1,1166 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings
+  commentId: T:NuclearOption.Jobs.GroundVehicleJobSettings
+  id: GroundVehicleJobSettings
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.GroundVehicleJobSettings.#ctor(JobPerf)
+  - NuclearOption.Jobs.GroundVehicleJobSettings.BATCH_SIZE
+  - NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity(System.Int32)
+  - NuclearOption.Jobs.GroundVehicleJobSettings.countInJob
+  - NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll
+  - NuclearOption.Jobs.GroundVehicleJobSettings.fields
+  - NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob
+  - NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY
+  - NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY_TICKS
+  - NuclearOption.Jobs.GroundVehicleJobSettings.partsInJob
+  - NuclearOption.Jobs.GroundVehicleJobSettings.rayCommands
+  - NuclearOption.Jobs.GroundVehicleJobSettings.rayResults
+  - NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY
+  - NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY_TICKS
+  - NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex(System.Int32)
+  - NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount(System.Int32)
+  - NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  - NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  - NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  - NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  - NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  - NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs(System.Int32,System.Int32)
+  - NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround(System.Int32,System.Int32)
+  - NuclearOption.Jobs.GroundVehicleJobSettings.TICK_FREQUENCY
+  - NuclearOption.Jobs.GroundVehicleJobSettings.transformAccess
+  - NuclearOption.Jobs.GroundVehicleJobSettings.transformValues
+  langs:
+  - csharp
+  - vb
+  name: GroundVehicleJobSettings
+  nameWithType: GroundVehicleJobSettings
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public class GroundVehicleJobSettings
+    content.vb: Public Class GroundVehicleJobSettings
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.TICK_FREQUENCY
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.TICK_FREQUENCY
+  id: TICK_FREQUENCY
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: TICK_FREQUENCY
+  nameWithType: GroundVehicleJobSettings.TICK_FREQUENCY
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.TICK_FREQUENCY
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const float TICK_FREQUENCY = 60
+    return:
+      type: System.Single
+    content.vb: Public Const TICK_FREQUENCY As Single = 60
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY_TICKS
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY_TICKS
+  id: INPUTS_UPDATE_FREQUENCY_TICKS
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: INPUTS_UPDATE_FREQUENCY_TICKS
+  nameWithType: GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY_TICKS
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY_TICKS
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const int INPUTS_UPDATE_FREQUENCY_TICKS = 12
+    return:
+      type: System.Int32
+    content.vb: Public Const INPUTS_UPDATE_FREQUENCY_TICKS As Integer = 12
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY_TICKS
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY_TICKS
+  id: SAMPLE_GROUND_FREQUENCY_TICKS
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SAMPLE_GROUND_FREQUENCY_TICKS
+  nameWithType: GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY_TICKS
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY_TICKS
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const int SAMPLE_GROUND_FREQUENCY_TICKS = 6
+    return:
+      type: System.Int32
+    content.vb: Public Const SAMPLE_GROUND_FREQUENCY_TICKS As Integer = 6
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY
+  id: INPUTS_UPDATE_FREQUENCY
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: INPUTS_UPDATE_FREQUENCY
+  nameWithType: GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.INPUTS_UPDATE_FREQUENCY
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const float INPUTS_UPDATE_FREQUENCY = 0.2
+    return:
+      type: System.Single
+    content.vb: Public Const INPUTS_UPDATE_FREQUENCY As Single = 0.2
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY
+  id: SAMPLE_GROUND_FREQUENCY
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SAMPLE_GROUND_FREQUENCY
+  nameWithType: GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SAMPLE_GROUND_FREQUENCY
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const float SAMPLE_GROUND_FREQUENCY = 0.1
+    return:
+      type: System.Single
+    content.vb: Public Const SAMPLE_GROUND_FREQUENCY As Single = 0.1
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.BATCH_SIZE
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.BATCH_SIZE
+  id: BATCH_SIZE
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: BATCH_SIZE
+  nameWithType: GroundVehicleJobSettings.BATCH_SIZE
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.BATCH_SIZE
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const int BATCH_SIZE = 32
+    return:
+      type: System.Int32
+    content.vb: Public Const BATCH_SIZE As Integer = 32
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.partsInJob
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.partsInJob
+  id: partsInJob
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: partsInJob
+  nameWithType: GroundVehicleJobSettings.partsInJob
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.partsInJob
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public GroundVehicle[] partsInJob
+    return:
+      type: GroundVehicle[]
+    content.vb: Public partsInJob As GroundVehicle()
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.transformAccess
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.transformAccess
+  id: transformAccess
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: transformAccess
+  nameWithType: GroundVehicleJobSettings.transformAccess
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.transformAccess
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public TransformAccessArray transformAccess
+    return:
+      type: UnityEngine.Jobs.TransformAccessArray
+    content.vb: Public transformAccess As TransformAccessArray
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.fields
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.fields
+  id: fields
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: fields
+  nameWithType: GroundVehicleJobSettings.fields
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.fields
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<Ptr<GroundVehicleFields>> fields
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.GroundVehicleFields}}
+    content.vb: Public fields As NativeArray(Of Ptr(Of GroundVehicleFields))
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.transformValues
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.transformValues
+  id: transformValues
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: transformValues
+  nameWithType: GroundVehicleJobSettings.transformValues
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.transformValues
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<JobTransformValues> transformValues
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+    content.vb: Public transformValues As NativeArray(Of JobTransformValues)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.rayResults
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.rayResults
+  id: rayResults
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: rayResults
+  nameWithType: GroundVehicleJobSettings.rayResults
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.rayResults
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<RaycastHit> rayResults
+    return:
+      type: Unity.Collections.NativeArray{UnityEngine.RaycastHit}
+    content.vb: Public rayResults As NativeArray(Of RaycastHit)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.rayCommands
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.rayCommands
+  id: rayCommands
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: rayCommands
+  nameWithType: GroundVehicleJobSettings.rayCommands
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.rayCommands
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<RaycastCommand> rayCommands
+    return:
+      type: Unity.Collections.NativeArray{UnityEngine.RaycastCommand}
+    content.vb: Public rayCommands As NativeArray(Of RaycastCommand)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.countInJob
+  commentId: F:NuclearOption.Jobs.GroundVehicleJobSettings.countInJob
+  id: countInJob
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: countInJob
+  nameWithType: GroundVehicleJobSettings.countInJob
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.countInJob
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public int countInJob
+    return:
+      type: System.Int32
+    content.vb: Public countInJob As Integer
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.#ctor(JobPerf)
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.#ctor(JobPerf)
+  id: '#ctor(JobPerf)'
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: GroundVehicleJobSettings(JobPerf)
+  nameWithType: GroundVehicleJobSettings.GroundVehicleJobSettings(JobPerf)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.GroundVehicleJobSettings(JobPerf)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public GroundVehicleJobSettings(JobPerf jobPerf)
+    parameters:
+    - id: jobPerf
+      type: JobPerf
+    content.vb: Public Sub New(jobPerf As JobPerf)
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.#ctor*
+  nameWithType.vb: GroundVehicleJobSettings.New(JobPerf)
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.New(JobPerf)
+  name.vb: New(JobPerf)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity(System.Int32)
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity(System.Int32)
+  id: CheckCapacity(System.Int32)
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: CheckCapacity(int)
+  nameWithType: GroundVehicleJobSettings.CheckCapacity(int)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void CheckCapacity(int neededLength)
+    parameters:
+    - id: neededLength
+      type: System.Int32
+    content.vb: Public Sub CheckCapacity(neededLength As Integer)
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity*
+  nameWithType.vb: GroundVehicleJobSettings.CheckCapacity(Integer)
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity(Integer)
+  name.vb: CheckCapacity(Integer)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll
+  id: DisposeAll
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: DisposeAll()
+  nameWithType: GroundVehicleJobSettings.DisposeAll()
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void DisposeAll()
+    content.vb: Public Sub DisposeAll()
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll*
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  id: SetArgs_ProcessAdded(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_ProcessAdded(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>)
+  nameWithType: GroundVehicleJobSettings.SetArgs_ProcessAdded(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<GroundVehicle, NuclearOption.Jobs.GroundVehicleFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_ProcessAdded(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}}
+    content.vb: Public Sub SetArgs_ProcessAdded(list As JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)))
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded*
+  nameWithType.vb: GroundVehicleJobSettings.SetArgs_ProcessAdded(JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)))
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of GroundVehicle, NuclearOption.Jobs.GroundVehicleFields)))
+  name.vb: SetArgs_ProcessAdded(JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)))
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  id: SetArgs_ProcessRemoved(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}})
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_ProcessRemoved(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>)
+  nameWithType: GroundVehicleJobSettings.SetArgs_ProcessRemoved(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<GroundVehicle, NuclearOption.Jobs.GroundVehicleFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_ProcessRemoved(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}}
+    content.vb: Public Sub SetArgs_ProcessRemoved(list As JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)))
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved*
+  nameWithType.vb: GroundVehicleJobSettings.SetArgs_ProcessRemoved(JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)))
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of GroundVehicle, NuclearOption.Jobs.GroundVehicleFields)))
+  name.vb: SetArgs_ProcessRemoved(JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)))
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  id: SetArgs_Update(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Update(Ptr<JobSharedFields>)
+  nameWithType: GroundVehicleJobSettings.SetArgs_Update(Ptr<JobSharedFields>)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update(NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Update(Ptr<JobSharedFields> shared)
+    parameters:
+    - id: shared
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: Public Sub SetArgs_Update([shared] As Ptr(Of JobSharedFields))
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update*
+  nameWithType.vb: GroundVehicleJobSettings.SetArgs_Update(Ptr(Of JobSharedFields))
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update(NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields))
+  name.vb: SetArgs_Update(Ptr(Of JobSharedFields))
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  id: Schedule_1(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: Schedule_1(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>, Ptr<JobSharedFields>)
+  nameWithType: GroundVehicleJobSettings.Schedule_1(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>, Ptr<JobSharedFields>)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<GroundVehicle, NuclearOption.Jobs.GroundVehicleFields>>, NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void Schedule_1(JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>> vehicles, Ptr<JobSharedFields> shared)
+    parameters:
+    - id: vehicles
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}}
+    - id: shared
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: Public Sub Schedule_1(vehicles As JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)), [shared] As Ptr(Of JobSharedFields))
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1*
+  nameWithType.vb: GroundVehicleJobSettings.Schedule_1(JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)), Ptr(Of JobSharedFields))
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of GroundVehicle, NuclearOption.Jobs.GroundVehicleFields)), NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields))
+  name.vb: Schedule_1(JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields)), Ptr(Of JobSharedFields))
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  id: Schedule_2(NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: Schedule_2(Ptr<JobSharedFields>)
+  nameWithType: GroundVehicleJobSettings.Schedule_2(Ptr<JobSharedFields>)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2(NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void Schedule_2(Ptr<JobSharedFields> shared)
+    parameters:
+    - id: shared
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: Public Sub Schedule_2([shared] As Ptr(Of JobSharedFields))
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2*
+  nameWithType.vb: GroundVehicleJobSettings.Schedule_2(Ptr(Of JobSharedFields))
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2(NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields))
+  name.vb: Schedule_2(Ptr(Of JobSharedFields))
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob
+  id: FinishJob
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: FinishJob()
+  nameWithType: GroundVehicleJobSettings.FinishJob()
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void FinishJob()
+    content.vb: Public Sub FinishJob()
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob*
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs(System.Int32,System.Int32)
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs(System.Int32,System.Int32)
+  id: ShouldRunInputs(System.Int32,System.Int32)
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: ShouldRunInputs(int, int)
+  nameWithType: GroundVehicleJobSettings.ShouldRunInputs(int, int)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs(int, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static bool ShouldRunInputs(int i, int tickOffset)
+    parameters:
+    - id: i
+      type: System.Int32
+    - id: tickOffset
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function ShouldRunInputs(i As Integer, tickOffset As Integer) As Boolean
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs*
+  nameWithType.vb: GroundVehicleJobSettings.ShouldRunInputs(Integer, Integer)
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs(Integer, Integer)
+  name.vb: ShouldRunInputs(Integer, Integer)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround(System.Int32,System.Int32)
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround(System.Int32,System.Int32)
+  id: ShouldRunSampleGround(System.Int32,System.Int32)
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: ShouldRunSampleGround(int, int)
+  nameWithType: GroundVehicleJobSettings.ShouldRunSampleGround(int, int)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround(int, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static bool ShouldRunSampleGround(int i, int tickOffset)
+    parameters:
+    - id: i
+      type: System.Int32
+    - id: tickOffset
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function ShouldRunSampleGround(i As Integer, tickOffset As Integer) As Boolean
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround*
+  nameWithType.vb: GroundVehicleJobSettings.ShouldRunSampleGround(Integer, Integer)
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround(Integer, Integer)
+  name.vb: ShouldRunSampleGround(Integer, Integer)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex(System.Int32)
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex(System.Int32)
+  id: SampleGroundIndex(System.Int32)
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SampleGroundIndex(int)
+  nameWithType: GroundVehicleJobSettings.SampleGroundIndex(int)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static int SampleGroundIndex(int i)
+    parameters:
+    - id: i
+      type: System.Int32
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function SampleGroundIndex(i As Integer) As Integer
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex*
+  nameWithType.vb: GroundVehicleJobSettings.SampleGroundIndex(Integer)
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex(Integer)
+  name.vb: SampleGroundIndex(Integer)
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount(System.Int32)
+  commentId: M:NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount(System.Int32)
+  id: SampleGroundRayCount(System.Int32)
+  parent: NuclearOption.Jobs.GroundVehicleJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SampleGroundRayCount(int)
+  nameWithType: GroundVehicleJobSettings.SampleGroundRayCount(int)
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public int SampleGroundRayCount(int tickOffset)
+    parameters:
+    - id: tickOffset
+      type: System.Int32
+    return:
+      type: System.Int32
+    content.vb: Public Function SampleGroundRayCount(tickOffset As Integer) As Integer
+  overload: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount*
+  nameWithType.vb: GroundVehicleJobSettings.SampleGroundRayCount(Integer)
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount(Integer)
+  name.vb: SampleGroundRayCount(Integer)
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: GroundVehicle[]
+  isExternal: true
+  name: GroundVehicle[]
+  nameWithType: GroundVehicle[]
+  fullName: GroundVehicle[]
+  nameWithType.vb: GroundVehicle()
+  fullName.vb: GroundVehicle()
+  name.vb: GroundVehicle()
+  spec.csharp:
+  - uid: GroundVehicle
+    name: GroundVehicle
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: GroundVehicle
+    name: GroundVehicle
+    isExternal: true
+  - name: (
+  - name: )
+- uid: UnityEngine.Jobs.TransformAccessArray
+  commentId: T:UnityEngine.Jobs.TransformAccessArray
+  parent: UnityEngine.Jobs
+  isExternal: true
+  name: TransformAccessArray
+  nameWithType: TransformAccessArray
+  fullName: UnityEngine.Jobs.TransformAccessArray
+- uid: UnityEngine.Jobs
+  commentId: N:UnityEngine.Jobs
+  isExternal: true
+  name: UnityEngine.Jobs
+  nameWithType: UnityEngine.Jobs
+  fullName: UnityEngine.Jobs
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.GroundVehicleFields}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.GroundVehicleFields}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: NativeArray<Ptr<GroundVehicleFields>>
+  nameWithType: NativeArray<Ptr<GroundVehicleFields>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.Ptr<NuclearOption.Jobs.GroundVehicleFields>>
+  nameWithType.vb: NativeArray(Of Ptr(Of GroundVehicleFields))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.GroundVehicleFields))
+  name.vb: NativeArray(Of Ptr(Of GroundVehicleFields))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.GroundVehicleFields
+    name: GroundVehicleFields
+    isExternal: true
+    href: NuclearOption.Jobs.GroundVehicleFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.GroundVehicleFields
+    name: GroundVehicleFields
+    isExternal: true
+    href: NuclearOption.Jobs.GroundVehicleFields.html
+  - name: )
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.JobTransformValues.html
+  name: NativeArray<JobTransformValues>
+  nameWithType: NativeArray<JobTransformValues>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.JobTransformValues>
+  nameWithType.vb: NativeArray(Of JobTransformValues)
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.JobTransformValues)
+  name.vb: NativeArray(Of JobTransformValues)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: )
+- uid: Unity.Collections.NativeArray{UnityEngine.RaycastHit}
+  commentId: T:Unity.Collections.NativeArray{UnityEngine.RaycastHit}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  name: NativeArray<RaycastHit>
+  nameWithType: NativeArray<RaycastHit>
+  fullName: Unity.Collections.NativeArray<UnityEngine.RaycastHit>
+  nameWithType.vb: NativeArray(Of RaycastHit)
+  fullName.vb: Unity.Collections.NativeArray(Of UnityEngine.RaycastHit)
+  name.vb: NativeArray(Of RaycastHit)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.RaycastHit
+    name: RaycastHit
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.RaycastHit
+    name: RaycastHit
+    isExternal: true
+  - name: )
+- uid: Unity.Collections.NativeArray{UnityEngine.RaycastCommand}
+  commentId: T:Unity.Collections.NativeArray{UnityEngine.RaycastCommand}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  name: NativeArray<RaycastCommand>
+  nameWithType: NativeArray<RaycastCommand>
+  fullName: Unity.Collections.NativeArray<UnityEngine.RaycastCommand>
+  nameWithType.vb: NativeArray(Of RaycastCommand)
+  fullName.vb: Unity.Collections.NativeArray(Of UnityEngine.RaycastCommand)
+  name.vb: NativeArray(Of RaycastCommand)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.RaycastCommand
+    name: RaycastCommand
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.RaycastCommand
+    name: RaycastCommand
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.#ctor*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings__ctor_JobPerf_
+  name: GroundVehicleJobSettings
+  nameWithType: GroundVehicleJobSettings.GroundVehicleJobSettings
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.GroundVehicleJobSettings
+  nameWithType.vb: GroundVehicleJobSettings.New
+  fullName.vb: NuclearOption.Jobs.GroundVehicleJobSettings.New
+  name.vb: New
+- uid: JobPerf
+  commentId: T:JobPerf
+  isExternal: true
+  name: JobPerf
+  nameWithType: JobPerf
+  fullName: JobPerf
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_CheckCapacity_System_Int32_
+  name: CheckCapacity
+  nameWithType: GroundVehicleJobSettings.CheckCapacity
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.CheckCapacity
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_DisposeAll
+  name: DisposeAll
+  nameWithType: GroundVehicleJobSettings.DisposeAll
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.DisposeAll
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_SetArgs_ProcessAdded_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_GroundVehicle_NuclearOption_Jobs_GroundVehicleFields___
+  name: SetArgs_ProcessAdded
+  nameWithType: GroundVehicleJobSettings.SetArgs_ProcessAdded
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessAdded
+- uid: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}}
+  commentId: T:NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobUnitList`1
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>
+  nameWithType: JobUnitList<JobPart<GroundVehicle, GroundVehicleFields>>
+  fullName: NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<GroundVehicle, NuclearOption.Jobs.GroundVehicleFields>>
+  nameWithType.vb: JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields))
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of GroundVehicle, NuclearOption.Jobs.GroundVehicleFields))
+  name.vb: JobUnitList(Of JobPart(Of GroundVehicle, GroundVehicleFields))
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: GroundVehicle
+    name: GroundVehicle
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.GroundVehicleFields
+    name: GroundVehicleFields
+    isExternal: true
+    href: NuclearOption.Jobs.GroundVehicleFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: GroundVehicle
+    name: GroundVehicle
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.GroundVehicleFields
+    name: GroundVehicleFields
+    isExternal: true
+    href: NuclearOption.Jobs.GroundVehicleFields.html
+  - name: )
+  - name: )
+- uid: NuclearOption.Jobs.JobUnitList`1
+  commentId: T:NuclearOption.Jobs.JobUnitList`1
+  isExternal: true
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<T>
+  nameWithType: JobUnitList<T>
+  fullName: NuclearOption.Jobs.JobUnitList<T>
+  nameWithType.vb: JobUnitList(Of T)
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of T)
+  name.vb: JobUnitList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_SetArgs_ProcessRemoved_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_GroundVehicle_NuclearOption_Jobs_GroundVehicleFields___
+  name: SetArgs_ProcessRemoved
+  nameWithType: GroundVehicleJobSettings.SetArgs_ProcessRemoved
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_ProcessRemoved
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_SetArgs_Update_NuclearOption_Jobs_Ptr_NuclearOption_Jobs_JobSharedFields__
+  name: SetArgs_Update
+  nameWithType: GroundVehicleJobSettings.SetArgs_Update
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SetArgs_Update
+- uid: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  commentId: T:NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<JobSharedFields>
+  nameWithType: Ptr<JobSharedFields>
+  fullName: NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>
+  nameWithType.vb: Ptr(Of JobSharedFields)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields)
+  name.vb: Ptr(Of JobSharedFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_Schedule_1_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_GroundVehicle_NuclearOption_Jobs_GroundVehicleFields___NuclearOption_Jobs_Ptr_NuclearOption_Jobs_JobSharedFields__
+  name: Schedule_1
+  nameWithType: GroundVehicleJobSettings.Schedule_1
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_1
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_Schedule_2_NuclearOption_Jobs_Ptr_NuclearOption_Jobs_JobSharedFields__
+  name: Schedule_2
+  nameWithType: GroundVehicleJobSettings.Schedule_2
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.Schedule_2
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_FinishJob
+  name: FinishJob
+  nameWithType: GroundVehicleJobSettings.FinishJob
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.FinishJob
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_ShouldRunInputs_System_Int32_System_Int32_
+  name: ShouldRunInputs
+  nameWithType: GroundVehicleJobSettings.ShouldRunInputs
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunInputs
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_ShouldRunSampleGround_System_Int32_System_Int32_
+  name: ShouldRunSampleGround
+  nameWithType: GroundVehicleJobSettings.ShouldRunSampleGround
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.ShouldRunSampleGround
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_SampleGroundIndex_System_Int32_
+  name: SampleGroundIndex
+  nameWithType: GroundVehicleJobSettings.SampleGroundIndex
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundIndex
+- uid: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount*
+  commentId: Overload:NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount
+  isExternal: true
+  href: NuclearOption.Jobs.GroundVehicleJobSettings.html#NuclearOption_Jobs_GroundVehicleJobSettings_SampleGroundRayCount_System_Int32_
+  name: SampleGroundRayCount
+  nameWithType: GroundVehicleJobSettings.SampleGroundRayCount
+  fullName: NuclearOption.Jobs.GroundVehicleJobSettings.SampleGroundRayCount

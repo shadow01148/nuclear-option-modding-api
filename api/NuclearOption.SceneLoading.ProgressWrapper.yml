@@ -1,0 +1,255 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SceneLoading.ProgressWrapper
+  commentId: T:NuclearOption.SceneLoading.ProgressWrapper
+  id: ProgressWrapper
+  parent: NuclearOption.SceneLoading
+  children:
+  - NuclearOption.SceneLoading.ProgressWrapper.#ctor(System.IProgress{System.Single})
+  - NuclearOption.SceneLoading.ProgressWrapper.Inner
+  - NuclearOption.SceneLoading.ProgressWrapper.Max
+  - NuclearOption.SceneLoading.ProgressWrapper.Min
+  - NuclearOption.SceneLoading.ProgressWrapper.Report(System.Single)
+  langs:
+  - csharp
+  - vb
+  name: ProgressWrapper
+  nameWithType: ProgressWrapper
+  fullName: NuclearOption.SceneLoading.ProgressWrapper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public class ProgressWrapper
+    content.vb: Public Class ProgressWrapper
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SceneLoading.ProgressWrapper.Inner
+  commentId: F:NuclearOption.SceneLoading.ProgressWrapper.Inner
+  id: Inner
+  parent: NuclearOption.SceneLoading.ProgressWrapper
+  langs:
+  - csharp
+  - vb
+  name: Inner
+  nameWithType: ProgressWrapper.Inner
+  fullName: NuclearOption.SceneLoading.ProgressWrapper.Inner
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public readonly IProgress<float> Inner
+    return:
+      type: System.IProgress{System.Single}
+    content.vb: Public ReadOnly Inner As IProgress(Of Single)
+- uid: NuclearOption.SceneLoading.ProgressWrapper.Min
+  commentId: F:NuclearOption.SceneLoading.ProgressWrapper.Min
+  id: Min
+  parent: NuclearOption.SceneLoading.ProgressWrapper
+  langs:
+  - csharp
+  - vb
+  name: Min
+  nameWithType: ProgressWrapper.Min
+  fullName: NuclearOption.SceneLoading.ProgressWrapper.Min
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public float Min
+    return:
+      type: System.Single
+    content.vb: Public Min As Single
+- uid: NuclearOption.SceneLoading.ProgressWrapper.Max
+  commentId: F:NuclearOption.SceneLoading.ProgressWrapper.Max
+  id: Max
+  parent: NuclearOption.SceneLoading.ProgressWrapper
+  langs:
+  - csharp
+  - vb
+  name: Max
+  nameWithType: ProgressWrapper.Max
+  fullName: NuclearOption.SceneLoading.ProgressWrapper.Max
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public float Max
+    return:
+      type: System.Single
+    content.vb: Public Max As Single
+- uid: NuclearOption.SceneLoading.ProgressWrapper.#ctor(System.IProgress{System.Single})
+  commentId: M:NuclearOption.SceneLoading.ProgressWrapper.#ctor(System.IProgress{System.Single})
+  id: '#ctor(System.IProgress{System.Single})'
+  parent: NuclearOption.SceneLoading.ProgressWrapper
+  langs:
+  - csharp
+  - vb
+  name: ProgressWrapper(IProgress<float>)
+  nameWithType: ProgressWrapper.ProgressWrapper(IProgress<float>)
+  fullName: NuclearOption.SceneLoading.ProgressWrapper.ProgressWrapper(System.IProgress<float>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public ProgressWrapper(IProgress<float> inner)
+    parameters:
+    - id: inner
+      type: System.IProgress{System.Single}
+    content.vb: Public Sub New(inner As IProgress(Of Single))
+  overload: NuclearOption.SceneLoading.ProgressWrapper.#ctor*
+  nameWithType.vb: ProgressWrapper.New(IProgress(Of Single))
+  fullName.vb: NuclearOption.SceneLoading.ProgressWrapper.New(System.IProgress(Of Single))
+  name.vb: New(IProgress(Of Single))
+- uid: NuclearOption.SceneLoading.ProgressWrapper.Report(System.Single)
+  commentId: M:NuclearOption.SceneLoading.ProgressWrapper.Report(System.Single)
+  id: Report(System.Single)
+  parent: NuclearOption.SceneLoading.ProgressWrapper
+  langs:
+  - csharp
+  - vb
+  name: Report(float)
+  nameWithType: ProgressWrapper.Report(float)
+  fullName: NuclearOption.SceneLoading.ProgressWrapper.Report(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  example: []
+  syntax:
+    content: public void Report(float value)
+    parameters:
+    - id: value
+      type: System.Single
+    content.vb: Public Sub Report(value As Single)
+  overload: NuclearOption.SceneLoading.ProgressWrapper.Report*
+  nameWithType.vb: ProgressWrapper.Report(Single)
+  fullName.vb: NuclearOption.SceneLoading.ProgressWrapper.Report(Single)
+  name.vb: Report(Single)
+references:
+- uid: NuclearOption.SceneLoading
+  commentId: N:NuclearOption.SceneLoading
+  isExternal: true
+  name: NuclearOption.SceneLoading
+  nameWithType: NuclearOption.SceneLoading
+  fullName: NuclearOption.SceneLoading
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IProgress{System.Single}
+  commentId: T:System.IProgress{System.Single}
+  parent: System
+  definition: System.IProgress`1
+  name: IProgress<float>
+  nameWithType: IProgress<float>
+  fullName: System.IProgress<float>
+  nameWithType.vb: IProgress(Of Single)
+  fullName.vb: System.IProgress(Of Single)
+  name.vb: IProgress(Of Single)
+  spec.csharp:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System.IProgress`1
+  commentId: T:System.IProgress`1
+  isExternal: true
+  name: IProgress<T>
+  nameWithType: IProgress<T>
+  fullName: System.IProgress<T>
+  nameWithType.vb: IProgress(Of T)
+  fullName.vb: System.IProgress(Of T)
+  name.vb: IProgress(Of T)
+  spec.csharp:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.SceneLoading.ProgressWrapper.#ctor*
+  commentId: Overload:NuclearOption.SceneLoading.ProgressWrapper.#ctor
+  isExternal: true
+  href: NuclearOption.SceneLoading.ProgressWrapper.html#NuclearOption_SceneLoading_ProgressWrapper__ctor_System_IProgress_System_Single__
+  name: ProgressWrapper
+  nameWithType: ProgressWrapper.ProgressWrapper
+  fullName: NuclearOption.SceneLoading.ProgressWrapper.ProgressWrapper
+  nameWithType.vb: ProgressWrapper.New
+  fullName.vb: NuclearOption.SceneLoading.ProgressWrapper.New
+  name.vb: New
+- uid: NuclearOption.SceneLoading.ProgressWrapper.Report*
+  commentId: Overload:NuclearOption.SceneLoading.ProgressWrapper.Report
+  isExternal: true
+  href: NuclearOption.SceneLoading.ProgressWrapper.html#NuclearOption_SceneLoading_ProgressWrapper_Report_System_Single_
+  name: Report
+  nameWithType: ProgressWrapper.Report
+  fullName: NuclearOption.SceneLoading.ProgressWrapper.Report

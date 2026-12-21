@@ -1,0 +1,908 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.BasePlayer
+  commentId: T:NuclearOption.Networking.BasePlayer
+  id: BasePlayer
+  parent: NuclearOption.Networking
+  children:
+  - NuclearOption.Networking.BasePlayer.#ctor
+  - NuclearOption.Networking.BasePlayer.Awake
+  - NuclearOption.Networking.BasePlayer.CSteamID
+  - NuclearOption.Networking.BasePlayer.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  - NuclearOption.Networking.BasePlayer.GetAuthData
+  - NuclearOption.Networking.BasePlayer.GetRpcCount
+  - NuclearOption.Networking.BasePlayer.Network{SteamID}k__BackingField
+  - NuclearOption.Networking.BasePlayer.OnStartServer
+  - NuclearOption.Networking.BasePlayer.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  - NuclearOption.Networking.BasePlayer.SteamID
+  langs:
+  - csharp
+  - vb
+  name: BasePlayer
+  nameWithType: BasePlayer
+  fullName: NuclearOption.Networking.BasePlayer
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: 'public abstract class BasePlayer : NetworkBehaviour'
+    content.vb: Public MustInherit Class BasePlayer Inherits NetworkBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Mirage.NetworkBehaviour
+  derivedClasses:
+  - NuclearOption.Networking.DedicatedServerPlayer
+  - NuclearOption.Networking.Player
+  - NuclearOption.Networking.SpectatorPlayer
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Networking.BasePlayer.Awake
+  commentId: M:NuclearOption.Networking.BasePlayer.Awake
+  id: Awake
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: BasePlayer.Awake()
+  fullName: NuclearOption.Networking.BasePlayer.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: protected virtual void Awake()
+    content.vb: Protected Overridable Sub Awake()
+  overload: NuclearOption.Networking.BasePlayer.Awake*
+- uid: NuclearOption.Networking.BasePlayer.OnStartServer
+  commentId: M:NuclearOption.Networking.BasePlayer.OnStartServer
+  id: OnStartServer
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: OnStartServer()
+  nameWithType: BasePlayer.OnStartServer()
+  fullName: NuclearOption.Networking.BasePlayer.OnStartServer()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: protected virtual void OnStartServer()
+    content.vb: Protected Overridable Sub OnStartServer()
+  overload: NuclearOption.Networking.BasePlayer.OnStartServer*
+- uid: NuclearOption.Networking.BasePlayer.GetAuthData
+  commentId: M:NuclearOption.Networking.BasePlayer.GetAuthData
+  id: GetAuthData
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: GetAuthData()
+  nameWithType: BasePlayer.GetAuthData()
+  fullName: NuclearOption.Networking.BasePlayer.GetAuthData()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public NetworkAuthenticatorNuclearOption.AuthData GetAuthData()
+    return:
+      type: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+    content.vb: Public Function GetAuthData() As NetworkAuthenticatorNuclearOption.AuthData
+  overload: NuclearOption.Networking.BasePlayer.GetAuthData*
+- uid: NuclearOption.Networking.BasePlayer.#ctor
+  commentId: M:NuclearOption.Networking.BasePlayer.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: BasePlayer()
+  nameWithType: BasePlayer.BasePlayer()
+  fullName: NuclearOption.Networking.BasePlayer.BasePlayer()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: protected BasePlayer()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.Networking.BasePlayer.#ctor*
+  nameWithType.vb: BasePlayer.New()
+  fullName.vb: NuclearOption.Networking.BasePlayer.New()
+  name.vb: New()
+- uid: NuclearOption.Networking.BasePlayer.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  commentId: M:NuclearOption.Networking.BasePlayer.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  id: SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: SerializeSyncVars(NetworkWriter, bool)
+  nameWithType: BasePlayer.SerializeSyncVars(NetworkWriter, bool)
+  fullName: NuclearOption.Networking.BasePlayer.SerializeSyncVars(Mirage.Serialization.NetworkWriter, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: public override bool SerializeSyncVars(NetworkWriter writer, bool initialize)
+    parameters:
+    - id: writer
+      type: Mirage.Serialization.NetworkWriter
+    - id: initialize
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function SerializeSyncVars(writer As NetworkWriter, initialize As Boolean) As Boolean
+  overridden: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  overload: NuclearOption.Networking.BasePlayer.SerializeSyncVars*
+  nameWithType.vb: BasePlayer.SerializeSyncVars(NetworkWriter, Boolean)
+  fullName.vb: NuclearOption.Networking.BasePlayer.SerializeSyncVars(Mirage.Serialization.NetworkWriter, Boolean)
+  name.vb: SerializeSyncVars(NetworkWriter, Boolean)
+- uid: NuclearOption.Networking.BasePlayer.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  commentId: M:NuclearOption.Networking.BasePlayer.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  id: DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: DeserializeSyncVars(NetworkReader, bool)
+  nameWithType: BasePlayer.DeserializeSyncVars(NetworkReader, bool)
+  fullName: NuclearOption.Networking.BasePlayer.DeserializeSyncVars(Mirage.Serialization.NetworkReader, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: public override void DeserializeSyncVars(NetworkReader reader, bool initialState)
+    parameters:
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: initialState
+      type: System.Boolean
+    content.vb: Public Overrides Sub DeserializeSyncVars(reader As NetworkReader, initialState As Boolean)
+  overridden: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  overload: NuclearOption.Networking.BasePlayer.DeserializeSyncVars*
+  nameWithType.vb: BasePlayer.DeserializeSyncVars(NetworkReader, Boolean)
+  fullName.vb: NuclearOption.Networking.BasePlayer.DeserializeSyncVars(Mirage.Serialization.NetworkReader, Boolean)
+  name.vb: DeserializeSyncVars(NetworkReader, Boolean)
+- uid: NuclearOption.Networking.BasePlayer.GetRpcCount
+  commentId: M:NuclearOption.Networking.BasePlayer.GetRpcCount
+  id: GetRpcCount
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: GetRpcCount()
+  nameWithType: BasePlayer.GetRpcCount()
+  fullName: NuclearOption.Networking.BasePlayer.GetRpcCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: protected override int GetRpcCount()
+    return:
+      type: System.Int32
+    content.vb: Protected Overrides Function GetRpcCount() As Integer
+  overridden: Mirage.NetworkBehaviour.GetRpcCount
+  overload: NuclearOption.Networking.BasePlayer.GetRpcCount*
+- uid: NuclearOption.Networking.BasePlayer.SteamID
+  commentId: P:NuclearOption.Networking.BasePlayer.SteamID
+  id: SteamID
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: SteamID
+  nameWithType: BasePlayer.SteamID
+  fullName: NuclearOption.Networking.BasePlayer.SteamID
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public ulong SteamID { get; }
+    parameters: []
+    return:
+      type: System.UInt64
+    content.vb: Public ReadOnly Property SteamID As ULong
+  overload: NuclearOption.Networking.BasePlayer.SteamID*
+- uid: NuclearOption.Networking.BasePlayer.CSteamID
+  commentId: P:NuclearOption.Networking.BasePlayer.CSteamID
+  id: CSteamID
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: CSteamID
+  nameWithType: BasePlayer.CSteamID
+  fullName: NuclearOption.Networking.BasePlayer.CSteamID
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public CSteamID CSteamID { get; }
+    parameters: []
+    return:
+      type: Steamworks.CSteamID
+    content.vb: Public ReadOnly Property CSteamID As CSteamID
+  overload: NuclearOption.Networking.BasePlayer.CSteamID*
+- uid: NuclearOption.Networking.BasePlayer.Network{SteamID}k__BackingField
+  commentId: P:NuclearOption.Networking.BasePlayer.Network{SteamID}k__BackingField
+  id: Network{SteamID}k__BackingField
+  parent: NuclearOption.Networking.BasePlayer
+  langs:
+  - csharp
+  - vb
+  name: Network<SteamID>k__BackingField
+  nameWithType: BasePlayer.Network<SteamID>k__BackingField
+  fullName: NuclearOption.Networking.BasePlayer.Network<SteamID>k__BackingField
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public ulong Network<SteamID>k__BackingField { get; set; }
+    parameters: []
+    return:
+      type: System.UInt64
+    content.vb: Public Property Network<SteamID>k__BackingField As ULong
+  overload: NuclearOption.Networking.BasePlayer.Network{SteamID}k__BackingField*
+references:
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Mirage.NetworkBehaviour
+  commentId: T:Mirage.NetworkBehaviour
+  parent: Mirage
+  isExternal: true
+  name: NetworkBehaviour
+  nameWithType: NetworkBehaviour
+  fullName: Mirage.NetworkBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.Networking.BasePlayer.Awake*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.Awake
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_Awake
+  name: Awake
+  nameWithType: BasePlayer.Awake
+  fullName: NuclearOption.Networking.BasePlayer.Awake
+- uid: NuclearOption.Networking.BasePlayer.OnStartServer*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.OnStartServer
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_OnStartServer
+  name: OnStartServer
+  nameWithType: BasePlayer.OnStartServer
+  fullName: NuclearOption.Networking.BasePlayer.OnStartServer
+- uid: NuclearOption.Networking.BasePlayer.GetAuthData*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.GetAuthData
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_GetAuthData
+  name: GetAuthData
+  nameWithType: BasePlayer.GetAuthData
+  fullName: NuclearOption.Networking.BasePlayer.GetAuthData
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+  parent: NuclearOption.Networking.Authentication
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  name: NetworkAuthenticatorNuclearOption.AuthData
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthData
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+  spec.csharp:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+    name: AuthData
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData.html
+  spec.vb:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+    name: AuthData
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData.html
+- uid: NuclearOption.Networking.Authentication
+  commentId: N:NuclearOption.Networking.Authentication
+  isExternal: true
+  name: NuclearOption.Networking.Authentication
+  nameWithType: NuclearOption.Networking.Authentication
+  fullName: NuclearOption.Networking.Authentication
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+- uid: NuclearOption.Networking.BasePlayer.#ctor*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer__ctor
+  name: BasePlayer
+  nameWithType: BasePlayer.BasePlayer
+  fullName: NuclearOption.Networking.BasePlayer.BasePlayer
+  nameWithType.vb: BasePlayer.New
+  fullName.vb: NuclearOption.Networking.BasePlayer.New
+  name.vb: New
+- uid: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  commentId: M:Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: SerializeSyncVars(NetworkWriter, bool)
+  nameWithType: NetworkBehaviour.SerializeSyncVars(NetworkWriter, bool)
+  fullName: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter, bool)
+  nameWithType.vb: NetworkBehaviour.SerializeSyncVars(NetworkWriter, Boolean)
+  fullName.vb: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter, Boolean)
+  name.vb: SerializeSyncVars(NetworkWriter, Boolean)
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+    name: SerializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkWriter
+    name: NetworkWriter
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+    name: SerializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkWriter
+    name: NetworkWriter
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Networking.BasePlayer.SerializeSyncVars*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.SerializeSyncVars
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_SerializeSyncVars_Mirage_Serialization_NetworkWriter_System_Boolean_
+  name: SerializeSyncVars
+  nameWithType: BasePlayer.SerializeSyncVars
+  fullName: NuclearOption.Networking.BasePlayer.SerializeSyncVars
+- uid: Mirage.Serialization.NetworkWriter
+  commentId: T:Mirage.Serialization.NetworkWriter
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkWriter
+  nameWithType: NetworkWriter
+  fullName: Mirage.Serialization.NetworkWriter
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Mirage.Serialization
+  commentId: N:Mirage.Serialization
+  isExternal: true
+  name: Mirage.Serialization
+  nameWithType: Mirage.Serialization
+  fullName: Mirage.Serialization
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+- uid: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  commentId: M:Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: DeserializeSyncVars(NetworkReader, bool)
+  nameWithType: NetworkBehaviour.DeserializeSyncVars(NetworkReader, bool)
+  fullName: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader, bool)
+  nameWithType.vb: NetworkBehaviour.DeserializeSyncVars(NetworkReader, Boolean)
+  fullName.vb: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader, Boolean)
+  name.vb: DeserializeSyncVars(NetworkReader, Boolean)
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+    name: DeserializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkReader
+    name: NetworkReader
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+    name: DeserializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkReader
+    name: NetworkReader
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Networking.BasePlayer.DeserializeSyncVars*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.DeserializeSyncVars
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_DeserializeSyncVars_Mirage_Serialization_NetworkReader_System_Boolean_
+  name: DeserializeSyncVars
+  nameWithType: BasePlayer.DeserializeSyncVars
+  fullName: NuclearOption.Networking.BasePlayer.DeserializeSyncVars
+- uid: Mirage.Serialization.NetworkReader
+  commentId: T:Mirage.Serialization.NetworkReader
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkReader
+  nameWithType: NetworkReader
+  fullName: Mirage.Serialization.NetworkReader
+- uid: Mirage.NetworkBehaviour.GetRpcCount
+  commentId: M:Mirage.NetworkBehaviour.GetRpcCount
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: GetRpcCount()
+  nameWithType: NetworkBehaviour.GetRpcCount()
+  fullName: Mirage.NetworkBehaviour.GetRpcCount()
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Networking.BasePlayer.GetRpcCount*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.GetRpcCount
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_GetRpcCount
+  name: GetRpcCount
+  nameWithType: BasePlayer.GetRpcCount
+  fullName: NuclearOption.Networking.BasePlayer.GetRpcCount
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Networking.BasePlayer.SteamID*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.SteamID
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_SteamID
+  name: SteamID
+  nameWithType: BasePlayer.SteamID
+  fullName: NuclearOption.Networking.BasePlayer.SteamID
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
+- uid: NuclearOption.Networking.BasePlayer.CSteamID*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.CSteamID
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_CSteamID
+  name: CSteamID
+  nameWithType: BasePlayer.CSteamID
+  fullName: NuclearOption.Networking.BasePlayer.CSteamID
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.Networking.BasePlayer.Network{SteamID}k__BackingField*
+  commentId: Overload:NuclearOption.Networking.BasePlayer.Network{SteamID}k__BackingField
+  isExternal: true
+  href: NuclearOption.Networking.BasePlayer.html#NuclearOption_Networking_BasePlayer_Network_SteamID_k__BackingField
+  name: Network<SteamID>k__BackingField
+  nameWithType: BasePlayer.Network<SteamID>k__BackingField
+  fullName: NuclearOption.Networking.BasePlayer.Network<SteamID>k__BackingField

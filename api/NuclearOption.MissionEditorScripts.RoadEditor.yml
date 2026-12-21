@@ -1,0 +1,1114 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.RoadEditor
+  commentId: T:NuclearOption.MissionEditorScripts.RoadEditor
+  id: RoadEditor
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.RoadEditor.#ctor
+  - NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace
+  - NuclearOption.MissionEditorScripts.RoadEditor.ClearVis
+  - NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected
+  - NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode
+  - NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint(RoadPathfinding.Road,System.Int32)
+  - NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_ROADS
+  - NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_SEA_LANES
+  - NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor(UnityEngine.Transform)
+  - NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint(NuclearOption.MissionEditorScripts.RoadNodeMarker,GlobalPosition)
+  - NuclearOption.MissionEditorScripts.RoadEditor.Place(System.Boolean)
+  - NuclearOption.MissionEditorScripts.RoadEditor.ROADS
+  - NuclearOption.MissionEditorScripts.RoadEditor.SEA_LANES
+  - NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork
+  - NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(Airbase,System.Boolean)
+  - NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(System.String,System.Boolean)
+  - NuclearOption.MissionEditorScripts.RoadEditor.SetBridge
+  - NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes(RoadPathfinding.RoadNetwork)
+  - NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad(RoadPathfinding.Road)
+  langs:
+  - csharp
+  - vb
+  name: RoadEditor
+  nameWithType: RoadEditor
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class RoadEditor : MonoBehaviour, IPlacingMenu'
+    content.vb: Public Class RoadEditor Inherits MonoBehaviour Implements IPlacingMenu
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  implements:
+  - NuclearOption.MissionEditorScripts.IPlacingMenu
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.ROADS
+  commentId: F:NuclearOption.MissionEditorScripts.RoadEditor.ROADS
+  id: ROADS
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: ROADS
+  nameWithType: RoadEditor.ROADS
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.ROADS
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public const string ROADS = "Roads"
+    return:
+      type: System.String
+    content.vb: Public Const ROADS As String = "Roads"
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.SEA_LANES
+  commentId: F:NuclearOption.MissionEditorScripts.RoadEditor.SEA_LANES
+  id: SEA_LANES
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: SEA_LANES
+  nameWithType: RoadEditor.SEA_LANES
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.SEA_LANES
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public const string SEA_LANES = "Sea Lanes"
+    return:
+      type: System.String
+    content.vb: Public Const SEA_LANES As String = "Sea Lanes"
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_ROADS
+  commentId: F:NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_ROADS
+  id: LEVEL_INFO_ROADS
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: LEVEL_INFO_ROADS
+  nameWithType: RoadEditor.LEVEL_INFO_ROADS
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_ROADS
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public const string LEVEL_INFO_ROADS = "LEVEL_INFO_Roads"
+    return:
+      type: System.String
+    content.vb: Public Const LEVEL_INFO_ROADS As String = "LEVEL_INFO_Roads"
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_SEA_LANES
+  commentId: F:NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_SEA_LANES
+  id: LEVEL_INFO_SEA_LANES
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: LEVEL_INFO_SEA_LANES
+  nameWithType: RoadEditor.LEVEL_INFO_SEA_LANES
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.LEVEL_INFO_SEA_LANES
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public const string LEVEL_INFO_SEA_LANES = "LEVEL_INFO_Sea Lanes"
+    return:
+      type: System.String
+    content.vb: Public Const LEVEL_INFO_SEA_LANES As String = "LEVEL_INFO_Sea Lanes"
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode
+  id: EnterPlacingMode
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: EnterPlacingMode()
+  nameWithType: RoadEditor.EnterPlacingMode()
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void EnterPlacingMode()
+    content.vb: Public Sub EnterPlacingMode()
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected
+  id: DeleteSelected
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: DeleteSelected()
+  nameWithType: RoadEditor.DeleteSelected()
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void DeleteSelected()
+    content.vb: Public Sub DeleteSelected()
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.SetBridge
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.SetBridge
+  id: SetBridge
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: SetBridge()
+  nameWithType: RoadEditor.SetBridge()
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.SetBridge()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetBridge()
+    content.vb: Public Sub SetBridge()
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.SetBridge*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(Airbase,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(Airbase,System.Boolean)
+  id: SelectNetwork(Airbase,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectNetwork(Airbase, bool)
+  nameWithType: RoadEditor.SelectNetwork(Airbase, bool)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(Airbase, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SelectNetwork(Airbase airbase, bool focus)
+    parameters:
+    - id: airbase
+      type: Airbase
+    - id: focus
+      type: System.Boolean
+    content.vb: Public Sub SelectNetwork(airbase As Airbase, focus As Boolean)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork*
+  nameWithType.vb: RoadEditor.SelectNetwork(Airbase, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(Airbase, Boolean)
+  name.vb: SelectNetwork(Airbase, Boolean)
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork
+  id: SelectNetwork
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectNetwork()
+  nameWithType: RoadEditor.SelectNetwork()
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SelectNetwork()
+    content.vb: Public Sub SelectNetwork()
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(System.String,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(System.String,System.Boolean)
+  id: SelectNetwork(System.String,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectNetwork(string, bool)
+  nameWithType: RoadEditor.SelectNetwork(string, bool)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SelectNetwork(string networkName, bool focusAirbase = true)
+    parameters:
+    - id: networkName
+      type: System.String
+    - id: focusAirbase
+      type: System.Boolean
+    content.vb: Public Sub SelectNetwork(networkName As String, focusAirbase As Boolean = True)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork*
+  nameWithType.vb: RoadEditor.SelectNetwork(String, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork(String, Boolean)
+  name.vb: SelectNetwork(String, Boolean)
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.Place(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.Place(System.Boolean)
+  id: Place(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: Place(bool)
+  nameWithType: RoadEditor.Place(bool)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.Place(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public (bool placeMore, IEditorSelectable placedObject) Place(bool shift)
+    parameters:
+    - id: shift
+      type: System.Boolean
+    return:
+      type: System.ValueTuple{System.Boolean,NuclearOption.MissionEditorScripts.IEditorSelectable}
+    content.vb: Public Function Place(shift As Boolean) As (placeMore As Boolean, placedObject As IEditorSelectable)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.Place*
+  implements:
+  - NuclearOption.MissionEditorScripts.IPlacingMenu.Place(System.Boolean)
+  nameWithType.vb: RoadEditor.Place(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.RoadEditor.Place(Boolean)
+  name.vb: Place(Boolean)
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace
+  id: CancelPlace
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: CancelPlace()
+  nameWithType: RoadEditor.CancelPlace()
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public void CancelPlace()
+    content.vb: Public Sub CancelPlace()
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace*
+  implements:
+  - NuclearOption.MissionEditorScripts.IPlacingMenu.CancelPlace
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor(UnityEngine.Transform)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor(UnityEngine.Transform)
+  id: MoveCursor(UnityEngine.Transform)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: MoveCursor(Transform)
+  nameWithType: RoadEditor.MoveCursor(Transform)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor(UnityEngine.Transform)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public void MoveCursor(Transform placementTransform)
+    parameters:
+    - id: placementTransform
+      type: UnityEngine.Transform
+    content.vb: Public Sub MoveCursor(placementTransform As Transform)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor*
+  implements:
+  - NuclearOption.MissionEditorScripts.IPlacingMenu.MoveCursor(UnityEngine.Transform)
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.ClearVis
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.ClearVis
+  id: ClearVis
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: ClearVis()
+  nameWithType: RoadEditor.ClearVis()
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.ClearVis()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ClearVis()
+    content.vb: Public Sub ClearVis()
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.ClearVis*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad(RoadPathfinding.Road)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad(RoadPathfinding.Road)
+  id: VisualizeRoad(RoadPathfinding.Road)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: VisualizeRoad(Road)
+  nameWithType: RoadEditor.VisualizeRoad(Road)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad(RoadPathfinding.Road)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void VisualizeRoad(Road road)
+    parameters:
+    - id: road
+      type: RoadPathfinding.Road
+    content.vb: Public Sub VisualizeRoad(road As Road)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes(RoadPathfinding.RoadNetwork)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes(RoadPathfinding.RoadNetwork)
+  id: VisualizeNodes(RoadPathfinding.RoadNetwork)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: VisualizeNodes(RoadNetwork)
+  nameWithType: RoadEditor.VisualizeNodes(RoadNetwork)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes(RoadPathfinding.RoadNetwork)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void VisualizeNodes(RoadNetwork network)
+    parameters:
+    - id: network
+      type: RoadPathfinding.RoadNetwork
+    content.vb: Public Sub VisualizeNodes(network As RoadNetwork)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint(NuclearOption.MissionEditorScripts.RoadNodeMarker,GlobalPosition)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint(NuclearOption.MissionEditorScripts.RoadNodeMarker,GlobalPosition)
+  id: MoveRoadPoint(NuclearOption.MissionEditorScripts.RoadNodeMarker,GlobalPosition)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: MoveRoadPoint(RoadNodeMarker, GlobalPosition)
+  nameWithType: RoadEditor.MoveRoadPoint(RoadNodeMarker, GlobalPosition)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint(NuclearOption.MissionEditorScripts.RoadNodeMarker, GlobalPosition)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void MoveRoadPoint(RoadNodeMarker marker, GlobalPosition position)
+    parameters:
+    - id: marker
+      type: NuclearOption.MissionEditorScripts.RoadNodeMarker
+    - id: position
+      type: GlobalPosition
+    content.vb: Public Sub MoveRoadPoint(marker As RoadNodeMarker, position As GlobalPosition)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint*
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint(RoadPathfinding.Road,System.Int32)
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint(RoadPathfinding.Road,System.Int32)
+  id: InsertPoint(RoadPathfinding.Road,System.Int32)
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: InsertPoint(Road, int)
+  nameWithType: RoadEditor.InsertPoint(Road, int)
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint(RoadPathfinding.Road, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void InsertPoint(Road road, int segmentIndex)
+    parameters:
+    - id: road
+      type: RoadPathfinding.Road
+    - id: segmentIndex
+      type: System.Int32
+    content.vb: Public Sub InsertPoint(road As Road, segmentIndex As Integer)
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint*
+  nameWithType.vb: RoadEditor.InsertPoint(Road, Integer)
+  fullName.vb: NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint(RoadPathfinding.Road, Integer)
+  name.vb: InsertPoint(Road, Integer)
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.RoadEditor.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.RoadEditor
+  langs:
+  - csharp
+  - vb
+  name: RoadEditor()
+  nameWithType: RoadEditor.RoadEditor()
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.RoadEditor()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public RoadEditor()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.RoadEditor.#ctor*
+  nameWithType.vb: RoadEditor.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.RoadEditor.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: NuclearOption.MissionEditorScripts.IPlacingMenu
+  commentId: T:NuclearOption.MissionEditorScripts.IPlacingMenu
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IPlacingMenu.html
+  name: IPlacingMenu
+  nameWithType: IPlacingMenu
+  fullName: NuclearOption.MissionEditorScripts.IPlacingMenu
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_EnterPlacingMode
+  name: EnterPlacingMode
+  nameWithType: RoadEditor.EnterPlacingMode
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.EnterPlacingMode
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_DeleteSelected
+  name: DeleteSelected
+  nameWithType: RoadEditor.DeleteSelected
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.DeleteSelected
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.SetBridge*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.SetBridge
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_SetBridge
+  name: SetBridge
+  nameWithType: RoadEditor.SetBridge
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.SetBridge
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_SelectNetwork_Airbase_System_Boolean_
+  name: SelectNetwork
+  nameWithType: RoadEditor.SelectNetwork
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.SelectNetwork
+- uid: Airbase
+  commentId: T:Airbase
+  isExternal: true
+  name: Airbase
+  nameWithType: Airbase
+  fullName: Airbase
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.Place*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.Place
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_Place_System_Boolean_
+  name: Place
+  nameWithType: RoadEditor.Place
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.Place
+- uid: NuclearOption.MissionEditorScripts.IPlacingMenu.Place(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.IPlacingMenu.Place(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.IPlacingMenu
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_Place_System_Boolean_
+  name: Place(bool)
+  nameWithType: IPlacingMenu.Place(bool)
+  fullName: NuclearOption.MissionEditorScripts.IPlacingMenu.Place(bool)
+  nameWithType.vb: IPlacingMenu.Place(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.IPlacingMenu.Place(Boolean)
+  name.vb: Place(Boolean)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IPlacingMenu.Place(System.Boolean)
+    name: Place
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_Place_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IPlacingMenu.Place(System.Boolean)
+    name: Place
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_Place_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: System.ValueTuple{System.Boolean,NuclearOption.MissionEditorScripts.IEditorSelectable}
+  commentId: T:System.ValueTuple{System.Boolean,NuclearOption.MissionEditorScripts.IEditorSelectable}
+  parent: System
+  definition: System.ValueTuple`2
+  href: NuclearOption.MissionEditorScripts.IEditorSelectable.html
+  name: (bool placeMore, IEditorSelectable placedObject)
+  nameWithType: (bool placeMore, IEditorSelectable placedObject)
+  fullName: (bool placeMore, NuclearOption.MissionEditorScripts.IEditorSelectable placedObject)
+  nameWithType.vb: (placeMore As Boolean, placedObject As IEditorSelectable)
+  fullName.vb: (placeMore As Boolean, placedObject As NuclearOption.MissionEditorScripts.IEditorSelectable)
+  name.vb: (placeMore As Boolean, placedObject As IEditorSelectable)
+  spec.csharp:
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.MissionEditorScripts.IEditorSelectable}.placeMore
+    name: placeMore
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.IEditorSelectable
+    name: IEditorSelectable
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IEditorSelectable.html
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.MissionEditorScripts.IEditorSelectable}.placedObject
+    name: placedObject
+    isExternal: true
+  - name: )
+  spec.vb:
+  - name: (
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.MissionEditorScripts.IEditorSelectable}.placeMore
+    name: placeMore
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.MissionEditorScripts.IEditorSelectable}.placedObject
+    name: placedObject
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.IEditorSelectable
+    name: IEditorSelectable
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IEditorSelectable.html
+  - name: )
+- uid: System.ValueTuple`2
+  commentId: T:System.ValueTuple`2
+  name: (T1, T2)
+  nameWithType: (T1, T2)
+  fullName: (T1, T2)
+  spec.csharp:
+  - name: (
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: )
+  spec.vb:
+  - name: (
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_CancelPlace
+  name: CancelPlace
+  nameWithType: RoadEditor.CancelPlace
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.CancelPlace
+- uid: NuclearOption.MissionEditorScripts.IPlacingMenu.CancelPlace
+  commentId: M:NuclearOption.MissionEditorScripts.IPlacingMenu.CancelPlace
+  parent: NuclearOption.MissionEditorScripts.IPlacingMenu
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_CancelPlace
+  name: CancelPlace()
+  nameWithType: IPlacingMenu.CancelPlace()
+  fullName: NuclearOption.MissionEditorScripts.IPlacingMenu.CancelPlace()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IPlacingMenu.CancelPlace
+    name: CancelPlace
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_CancelPlace
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IPlacingMenu.CancelPlace
+    name: CancelPlace
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_CancelPlace
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_MoveCursor_UnityEngine_Transform_
+  name: MoveCursor
+  nameWithType: RoadEditor.MoveCursor
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.MoveCursor
+- uid: NuclearOption.MissionEditorScripts.IPlacingMenu.MoveCursor(UnityEngine.Transform)
+  commentId: M:NuclearOption.MissionEditorScripts.IPlacingMenu.MoveCursor(UnityEngine.Transform)
+  parent: NuclearOption.MissionEditorScripts.IPlacingMenu
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_MoveCursor_UnityEngine_Transform_
+  name: MoveCursor(Transform)
+  nameWithType: IPlacingMenu.MoveCursor(Transform)
+  fullName: NuclearOption.MissionEditorScripts.IPlacingMenu.MoveCursor(UnityEngine.Transform)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IPlacingMenu.MoveCursor(UnityEngine.Transform)
+    name: MoveCursor
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_MoveCursor_UnityEngine_Transform_
+  - name: (
+  - uid: UnityEngine.Transform
+    name: Transform
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IPlacingMenu.MoveCursor(UnityEngine.Transform)
+    name: MoveCursor
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IPlacingMenu.html#NuclearOption_MissionEditorScripts_IPlacingMenu_MoveCursor_UnityEngine_Transform_
+  - name: (
+  - uid: UnityEngine.Transform
+    name: Transform
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.ClearVis*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.ClearVis
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_ClearVis
+  name: ClearVis
+  nameWithType: RoadEditor.ClearVis
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.ClearVis
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_VisualizeRoad_RoadPathfinding_Road_
+  name: VisualizeRoad
+  nameWithType: RoadEditor.VisualizeRoad
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeRoad
+- uid: RoadPathfinding.Road
+  commentId: T:RoadPathfinding.Road
+  parent: RoadPathfinding
+  isExternal: true
+  name: Road
+  nameWithType: Road
+  fullName: RoadPathfinding.Road
+- uid: RoadPathfinding
+  commentId: N:RoadPathfinding
+  isExternal: true
+  name: RoadPathfinding
+  nameWithType: RoadPathfinding
+  fullName: RoadPathfinding
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_VisualizeNodes_RoadPathfinding_RoadNetwork_
+  name: VisualizeNodes
+  nameWithType: RoadEditor.VisualizeNodes
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.VisualizeNodes
+- uid: RoadPathfinding.RoadNetwork
+  commentId: T:RoadPathfinding.RoadNetwork
+  parent: RoadPathfinding
+  isExternal: true
+  name: RoadNetwork
+  nameWithType: RoadNetwork
+  fullName: RoadPathfinding.RoadNetwork
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_MoveRoadPoint_NuclearOption_MissionEditorScripts_RoadNodeMarker_GlobalPosition_
+  name: MoveRoadPoint
+  nameWithType: RoadEditor.MoveRoadPoint
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.MoveRoadPoint
+- uid: NuclearOption.MissionEditorScripts.RoadNodeMarker
+  commentId: T:NuclearOption.MissionEditorScripts.RoadNodeMarker
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadNodeMarker.html
+  name: RoadNodeMarker
+  nameWithType: RoadNodeMarker
+  fullName: NuclearOption.MissionEditorScripts.RoadNodeMarker
+- uid: GlobalPosition
+  commentId: T:GlobalPosition
+  isExternal: true
+  name: GlobalPosition
+  nameWithType: GlobalPosition
+  fullName: GlobalPosition
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor_InsertPoint_RoadPathfinding_Road_System_Int32_
+  name: InsertPoint
+  nameWithType: RoadEditor.InsertPoint
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.InsertPoint
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.MissionEditorScripts.RoadEditor.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.RoadEditor.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.RoadEditor.html#NuclearOption_MissionEditorScripts_RoadEditor__ctor
+  name: RoadEditor
+  nameWithType: RoadEditor.RoadEditor
+  fullName: NuclearOption.MissionEditorScripts.RoadEditor.RoadEditor
+  nameWithType.vb: RoadEditor.New
+  fullName.vb: NuclearOption.MissionEditorScripts.RoadEditor.New
+  name.vb: New

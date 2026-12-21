@@ -1,0 +1,227 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.AllowBanListEntry
+  commentId: T:NuclearOption.Chat.AllowBanListEntry
+  id: AllowBanListEntry
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.AllowBanListEntry.#ctor(Steamworks.CSteamID,System.String,System.Action{Steamworks.CSteamID})
+  - NuclearOption.Chat.AllowBanListEntry.DeleteAction
+  - NuclearOption.Chat.AllowBanListEntry.Name
+  - NuclearOption.Chat.AllowBanListEntry.SteamID
+  langs:
+  - csharp
+  - vb
+  name: AllowBanListEntry
+  nameWithType: AllowBanListEntry
+  fullName: NuclearOption.Chat.AllowBanListEntry
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly struct AllowBanListEntry
+    content.vb: Public Structure AllowBanListEntry
+- uid: NuclearOption.Chat.AllowBanListEntry.SteamID
+  commentId: F:NuclearOption.Chat.AllowBanListEntry.SteamID
+  id: SteamID
+  parent: NuclearOption.Chat.AllowBanListEntry
+  langs:
+  - csharp
+  - vb
+  name: SteamID
+  nameWithType: AllowBanListEntry.SteamID
+  fullName: NuclearOption.Chat.AllowBanListEntry.SteamID
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly CSteamID SteamID
+    return:
+      type: Steamworks.CSteamID
+    content.vb: Public ReadOnly SteamID As CSteamID
+- uid: NuclearOption.Chat.AllowBanListEntry.Name
+  commentId: F:NuclearOption.Chat.AllowBanListEntry.Name
+  id: Name
+  parent: NuclearOption.Chat.AllowBanListEntry
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: AllowBanListEntry.Name
+  fullName: NuclearOption.Chat.AllowBanListEntry.Name
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly string Name
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Name As String
+- uid: NuclearOption.Chat.AllowBanListEntry.DeleteAction
+  commentId: F:NuclearOption.Chat.AllowBanListEntry.DeleteAction
+  id: DeleteAction
+  parent: NuclearOption.Chat.AllowBanListEntry
+  langs:
+  - csharp
+  - vb
+  name: DeleteAction
+  nameWithType: AllowBanListEntry.DeleteAction
+  fullName: NuclearOption.Chat.AllowBanListEntry.DeleteAction
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly Action<CSteamID> DeleteAction
+    return:
+      type: System.Action{Steamworks.CSteamID}
+    content.vb: Public ReadOnly DeleteAction As Action(Of CSteamID)
+- uid: NuclearOption.Chat.AllowBanListEntry.#ctor(Steamworks.CSteamID,System.String,System.Action{Steamworks.CSteamID})
+  commentId: M:NuclearOption.Chat.AllowBanListEntry.#ctor(Steamworks.CSteamID,System.String,System.Action{Steamworks.CSteamID})
+  id: '#ctor(Steamworks.CSteamID,System.String,System.Action{Steamworks.CSteamID})'
+  parent: NuclearOption.Chat.AllowBanListEntry
+  langs:
+  - csharp
+  - vb
+  name: AllowBanListEntry(CSteamID, string, Action<CSteamID>)
+  nameWithType: AllowBanListEntry.AllowBanListEntry(CSteamID, string, Action<CSteamID>)
+  fullName: NuclearOption.Chat.AllowBanListEntry.AllowBanListEntry(Steamworks.CSteamID, string, System.Action<Steamworks.CSteamID>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public AllowBanListEntry(CSteamID steamID, string name, Action<CSteamID> deleteAction)
+    parameters:
+    - id: steamID
+      type: Steamworks.CSteamID
+    - id: name
+      type: System.String
+    - id: deleteAction
+      type: System.Action{Steamworks.CSteamID}
+    content.vb: Public Sub New(steamID As CSteamID, name As String, deleteAction As Action(Of CSteamID))
+  overload: NuclearOption.Chat.AllowBanListEntry.#ctor*
+  nameWithType.vb: AllowBanListEntry.New(CSteamID, String, Action(Of CSteamID))
+  fullName.vb: NuclearOption.Chat.AllowBanListEntry.New(Steamworks.CSteamID, String, System.Action(Of Steamworks.CSteamID))
+  name.vb: New(CSteamID, String, Action(Of CSteamID))
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Action{Steamworks.CSteamID}
+  commentId: T:System.Action{Steamworks.CSteamID}
+  parent: System
+  definition: System.Action`1
+  name: Action<CSteamID>
+  nameWithType: Action<CSteamID>
+  fullName: System.Action<Steamworks.CSteamID>
+  nameWithType.vb: Action(Of CSteamID)
+  fullName.vb: System.Action(Of Steamworks.CSteamID)
+  name.vb: Action(Of CSteamID)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: Steamworks.CSteamID
+    name: CSteamID
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Steamworks.CSteamID
+    name: CSteamID
+    isExternal: true
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Chat.AllowBanListEntry.#ctor*
+  commentId: Overload:NuclearOption.Chat.AllowBanListEntry.#ctor
+  isExternal: true
+  href: NuclearOption.Chat.AllowBanListEntry.html#NuclearOption_Chat_AllowBanListEntry__ctor_Steamworks_CSteamID_System_String_System_Action_Steamworks_CSteamID__
+  name: AllowBanListEntry
+  nameWithType: AllowBanListEntry.AllowBanListEntry
+  fullName: NuclearOption.Chat.AllowBanListEntry.AllowBanListEntry
+  nameWithType.vb: AllowBanListEntry.New
+  fullName.vb: NuclearOption.Chat.AllowBanListEntry.New
+  name.vb: New

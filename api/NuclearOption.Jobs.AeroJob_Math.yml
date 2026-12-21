@@ -1,0 +1,608 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.AeroJob_Math
+  commentId: T:NuclearOption.Jobs.AeroJob_Math
+  id: AeroJob_Math
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.AeroJob_Math.airDensityChart
+  - NuclearOption.Jobs.AeroJob_Math.dragCharts
+  - NuclearOption.Jobs.AeroJob_Math.Execute(System.Int32)
+  - NuclearOption.Jobs.AeroJob_Math.fields
+  - NuclearOption.Jobs.AeroJob_Math.GetAirDensity(System.Single)
+  - NuclearOption.Jobs.AeroJob_Math.liftCharts
+  - NuclearOption.Jobs.AeroJob_Math.shared
+  - NuclearOption.Jobs.AeroJob_Math.transformValues
+  - NuclearOption.Jobs.AeroJob_Math.windTurbulence
+  - NuclearOption.Jobs.AeroJob_Math.windVelocity
+  langs:
+  - csharp
+  - vb
+  name: AeroJob_Math
+  nameWithType: AeroJob_Math
+  fullName: NuclearOption.Jobs.AeroJob_Math
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [BurstCompile]
+
+      public struct AeroJob_Math
+    content.vb: >-
+      <BurstCompile>
+
+      Public Structure AeroJob_Math
+  attributes:
+  - type: Unity.Burst.BurstCompileAttribute
+    ctor: Unity.Burst.BurstCompileAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.AeroJob_Math.liftCharts
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.liftCharts
+  id: liftCharts
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: liftCharts
+  nameWithType: AeroJob_Math.liftCharts
+  fullName: NuclearOption.Jobs.AeroJob_Math.liftCharts
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<float> liftCharts
+    return:
+      type: Unity.Collections.NativeArray{System.Single}
+    content.vb: >-
+      <ReadOnly>
+
+      Public liftCharts As NativeArray(Of Single)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.AeroJob_Math.dragCharts
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.dragCharts
+  id: dragCharts
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: dragCharts
+  nameWithType: AeroJob_Math.dragCharts
+  fullName: NuclearOption.Jobs.AeroJob_Math.dragCharts
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<float> dragCharts
+    return:
+      type: Unity.Collections.NativeArray{System.Single}
+    content.vb: >-
+      <ReadOnly>
+
+      Public dragCharts As NativeArray(Of Single)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.AeroJob_Math.airDensityChart
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.airDensityChart
+  id: airDensityChart
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: airDensityChart
+  nameWithType: AeroJob_Math.airDensityChart
+  fullName: NuclearOption.Jobs.AeroJob_Math.airDensityChart
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<float> airDensityChart
+    return:
+      type: Unity.Collections.NativeArray{System.Single}
+    content.vb: >-
+      <ReadOnly>
+
+      Public airDensityChart As NativeArray(Of Single)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.AeroJob_Math.windVelocity
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.windVelocity
+  id: windVelocity
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: windVelocity
+  nameWithType: AeroJob_Math.windVelocity
+  fullName: NuclearOption.Jobs.AeroJob_Math.windVelocity
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public Vector3 windVelocity
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public windVelocity As Vector3
+- uid: NuclearOption.Jobs.AeroJob_Math.windTurbulence
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.windTurbulence
+  id: windTurbulence
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: windTurbulence
+  nameWithType: AeroJob_Math.windTurbulence
+  fullName: NuclearOption.Jobs.AeroJob_Math.windTurbulence
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public float windTurbulence
+    return:
+      type: System.Single
+    content.vb: Public windTurbulence As Single
+- uid: NuclearOption.Jobs.AeroJob_Math.fields
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.fields
+  id: fields
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: fields
+  nameWithType: AeroJob_Math.fields
+  fullName: NuclearOption.Jobs.AeroJob_Math.fields
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<Ptr<AeroPartFields>> fields
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.AeroPartFields}}
+    content.vb: >-
+      <ReadOnly>
+
+      Public fields As NativeArray(Of Ptr(Of AeroPartFields))
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.AeroJob_Math.transformValues
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.transformValues
+  id: transformValues
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: transformValues
+  nameWithType: AeroJob_Math.transformValues
+  fullName: NuclearOption.Jobs.AeroJob_Math.transformValues
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<JobTransformValues> transformValues
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+    content.vb: >-
+      <ReadOnly>
+
+      Public transformValues As NativeArray(Of JobTransformValues)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.AeroJob_Math.shared
+  commentId: F:NuclearOption.Jobs.AeroJob_Math.shared
+  id: shared
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: shared
+  nameWithType: AeroJob_Math.shared
+  fullName: NuclearOption.Jobs.AeroJob_Math.shared
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      [NativeDisableUnsafePtrRestriction]
+
+      public Ptr<JobSharedFields> shared
+    return:
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: >-
+      <ReadOnly>
+
+      <NativeDisableUnsafePtrRestriction>
+
+      Public [shared] As Ptr(Of JobSharedFields)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+  - type: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute
+    ctor: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.AeroJob_Math.Execute(System.Int32)
+  commentId: M:NuclearOption.Jobs.AeroJob_Math.Execute(System.Int32)
+  id: Execute(System.Int32)
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: Execute(int)
+  nameWithType: AeroJob_Math.Execute(int)
+  fullName: NuclearOption.Jobs.AeroJob_Math.Execute(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Execute(int i)
+    parameters:
+    - id: i
+      type: System.Int32
+    content.vb: Public Sub Execute(i As Integer)
+  overload: NuclearOption.Jobs.AeroJob_Math.Execute*
+  nameWithType.vb: AeroJob_Math.Execute(Integer)
+  fullName.vb: NuclearOption.Jobs.AeroJob_Math.Execute(Integer)
+  name.vb: Execute(Integer)
+- uid: NuclearOption.Jobs.AeroJob_Math.GetAirDensity(System.Single)
+  commentId: M:NuclearOption.Jobs.AeroJob_Math.GetAirDensity(System.Single)
+  id: GetAirDensity(System.Single)
+  parent: NuclearOption.Jobs.AeroJob_Math
+  langs:
+  - csharp
+  - vb
+  name: GetAirDensity(float)
+  nameWithType: AeroJob_Math.GetAirDensity(float)
+  fullName: NuclearOption.Jobs.AeroJob_Math.GetAirDensity(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public float GetAirDensity(float altitude)
+    parameters:
+    - id: altitude
+      type: System.Single
+    return:
+      type: System.Single
+    content.vb: Public Function GetAirDensity(altitude As Single) As Single
+  overload: NuclearOption.Jobs.AeroJob_Math.GetAirDensity*
+  nameWithType.vb: AeroJob_Math.GetAirDensity(Single)
+  fullName.vb: NuclearOption.Jobs.AeroJob_Math.GetAirDensity(Single)
+  name.vb: GetAirDensity(Single)
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{System.Single}
+  commentId: T:Unity.Collections.NativeArray{System.Single}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  name: NativeArray<float>
+  nameWithType: NativeArray<float>
+  fullName: Unity.Collections.NativeArray<float>
+  nameWithType.vb: NativeArray(Of Single)
+  fullName.vb: Unity.Collections.NativeArray(Of Single)
+  name.vb: NativeArray(Of Single)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.AeroPartFields}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.AeroPartFields}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: NativeArray<Ptr<AeroPartFields>>
+  nameWithType: NativeArray<Ptr<AeroPartFields>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.Ptr<NuclearOption.Jobs.AeroPartFields>>
+  nameWithType.vb: NativeArray(Of Ptr(Of AeroPartFields))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.AeroPartFields))
+  name.vb: NativeArray(Of Ptr(Of AeroPartFields))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: )
+  - name: )
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.JobTransformValues.html
+  name: NativeArray<JobTransformValues>
+  nameWithType: NativeArray<JobTransformValues>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.JobTransformValues>
+  nameWithType.vb: NativeArray(Of JobTransformValues)
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.JobTransformValues)
+  name.vb: NativeArray(Of JobTransformValues)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  commentId: T:NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<JobSharedFields>
+  nameWithType: Ptr<JobSharedFields>
+  fullName: NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>
+  nameWithType.vb: Ptr(Of JobSharedFields)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields)
+  name.vb: Ptr(Of JobSharedFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.AeroJob_Math.Execute*
+  commentId: Overload:NuclearOption.Jobs.AeroJob_Math.Execute
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJob_Math.html#NuclearOption_Jobs_AeroJob_Math_Execute_System_Int32_
+  name: Execute
+  nameWithType: AeroJob_Math.Execute
+  fullName: NuclearOption.Jobs.AeroJob_Math.Execute
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Jobs.AeroJob_Math.GetAirDensity*
+  commentId: Overload:NuclearOption.Jobs.AeroJob_Math.GetAirDensity
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJob_Math.html#NuclearOption_Jobs_AeroJob_Math_GetAirDensity_System_Single_
+  name: GetAirDensity
+  nameWithType: AeroJob_Math.GetAirDensity
+  fullName: NuclearOption.Jobs.AeroJob_Math.GetAirDensity

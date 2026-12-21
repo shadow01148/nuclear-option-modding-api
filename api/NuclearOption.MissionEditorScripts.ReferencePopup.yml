@@ -1,0 +1,749 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup
+  commentId: T:NuclearOption.MissionEditorScripts.ReferencePopup
+  id: ReferencePopup
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.ReferencePopup.#ctor
+  - NuclearOption.MissionEditorScripts.ReferencePopup.filterHolder
+  - NuclearOption.MissionEditorScripts.ReferencePopup.FilterSet
+  - NuclearOption.MissionEditorScripts.ReferencePopup.Hide
+  - NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter(System.Boolean)
+  - NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter(System.Boolean)
+  - NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter(System.Boolean)
+  - NuclearOption.MissionEditorScripts.ReferencePopup.Holder
+  - NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle(System.String)
+  - NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption(NuclearOption.SavedMission.ISaveableReference,System.Boolean,NuclearOption.MissionEditorScripts.GetAllOptions,NuclearOption.MissionEditorScripts.ReferenceToString,NuclearOption.MissionEditorScripts.PickOrCancel)
+  langs:
+  - csharp
+  - vb
+  name: ReferencePopup
+  nameWithType: ReferencePopup
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class ReferencePopup : MonoBehaviour'
+    content.vb: Public Class ReferencePopup Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.filterHolder
+  commentId: F:NuclearOption.MissionEditorScripts.ReferencePopup.filterHolder
+  id: filterHolder
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: filterHolder
+  nameWithType: ReferencePopup.filterHolder
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.filterHolder
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [SerializeField]
+
+      public GameObject filterHolder
+    return:
+      type: UnityEngine.GameObject
+    content.vb: >-
+      <SerializeField>
+
+      Public filterHolder As GameObject
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.FilterSet
+  commentId: F:NuclearOption.MissionEditorScripts.ReferencePopup.FilterSet
+  id: FilterSet
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: FilterSet
+  nameWithType: ReferencePopup.FilterSet
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.FilterSet
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public readonly FilterSet FilterSet
+    return:
+      type: NuclearOption.MissionEditorScripts.FilterSet
+    content.vb: Public ReadOnly FilterSet As FilterSet
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter(System.Boolean)
+  id: HideFactionFilter(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: HideFactionFilter(bool)
+  nameWithType: ReferencePopup.HideFactionFilter(bool)
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void HideFactionFilter(bool hide = true)
+    parameters:
+    - id: hide
+      type: System.Boolean
+    content.vb: Public Sub HideFactionFilter(hide As Boolean = True)
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter*
+  nameWithType.vb: ReferencePopup.HideFactionFilter(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter(Boolean)
+  name.vb: HideFactionFilter(Boolean)
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter(System.Boolean)
+  id: HideUnitTypeFilter(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: HideUnitTypeFilter(bool)
+  nameWithType: ReferencePopup.HideUnitTypeFilter(bool)
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void HideUnitTypeFilter(bool hide = true)
+    parameters:
+    - id: hide
+      type: System.Boolean
+    content.vb: Public Sub HideUnitTypeFilter(hide As Boolean = True)
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter*
+  nameWithType.vb: ReferencePopup.HideUnitTypeFilter(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter(Boolean)
+  name.vb: HideUnitTypeFilter(Boolean)
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter(System.Boolean)
+  id: HidePlacementTypeFilter(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: HidePlacementTypeFilter(bool)
+  nameWithType: ReferencePopup.HidePlacementTypeFilter(bool)
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void HidePlacementTypeFilter(bool hide = true)
+    parameters:
+    - id: hide
+      type: System.Boolean
+    content.vb: Public Sub HidePlacementTypeFilter(hide As Boolean = True)
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter*
+  nameWithType.vb: ReferencePopup.HidePlacementTypeFilter(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter(Boolean)
+  name.vb: HidePlacementTypeFilter(Boolean)
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle(System.String)
+  commentId: M:NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle(System.String)
+  id: SetTitle(System.String)
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: SetTitle(string)
+  nameWithType: ReferencePopup.SetTitle(string)
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetTitle(string title)
+    parameters:
+    - id: title
+      type: System.String
+    content.vb: Public Sub SetTitle(title As String)
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle*
+  nameWithType.vb: ReferencePopup.SetTitle(String)
+  fullName.vb: NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle(String)
+  name.vb: SetTitle(String)
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption(NuclearOption.SavedMission.ISaveableReference,System.Boolean,NuclearOption.MissionEditorScripts.GetAllOptions,NuclearOption.MissionEditorScripts.ReferenceToString,NuclearOption.MissionEditorScripts.PickOrCancel)
+  commentId: M:NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption(NuclearOption.SavedMission.ISaveableReference,System.Boolean,NuclearOption.MissionEditorScripts.GetAllOptions,NuclearOption.MissionEditorScripts.ReferenceToString,NuclearOption.MissionEditorScripts.PickOrCancel)
+  id: ShowPickOption(NuclearOption.SavedMission.ISaveableReference,System.Boolean,NuclearOption.MissionEditorScripts.GetAllOptions,NuclearOption.MissionEditorScripts.ReferenceToString,NuclearOption.MissionEditorScripts.PickOrCancel)
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: ShowPickOption(ISaveableReference, bool, GetAllOptions, ReferenceToString, PickOrCancel)
+  nameWithType: ReferencePopup.ShowPickOption(ISaveableReference, bool, GetAllOptions, ReferenceToString, PickOrCancel)
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption(NuclearOption.SavedMission.ISaveableReference, bool, NuclearOption.MissionEditorScripts.GetAllOptions, NuclearOption.MissionEditorScripts.ReferenceToString, NuclearOption.MissionEditorScripts.PickOrCancel)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ShowPickOption(ISaveableReference startingOption, bool allowNone, GetAllOptions getAllOptions, ReferenceToString toDropdownString, PickOrCancel pickOrCancelCallback)
+    parameters:
+    - id: startingOption
+      type: NuclearOption.SavedMission.ISaveableReference
+    - id: allowNone
+      type: System.Boolean
+    - id: getAllOptions
+      type: NuclearOption.MissionEditorScripts.GetAllOptions
+    - id: toDropdownString
+      type: NuclearOption.MissionEditorScripts.ReferenceToString
+    - id: pickOrCancelCallback
+      type: NuclearOption.MissionEditorScripts.PickOrCancel
+    content.vb: Public Sub ShowPickOption(startingOption As ISaveableReference, allowNone As Boolean, getAllOptions As GetAllOptions, toDropdownString As ReferenceToString, pickOrCancelCallback As PickOrCancel)
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption*
+  nameWithType.vb: ReferencePopup.ShowPickOption(ISaveableReference, Boolean, GetAllOptions, ReferenceToString, PickOrCancel)
+  fullName.vb: NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption(NuclearOption.SavedMission.ISaveableReference, Boolean, NuclearOption.MissionEditorScripts.GetAllOptions, NuclearOption.MissionEditorScripts.ReferenceToString, NuclearOption.MissionEditorScripts.PickOrCancel)
+  name.vb: ShowPickOption(ISaveableReference, Boolean, GetAllOptions, ReferenceToString, PickOrCancel)
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.Hide
+  commentId: M:NuclearOption.MissionEditorScripts.ReferencePopup.Hide
+  id: Hide
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: Hide()
+  nameWithType: ReferencePopup.Hide()
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.Hide()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Hide()
+    content.vb: Public Sub Hide()
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.Hide*
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.ReferencePopup.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: ReferencePopup()
+  nameWithType: ReferencePopup.ReferencePopup()
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.ReferencePopup()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public ReferencePopup()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.#ctor*
+  nameWithType.vb: ReferencePopup.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.ReferencePopup.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.Holder
+  commentId: P:NuclearOption.MissionEditorScripts.ReferencePopup.Holder
+  id: Holder
+  parent: NuclearOption.MissionEditorScripts.ReferencePopup
+  langs:
+  - csharp
+  - vb
+  name: Holder
+  nameWithType: ReferencePopup.Holder
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.Holder
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public GameObject Holder { get; }
+    parameters: []
+    return:
+      type: UnityEngine.GameObject
+    content.vb: Public ReadOnly Property Holder As GameObject
+  overload: NuclearOption.MissionEditorScripts.ReferencePopup.Holder*
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: UnityEngine.GameObject
+  commentId: T:UnityEngine.GameObject
+  parent: UnityEngine
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: NuclearOption.MissionEditorScripts.FilterSet
+  commentId: T:NuclearOption.MissionEditorScripts.FilterSet
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.FilterSet.html
+  name: FilterSet
+  nameWithType: FilterSet
+  fullName: NuclearOption.MissionEditorScripts.FilterSet
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup_HideFactionFilter_System_Boolean_
+  name: HideFactionFilter
+  nameWithType: ReferencePopup.HideFactionFilter
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.HideFactionFilter
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup_HideUnitTypeFilter_System_Boolean_
+  name: HideUnitTypeFilter
+  nameWithType: ReferencePopup.HideUnitTypeFilter
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.HideUnitTypeFilter
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup_HidePlacementTypeFilter_System_Boolean_
+  name: HidePlacementTypeFilter
+  nameWithType: ReferencePopup.HidePlacementTypeFilter
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.HidePlacementTypeFilter
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup_SetTitle_System_String_
+  name: SetTitle
+  nameWithType: ReferencePopup.SetTitle
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.SetTitle
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup_ShowPickOption_NuclearOption_SavedMission_ISaveableReference_System_Boolean_NuclearOption_MissionEditorScripts_GetAllOptions_NuclearOption_MissionEditorScripts_ReferenceToString_NuclearOption_MissionEditorScripts_PickOrCancel_
+  name: ShowPickOption
+  nameWithType: ReferencePopup.ShowPickOption
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.ShowPickOption
+- uid: NuclearOption.SavedMission.ISaveableReference
+  commentId: T:NuclearOption.SavedMission.ISaveableReference
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ISaveableReference.html
+  name: ISaveableReference
+  nameWithType: ISaveableReference
+  fullName: NuclearOption.SavedMission.ISaveableReference
+- uid: NuclearOption.MissionEditorScripts.GetAllOptions
+  commentId: T:NuclearOption.MissionEditorScripts.GetAllOptions
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.GetAllOptions.html
+  name: GetAllOptions
+  nameWithType: GetAllOptions
+  fullName: NuclearOption.MissionEditorScripts.GetAllOptions
+- uid: NuclearOption.MissionEditorScripts.ReferenceToString
+  commentId: T:NuclearOption.MissionEditorScripts.ReferenceToString
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferenceToString.html
+  name: ReferenceToString
+  nameWithType: ReferenceToString
+  fullName: NuclearOption.MissionEditorScripts.ReferenceToString
+- uid: NuclearOption.MissionEditorScripts.PickOrCancel
+  commentId: T:NuclearOption.MissionEditorScripts.PickOrCancel
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.PickOrCancel.html
+  name: PickOrCancel
+  nameWithType: PickOrCancel
+  fullName: NuclearOption.MissionEditorScripts.PickOrCancel
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.Hide*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.Hide
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup_Hide
+  name: Hide
+  nameWithType: ReferencePopup.Hide
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.Hide
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup__ctor
+  name: ReferencePopup
+  nameWithType: ReferencePopup.ReferencePopup
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.ReferencePopup
+  nameWithType.vb: ReferencePopup.New
+  fullName.vb: NuclearOption.MissionEditorScripts.ReferencePopup.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.ReferencePopup.Holder*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ReferencePopup.Holder
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ReferencePopup.html#NuclearOption_MissionEditorScripts_ReferencePopup_Holder
+  name: Holder
+  nameWithType: ReferencePopup.Holder
+  fullName: NuclearOption.MissionEditorScripts.ReferencePopup.Holder

@@ -1,0 +1,240 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.ValueWrapper
+  commentId: T:NuclearOption.SavedMission.ValueWrapper
+  id: ValueWrapper
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.ValueWrapper.#ctor
+  - NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+  - NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+  langs:
+  - csharp
+  - vb
+  name: ValueWrapper
+  nameWithType: ValueWrapper
+  fullName: NuclearOption.SavedMission.ValueWrapper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract class ValueWrapper
+    content.vb: Public MustInherit Class ValueWrapper
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - NuclearOption.SavedMission.ValueWrapper`1
+- uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+  commentId: M:NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+  id: FromCallback``2(``1,System.Action{``1})
+  parent: NuclearOption.SavedMission.ValueWrapper
+  langs:
+  - csharp
+  - vb
+  name: FromCallback<TWrapper, TValue>(TValue, Action<TValue>)
+  nameWithType: ValueWrapper.FromCallback<TWrapper, TValue>(TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapper.FromCallback<TWrapper, TValue>(TValue, System.Action<TValue>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public static TWrapper FromCallback<TWrapper, TValue>(TValue value, Action<TValue> onSet) where TWrapper : ValueWrapper<TValue>, new()'
+    parameters:
+    - id: value
+      type: '{TValue}'
+    - id: onSet
+      type: System.Action{{TValue}}
+    typeParameters:
+    - id: TWrapper
+    - id: TValue
+    return:
+      type: '{TWrapper}'
+    content.vb: Public Shared Function FromCallback(Of TWrapper As {ValueWrapper(Of TValue), New}, TValue)(value As TValue, onSet As Action(Of TValue)) As TWrapper
+  overload: NuclearOption.SavedMission.ValueWrapper.FromCallback*
+  nameWithType.vb: ValueWrapper.FromCallback(Of TWrapper, TValue)(TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.FromCallback(Of TWrapper, TValue)(TValue, System.Action(Of TValue))
+  name.vb: FromCallback(Of TWrapper, TValue)(TValue, Action(Of TValue))
+- uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+  commentId: M:NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+  id: FromCallback``2(System.Object,``1,System.Action{``1})
+  parent: NuclearOption.SavedMission.ValueWrapper
+  langs:
+  - csharp
+  - vb
+  name: FromCallback<TWrapper, TValue>(object, TValue, Action<TValue>)
+  nameWithType: ValueWrapper.FromCallback<TWrapper, TValue>(object, TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapper.FromCallback<TWrapper, TValue>(object, TValue, System.Action<TValue>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public static TWrapper FromCallback<TWrapper, TValue>(object owner, TValue value, Action<TValue> onSet) where TWrapper : ValueWrapper<TValue>, new()'
+    parameters:
+    - id: owner
+      type: System.Object
+    - id: value
+      type: '{TValue}'
+    - id: onSet
+      type: System.Action{{TValue}}
+    typeParameters:
+    - id: TWrapper
+    - id: TValue
+    return:
+      type: '{TWrapper}'
+    content.vb: Public Shared Function FromCallback(Of TWrapper As {ValueWrapper(Of TValue), New}, TValue)(owner As Object, value As TValue, onSet As Action(Of TValue)) As TWrapper
+  overload: NuclearOption.SavedMission.ValueWrapper.FromCallback*
+  nameWithType.vb: ValueWrapper.FromCallback(Of TWrapper, TValue)(Object, TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.FromCallback(Of TWrapper, TValue)(Object, TValue, System.Action(Of TValue))
+  name.vb: FromCallback(Of TWrapper, TValue)(Object, TValue, Action(Of TValue))
+- uid: NuclearOption.SavedMission.ValueWrapper.#ctor
+  commentId: M:NuclearOption.SavedMission.ValueWrapper.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SavedMission.ValueWrapper
+  langs:
+  - csharp
+  - vb
+  name: ValueWrapper()
+  nameWithType: ValueWrapper.ValueWrapper()
+  fullName: NuclearOption.SavedMission.ValueWrapper.ValueWrapper()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: protected ValueWrapper()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.SavedMission.ValueWrapper.#ctor*
+  nameWithType.vb: ValueWrapper.New()
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.ValueWrapper.FromCallback*
+  commentId: Overload:NuclearOption.SavedMission.ValueWrapper.FromCallback
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2___1_System_Action___1__
+  name: FromCallback
+  nameWithType: ValueWrapper.FromCallback
+  fullName: NuclearOption.SavedMission.ValueWrapper.FromCallback
+- uid: '{TValue}'
+  commentId: '!:TValue'
+  definition: TValue
+  name: TValue
+  nameWithType: TValue
+  fullName: TValue
+- uid: System.Action{{TValue}}
+  commentId: T:System.Action{``1}
+  parent: System
+  definition: System.Action`1
+  name: Action<TValue>
+  nameWithType: Action<TValue>
+  fullName: System.Action<TValue>
+  nameWithType.vb: Action(Of TValue)
+  fullName.vb: System.Action(Of TValue)
+  name.vb: Action(Of TValue)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: '{TWrapper}'
+  commentId: '!:TWrapper'
+  definition: TWrapper
+  name: TWrapper
+  nameWithType: TWrapper
+  fullName: TWrapper
+- uid: TValue
+  name: TValue
+  nameWithType: TValue
+  fullName: TValue
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: TWrapper
+  name: TWrapper
+  nameWithType: TWrapper
+  fullName: TWrapper
+- uid: NuclearOption.SavedMission.ValueWrapper.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.ValueWrapper.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper__ctor
+  name: ValueWrapper
+  nameWithType: ValueWrapper.ValueWrapper
+  fullName: NuclearOption.SavedMission.ValueWrapper.ValueWrapper
+  nameWithType.vb: ValueWrapper.New
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.New
+  name.vb: New

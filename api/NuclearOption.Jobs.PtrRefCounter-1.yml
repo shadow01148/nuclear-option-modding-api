@@ -1,0 +1,737 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.PtrRefCounter`1
+  commentId: T:NuclearOption.Jobs.PtrRefCounter`1
+  id: PtrRefCounter`1
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.PtrRefCounter`1.#ctor(NuclearOption.Jobs.PtrAllocation{`0},NuclearOption.Jobs.PtrAllocation{System.Int32})
+  - NuclearOption.Jobs.PtrRefCounter`1.AddRef
+  - NuclearOption.Jobs.PtrRefCounter`1.AsPtr
+  - NuclearOption.Jobs.PtrRefCounter`1.Dispose
+  - NuclearOption.Jobs.PtrRefCounter`1.field
+  - NuclearOption.Jobs.PtrRefCounter`1.GetRefCount
+  - NuclearOption.Jobs.PtrRefCounter`1.IsCreated
+  - NuclearOption.Jobs.PtrRefCounter`1.op_Implicit(NuclearOption.Jobs.PtrRefCounter{`0})~NuclearOption.Jobs.Ptr{`0}
+  - NuclearOption.Jobs.PtrRefCounter`1.Ref
+  - NuclearOption.Jobs.PtrRefCounter`1.RefCheckSafety
+  - NuclearOption.Jobs.PtrRefCounter`1.refCounter
+  - NuclearOption.Jobs.PtrRefCounter`1.RemoveRef
+  - NuclearOption.Jobs.PtrRefCounter`1.ToString
+  - NuclearOption.Jobs.PtrRefCounter`1.Value
+  langs:
+  - csharp
+  - vb
+  name: PtrRefCounter<T>
+  nameWithType: PtrRefCounter<T>
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public struct PtrRefCounter<T> where T : unmanaged'
+    typeParameters:
+    - id: T
+    content.vb: Public Structure PtrRefCounter(Of T As Structure)
+  nameWithType.vb: PtrRefCounter(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T)
+  name.vb: PtrRefCounter(Of T)
+- uid: NuclearOption.Jobs.PtrRefCounter`1.field
+  commentId: F:NuclearOption.Jobs.PtrRefCounter`1.field
+  id: field
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: field
+  nameWithType: PtrRefCounter<T>.field
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.field
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly PtrAllocation<T> field
+    return:
+      type: NuclearOption.Jobs.PtrAllocation{{T}}
+    content.vb: Public ReadOnly field As PtrAllocation(Of T)
+  nameWithType.vb: PtrRefCounter(Of T).field
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).field
+- uid: NuclearOption.Jobs.PtrRefCounter`1.refCounter
+  commentId: F:NuclearOption.Jobs.PtrRefCounter`1.refCounter
+  id: refCounter
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: refCounter
+  nameWithType: PtrRefCounter<T>.refCounter
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.refCounter
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly PtrAllocation<int> refCounter
+    return:
+      type: NuclearOption.Jobs.PtrAllocation{System.Int32}
+    content.vb: Public ReadOnly refCounter As PtrAllocation(Of Integer)
+  nameWithType.vb: PtrRefCounter(Of T).refCounter
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).refCounter
+- uid: NuclearOption.Jobs.PtrRefCounter`1.#ctor(NuclearOption.Jobs.PtrAllocation{`0},NuclearOption.Jobs.PtrAllocation{System.Int32})
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.#ctor(NuclearOption.Jobs.PtrAllocation{`0},NuclearOption.Jobs.PtrAllocation{System.Int32})
+  id: '#ctor(NuclearOption.Jobs.PtrAllocation{`0},NuclearOption.Jobs.PtrAllocation{System.Int32})'
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: PtrRefCounter(PtrAllocation<T>, PtrAllocation<int>)
+  nameWithType: PtrRefCounter<T>.PtrRefCounter(PtrAllocation<T>, PtrAllocation<int>)
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.PtrRefCounter(NuclearOption.Jobs.PtrAllocation<T>, NuclearOption.Jobs.PtrAllocation<int>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public PtrRefCounter(PtrAllocation<T> field, PtrAllocation<int> refCounter)
+    parameters:
+    - id: field
+      type: NuclearOption.Jobs.PtrAllocation{{T}}
+    - id: refCounter
+      type: NuclearOption.Jobs.PtrAllocation{System.Int32}
+    content.vb: Public Sub New(field As PtrAllocation(Of T), refCounter As PtrAllocation(Of Integer))
+  overload: NuclearOption.Jobs.PtrRefCounter`1.#ctor*
+  nameWithType.vb: PtrRefCounter(Of T).New(PtrAllocation(Of T), PtrAllocation(Of Integer))
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).New(NuclearOption.Jobs.PtrAllocation(Of T), NuclearOption.Jobs.PtrAllocation(Of Integer))
+  name.vb: New(PtrAllocation(Of T), PtrAllocation(Of Integer))
+- uid: NuclearOption.Jobs.PtrRefCounter`1.AddRef
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.AddRef
+  id: AddRef
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: AddRef()
+  nameWithType: PtrRefCounter<T>.AddRef()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.AddRef()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly void AddRef()
+    content.vb: Public Sub AddRef()
+  overload: NuclearOption.Jobs.PtrRefCounter`1.AddRef*
+  nameWithType.vb: PtrRefCounter(Of T).AddRef()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).AddRef()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.RemoveRef
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.RemoveRef
+  id: RemoveRef
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: RemoveRef()
+  nameWithType: PtrRefCounter<T>.RemoveRef()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.RemoveRef()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void RemoveRef()
+    content.vb: Public Sub RemoveRef()
+  overload: NuclearOption.Jobs.PtrRefCounter`1.RemoveRef*
+  nameWithType.vb: PtrRefCounter(Of T).RemoveRef()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).RemoveRef()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.GetRefCount
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.GetRefCount
+  id: GetRefCount
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: GetRefCount()
+  nameWithType: PtrRefCounter<T>.GetRefCount()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.GetRefCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly int GetRefCount()
+    return:
+      type: System.Int32
+    content.vb: Public Function GetRefCount() As Integer
+  overload: NuclearOption.Jobs.PtrRefCounter`1.GetRefCount*
+  nameWithType.vb: PtrRefCounter(Of T).GetRefCount()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).GetRefCount()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.Dispose
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.Dispose
+  id: Dispose
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: Dispose()
+  nameWithType: PtrRefCounter<T>.Dispose()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.Dispose()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Dispose()
+    content.vb: Public Sub Dispose()
+  overload: NuclearOption.Jobs.PtrRefCounter`1.Dispose*
+  nameWithType.vb: PtrRefCounter(Of T).Dispose()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).Dispose()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.Ref
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.Ref
+  id: Ref
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: Ref()
+  nameWithType: PtrRefCounter<T>.Ref()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.Ref()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly ref T Ref()
+    return:
+      type: '{T}'
+    content.vb: Public ByRef Function Ref() As T
+  overload: NuclearOption.Jobs.PtrRefCounter`1.Ref*
+  nameWithType.vb: PtrRefCounter(Of T).Ref()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).Ref()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.RefCheckSafety
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.RefCheckSafety
+  id: RefCheckSafety
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: RefCheckSafety()
+  nameWithType: PtrRefCounter<T>.RefCheckSafety()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.RefCheckSafety()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly ref T RefCheckSafety()
+    return:
+      type: '{T}'
+    content.vb: Public ByRef Function RefCheckSafety() As T
+  overload: NuclearOption.Jobs.PtrRefCounter`1.RefCheckSafety*
+  nameWithType.vb: PtrRefCounter(Of T).RefCheckSafety()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).RefCheckSafety()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.Value
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.Value
+  id: Value
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: Value()
+  nameWithType: PtrRefCounter<T>.Value()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.Value()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly T Value()
+    return:
+      type: '{T}'
+    content.vb: Public Function Value() As T
+  overload: NuclearOption.Jobs.PtrRefCounter`1.Value*
+  nameWithType.vb: PtrRefCounter(Of T).Value()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).Value()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.AsPtr
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.AsPtr
+  id: AsPtr
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: AsPtr()
+  nameWithType: PtrRefCounter<T>.AsPtr()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.AsPtr()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly Ptr<T> AsPtr()
+    return:
+      type: NuclearOption.Jobs.Ptr{{T}}
+    content.vb: Public Function AsPtr() As Ptr(Of T)
+  overload: NuclearOption.Jobs.PtrRefCounter`1.AsPtr*
+  nameWithType.vb: PtrRefCounter(Of T).AsPtr()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).AsPtr()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.op_Implicit(NuclearOption.Jobs.PtrRefCounter{`0})~NuclearOption.Jobs.Ptr{`0}
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.op_Implicit(NuclearOption.Jobs.PtrRefCounter{`0})~NuclearOption.Jobs.Ptr{`0}
+  id: op_Implicit(NuclearOption.Jobs.PtrRefCounter{`0})~NuclearOption.Jobs.Ptr{`0}
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: implicit operator Ptr<T>(PtrRefCounter<T>)
+  nameWithType: PtrRefCounter<T>.implicit operator Ptr<T>(PtrRefCounter<T>)
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.implicit operator NuclearOption.Jobs.Ptr<T>(NuclearOption.Jobs.PtrRefCounter<T>)
+  type: Operator
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static implicit operator Ptr<T>(PtrRefCounter<T> ptr)
+    parameters:
+    - id: ptr
+      type: NuclearOption.Jobs.PtrRefCounter`1
+    return:
+      type: NuclearOption.Jobs.Ptr{{T}}
+    content.vb: Public Shared Widening Operator CType(ptr As PtrRefCounter(Of T)) As Ptr(Of T)
+  overload: NuclearOption.Jobs.PtrRefCounter`1.op_Implicit*
+  nameWithType.vb: PtrRefCounter(Of T).CType(PtrRefCounter(Of T))
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).CType(NuclearOption.Jobs.PtrRefCounter(Of T))
+  name.vb: CType(PtrRefCounter(Of T))
+- uid: NuclearOption.Jobs.PtrRefCounter`1.ToString
+  commentId: M:NuclearOption.Jobs.PtrRefCounter`1.ToString
+  id: ToString
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: PtrRefCounter<T>.ToString()
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.ToString()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.ValueType.ToString
+  overload: NuclearOption.Jobs.PtrRefCounter`1.ToString*
+  nameWithType.vb: PtrRefCounter(Of T).ToString()
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).ToString()
+- uid: NuclearOption.Jobs.PtrRefCounter`1.IsCreated
+  commentId: P:NuclearOption.Jobs.PtrRefCounter`1.IsCreated
+  id: IsCreated
+  parent: NuclearOption.Jobs.PtrRefCounter`1
+  langs:
+  - csharp
+  - vb
+  name: IsCreated
+  nameWithType: PtrRefCounter<T>.IsCreated
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.IsCreated
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly bool IsCreated { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsCreated As Boolean
+  overload: NuclearOption.Jobs.PtrRefCounter`1.IsCreated*
+  nameWithType.vb: PtrRefCounter(Of T).IsCreated
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).IsCreated
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: NuclearOption.Jobs.PtrAllocation{{T}}
+  commentId: T:NuclearOption.Jobs.PtrAllocation{`0}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.PtrAllocation`1
+  href: NuclearOption.Jobs.PtrAllocation-1.html
+  name: PtrAllocation<T>
+  nameWithType: PtrAllocation<T>
+  fullName: NuclearOption.Jobs.PtrAllocation<T>
+  nameWithType.vb: PtrAllocation(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrAllocation(Of T)
+  name.vb: PtrAllocation(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrAllocation`1
+  commentId: T:NuclearOption.Jobs.PtrAllocation`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.PtrAllocation-1.html
+  name: PtrAllocation<T>
+  nameWithType: PtrAllocation<T>
+  fullName: NuclearOption.Jobs.PtrAllocation<T>
+  nameWithType.vb: PtrAllocation(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrAllocation(Of T)
+  name.vb: PtrAllocation(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrAllocation{System.Int32}
+  commentId: T:NuclearOption.Jobs.PtrAllocation{System.Int32}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.PtrAllocation`1
+  href: NuclearOption.Jobs.PtrAllocation-1.html
+  name: PtrAllocation<int>
+  nameWithType: PtrAllocation<int>
+  fullName: NuclearOption.Jobs.PtrAllocation<int>
+  nameWithType.vb: PtrAllocation(Of Integer)
+  fullName.vb: NuclearOption.Jobs.PtrAllocation(Of Integer)
+  name.vb: PtrAllocation(Of Integer)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrAllocation`1
+    name: PtrAllocation
+    isExternal: true
+    href: NuclearOption.Jobs.PtrAllocation-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Jobs.PtrRefCounter`1.#ctor*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1__ctor_NuclearOption_Jobs_PtrAllocation__0__NuclearOption_Jobs_PtrAllocation_System_Int32__
+  name: PtrRefCounter
+  nameWithType: PtrRefCounter<T>.PtrRefCounter
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.PtrRefCounter
+  nameWithType.vb: PtrRefCounter(Of T).New
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).New
+  name.vb: New
+- uid: NuclearOption.Jobs.PtrRefCounter`1.AddRef*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.AddRef
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_AddRef
+  name: AddRef
+  nameWithType: PtrRefCounter<T>.AddRef
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.AddRef
+  nameWithType.vb: PtrRefCounter(Of T).AddRef
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).AddRef
+- uid: NuclearOption.Jobs.PtrRefCounter`1.RemoveRef*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.RemoveRef
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_RemoveRef
+  name: RemoveRef
+  nameWithType: PtrRefCounter<T>.RemoveRef
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.RemoveRef
+  nameWithType.vb: PtrRefCounter(Of T).RemoveRef
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).RemoveRef
+- uid: NuclearOption.Jobs.PtrRefCounter`1.GetRefCount*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.GetRefCount
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_GetRefCount
+  name: GetRefCount
+  nameWithType: PtrRefCounter<T>.GetRefCount
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.GetRefCount
+  nameWithType.vb: PtrRefCounter(Of T).GetRefCount
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).GetRefCount
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Jobs.PtrRefCounter`1.Dispose*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.Dispose
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_Dispose
+  name: Dispose
+  nameWithType: PtrRefCounter<T>.Dispose
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.Dispose
+  nameWithType.vb: PtrRefCounter(Of T).Dispose
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).Dispose
+- uid: NuclearOption.Jobs.PtrRefCounter`1.Ref*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.Ref
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_Ref
+  name: Ref
+  nameWithType: PtrRefCounter<T>.Ref
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.Ref
+  nameWithType.vb: PtrRefCounter(Of T).Ref
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).Ref
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: NuclearOption.Jobs.PtrRefCounter`1.RefCheckSafety*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.RefCheckSafety
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_RefCheckSafety
+  name: RefCheckSafety
+  nameWithType: PtrRefCounter<T>.RefCheckSafety
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.RefCheckSafety
+  nameWithType.vb: PtrRefCounter(Of T).RefCheckSafety
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).RefCheckSafety
+- uid: NuclearOption.Jobs.PtrRefCounter`1.Value*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.Value
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_Value
+  name: Value
+  nameWithType: PtrRefCounter<T>.Value
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.Value
+  nameWithType.vb: PtrRefCounter(Of T).Value
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).Value
+- uid: NuclearOption.Jobs.PtrRefCounter`1.AsPtr*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.AsPtr
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_AsPtr
+  name: AsPtr
+  nameWithType: PtrRefCounter<T>.AsPtr
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.AsPtr
+  nameWithType.vb: PtrRefCounter(Of T).AsPtr
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).AsPtr
+- uid: NuclearOption.Jobs.Ptr{{T}}
+  commentId: T:NuclearOption.Jobs.Ptr{`0}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrRefCounter`1.op_Implicit*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.op_Implicit
+  name: implicit operator
+  nameWithType: PtrRefCounter<T>.implicit operator
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.implicit operator
+  nameWithType.vb: PtrRefCounter(Of T).CType
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).CType
+  name.vb: CType
+  spec.csharp:
+  - name: implicit
+  - name: " "
+  - name: operator
+- uid: NuclearOption.Jobs.PtrRefCounter`1
+  commentId: T:NuclearOption.Jobs.PtrRefCounter`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html
+  name: PtrRefCounter<T>
+  nameWithType: PtrRefCounter<T>
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>
+  nameWithType.vb: PtrRefCounter(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T)
+  name.vb: PtrRefCounter(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Jobs.PtrRefCounter`1.ToString*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.ToString
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_ToString
+  name: ToString
+  nameWithType: PtrRefCounter<T>.ToString
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.ToString
+  nameWithType.vb: PtrRefCounter(Of T).ToString
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: NuclearOption.Jobs.PtrRefCounter`1.IsCreated*
+  commentId: Overload:NuclearOption.Jobs.PtrRefCounter`1.IsCreated
+  isExternal: true
+  href: NuclearOption.Jobs.PtrRefCounter-1.html#NuclearOption_Jobs_PtrRefCounter_1_IsCreated
+  name: IsCreated
+  nameWithType: PtrRefCounter<T>.IsCreated
+  fullName: NuclearOption.Jobs.PtrRefCounter<T>.IsCreated
+  nameWithType.vb: PtrRefCounter(Of T).IsCreated
+  fullName.vb: NuclearOption.Jobs.PtrRefCounter(Of T).IsCreated
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean

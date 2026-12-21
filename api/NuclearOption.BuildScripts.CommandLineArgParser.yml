@@ -1,0 +1,746 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.BuildScripts.CommandLineArgParser
+  commentId: T:NuclearOption.BuildScripts.CommandLineArgParser
+  id: CommandLineArgParser
+  parent: NuclearOption.BuildScripts
+  children:
+  - NuclearOption.BuildScripts.CommandLineArgParser.#ctor
+  - NuclearOption.BuildScripts.CommandLineArgParser.ForceSteamServerInit
+  - NuclearOption.BuildScripts.CommandLineArgParser.IdleBypass
+  - NuclearOption.BuildScripts.CommandLineArgParser.IsAutoStart
+  - NuclearOption.BuildScripts.CommandLineArgParser.LoadMission(System.String,System.Boolean)
+  - NuclearOption.BuildScripts.CommandLineArgParser.Parse
+  - NuclearOption.BuildScripts.CommandLineArgParser.Quit
+  - NuclearOption.BuildScripts.CommandLineArgParser.SocketType
+  - NuclearOption.BuildScripts.CommandLineArgParser.TacviewExportPathOverride
+  - NuclearOption.BuildScripts.CommandLineArgParser.TacviewRecordingOverride
+  - NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission(System.String,NuclearOption.SavedMission.Mission@)
+  - NuclearOption.BuildScripts.CommandLineArgParser.UseSteamNetworkingVerboseLogging
+  langs:
+  - csharp
+  - vb
+  name: CommandLineArgParser
+  nameWithType: CommandLineArgParser
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: 'public class CommandLineArgParser : MonoBehaviour'
+    content.vb: Public Class CommandLineArgParser Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.SocketType
+  commentId: F:NuclearOption.BuildScripts.CommandLineArgParser.SocketType
+  id: SocketType
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: SocketType
+  nameWithType: CommandLineArgParser.SocketType
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.SocketType
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static SocketType? SocketType
+    return:
+      type: System.Nullable{NuclearOption.Networking.SocketType}
+    content.vb: Public Shared SocketType As SocketType?
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.IsAutoStart
+  commentId: F:NuclearOption.BuildScripts.CommandLineArgParser.IsAutoStart
+  id: IsAutoStart
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: IsAutoStart
+  nameWithType: CommandLineArgParser.IsAutoStart
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.IsAutoStart
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static bool IsAutoStart
+    return:
+      type: System.Boolean
+    content.vb: Public Shared IsAutoStart As Boolean
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.UseSteamNetworkingVerboseLogging
+  commentId: F:NuclearOption.BuildScripts.CommandLineArgParser.UseSteamNetworkingVerboseLogging
+  id: UseSteamNetworkingVerboseLogging
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: UseSteamNetworkingVerboseLogging
+  nameWithType: CommandLineArgParser.UseSteamNetworkingVerboseLogging
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.UseSteamNetworkingVerboseLogging
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static bool UseSteamNetworkingVerboseLogging
+    return:
+      type: System.Boolean
+    content.vb: Public Shared UseSteamNetworkingVerboseLogging As Boolean
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.ForceSteamServerInit
+  commentId: F:NuclearOption.BuildScripts.CommandLineArgParser.ForceSteamServerInit
+  id: ForceSteamServerInit
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: ForceSteamServerInit
+  nameWithType: CommandLineArgParser.ForceSteamServerInit
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.ForceSteamServerInit
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static bool ForceSteamServerInit
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ForceSteamServerInit As Boolean
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.TacviewRecordingOverride
+  commentId: F:NuclearOption.BuildScripts.CommandLineArgParser.TacviewRecordingOverride
+  id: TacviewRecordingOverride
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: TacviewRecordingOverride
+  nameWithType: CommandLineArgParser.TacviewRecordingOverride
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.TacviewRecordingOverride
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static bool TacviewRecordingOverride
+    return:
+      type: System.Boolean
+    content.vb: Public Shared TacviewRecordingOverride As Boolean
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.TacviewExportPathOverride
+  commentId: F:NuclearOption.BuildScripts.CommandLineArgParser.TacviewExportPathOverride
+  id: TacviewExportPathOverride
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: TacviewExportPathOverride
+  nameWithType: CommandLineArgParser.TacviewExportPathOverride
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.TacviewExportPathOverride
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static string TacviewExportPathOverride
+    return:
+      type: System.String
+    content.vb: Public Shared TacviewExportPathOverride As String
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.IdleBypass
+  commentId: F:NuclearOption.BuildScripts.CommandLineArgParser.IdleBypass
+  id: IdleBypass
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: IdleBypass
+  nameWithType: CommandLineArgParser.IdleBypass
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.IdleBypass
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static bool IdleBypass
+    return:
+      type: System.Boolean
+    content.vb: Public Shared IdleBypass As Boolean
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.Parse
+  commentId: M:NuclearOption.BuildScripts.CommandLineArgParser.Parse
+  id: Parse
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: Parse()
+  nameWithType: CommandLineArgParser.Parse()
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.Parse()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public void Parse()
+    content.vb: Public Sub Parse()
+  overload: NuclearOption.BuildScripts.CommandLineArgParser.Parse*
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.LoadMission(System.String,System.Boolean)
+  commentId: M:NuclearOption.BuildScripts.CommandLineArgParser.LoadMission(System.String,System.Boolean)
+  id: LoadMission(System.String,System.Boolean)
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: LoadMission(string, bool)
+  nameWithType: CommandLineArgParser.LoadMission(string, bool)
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.LoadMission(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static Mission LoadMission(string missionName, bool fallbackToDefault)
+    parameters:
+    - id: missionName
+      type: System.String
+    - id: fallbackToDefault
+      type: System.Boolean
+    return:
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Shared Function LoadMission(missionName As String, fallbackToDefault As Boolean) As Mission
+  overload: NuclearOption.BuildScripts.CommandLineArgParser.LoadMission*
+  nameWithType.vb: CommandLineArgParser.LoadMission(String, Boolean)
+  fullName.vb: NuclearOption.BuildScripts.CommandLineArgParser.LoadMission(String, Boolean)
+  name.vb: LoadMission(String, Boolean)
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission(System.String,NuclearOption.SavedMission.Mission@)
+  commentId: M:NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission(System.String,NuclearOption.SavedMission.Mission@)
+  id: TryLoadMission(System.String,NuclearOption.SavedMission.Mission@)
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: TryLoadMission(string, out Mission)
+  nameWithType: CommandLineArgParser.TryLoadMission(string, out Mission)
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission(string, out NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static bool TryLoadMission(string missionName, out Mission mission)
+    parameters:
+    - id: missionName
+      type: System.String
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryLoadMission(missionName As String, mission As Mission) As Boolean
+  overload: NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission*
+  nameWithType.vb: CommandLineArgParser.TryLoadMission(String, Mission)
+  fullName.vb: NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission(String, NuclearOption.SavedMission.Mission)
+  name.vb: TryLoadMission(String, Mission)
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.Quit
+  commentId: M:NuclearOption.BuildScripts.CommandLineArgParser.Quit
+  id: Quit
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: Quit()
+  nameWithType: CommandLineArgParser.Quit()
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.Quit()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public static void Quit()
+    content.vb: Public Shared Sub Quit()
+  overload: NuclearOption.BuildScripts.CommandLineArgParser.Quit*
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.#ctor
+  commentId: M:NuclearOption.BuildScripts.CommandLineArgParser.#ctor
+  id: '#ctor'
+  parent: NuclearOption.BuildScripts.CommandLineArgParser
+  langs:
+  - csharp
+  - vb
+  name: CommandLineArgParser()
+  nameWithType: CommandLineArgParser.CommandLineArgParser()
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.CommandLineArgParser()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.BuildScripts
+  syntax:
+    content: public CommandLineArgParser()
+    content.vb: Public Sub New()
+  overload: NuclearOption.BuildScripts.CommandLineArgParser.#ctor*
+  nameWithType.vb: CommandLineArgParser.New()
+  fullName.vb: NuclearOption.BuildScripts.CommandLineArgParser.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.BuildScripts
+  commentId: N:NuclearOption.BuildScripts
+  isExternal: true
+  name: NuclearOption.BuildScripts
+  nameWithType: NuclearOption.BuildScripts
+  fullName: NuclearOption.BuildScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.BuildScripts
+    name: BuildScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.BuildScripts
+    name: BuildScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Nullable{NuclearOption.Networking.SocketType}
+  commentId: T:System.Nullable{NuclearOption.Networking.SocketType}
+  parent: System
+  definition: System.Nullable`1
+  href: NuclearOption.Networking.SocketType.html
+  name: SocketType?
+  nameWithType: SocketType?
+  fullName: NuclearOption.Networking.SocketType?
+  spec.csharp:
+  - uid: NuclearOption.Networking.SocketType
+    name: SocketType
+    isExternal: true
+    href: NuclearOption.Networking.SocketType.html
+  - name: '?'
+  spec.vb:
+  - uid: NuclearOption.Networking.SocketType
+    name: SocketType
+    isExternal: true
+    href: NuclearOption.Networking.SocketType.html
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.Parse*
+  commentId: Overload:NuclearOption.BuildScripts.CommandLineArgParser.Parse
+  isExternal: true
+  href: NuclearOption.BuildScripts.CommandLineArgParser.html#NuclearOption_BuildScripts_CommandLineArgParser_Parse
+  name: Parse
+  nameWithType: CommandLineArgParser.Parse
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.Parse
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.LoadMission*
+  commentId: Overload:NuclearOption.BuildScripts.CommandLineArgParser.LoadMission
+  isExternal: true
+  href: NuclearOption.BuildScripts.CommandLineArgParser.html#NuclearOption_BuildScripts_CommandLineArgParser_LoadMission_System_String_System_Boolean_
+  name: LoadMission
+  nameWithType: CommandLineArgParser.LoadMission
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.LoadMission
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission*
+  commentId: Overload:NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission
+  isExternal: true
+  href: NuclearOption.BuildScripts.CommandLineArgParser.html#NuclearOption_BuildScripts_CommandLineArgParser_TryLoadMission_System_String_NuclearOption_SavedMission_Mission__
+  name: TryLoadMission
+  nameWithType: CommandLineArgParser.TryLoadMission
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.TryLoadMission
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.Quit*
+  commentId: Overload:NuclearOption.BuildScripts.CommandLineArgParser.Quit
+  isExternal: true
+  href: NuclearOption.BuildScripts.CommandLineArgParser.html#NuclearOption_BuildScripts_CommandLineArgParser_Quit
+  name: Quit
+  nameWithType: CommandLineArgParser.Quit
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.Quit
+- uid: NuclearOption.BuildScripts.CommandLineArgParser.#ctor*
+  commentId: Overload:NuclearOption.BuildScripts.CommandLineArgParser.#ctor
+  isExternal: true
+  href: NuclearOption.BuildScripts.CommandLineArgParser.html#NuclearOption_BuildScripts_CommandLineArgParser__ctor
+  name: CommandLineArgParser
+  nameWithType: CommandLineArgParser.CommandLineArgParser
+  fullName: NuclearOption.BuildScripts.CommandLineArgParser.CommandLineArgParser
+  nameWithType.vb: CommandLineArgParser.New
+  fullName.vb: NuclearOption.BuildScripts.CommandLineArgParser.New
+  name.vb: New

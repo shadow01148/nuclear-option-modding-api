@@ -1,0 +1,881 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.ControlJobSettings
+  commentId: T:NuclearOption.Jobs.ControlJobSettings
+  id: ControlJobSettings
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.ControlJobSettings.#ctor(JobPerf)
+  - NuclearOption.Jobs.ControlJobSettings.BATCH_SIZE
+  - NuclearOption.Jobs.ControlJobSettings.CheckCapacity(System.Int32)
+  - NuclearOption.Jobs.ControlJobSettings.countInJob
+  - NuclearOption.Jobs.ControlJobSettings.DisposeAll
+  - NuclearOption.Jobs.ControlJobSettings.fields
+  - NuclearOption.Jobs.ControlJobSettings.FinishJob
+  - NuclearOption.Jobs.ControlJobSettings.handleAccess
+  - NuclearOption.Jobs.ControlJobSettings.partsInJob
+  - NuclearOption.Jobs.ControlJobSettings.rotations
+  - NuclearOption.Jobs.ControlJobSettings.Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  - NuclearOption.Jobs.ControlJobSettings.SetArgs_Add(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  - NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  - NuclearOption.Jobs.ControlJobSettings.SetArgs_Update
+  - NuclearOption.Jobs.ControlJobSettings.transformAccess
+  - NuclearOption.Jobs.ControlJobSettings.transformLinks
+  langs:
+  - csharp
+  - vb
+  name: ControlJobSettings
+  nameWithType: ControlJobSettings
+  fullName: NuclearOption.Jobs.ControlJobSettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public class ControlJobSettings
+    content.vb: Public Class ControlJobSettings
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Jobs.ControlJobSettings.BATCH_SIZE
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.BATCH_SIZE
+  id: BATCH_SIZE
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: BATCH_SIZE
+  nameWithType: ControlJobSettings.BATCH_SIZE
+  fullName: NuclearOption.Jobs.ControlJobSettings.BATCH_SIZE
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const int BATCH_SIZE = 32
+    return:
+      type: System.Int32
+    content.vb: Public Const BATCH_SIZE As Integer = 32
+- uid: NuclearOption.Jobs.ControlJobSettings.partsInJob
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.partsInJob
+  id: partsInJob
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: partsInJob
+  nameWithType: ControlJobSettings.partsInJob
+  fullName: NuclearOption.Jobs.ControlJobSettings.partsInJob
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public ControlSurface[] partsInJob
+    return:
+      type: ControlSurface[]
+    content.vb: Public partsInJob As ControlSurface()
+- uid: NuclearOption.Jobs.ControlJobSettings.transformAccess
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.transformAccess
+  id: transformAccess
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: transformAccess
+  nameWithType: ControlJobSettings.transformAccess
+  fullName: NuclearOption.Jobs.ControlJobSettings.transformAccess
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public TransformAccessArray transformAccess
+    return:
+      type: UnityEngine.Jobs.TransformAccessArray
+    content.vb: Public transformAccess As TransformAccessArray
+- uid: NuclearOption.Jobs.ControlJobSettings.fields
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.fields
+  id: fields
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: fields
+  nameWithType: ControlJobSettings.fields
+  fullName: NuclearOption.Jobs.ControlJobSettings.fields
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<Ptr<ControlSurfaceFields>> fields
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ControlSurfaceFields}}
+    content.vb: Public fields As NativeArray(Of Ptr(Of ControlSurfaceFields))
+- uid: NuclearOption.Jobs.ControlJobSettings.rotations
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.rotations
+  id: rotations
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: rotations
+  nameWithType: ControlJobSettings.rotations
+  fullName: NuclearOption.Jobs.ControlJobSettings.rotations
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<Quaternion> rotations
+    return:
+      type: Unity.Collections.NativeArray{UnityEngine.Quaternion}
+    content.vb: Public rotations As NativeArray(Of Quaternion)
+- uid: NuclearOption.Jobs.ControlJobSettings.transformLinks
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.transformLinks
+  id: transformLinks
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: transformLinks
+  nameWithType: ControlJobSettings.transformLinks
+  fullName: NuclearOption.Jobs.ControlJobSettings.transformLinks
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<PtrRefCounter<IndexLink>> transformLinks
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+    content.vb: Public transformLinks As NativeArray(Of PtrRefCounter(Of IndexLink))
+- uid: NuclearOption.Jobs.ControlJobSettings.countInJob
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.countInJob
+  id: countInJob
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: countInJob
+  nameWithType: ControlJobSettings.countInJob
+  fullName: NuclearOption.Jobs.ControlJobSettings.countInJob
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public int countInJob
+    return:
+      type: System.Int32
+    content.vb: Public countInJob As Integer
+- uid: NuclearOption.Jobs.ControlJobSettings.handleAccess
+  commentId: F:NuclearOption.Jobs.ControlJobSettings.handleAccess
+  id: handleAccess
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: handleAccess
+  nameWithType: ControlJobSettings.handleAccess
+  fullName: NuclearOption.Jobs.ControlJobSettings.handleAccess
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public JobHandle handleAccess
+    return:
+      type: Unity.Jobs.JobHandle
+    content.vb: Public handleAccess As JobHandle
+- uid: NuclearOption.Jobs.ControlJobSettings.#ctor(JobPerf)
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.#ctor(JobPerf)
+  id: '#ctor(JobPerf)'
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: ControlJobSettings(JobPerf)
+  nameWithType: ControlJobSettings.ControlJobSettings(JobPerf)
+  fullName: NuclearOption.Jobs.ControlJobSettings.ControlJobSettings(JobPerf)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public ControlJobSettings(JobPerf jobPerf)
+    parameters:
+    - id: jobPerf
+      type: JobPerf
+    content.vb: Public Sub New(jobPerf As JobPerf)
+  overload: NuclearOption.Jobs.ControlJobSettings.#ctor*
+  nameWithType.vb: ControlJobSettings.New(JobPerf)
+  fullName.vb: NuclearOption.Jobs.ControlJobSettings.New(JobPerf)
+  name.vb: New(JobPerf)
+- uid: NuclearOption.Jobs.ControlJobSettings.CheckCapacity(System.Int32)
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.CheckCapacity(System.Int32)
+  id: CheckCapacity(System.Int32)
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: CheckCapacity(int)
+  nameWithType: ControlJobSettings.CheckCapacity(int)
+  fullName: NuclearOption.Jobs.ControlJobSettings.CheckCapacity(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void CheckCapacity(int neededLength)
+    parameters:
+    - id: neededLength
+      type: System.Int32
+    content.vb: Public Sub CheckCapacity(neededLength As Integer)
+  overload: NuclearOption.Jobs.ControlJobSettings.CheckCapacity*
+  nameWithType.vb: ControlJobSettings.CheckCapacity(Integer)
+  fullName.vb: NuclearOption.Jobs.ControlJobSettings.CheckCapacity(Integer)
+  name.vb: CheckCapacity(Integer)
+- uid: NuclearOption.Jobs.ControlJobSettings.DisposeAll
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.DisposeAll
+  id: DisposeAll
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: DisposeAll()
+  nameWithType: ControlJobSettings.DisposeAll()
+  fullName: NuclearOption.Jobs.ControlJobSettings.DisposeAll()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void DisposeAll()
+    content.vb: Public Sub DisposeAll()
+  overload: NuclearOption.Jobs.ControlJobSettings.DisposeAll*
+- uid: NuclearOption.Jobs.ControlJobSettings.SetArgs_Add(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.SetArgs_Add(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  id: SetArgs_Add(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Add(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>)
+  nameWithType: ControlJobSettings.SetArgs_Add(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>)
+  fullName: NuclearOption.Jobs.ControlJobSettings.SetArgs_Add(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ControlSurface, NuclearOption.Jobs.ControlSurfaceFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Add(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}}
+    content.vb: Public Sub SetArgs_Add(list As JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)))
+  overload: NuclearOption.Jobs.ControlJobSettings.SetArgs_Add*
+  nameWithType.vb: ControlJobSettings.SetArgs_Add(JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)))
+  fullName.vb: NuclearOption.Jobs.ControlJobSettings.SetArgs_Add(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ControlSurface, NuclearOption.Jobs.ControlSurfaceFields)))
+  name.vb: SetArgs_Add(JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)))
+- uid: NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  id: SetArgs_Remove(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}})
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Remove(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>)
+  nameWithType: ControlJobSettings.SetArgs_Remove(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>)
+  fullName: NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ControlSurface, NuclearOption.Jobs.ControlSurfaceFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Remove(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}}
+    content.vb: Public Sub SetArgs_Remove(list As JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)))
+  overload: NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove*
+  nameWithType.vb: ControlJobSettings.SetArgs_Remove(JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)))
+  fullName.vb: NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ControlSurface, NuclearOption.Jobs.ControlSurfaceFields)))
+  name.vb: SetArgs_Remove(JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)))
+- uid: NuclearOption.Jobs.ControlJobSettings.SetArgs_Update
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.SetArgs_Update
+  id: SetArgs_Update
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Update()
+  nameWithType: ControlJobSettings.SetArgs_Update()
+  fullName: NuclearOption.Jobs.ControlJobSettings.SetArgs_Update()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Update()
+    content.vb: Public Sub SetArgs_Update()
+  overload: NuclearOption.Jobs.ControlJobSettings.SetArgs_Update*
+- uid: NuclearOption.Jobs.ControlJobSettings.Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  id: Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: Schedule(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>, Ptr<JobSharedFields>)
+  nameWithType: ControlJobSettings.Schedule(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>, Ptr<JobSharedFields>)
+  fullName: NuclearOption.Jobs.ControlJobSettings.Schedule(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ControlSurface, NuclearOption.Jobs.ControlSurfaceFields>>, NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void Schedule(JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>> controlSurfaces, Ptr<JobSharedFields> shared)
+    parameters:
+    - id: controlSurfaces
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}}
+    - id: shared
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: Public Sub Schedule(controlSurfaces As JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)), [shared] As Ptr(Of JobSharedFields))
+  overload: NuclearOption.Jobs.ControlJobSettings.Schedule*
+  nameWithType.vb: ControlJobSettings.Schedule(JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)), Ptr(Of JobSharedFields))
+  fullName.vb: NuclearOption.Jobs.ControlJobSettings.Schedule(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ControlSurface, NuclearOption.Jobs.ControlSurfaceFields)), NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields))
+  name.vb: Schedule(JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields)), Ptr(Of JobSharedFields))
+- uid: NuclearOption.Jobs.ControlJobSettings.FinishJob
+  commentId: M:NuclearOption.Jobs.ControlJobSettings.FinishJob
+  id: FinishJob
+  parent: NuclearOption.Jobs.ControlJobSettings
+  langs:
+  - csharp
+  - vb
+  name: FinishJob()
+  nameWithType: ControlJobSettings.FinishJob()
+  fullName: NuclearOption.Jobs.ControlJobSettings.FinishJob()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void FinishJob()
+    content.vb: Public Sub FinishJob()
+  overload: NuclearOption.Jobs.ControlJobSettings.FinishJob*
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: ControlSurface[]
+  isExternal: true
+  name: ControlSurface[]
+  nameWithType: ControlSurface[]
+  fullName: ControlSurface[]
+  nameWithType.vb: ControlSurface()
+  fullName.vb: ControlSurface()
+  name.vb: ControlSurface()
+  spec.csharp:
+  - uid: ControlSurface
+    name: ControlSurface
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: ControlSurface
+    name: ControlSurface
+    isExternal: true
+  - name: (
+  - name: )
+- uid: UnityEngine.Jobs.TransformAccessArray
+  commentId: T:UnityEngine.Jobs.TransformAccessArray
+  parent: UnityEngine.Jobs
+  isExternal: true
+  name: TransformAccessArray
+  nameWithType: TransformAccessArray
+  fullName: UnityEngine.Jobs.TransformAccessArray
+- uid: UnityEngine.Jobs
+  commentId: N:UnityEngine.Jobs
+  isExternal: true
+  name: UnityEngine.Jobs
+  nameWithType: UnityEngine.Jobs
+  fullName: UnityEngine.Jobs
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ControlSurfaceFields}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ControlSurfaceFields}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: NativeArray<Ptr<ControlSurfaceFields>>
+  nameWithType: NativeArray<Ptr<ControlSurfaceFields>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.Ptr<NuclearOption.Jobs.ControlSurfaceFields>>
+  nameWithType.vb: NativeArray(Of Ptr(Of ControlSurfaceFields))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.ControlSurfaceFields))
+  name.vb: NativeArray(Of Ptr(Of ControlSurfaceFields))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: )
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: Unity.Collections.NativeArray{UnityEngine.Quaternion}
+  commentId: T:Unity.Collections.NativeArray{UnityEngine.Quaternion}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  name: NativeArray<Quaternion>
+  nameWithType: NativeArray<Quaternion>
+  fullName: Unity.Collections.NativeArray<UnityEngine.Quaternion>
+  nameWithType.vb: NativeArray(Of Quaternion)
+  fullName.vb: Unity.Collections.NativeArray(Of UnityEngine.Quaternion)
+  name.vb: NativeArray(Of Quaternion)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: )
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.PtrRefCounter-1.html
+  name: NativeArray<PtrRefCounter<IndexLink>>
+  nameWithType: NativeArray<PtrRefCounter<IndexLink>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.PtrRefCounter<NuclearOption.Jobs.IndexLink>>
+  nameWithType.vb: NativeArray(Of PtrRefCounter(Of IndexLink))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.PtrRefCounter(Of NuclearOption.Jobs.IndexLink))
+  name.vb: NativeArray(Of PtrRefCounter(Of IndexLink))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.IndexLink
+    name: IndexLink
+    isExternal: true
+    href: NuclearOption.Jobs.IndexLink.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.IndexLink
+    name: IndexLink
+    isExternal: true
+    href: NuclearOption.Jobs.IndexLink.html
+  - name: )
+  - name: )
+- uid: Unity.Jobs.JobHandle
+  commentId: T:Unity.Jobs.JobHandle
+  parent: Unity.Jobs
+  isExternal: true
+  name: JobHandle
+  nameWithType: JobHandle
+  fullName: Unity.Jobs.JobHandle
+- uid: Unity.Jobs
+  commentId: N:Unity.Jobs
+  isExternal: true
+  name: Unity.Jobs
+  nameWithType: Unity.Jobs
+  fullName: Unity.Jobs
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Jobs
+    name: Jobs
+    isExternal: true
+- uid: NuclearOption.Jobs.ControlJobSettings.#ctor*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings__ctor_JobPerf_
+  name: ControlJobSettings
+  nameWithType: ControlJobSettings.ControlJobSettings
+  fullName: NuclearOption.Jobs.ControlJobSettings.ControlJobSettings
+  nameWithType.vb: ControlJobSettings.New
+  fullName.vb: NuclearOption.Jobs.ControlJobSettings.New
+  name.vb: New
+- uid: JobPerf
+  commentId: T:JobPerf
+  isExternal: true
+  name: JobPerf
+  nameWithType: JobPerf
+  fullName: JobPerf
+- uid: NuclearOption.Jobs.ControlJobSettings.CheckCapacity*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.CheckCapacity
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings_CheckCapacity_System_Int32_
+  name: CheckCapacity
+  nameWithType: ControlJobSettings.CheckCapacity
+  fullName: NuclearOption.Jobs.ControlJobSettings.CheckCapacity
+- uid: NuclearOption.Jobs.ControlJobSettings.DisposeAll*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.DisposeAll
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings_DisposeAll
+  name: DisposeAll
+  nameWithType: ControlJobSettings.DisposeAll
+  fullName: NuclearOption.Jobs.ControlJobSettings.DisposeAll
+- uid: NuclearOption.Jobs.ControlJobSettings.SetArgs_Add*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.SetArgs_Add
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings_SetArgs_Add_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_ControlSurface_NuclearOption_Jobs_ControlSurfaceFields___
+  name: SetArgs_Add
+  nameWithType: ControlJobSettings.SetArgs_Add
+  fullName: NuclearOption.Jobs.ControlJobSettings.SetArgs_Add
+- uid: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}}
+  commentId: T:NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobUnitList`1
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>
+  nameWithType: JobUnitList<JobPart<ControlSurface, ControlSurfaceFields>>
+  fullName: NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<ControlSurface, NuclearOption.Jobs.ControlSurfaceFields>>
+  nameWithType.vb: JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields))
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of ControlSurface, NuclearOption.Jobs.ControlSurfaceFields))
+  name.vb: JobUnitList(Of JobPart(Of ControlSurface, ControlSurfaceFields))
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: ControlSurface
+    name: ControlSurface
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ControlSurface
+    name: ControlSurface
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: )
+  - name: )
+- uid: NuclearOption.Jobs.JobUnitList`1
+  commentId: T:NuclearOption.Jobs.JobUnitList`1
+  isExternal: true
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<T>
+  nameWithType: JobUnitList<T>
+  fullName: NuclearOption.Jobs.JobUnitList<T>
+  nameWithType.vb: JobUnitList(Of T)
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of T)
+  name.vb: JobUnitList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings_SetArgs_Remove_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_ControlSurface_NuclearOption_Jobs_ControlSurfaceFields___
+  name: SetArgs_Remove
+  nameWithType: ControlJobSettings.SetArgs_Remove
+  fullName: NuclearOption.Jobs.ControlJobSettings.SetArgs_Remove
+- uid: NuclearOption.Jobs.ControlJobSettings.SetArgs_Update*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.SetArgs_Update
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings_SetArgs_Update
+  name: SetArgs_Update
+  nameWithType: ControlJobSettings.SetArgs_Update
+  fullName: NuclearOption.Jobs.ControlJobSettings.SetArgs_Update
+- uid: NuclearOption.Jobs.ControlJobSettings.Schedule*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.Schedule
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings_Schedule_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_ControlSurface_NuclearOption_Jobs_ControlSurfaceFields___NuclearOption_Jobs_Ptr_NuclearOption_Jobs_JobSharedFields__
+  name: Schedule
+  nameWithType: ControlJobSettings.Schedule
+  fullName: NuclearOption.Jobs.ControlJobSettings.Schedule
+- uid: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  commentId: T:NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<JobSharedFields>
+  nameWithType: Ptr<JobSharedFields>
+  fullName: NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>
+  nameWithType.vb: Ptr(Of JobSharedFields)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields)
+  name.vb: Ptr(Of JobSharedFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.ControlJobSettings.FinishJob*
+  commentId: Overload:NuclearOption.Jobs.ControlJobSettings.FinishJob
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html#NuclearOption_Jobs_ControlJobSettings_FinishJob
+  name: FinishJob
+  nameWithType: ControlJobSettings.FinishJob
+  fullName: NuclearOption.Jobs.ControlJobSettings.FinishJob

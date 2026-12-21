@@ -1,0 +1,707 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SceneLoading.MapKey
+  commentId: T:NuclearOption.SceneLoading.MapKey
+  id: MapKey
+  parent: NuclearOption.SceneLoading
+  children:
+  - NuclearOption.SceneLoading.MapKey.#ctor(NuclearOption.SceneLoading.MapKey.KeyType,System.String)
+  - NuclearOption.SceneLoading.MapKey.AddressableAppData(System.String)
+  - NuclearOption.SceneLoading.MapKey.AddressableBuiltin(System.String)
+  - NuclearOption.SceneLoading.MapKey.AddressableWorkshop(System.String)
+  - NuclearOption.SceneLoading.MapKey.BuiltinScene(System.String)
+  - NuclearOption.SceneLoading.MapKey.Equals(NuclearOption.SceneLoading.MapKey)
+  - NuclearOption.SceneLoading.MapKey.Equals(System.Object)
+  - NuclearOption.SceneLoading.MapKey.GameWorldPrefab(System.String)
+  - NuclearOption.SceneLoading.MapKey.GetHashCode
+  - NuclearOption.SceneLoading.MapKey.IsDefault
+  - NuclearOption.SceneLoading.MapKey.op_Equality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  - NuclearOption.SceneLoading.MapKey.op_Inequality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  - NuclearOption.SceneLoading.MapKey.Path
+  - NuclearOption.SceneLoading.MapKey.SkipChecks
+  - NuclearOption.SceneLoading.MapKey.ToString
+  - NuclearOption.SceneLoading.MapKey.Type
+  langs:
+  - csharp
+  - vb
+  name: MapKey
+  nameWithType: MapKey
+  fullName: NuclearOption.SceneLoading.MapKey
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public struct MapKey
+    content.vb: Public Structure MapKey
+- uid: NuclearOption.SceneLoading.MapKey.Type
+  commentId: F:NuclearOption.SceneLoading.MapKey.Type
+  id: Type
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: Type
+  nameWithType: MapKey.Type
+  fullName: NuclearOption.SceneLoading.MapKey.Type
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MapKey.KeyType Type
+    return:
+      type: NuclearOption.SceneLoading.MapKey.KeyType
+    content.vb: Public Type As MapKey.KeyType
+- uid: NuclearOption.SceneLoading.MapKey.Path
+  commentId: F:NuclearOption.SceneLoading.MapKey.Path
+  id: Path
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: Path
+  nameWithType: MapKey.Path
+  fullName: NuclearOption.SceneLoading.MapKey.Path
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public string Path
+    return:
+      type: System.String
+    content.vb: Public Path As String
+- uid: NuclearOption.SceneLoading.MapKey.SkipChecks
+  commentId: F:NuclearOption.SceneLoading.MapKey.SkipChecks
+  id: SkipChecks
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: SkipChecks
+  nameWithType: MapKey.SkipChecks
+  fullName: NuclearOption.SceneLoading.MapKey.SkipChecks
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public bool SkipChecks
+    return:
+      type: System.Boolean
+    content.vb: Public SkipChecks As Boolean
+- uid: NuclearOption.SceneLoading.MapKey.#ctor(NuclearOption.SceneLoading.MapKey.KeyType,System.String)
+  commentId: M:NuclearOption.SceneLoading.MapKey.#ctor(NuclearOption.SceneLoading.MapKey.KeyType,System.String)
+  id: '#ctor(NuclearOption.SceneLoading.MapKey.KeyType,System.String)'
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: MapKey(KeyType, string)
+  nameWithType: MapKey.MapKey(MapKey.KeyType, string)
+  fullName: NuclearOption.SceneLoading.MapKey.MapKey(NuclearOption.SceneLoading.MapKey.KeyType, string)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MapKey(MapKey.KeyType type, string path)
+    parameters:
+    - id: type
+      type: NuclearOption.SceneLoading.MapKey.KeyType
+    - id: path
+      type: System.String
+    content.vb: Public Sub New(type As MapKey.KeyType, path As String)
+  overload: NuclearOption.SceneLoading.MapKey.#ctor*
+  nameWithType.vb: MapKey.New(MapKey.KeyType, String)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.New(NuclearOption.SceneLoading.MapKey.KeyType, String)
+  name.vb: New(KeyType, String)
+- uid: NuclearOption.SceneLoading.MapKey.GameWorldPrefab(System.String)
+  commentId: M:NuclearOption.SceneLoading.MapKey.GameWorldPrefab(System.String)
+  id: GameWorldPrefab(System.String)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: GameWorldPrefab(string)
+  nameWithType: MapKey.GameWorldPrefab(string)
+  fullName: NuclearOption.SceneLoading.MapKey.GameWorldPrefab(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static MapKey GameWorldPrefab(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: Public Shared Function GameWorldPrefab(path As String) As MapKey
+  overload: NuclearOption.SceneLoading.MapKey.GameWorldPrefab*
+  nameWithType.vb: MapKey.GameWorldPrefab(String)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.GameWorldPrefab(String)
+  name.vb: GameWorldPrefab(String)
+- uid: NuclearOption.SceneLoading.MapKey.BuiltinScene(System.String)
+  commentId: M:NuclearOption.SceneLoading.MapKey.BuiltinScene(System.String)
+  id: BuiltinScene(System.String)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: BuiltinScene(string)
+  nameWithType: MapKey.BuiltinScene(string)
+  fullName: NuclearOption.SceneLoading.MapKey.BuiltinScene(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static MapKey BuiltinScene(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: Public Shared Function BuiltinScene(path As String) As MapKey
+  overload: NuclearOption.SceneLoading.MapKey.BuiltinScene*
+  nameWithType.vb: MapKey.BuiltinScene(String)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.BuiltinScene(String)
+  name.vb: BuiltinScene(String)
+- uid: NuclearOption.SceneLoading.MapKey.AddressableBuiltin(System.String)
+  commentId: M:NuclearOption.SceneLoading.MapKey.AddressableBuiltin(System.String)
+  id: AddressableBuiltin(System.String)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: AddressableBuiltin(string)
+  nameWithType: MapKey.AddressableBuiltin(string)
+  fullName: NuclearOption.SceneLoading.MapKey.AddressableBuiltin(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static MapKey AddressableBuiltin(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: Public Shared Function AddressableBuiltin(path As String) As MapKey
+  overload: NuclearOption.SceneLoading.MapKey.AddressableBuiltin*
+  nameWithType.vb: MapKey.AddressableBuiltin(String)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.AddressableBuiltin(String)
+  name.vb: AddressableBuiltin(String)
+- uid: NuclearOption.SceneLoading.MapKey.AddressableAppData(System.String)
+  commentId: M:NuclearOption.SceneLoading.MapKey.AddressableAppData(System.String)
+  id: AddressableAppData(System.String)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: AddressableAppData(string)
+  nameWithType: MapKey.AddressableAppData(string)
+  fullName: NuclearOption.SceneLoading.MapKey.AddressableAppData(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static MapKey AddressableAppData(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: Public Shared Function AddressableAppData(path As String) As MapKey
+  overload: NuclearOption.SceneLoading.MapKey.AddressableAppData*
+  nameWithType.vb: MapKey.AddressableAppData(String)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.AddressableAppData(String)
+  name.vb: AddressableAppData(String)
+- uid: NuclearOption.SceneLoading.MapKey.AddressableWorkshop(System.String)
+  commentId: M:NuclearOption.SceneLoading.MapKey.AddressableWorkshop(System.String)
+  id: AddressableWorkshop(System.String)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: AddressableWorkshop(string)
+  nameWithType: MapKey.AddressableWorkshop(string)
+  fullName: NuclearOption.SceneLoading.MapKey.AddressableWorkshop(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static MapKey AddressableWorkshop(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: NuclearOption.SceneLoading.MapKey
+    content.vb: Public Shared Function AddressableWorkshop(path As String) As MapKey
+  overload: NuclearOption.SceneLoading.MapKey.AddressableWorkshop*
+  nameWithType.vb: MapKey.AddressableWorkshop(String)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.AddressableWorkshop(String)
+  name.vb: AddressableWorkshop(String)
+- uid: NuclearOption.SceneLoading.MapKey.ToString
+  commentId: M:NuclearOption.SceneLoading.MapKey.ToString
+  id: ToString
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: MapKey.ToString()
+  fullName: NuclearOption.SceneLoading.MapKey.ToString()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.ValueType.ToString
+  overload: NuclearOption.SceneLoading.MapKey.ToString*
+- uid: NuclearOption.SceneLoading.MapKey.Equals(NuclearOption.SceneLoading.MapKey)
+  commentId: M:NuclearOption.SceneLoading.MapKey.Equals(NuclearOption.SceneLoading.MapKey)
+  id: Equals(NuclearOption.SceneLoading.MapKey)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: Equals(MapKey)
+  nameWithType: MapKey.Equals(MapKey)
+  fullName: NuclearOption.SceneLoading.MapKey.Equals(NuclearOption.SceneLoading.MapKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  example: []
+  syntax:
+    content: public readonly bool Equals(MapKey other)
+    parameters:
+    - id: other
+      type: NuclearOption.SceneLoading.MapKey
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As MapKey) As Boolean
+  overload: NuclearOption.SceneLoading.MapKey.Equals*
+- uid: NuclearOption.SceneLoading.MapKey.Equals(System.Object)
+  commentId: M:NuclearOption.SceneLoading.MapKey.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: Equals(object)
+  nameWithType: MapKey.Equals(object)
+  fullName: NuclearOption.SceneLoading.MapKey.Equals(object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  example: []
+  syntax:
+    content: public override readonly bool Equals(object obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.ValueType.Equals(System.Object)
+  overload: NuclearOption.SceneLoading.MapKey.Equals*
+  nameWithType.vb: MapKey.Equals(Object)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.Equals(Object)
+  name.vb: Equals(Object)
+- uid: NuclearOption.SceneLoading.MapKey.GetHashCode
+  commentId: M:NuclearOption.SceneLoading.MapKey.GetHashCode
+  id: GetHashCode
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: MapKey.GetHashCode()
+  fullName: NuclearOption.SceneLoading.MapKey.GetHashCode()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  example: []
+  syntax:
+    content: public override readonly int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.ValueType.GetHashCode
+  overload: NuclearOption.SceneLoading.MapKey.GetHashCode*
+- uid: NuclearOption.SceneLoading.MapKey.op_Equality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  commentId: M:NuclearOption.SceneLoading.MapKey.op_Equality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  id: op_Equality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: operator ==(MapKey, MapKey)
+  nameWithType: MapKey.operator ==(MapKey, MapKey)
+  fullName: NuclearOption.SceneLoading.MapKey.operator ==(NuclearOption.SceneLoading.MapKey, NuclearOption.SceneLoading.MapKey)
+  type: Operator
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static bool operator ==(MapKey left, MapKey right)
+    parameters:
+    - id: left
+      type: NuclearOption.SceneLoading.MapKey
+    - id: right
+      type: NuclearOption.SceneLoading.MapKey
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As MapKey, right As MapKey) As Boolean
+  overload: NuclearOption.SceneLoading.MapKey.op_Equality*
+  nameWithType.vb: MapKey.=(MapKey, MapKey)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.=(NuclearOption.SceneLoading.MapKey, NuclearOption.SceneLoading.MapKey)
+  name.vb: =(MapKey, MapKey)
+- uid: NuclearOption.SceneLoading.MapKey.op_Inequality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  commentId: M:NuclearOption.SceneLoading.MapKey.op_Inequality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  id: op_Inequality(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapKey)
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: operator !=(MapKey, MapKey)
+  nameWithType: MapKey.operator !=(MapKey, MapKey)
+  fullName: NuclearOption.SceneLoading.MapKey.operator !=(NuclearOption.SceneLoading.MapKey, NuclearOption.SceneLoading.MapKey)
+  type: Operator
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static bool operator !=(MapKey left, MapKey right)
+    parameters:
+    - id: left
+      type: NuclearOption.SceneLoading.MapKey
+    - id: right
+      type: NuclearOption.SceneLoading.MapKey
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As MapKey, right As MapKey) As Boolean
+  overload: NuclearOption.SceneLoading.MapKey.op_Inequality*
+  nameWithType.vb: MapKey.<>(MapKey, MapKey)
+  fullName.vb: NuclearOption.SceneLoading.MapKey.<>(NuclearOption.SceneLoading.MapKey, NuclearOption.SceneLoading.MapKey)
+  name.vb: <>(MapKey, MapKey)
+- uid: NuclearOption.SceneLoading.MapKey.IsDefault
+  commentId: M:NuclearOption.SceneLoading.MapKey.IsDefault
+  id: IsDefault
+  parent: NuclearOption.SceneLoading.MapKey
+  langs:
+  - csharp
+  - vb
+  name: IsDefault()
+  nameWithType: MapKey.IsDefault()
+  fullName: NuclearOption.SceneLoading.MapKey.IsDefault()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public readonly bool IsDefault()
+    return:
+      type: System.Boolean
+    content.vb: Public Function IsDefault() As Boolean
+  overload: NuclearOption.SceneLoading.MapKey.IsDefault*
+references:
+- uid: NuclearOption.SceneLoading
+  commentId: N:NuclearOption.SceneLoading
+  isExternal: true
+  name: NuclearOption.SceneLoading
+  nameWithType: NuclearOption.SceneLoading
+  fullName: NuclearOption.SceneLoading
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+- uid: NuclearOption.SceneLoading.MapKey.KeyType
+  commentId: T:NuclearOption.SceneLoading.MapKey.KeyType
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey.KeyType
+  nameWithType: MapKey.KeyType
+  fullName: NuclearOption.SceneLoading.MapKey.KeyType
+  spec.csharp:
+  - uid: NuclearOption.SceneLoading.MapKey
+    name: MapKey
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.html
+  - name: .
+  - uid: NuclearOption.SceneLoading.MapKey.KeyType
+    name: KeyType
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.KeyType.html
+  spec.vb:
+  - uid: NuclearOption.SceneLoading.MapKey
+    name: MapKey
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.html
+  - name: .
+  - uid: NuclearOption.SceneLoading.MapKey.KeyType
+    name: KeyType
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.KeyType.html
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SceneLoading.MapKey.#ctor*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.#ctor
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey__ctor_NuclearOption_SceneLoading_MapKey_KeyType_System_String_
+  name: MapKey
+  nameWithType: MapKey.MapKey
+  fullName: NuclearOption.SceneLoading.MapKey.MapKey
+  nameWithType.vb: MapKey.New
+  fullName.vb: NuclearOption.SceneLoading.MapKey.New
+  name.vb: New
+- uid: NuclearOption.SceneLoading.MapKey.GameWorldPrefab*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.GameWorldPrefab
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_GameWorldPrefab_System_String_
+  name: GameWorldPrefab
+  nameWithType: MapKey.GameWorldPrefab
+  fullName: NuclearOption.SceneLoading.MapKey.GameWorldPrefab
+- uid: NuclearOption.SceneLoading.MapKey
+  commentId: T:NuclearOption.SceneLoading.MapKey
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey
+  nameWithType: MapKey
+  fullName: NuclearOption.SceneLoading.MapKey
+- uid: NuclearOption.SceneLoading.MapKey.BuiltinScene*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.BuiltinScene
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_BuiltinScene_System_String_
+  name: BuiltinScene
+  nameWithType: MapKey.BuiltinScene
+  fullName: NuclearOption.SceneLoading.MapKey.BuiltinScene
+- uid: NuclearOption.SceneLoading.MapKey.AddressableBuiltin*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.AddressableBuiltin
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_AddressableBuiltin_System_String_
+  name: AddressableBuiltin
+  nameWithType: MapKey.AddressableBuiltin
+  fullName: NuclearOption.SceneLoading.MapKey.AddressableBuiltin
+- uid: NuclearOption.SceneLoading.MapKey.AddressableAppData*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.AddressableAppData
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_AddressableAppData_System_String_
+  name: AddressableAppData
+  nameWithType: MapKey.AddressableAppData
+  fullName: NuclearOption.SceneLoading.MapKey.AddressableAppData
+- uid: NuclearOption.SceneLoading.MapKey.AddressableWorkshop*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.AddressableWorkshop
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_AddressableWorkshop_System_String_
+  name: AddressableWorkshop
+  nameWithType: MapKey.AddressableWorkshop
+  fullName: NuclearOption.SceneLoading.MapKey.AddressableWorkshop
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.SceneLoading.MapKey.ToString*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.ToString
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_ToString
+  name: ToString
+  nameWithType: MapKey.ToString
+  fullName: NuclearOption.SceneLoading.MapKey.ToString
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: NuclearOption.SceneLoading.MapKey.Equals*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.Equals
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_Equals_NuclearOption_SceneLoading_MapKey_
+  name: Equals
+  nameWithType: MapKey.Equals
+  fullName: NuclearOption.SceneLoading.MapKey.Equals
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: )
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.SceneLoading.MapKey.GetHashCode*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.GetHashCode
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_GetHashCode
+  name: GetHashCode
+  nameWithType: MapKey.GetHashCode
+  fullName: NuclearOption.SceneLoading.MapKey.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.SceneLoading.MapKey.op_Equality*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.op_Equality
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_op_Equality_NuclearOption_SceneLoading_MapKey_NuclearOption_SceneLoading_MapKey_
+  name: operator ==
+  nameWithType: MapKey.operator ==
+  fullName: NuclearOption.SceneLoading.MapKey.operator ==
+  nameWithType.vb: MapKey.=
+  fullName.vb: NuclearOption.SceneLoading.MapKey.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: NuclearOption.SceneLoading.MapKey.op_Equality*
+    name: ==
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_op_Equality_NuclearOption_SceneLoading_MapKey_NuclearOption_SceneLoading_MapKey_
+- uid: NuclearOption.SceneLoading.MapKey.op_Inequality*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.op_Inequality
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_op_Inequality_NuclearOption_SceneLoading_MapKey_NuclearOption_SceneLoading_MapKey_
+  name: operator !=
+  nameWithType: MapKey.operator !=
+  fullName: NuclearOption.SceneLoading.MapKey.operator !=
+  nameWithType.vb: MapKey.<>
+  fullName.vb: NuclearOption.SceneLoading.MapKey.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: NuclearOption.SceneLoading.MapKey.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_op_Inequality_NuclearOption_SceneLoading_MapKey_NuclearOption_SceneLoading_MapKey_
+- uid: NuclearOption.SceneLoading.MapKey.IsDefault*
+  commentId: Overload:NuclearOption.SceneLoading.MapKey.IsDefault
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html#NuclearOption_SceneLoading_MapKey_IsDefault
+  name: IsDefault
+  nameWithType: MapKey.IsDefault
+  fullName: NuclearOption.SceneLoading.MapKey.IsDefault

@@ -1,0 +1,500 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.OverrideExtensions
+  commentId: T:NuclearOption.SavedMission.OverrideExtensions
+  id: OverrideExtensions
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.OverrideExtensions.AsNullable``1(NuclearOption.SavedMission.Override{``0})
+  - NuclearOption.SavedMission.OverrideExtensions.IfOverride``1(NuclearOption.SavedMission.Override{``0},System.Action{``0})
+  - NuclearOption.SavedMission.OverrideExtensions.IfOverride``1(NuclearOption.SavedMission.ValueWrapperOverride{``0},System.Action{``0})
+  - NuclearOption.SavedMission.OverrideExtensions.ReadOverride``1(Mirage.Serialization.NetworkReader)
+  - NuclearOption.SavedMission.OverrideExtensions.WriteOverride``1(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Override{``0})
+  langs:
+  - csharp
+  - vb
+  name: OverrideExtensions
+  nameWithType: OverrideExtensions
+  fullName: NuclearOption.SavedMission.OverrideExtensions
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static class OverrideExtensions
+    content.vb: Public Module OverrideExtensions
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.OverrideExtensions.AsNullable``1(NuclearOption.SavedMission.Override{``0})
+  commentId: M:NuclearOption.SavedMission.OverrideExtensions.AsNullable``1(NuclearOption.SavedMission.Override{``0})
+  id: AsNullable``1(NuclearOption.SavedMission.Override{``0})
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.OverrideExtensions
+  langs:
+  - csharp
+  - vb
+  name: AsNullable<T>(Override<T>)
+  nameWithType: OverrideExtensions.AsNullable<T>(Override<T>)
+  fullName: NuclearOption.SavedMission.OverrideExtensions.AsNullable<T>(NuclearOption.SavedMission.Override<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public static T? AsNullable<T>(this Override<T> @override) where T : struct'
+    parameters:
+    - id: override
+      type: NuclearOption.SavedMission.Override{{T}}
+    typeParameters:
+    - id: T
+    return:
+      type: System.Nullable{{T}}
+    content.vb: Public Shared Function AsNullable(Of T As Structure)(override As Override(Of T)) As T?
+  overload: NuclearOption.SavedMission.OverrideExtensions.AsNullable*
+  nameWithType.vb: OverrideExtensions.AsNullable(Of T)(Override(Of T))
+  fullName.vb: NuclearOption.SavedMission.OverrideExtensions.AsNullable(Of T)(NuclearOption.SavedMission.Override(Of T))
+  name.vb: AsNullable(Of T)(Override(Of T))
+- uid: NuclearOption.SavedMission.OverrideExtensions.IfOverride``1(NuclearOption.SavedMission.ValueWrapperOverride{``0},System.Action{``0})
+  commentId: M:NuclearOption.SavedMission.OverrideExtensions.IfOverride``1(NuclearOption.SavedMission.ValueWrapperOverride{``0},System.Action{``0})
+  id: IfOverride``1(NuclearOption.SavedMission.ValueWrapperOverride{``0},System.Action{``0})
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.OverrideExtensions
+  langs:
+  - csharp
+  - vb
+  name: IfOverride<T>(ValueWrapperOverride<T>, Action<T>)
+  nameWithType: OverrideExtensions.IfOverride<T>(ValueWrapperOverride<T>, Action<T>)
+  fullName: NuclearOption.SavedMission.OverrideExtensions.IfOverride<T>(NuclearOption.SavedMission.ValueWrapperOverride<T>, System.Action<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void IfOverride<T>(this ValueWrapperOverride<T> wrapper, Action<T> callback)
+    parameters:
+    - id: wrapper
+      type: NuclearOption.SavedMission.ValueWrapperOverride{{T}}
+    - id: callback
+      type: System.Action{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub IfOverride(Of T)(wrapper As ValueWrapperOverride(Of T), callback As Action(Of T))
+  overload: NuclearOption.SavedMission.OverrideExtensions.IfOverride*
+  nameWithType.vb: OverrideExtensions.IfOverride(Of T)(ValueWrapperOverride(Of T), Action(Of T))
+  fullName.vb: NuclearOption.SavedMission.OverrideExtensions.IfOverride(Of T)(NuclearOption.SavedMission.ValueWrapperOverride(Of T), System.Action(Of T))
+  name.vb: IfOverride(Of T)(ValueWrapperOverride(Of T), Action(Of T))
+- uid: NuclearOption.SavedMission.OverrideExtensions.IfOverride``1(NuclearOption.SavedMission.Override{``0},System.Action{``0})
+  commentId: M:NuclearOption.SavedMission.OverrideExtensions.IfOverride``1(NuclearOption.SavedMission.Override{``0},System.Action{``0})
+  id: IfOverride``1(NuclearOption.SavedMission.Override{``0},System.Action{``0})
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.OverrideExtensions
+  langs:
+  - csharp
+  - vb
+  name: IfOverride<T>(Override<T>, Action<T>)
+  nameWithType: OverrideExtensions.IfOverride<T>(Override<T>, Action<T>)
+  fullName: NuclearOption.SavedMission.OverrideExtensions.IfOverride<T>(NuclearOption.SavedMission.Override<T>, System.Action<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void IfOverride<T>(this Override<T> @override, Action<T> callback)
+    parameters:
+    - id: override
+      type: NuclearOption.SavedMission.Override{{T}}
+    - id: callback
+      type: System.Action{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub IfOverride(Of T)(override As Override(Of T), callback As Action(Of T))
+  overload: NuclearOption.SavedMission.OverrideExtensions.IfOverride*
+  nameWithType.vb: OverrideExtensions.IfOverride(Of T)(Override(Of T), Action(Of T))
+  fullName.vb: NuclearOption.SavedMission.OverrideExtensions.IfOverride(Of T)(NuclearOption.SavedMission.Override(Of T), System.Action(Of T))
+  name.vb: IfOverride(Of T)(Override(Of T), Action(Of T))
+- uid: NuclearOption.SavedMission.OverrideExtensions.WriteOverride``1(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Override{``0})
+  commentId: M:NuclearOption.SavedMission.OverrideExtensions.WriteOverride``1(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Override{``0})
+  id: WriteOverride``1(Mirage.Serialization.NetworkWriter,NuclearOption.SavedMission.Override{``0})
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.OverrideExtensions
+  langs:
+  - csharp
+  - vb
+  name: WriteOverride<T>(NetworkWriter, Override<T>)
+  nameWithType: OverrideExtensions.WriteOverride<T>(NetworkWriter, Override<T>)
+  fullName: NuclearOption.SavedMission.OverrideExtensions.WriteOverride<T>(Mirage.Serialization.NetworkWriter, NuclearOption.SavedMission.Override<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: >-
+      [WeaverSerializeCollection]
+
+      public static void WriteOverride<T>(this NetworkWriter writer, Override<T> data)
+    parameters:
+    - id: writer
+      type: Mirage.Serialization.NetworkWriter
+    - id: data
+      type: NuclearOption.SavedMission.Override{{T}}
+    typeParameters:
+    - id: T
+    content.vb: >-
+      <WeaverSerializeCollection>
+
+      Public Shared Sub WriteOverride(Of T)(writer As NetworkWriter, data As Override(Of T))
+  overload: NuclearOption.SavedMission.OverrideExtensions.WriteOverride*
+  attributes:
+  - type: Mirage.Serialization.WeaverSerializeCollectionAttribute
+    ctor: Mirage.Serialization.WeaverSerializeCollectionAttribute.#ctor
+    arguments: []
+  nameWithType.vb: OverrideExtensions.WriteOverride(Of T)(NetworkWriter, Override(Of T))
+  fullName.vb: NuclearOption.SavedMission.OverrideExtensions.WriteOverride(Of T)(Mirage.Serialization.NetworkWriter, NuclearOption.SavedMission.Override(Of T))
+  name.vb: WriteOverride(Of T)(NetworkWriter, Override(Of T))
+- uid: NuclearOption.SavedMission.OverrideExtensions.ReadOverride``1(Mirage.Serialization.NetworkReader)
+  commentId: M:NuclearOption.SavedMission.OverrideExtensions.ReadOverride``1(Mirage.Serialization.NetworkReader)
+  id: ReadOverride``1(Mirage.Serialization.NetworkReader)
+  isExtensionMethod: true
+  parent: NuclearOption.SavedMission.OverrideExtensions
+  langs:
+  - csharp
+  - vb
+  name: ReadOverride<T>(NetworkReader)
+  nameWithType: OverrideExtensions.ReadOverride<T>(NetworkReader)
+  fullName: NuclearOption.SavedMission.OverrideExtensions.ReadOverride<T>(Mirage.Serialization.NetworkReader)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: >-
+      [WeaverSerializeCollection]
+
+      public static Override<T> ReadOverride<T>(this NetworkReader reader)
+    parameters:
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    typeParameters:
+    - id: T
+    return:
+      type: NuclearOption.SavedMission.Override{{T}}
+    content.vb: >-
+      <WeaverSerializeCollection>
+
+      Public Shared Function ReadOverride(Of T)(reader As NetworkReader) As Override(Of T)
+  overload: NuclearOption.SavedMission.OverrideExtensions.ReadOverride*
+  attributes:
+  - type: Mirage.Serialization.WeaverSerializeCollectionAttribute
+    ctor: Mirage.Serialization.WeaverSerializeCollectionAttribute.#ctor
+    arguments: []
+  nameWithType.vb: OverrideExtensions.ReadOverride(Of T)(NetworkReader)
+  fullName.vb: NuclearOption.SavedMission.OverrideExtensions.ReadOverride(Of T)(Mirage.Serialization.NetworkReader)
+  name.vb: ReadOverride(Of T)(NetworkReader)
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.OverrideExtensions.AsNullable*
+  commentId: Overload:NuclearOption.SavedMission.OverrideExtensions.AsNullable
+  isExternal: true
+  href: NuclearOption.SavedMission.OverrideExtensions.html#NuclearOption_SavedMission_OverrideExtensions_AsNullable__1_NuclearOption_SavedMission_Override___0__
+  name: AsNullable
+  nameWithType: OverrideExtensions.AsNullable
+  fullName: NuclearOption.SavedMission.OverrideExtensions.AsNullable
+- uid: NuclearOption.SavedMission.Override{{T}}
+  commentId: T:NuclearOption.SavedMission.Override{``0}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.Override`1
+  href: NuclearOption.SavedMission.Override-1.html
+  name: Override<T>
+  nameWithType: Override<T>
+  fullName: NuclearOption.SavedMission.Override<T>
+  nameWithType.vb: Override(Of T)
+  fullName.vb: NuclearOption.SavedMission.Override(Of T)
+  name.vb: Override(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Override`1
+    name: Override
+    isExternal: true
+    href: NuclearOption.SavedMission.Override-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Override`1
+    name: Override
+    isExternal: true
+    href: NuclearOption.SavedMission.Override-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Nullable{{T}}
+  commentId: T:System.Nullable{``0}
+  parent: System
+  definition: System.Nullable`1
+  name: T?
+  nameWithType: T?
+  fullName: T?
+  spec.csharp:
+  - name: T
+  - name: '?'
+  spec.vb:
+  - name: T
+  - name: '?'
+- uid: NuclearOption.SavedMission.Override`1
+  commentId: T:NuclearOption.SavedMission.Override`1
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Override-1.html
+  name: Override<T>
+  nameWithType: Override<T>
+  fullName: NuclearOption.SavedMission.Override<T>
+  nameWithType.vb: Override(Of T)
+  fullName.vb: NuclearOption.SavedMission.Override(Of T)
+  name.vb: Override(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Override`1
+    name: Override
+    isExternal: true
+    href: NuclearOption.SavedMission.Override-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Override`1
+    name: Override
+    isExternal: true
+    href: NuclearOption.SavedMission.Override-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.OverrideExtensions.IfOverride*
+  commentId: Overload:NuclearOption.SavedMission.OverrideExtensions.IfOverride
+  isExternal: true
+  href: NuclearOption.SavedMission.OverrideExtensions.html#NuclearOption_SavedMission_OverrideExtensions_IfOverride__1_NuclearOption_SavedMission_ValueWrapperOverride___0__System_Action___0__
+  name: IfOverride
+  nameWithType: OverrideExtensions.IfOverride
+  fullName: NuclearOption.SavedMission.OverrideExtensions.IfOverride
+- uid: NuclearOption.SavedMission.ValueWrapperOverride{{T}}
+  commentId: T:NuclearOption.SavedMission.ValueWrapperOverride{``0}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.ValueWrapperOverride`1
+  href: NuclearOption.SavedMission.ValueWrapperOverride-1.html
+  name: ValueWrapperOverride<T>
+  nameWithType: ValueWrapperOverride<T>
+  fullName: NuclearOption.SavedMission.ValueWrapperOverride<T>
+  nameWithType.vb: ValueWrapperOverride(Of T)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperOverride(Of T)
+  name.vb: ValueWrapperOverride(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapperOverride`1
+    name: ValueWrapperOverride
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperOverride-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapperOverride`1
+    name: ValueWrapperOverride
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperOverride-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Action{{T}}
+  commentId: T:System.Action{`0}
+  parent: System
+  definition: System.Action`1
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapperOverride`1
+  commentId: T:NuclearOption.SavedMission.ValueWrapperOverride`1
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperOverride-1.html
+  name: ValueWrapperOverride<T>
+  nameWithType: ValueWrapperOverride<T>
+  fullName: NuclearOption.SavedMission.ValueWrapperOverride<T>
+  nameWithType.vb: ValueWrapperOverride(Of T)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperOverride(Of T)
+  name.vb: ValueWrapperOverride(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapperOverride`1
+    name: ValueWrapperOverride
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperOverride-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapperOverride`1
+    name: ValueWrapperOverride
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperOverride-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.OverrideExtensions.WriteOverride*
+  commentId: Overload:NuclearOption.SavedMission.OverrideExtensions.WriteOverride
+  isExternal: true
+  href: NuclearOption.SavedMission.OverrideExtensions.html#NuclearOption_SavedMission_OverrideExtensions_WriteOverride__1_Mirage_Serialization_NetworkWriter_NuclearOption_SavedMission_Override___0__
+  name: WriteOverride
+  nameWithType: OverrideExtensions.WriteOverride
+  fullName: NuclearOption.SavedMission.OverrideExtensions.WriteOverride
+- uid: Mirage.Serialization.NetworkWriter
+  commentId: T:Mirage.Serialization.NetworkWriter
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkWriter
+  nameWithType: NetworkWriter
+  fullName: Mirage.Serialization.NetworkWriter
+- uid: Mirage.Serialization
+  commentId: N:Mirage.Serialization
+  isExternal: true
+  name: Mirage.Serialization
+  nameWithType: Mirage.Serialization
+  fullName: Mirage.Serialization
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+- uid: NuclearOption.SavedMission.OverrideExtensions.ReadOverride*
+  commentId: Overload:NuclearOption.SavedMission.OverrideExtensions.ReadOverride
+  isExternal: true
+  href: NuclearOption.SavedMission.OverrideExtensions.html#NuclearOption_SavedMission_OverrideExtensions_ReadOverride__1_Mirage_Serialization_NetworkReader_
+  name: ReadOverride
+  nameWithType: OverrideExtensions.ReadOverride
+  fullName: NuclearOption.SavedMission.OverrideExtensions.ReadOverride
+- uid: Mirage.Serialization.NetworkReader
+  commentId: T:Mirage.Serialization.NetworkReader
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkReader
+  nameWithType: NetworkReader
+  fullName: Mirage.Serialization.NetworkReader

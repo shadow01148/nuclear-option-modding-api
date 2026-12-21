@@ -1,0 +1,440 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.ControlSurfaceJob_Math
+  commentId: T:NuclearOption.Jobs.ControlSurfaceJob_Math
+  id: ControlSurfaceJob_Math
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(NuclearOption.Jobs.ControlSurfaceFields@,UnityEngine.Quaternion@,System.Int32,System.Int32)
+  - NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(System.Int32)
+  - NuclearOption.Jobs.ControlSurfaceJob_Math.fields
+  - NuclearOption.Jobs.ControlSurfaceJob_Math.rotations
+  - NuclearOption.Jobs.ControlSurfaceJob_Math.shared
+  langs:
+  - csharp
+  - vb
+  name: ControlSurfaceJob_Math
+  nameWithType: ControlSurfaceJob_Math
+  fullName: NuclearOption.Jobs.ControlSurfaceJob_Math
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [BurstCompile]
+
+      public struct ControlSurfaceJob_Math
+    content.vb: >-
+      <BurstCompile>
+
+      Public Structure ControlSurfaceJob_Math
+  attributes:
+  - type: Unity.Burst.BurstCompileAttribute
+    ctor: Unity.Burst.BurstCompileAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.ControlSurfaceJob_Math.fields
+  commentId: F:NuclearOption.Jobs.ControlSurfaceJob_Math.fields
+  id: fields
+  parent: NuclearOption.Jobs.ControlSurfaceJob_Math
+  langs:
+  - csharp
+  - vb
+  name: fields
+  nameWithType: ControlSurfaceJob_Math.fields
+  fullName: NuclearOption.Jobs.ControlSurfaceJob_Math.fields
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      public NativeArray<Ptr<ControlSurfaceFields>> fields
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ControlSurfaceFields}}
+    content.vb: >-
+      <ReadOnly>
+
+      Public fields As NativeArray(Of Ptr(Of ControlSurfaceFields))
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.ControlSurfaceJob_Math.rotations
+  commentId: F:NuclearOption.Jobs.ControlSurfaceJob_Math.rotations
+  id: rotations
+  parent: NuclearOption.Jobs.ControlSurfaceJob_Math
+  langs:
+  - csharp
+  - vb
+  name: rotations
+  nameWithType: ControlSurfaceJob_Math.rotations
+  fullName: NuclearOption.Jobs.ControlSurfaceJob_Math.rotations
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [WriteOnly]
+
+      public NativeArray<Quaternion> rotations
+    return:
+      type: Unity.Collections.NativeArray{UnityEngine.Quaternion}
+    content.vb: >-
+      <WriteOnly>
+
+      Public rotations As NativeArray(Of Quaternion)
+  attributes:
+  - type: Unity.Collections.WriteOnlyAttribute
+    ctor: Unity.Collections.WriteOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.ControlSurfaceJob_Math.shared
+  commentId: F:NuclearOption.Jobs.ControlSurfaceJob_Math.shared
+  id: shared
+  parent: NuclearOption.Jobs.ControlSurfaceJob_Math
+  langs:
+  - csharp
+  - vb
+  name: shared
+  nameWithType: ControlSurfaceJob_Math.shared
+  fullName: NuclearOption.Jobs.ControlSurfaceJob_Math.shared
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [ReadOnly]
+
+      [NativeDisableUnsafePtrRestriction]
+
+      public Ptr<JobSharedFields> shared
+    return:
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: >-
+      <ReadOnly>
+
+      <NativeDisableUnsafePtrRestriction>
+
+      Public [shared] As Ptr(Of JobSharedFields)
+  attributes:
+  - type: Unity.Collections.ReadOnlyAttribute
+    ctor: Unity.Collections.ReadOnlyAttribute.#ctor
+    arguments: []
+  - type: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute
+    ctor: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(System.Int32)
+  commentId: M:NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(System.Int32)
+  id: Execute(System.Int32)
+  parent: NuclearOption.Jobs.ControlSurfaceJob_Math
+  langs:
+  - csharp
+  - vb
+  name: Execute(int)
+  nameWithType: ControlSurfaceJob_Math.Execute(int)
+  fullName: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Execute(int i)
+    parameters:
+    - id: i
+      type: System.Int32
+    content.vb: Public Sub Execute(i As Integer)
+  overload: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute*
+  nameWithType.vb: ControlSurfaceJob_Math.Execute(Integer)
+  fullName.vb: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(Integer)
+  name.vb: Execute(Integer)
+- uid: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(NuclearOption.Jobs.ControlSurfaceFields@,UnityEngine.Quaternion@,System.Int32,System.Int32)
+  commentId: M:NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(NuclearOption.Jobs.ControlSurfaceFields@,UnityEngine.Quaternion@,System.Int32,System.Int32)
+  id: Execute(NuclearOption.Jobs.ControlSurfaceFields@,UnityEngine.Quaternion@,System.Int32,System.Int32)
+  parent: NuclearOption.Jobs.ControlSurfaceJob_Math
+  langs:
+  - csharp
+  - vb
+  name: Execute(ref ControlSurfaceFields, ref Quaternion, int, int)
+  nameWithType: ControlSurfaceJob_Math.Execute(ref ControlSurfaceFields, ref Quaternion, int, int)
+  fullName: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(ref NuclearOption.Jobs.ControlSurfaceFields, ref UnityEngine.Quaternion, int, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void Execute(ref ControlSurfaceFields fields, ref Quaternion mainRotation, int upperIndex, int lowerIndex)
+    parameters:
+    - id: fields
+      type: NuclearOption.Jobs.ControlSurfaceFields
+    - id: mainRotation
+      type: UnityEngine.Quaternion
+    - id: upperIndex
+      type: System.Int32
+    - id: lowerIndex
+      type: System.Int32
+    content.vb: Public Sub Execute(fields As ControlSurfaceFields, mainRotation As Quaternion, upperIndex As Integer, lowerIndex As Integer)
+  overload: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute*
+  nameWithType.vb: ControlSurfaceJob_Math.Execute(ControlSurfaceFields, Quaternion, Integer, Integer)
+  fullName.vb: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute(NuclearOption.Jobs.ControlSurfaceFields, UnityEngine.Quaternion, Integer, Integer)
+  name.vb: Execute(ControlSurfaceFields, Quaternion, Integer, Integer)
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ControlSurfaceFields}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.ControlSurfaceFields}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: NativeArray<Ptr<ControlSurfaceFields>>
+  nameWithType: NativeArray<Ptr<ControlSurfaceFields>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.Ptr<NuclearOption.Jobs.ControlSurfaceFields>>
+  nameWithType.vb: NativeArray(Of Ptr(Of ControlSurfaceFields))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.ControlSurfaceFields))
+  name.vb: NativeArray(Of Ptr(Of ControlSurfaceFields))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: )
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: Unity.Collections.NativeArray{UnityEngine.Quaternion}
+  commentId: T:Unity.Collections.NativeArray{UnityEngine.Quaternion}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  name: NativeArray<Quaternion>
+  nameWithType: NativeArray<Quaternion>
+  fullName: Unity.Collections.NativeArray<UnityEngine.Quaternion>
+  nameWithType.vb: NativeArray(Of Quaternion)
+  fullName.vb: Unity.Collections.NativeArray(Of UnityEngine.Quaternion)
+  name.vb: NativeArray(Of Quaternion)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.Quaternion
+    name: Quaternion
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  commentId: T:NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<JobSharedFields>
+  nameWithType: Ptr<JobSharedFields>
+  fullName: NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>
+  nameWithType.vb: Ptr(Of JobSharedFields)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields)
+  name.vb: Ptr(Of JobSharedFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute*
+  commentId: Overload:NuclearOption.Jobs.ControlSurfaceJob_Math.Execute
+  isExternal: true
+  href: NuclearOption.Jobs.ControlSurfaceJob_Math.html#NuclearOption_Jobs_ControlSurfaceJob_Math_Execute_System_Int32_
+  name: Execute
+  nameWithType: ControlSurfaceJob_Math.Execute
+  fullName: NuclearOption.Jobs.ControlSurfaceJob_Math.Execute
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Jobs.ControlSurfaceFields
+  commentId: T:NuclearOption.Jobs.ControlSurfaceFields
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.ControlSurfaceFields.html
+  name: ControlSurfaceFields
+  nameWithType: ControlSurfaceFields
+  fullName: NuclearOption.Jobs.ControlSurfaceFields
+- uid: UnityEngine.Quaternion
+  commentId: T:UnityEngine.Quaternion
+  parent: UnityEngine
+  isExternal: true
+  name: Quaternion
+  nameWithType: Quaternion
+  fullName: UnityEngine.Quaternion
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine

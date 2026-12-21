@@ -1,0 +1,325 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  id: NetworkAuthenticatorNuclearOption.AuthMessage
+  parent: NuclearOption.Networking.Authentication
+  children:
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.BuildHash
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.JoinAs
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamAuthToken
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamName
+  langs:
+  - csharp
+  - vb
+  name: NetworkAuthenticatorNuclearOption.AuthMessage
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: >-
+      [NetworkMessage]
+
+      public struct NetworkAuthenticatorNuclearOption.AuthMessage
+    content.vb: >-
+      <NetworkMessage>
+
+      Public Structure NetworkAuthenticatorNuclearOption.AuthMessage
+  attributes:
+  - type: Mirage.NetworkMessageAttribute
+    ctor: Mirage.NetworkMessageAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.BuildHash
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.BuildHash
+  id: BuildHash
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  langs:
+  - csharp
+  - vb
+  name: BuildHash
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage.BuildHash
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.BuildHash
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public uint BuildHash
+    return:
+      type: System.UInt32
+    content.vb: Public BuildHash As UInteger
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.JoinAs
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.JoinAs
+  id: JoinAs
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  langs:
+  - csharp
+  - vb
+  name: JoinAs
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage.JoinAs
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.JoinAs
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public PlayerType JoinAs
+    return:
+      type: NuclearOption.Networking.PlayerType
+    content.vb: Public JoinAs As PlayerType
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamAuthToken
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamAuthToken
+  id: SteamAuthToken
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  langs:
+  - csharp
+  - vb
+  name: SteamAuthToken
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage.SteamAuthToken
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamAuthToken
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public ArraySegment<byte> SteamAuthToken
+    return:
+      type: System.ArraySegment{System.Byte}
+    content.vb: Public SteamAuthToken As ArraySegment(Of Byte)
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamName
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamName
+  id: SteamName
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  langs:
+  - csharp
+  - vb
+  name: SteamName
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage.SteamName
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.SteamName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public string SteamName
+    return:
+      type: System.String
+    content.vb: Public SteamName As String
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage)
+  id: LogMessage(Mirage.INetworkPlayer,NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  langs:
+  - csharp
+  - vb
+  name: LogMessage(INetworkPlayer, AuthMessage)
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage(INetworkPlayer, NetworkAuthenticatorNuclearOption.AuthMessage)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage(Mirage.INetworkPlayer, NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public static void LogMessage(INetworkPlayer player, NetworkAuthenticatorNuclearOption.AuthMessage message)
+    parameters:
+    - id: player
+      type: Mirage.INetworkPlayer
+    - id: message
+      type: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    content.vb: Public Shared Sub LogMessage(player As INetworkPlayer, message As NetworkAuthenticatorNuclearOption.AuthMessage)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage*
+references:
+- uid: NuclearOption.Networking.Authentication
+  commentId: N:NuclearOption.Networking.Authentication
+  isExternal: true
+  name: NuclearOption.Networking.Authentication
+  nameWithType: NuclearOption.Networking.Authentication
+  fullName: NuclearOption.Networking.Authentication
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+- uid: System.UInt32
+  commentId: T:System.UInt32
+  parent: System
+  isExternal: true
+  name: uint
+  nameWithType: uint
+  fullName: uint
+  nameWithType.vb: UInteger
+  fullName.vb: UInteger
+  name.vb: UInteger
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Networking.PlayerType
+  commentId: T:NuclearOption.Networking.PlayerType
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.PlayerType.html
+  name: PlayerType
+  nameWithType: PlayerType
+  fullName: NuclearOption.Networking.PlayerType
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.ArraySegment{System.Byte}
+  commentId: T:System.ArraySegment{System.Byte}
+  parent: System
+  definition: System.ArraySegment`1
+  name: ArraySegment<byte>
+  nameWithType: ArraySegment<byte>
+  fullName: System.ArraySegment<byte>
+  nameWithType.vb: ArraySegment(Of Byte)
+  fullName.vb: System.ArraySegment(Of Byte)
+  name.vb: ArraySegment(Of Byte)
+  spec.csharp:
+  - uid: System.ArraySegment`1
+    name: ArraySegment
+    isExternal: true
+  - name: <
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.ArraySegment`1
+    name: ArraySegment
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+  - name: )
+- uid: System.ArraySegment`1
+  commentId: T:System.ArraySegment`1
+  isExternal: true
+  name: ArraySegment<T>
+  nameWithType: ArraySegment<T>
+  fullName: System.ArraySegment<T>
+  nameWithType.vb: ArraySegment(Of T)
+  fullName.vb: System.ArraySegment(Of T)
+  name.vb: ArraySegment(Of T)
+  spec.csharp:
+  - uid: System.ArraySegment`1
+    name: ArraySegment
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ArraySegment`1
+    name: ArraySegment
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_AuthMessage_LogMessage_Mirage_INetworkPlayer_NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_AuthMessage_
+  name: LogMessage
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.LogMessage
+- uid: Mirage.INetworkPlayer
+  commentId: T:Mirage.INetworkPlayer
+  parent: Mirage
+  isExternal: true
+  name: INetworkPlayer
+  nameWithType: INetworkPlayer
+  fullName: Mirage.INetworkPlayer
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  parent: NuclearOption.Networking.Authentication
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  name: NetworkAuthenticatorNuclearOption.AuthMessage
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthMessage
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+  spec.csharp:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+  spec.vb:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage
+    name: AuthMessage
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthMessage.html
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage

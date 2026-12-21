@@ -1,0 +1,813 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  commentId: T:NuclearOption.MissionEditorScripts.ListItemWithButtons
+  id: ListItemWithButtons
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.ListItemWithButtons.#ctor
+  - NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake
+  - NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  - NuclearOption.MissionEditorScripts.ListItemWithButtons.remoteText
+  - NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  - NuclearOption.MissionEditorScripts.ListItemWithButtons.text
+  langs:
+  - csharp
+  - vb
+  name: ListItemWithButtons
+  nameWithType: ListItemWithButtons
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class ListItemWithButtons : ListItem<ItemWithButtonsWrapper>'
+    content.vb: Public Class ListItemWithButtons Inherits ListItem(Of ItemWithButtonsWrapper)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.text
+  commentId: F:NuclearOption.MissionEditorScripts.ListItemWithButtons.text
+  id: text
+  parent: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  langs:
+  - csharp
+  - vb
+  name: text
+  nameWithType: ListItemWithButtons.text
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.text
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [Header("Main Text")]
+
+      [SerializeField]
+
+      protected TextMeshProUGUI text
+    return:
+      type: TMPro.TextMeshProUGUI
+    content.vb: >-
+      <Header("Main Text")>
+
+      <SerializeField>
+
+      Protected text As TextMeshProUGUI
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Main Text
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.remoteText
+  commentId: F:NuclearOption.MissionEditorScripts.ListItemWithButtons.remoteText
+  id: remoteText
+  parent: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  langs:
+  - csharp
+  - vb
+  name: remoteText
+  nameWithType: ListItemWithButtons.remoteText
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.remoteText
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [SerializeField]
+
+      protected TextMeshProUGUI remoteText
+    return:
+      type: TMPro.TextMeshProUGUI
+    content.vb: >-
+      <SerializeField>
+
+      Protected remoteText As TextMeshProUGUI
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake
+  commentId: M:NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake
+  id: Awake
+  parent: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: ListItemWithButtons.Awake()
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.Awake
+  overload: NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake*
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  commentId: M:NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  id: SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  parent: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  langs:
+  - csharp
+  - vb
+  name: SetValue(ItemWithButtonsWrapper)
+  nameWithType: ListItemWithButtons.SetValue(ItemWithButtonsWrapper)
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override sealed void SetValue(ItemWithButtonsWrapper value)
+    parameters:
+    - id: value
+      type: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    content.vb: Protected NotOverridable Overrides Sub SetValue(value As ItemWithButtonsWrapper)
+  overridden: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  overload: NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue*
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  commentId: M:NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  id: CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  parent: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  langs:
+  - csharp
+  - vb
+  name: CalculateHeight(ItemWithButtonsWrapper)
+  nameWithType: ListItemWithButtons.CalculateHeight(ItemWithButtonsWrapper)
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public override float CalculateHeight(ItemWithButtonsWrapper value)
+    parameters:
+    - id: value
+      type: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    return:
+      type: System.Single
+    content.vb: Public Overrides Function CalculateHeight(value As ItemWithButtonsWrapper) As Single
+  overridden: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  overload: NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight*
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.ListItemWithButtons.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.ListItemWithButtons
+  langs:
+  - csharp
+  - vb
+  name: ListItemWithButtons()
+  nameWithType: ListItemWithButtons.ListItemWithButtons()
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.ListItemWithButtons()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public ListItemWithButtons()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.ListItemWithButtons.#ctor*
+  nameWithType.vb: ListItemWithButtons.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.ListItemWithButtons.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}
+  commentId: T:JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}
+  parent: JamesFrowen.ScriptableVariables.UI
+  definition: JamesFrowen.ScriptableVariables.UI.ListItem`1
+  href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  name: ListItem<ItemWithButtonsWrapper>
+  nameWithType: ListItem<ItemWithButtonsWrapper>
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper>
+  nameWithType.vb: ListItem(Of ItemWithButtonsWrapper)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  name.vb: ListItem(Of ItemWithButtonsWrapper)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1
+    name: ListItem
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    name: ItemWithButtonsWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  - name: '>'
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1
+    name: ListItem
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    name: ItemWithButtonsWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem`1
+  commentId: T:JamesFrowen.ScriptableVariables.UI.ListItem`1
+  isExternal: true
+  name: ListItem<T>
+  nameWithType: ListItem<T>
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<T>
+  nameWithType.vb: ListItem(Of T)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of T)
+  name.vb: ListItem(Of T)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1
+    name: ListItem
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1
+    name: ListItem
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: JamesFrowen.ScriptableVariables.UI
+  commentId: N:JamesFrowen.ScriptableVariables.UI
+  isExternal: true
+  name: JamesFrowen.ScriptableVariables.UI
+  nameWithType: JamesFrowen.ScriptableVariables.UI
+  fullName: JamesFrowen.ScriptableVariables.UI
+  spec.csharp:
+  - uid: JamesFrowen
+    name: JamesFrowen
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables
+    name: ScriptableVariables
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: JamesFrowen
+    name: JamesFrowen
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables
+    name: ScriptableVariables
+    isExternal: true
+  - name: .
+  - uid: JamesFrowen.ScriptableVariables.UI
+    name: UI
+    isExternal: true
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: TMPro.TextMeshProUGUI
+  commentId: T:TMPro.TextMeshProUGUI
+  parent: TMPro
+  isExternal: true
+  name: TextMeshProUGUI
+  nameWithType: TextMeshProUGUI
+  fullName: TMPro.TextMeshProUGUI
+- uid: TMPro
+  commentId: N:TMPro
+  isExternal: true
+  name: TMPro
+  nameWithType: TMPro
+  fullName: TMPro
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.Awake
+  commentId: M:JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.Awake
+  parent: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}
+  definition: JamesFrowen.ScriptableVariables.UI.ListItem`1.Awake
+  name: Awake()
+  nameWithType: ListItem<ItemWithButtonsWrapper>.Awake()
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper>.Awake()
+  nameWithType.vb: ListItem(Of ItemWithButtonsWrapper).Awake()
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper).Awake()
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListItemWithButtons.html#NuclearOption_MissionEditorScripts_ListItemWithButtons_Awake
+  name: Awake
+  nameWithType: ListItemWithButtons.Awake
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.Awake
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.Awake
+  commentId: M:JamesFrowen.ScriptableVariables.UI.ListItem`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: ListItem<T>.Awake()
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<T>.Awake()
+  nameWithType.vb: ListItem(Of T).Awake()
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of T).Awake()
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  commentId: M:JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  parent: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}
+  definition: JamesFrowen.ScriptableVariables.UI.ListItem`1.SetValue(`0)
+  href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  name: SetValue(ItemWithButtonsWrapper)
+  nameWithType: ListItem<ItemWithButtonsWrapper>.SetValue(ItemWithButtonsWrapper)
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper>.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  nameWithType.vb: ListItem(Of ItemWithButtonsWrapper).SetValue(ItemWithButtonsWrapper)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper).SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+    name: SetValue
+    isExternal: true
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    name: ItemWithButtonsWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  - name: )
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.SetValue(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+    name: SetValue
+    isExternal: true
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    name: ItemWithButtonsWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListItemWithButtons.html#NuclearOption_MissionEditorScripts_ListItemWithButtons_SetValue_NuclearOption_MissionEditorScripts_ItemWithButtonsWrapper_
+  name: SetValue
+  nameWithType: ListItemWithButtons.SetValue
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.SetValue
+- uid: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+  commentId: T:NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  name: ItemWithButtonsWrapper
+  nameWithType: ItemWithButtonsWrapper
+  fullName: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.SetValue(`0)
+  commentId: M:JamesFrowen.ScriptableVariables.UI.ListItem`1.SetValue(`0)
+  isExternal: true
+  name: SetValue(T)
+  nameWithType: ListItem<T>.SetValue(T)
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<T>.SetValue(T)
+  nameWithType.vb: ListItem(Of T).SetValue(T)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of T).SetValue(T)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.SetValue(`0)
+    name: SetValue
+    isExternal: true
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.SetValue(`0)
+    name: SetValue
+    isExternal: true
+  - name: (
+  - name: T
+  - name: )
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  commentId: M:JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  parent: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}
+  definition: JamesFrowen.ScriptableVariables.UI.ListItem`1.CalculateHeight(`0)
+  href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  name: CalculateHeight(ItemWithButtonsWrapper)
+  nameWithType: ListItem<ItemWithButtonsWrapper>.CalculateHeight(ItemWithButtonsWrapper)
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper>.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  nameWithType.vb: ListItem(Of ItemWithButtonsWrapper).CalculateHeight(ItemWithButtonsWrapper)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper).CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+    name: CalculateHeight
+    isExternal: true
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    name: ItemWithButtonsWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  - name: )
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem{NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper}.CalculateHeight(NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper)
+    name: CalculateHeight
+    isExternal: true
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper
+    name: ItemWithButtonsWrapper
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.ItemWithButtonsWrapper.html
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListItemWithButtons.html#NuclearOption_MissionEditorScripts_ListItemWithButtons_CalculateHeight_NuclearOption_MissionEditorScripts_ItemWithButtonsWrapper_
+  name: CalculateHeight
+  nameWithType: ListItemWithButtons.CalculateHeight
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.CalculateHeight
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.CalculateHeight(`0)
+  commentId: M:JamesFrowen.ScriptableVariables.UI.ListItem`1.CalculateHeight(`0)
+  isExternal: true
+  name: CalculateHeight(T)
+  nameWithType: ListItem<T>.CalculateHeight(T)
+  fullName: JamesFrowen.ScriptableVariables.UI.ListItem<T>.CalculateHeight(T)
+  nameWithType.vb: ListItem(Of T).CalculateHeight(T)
+  fullName.vb: JamesFrowen.ScriptableVariables.UI.ListItem(Of T).CalculateHeight(T)
+  spec.csharp:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.CalculateHeight(`0)
+    name: CalculateHeight
+    isExternal: true
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: JamesFrowen.ScriptableVariables.UI.ListItem`1.CalculateHeight(`0)
+    name: CalculateHeight
+    isExternal: true
+  - name: (
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.ListItemWithButtons.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.ListItemWithButtons.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ListItemWithButtons.html#NuclearOption_MissionEditorScripts_ListItemWithButtons__ctor
+  name: ListItemWithButtons
+  nameWithType: ListItemWithButtons.ListItemWithButtons
+  fullName: NuclearOption.MissionEditorScripts.ListItemWithButtons.ListItemWithButtons
+  nameWithType.vb: ListItemWithButtons.New
+  fullName.vb: NuclearOption.MissionEditorScripts.ListItemWithButtons.New
+  name.vb: New

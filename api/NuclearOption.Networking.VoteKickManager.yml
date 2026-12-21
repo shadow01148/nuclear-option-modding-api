@@ -1,0 +1,1671 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.VoteKickManager
+  commentId: T:NuclearOption.Networking.VoteKickManager
+  id: VoteKickManager
+  parent: NuclearOption.Networking
+  children:
+  - NuclearOption.Networking.VoteKickManager.#ctor
+  - NuclearOption.Networking.VoteKickManager.Awake
+  - NuclearOption.Networking.VoteKickManager.CancelVote
+  - NuclearOption.Networking.VoteKickManager.CastVote(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  - NuclearOption.Networking.VoteKickManager.ClientConfig
+  - NuclearOption.Networking.VoteKickManager.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  - NuclearOption.Networking.VoteKickManager.ExecuteKick(Steamworks.CSteamID)
+  - NuclearOption.Networking.VoteKickManager.GetRpcCount
+  - NuclearOption.Networking.VoteKickManager.Network{ClientConfig}k__BackingField
+  - NuclearOption.Networking.VoteKickManager.Network{State}k__BackingField
+  - NuclearOption.Networking.VoteKickManager.OnVoteKickStateChanged
+  - NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer(NuclearOption.Networking.Player)
+  - NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer(NuclearOption.Networking.Player)
+  - NuclearOption.Networking.VoteKickManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  - NuclearOption.Networking.VoteKickManager.RequestVoteKick(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  - NuclearOption.Networking.VoteKickManager.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  - NuclearOption.Networking.VoteKickManager.ServerConfig
+  - NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  - NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  - NuclearOption.Networking.VoteKickManager.State
+  - NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  - NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  langs:
+  - csharp
+  - vb
+  name: VoteKickManager
+  nameWithType: VoteKickManager
+  fullName: NuclearOption.Networking.VoteKickManager
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: 'public class VoteKickManager : NetworkSceneSingleton<VoteKickManager>'
+    content.vb: Public Class VoteKickManager Inherits NetworkSceneSingleton(Of VoteKickManager)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Mirage.NetworkBehaviour
+  - NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Networking.VoteKickManager.OnVoteKickStateChanged
+  commentId: F:NuclearOption.Networking.VoteKickManager.OnVoteKickStateChanged
+  id: OnVoteKickStateChanged
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: OnVoteKickStateChanged
+  nameWithType: VoteKickManager.OnVoteKickStateChanged
+  fullName: NuclearOption.Networking.VoteKickManager.OnVoteKickStateChanged
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static readonly SafeEvent<VoteKickState> OnVoteKickStateChanged
+    return:
+      type: NuclearOption.SafeEvent{NuclearOption.Networking.VoteKickState}
+    content.vb: Public Shared ReadOnly OnVoteKickStateChanged As SafeEvent(Of VoteKickState)
+- uid: NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer(NuclearOption.Networking.Player)
+  commentId: M:NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer(NuclearOption.Networking.Player)
+  id: RegisterConnectedPlayer(NuclearOption.Networking.Player)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: RegisterConnectedPlayer(Player)
+  nameWithType: VoteKickManager.RegisterConnectedPlayer(Player)
+  fullName: NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer(NuclearOption.Networking.Player)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static void RegisterConnectedPlayer(Player player)
+    parameters:
+    - id: player
+      type: NuclearOption.Networking.Player
+    content.vb: Public Shared Sub RegisterConnectedPlayer(player As Player)
+  overload: NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer*
+- uid: NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer(NuclearOption.Networking.Player)
+  commentId: M:NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer(NuclearOption.Networking.Player)
+  id: RegisterDisconnectedPlayer(NuclearOption.Networking.Player)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: RegisterDisconnectedPlayer(Player)
+  nameWithType: VoteKickManager.RegisterDisconnectedPlayer(Player)
+  fullName: NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer(NuclearOption.Networking.Player)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static void RegisterDisconnectedPlayer(Player player)
+    parameters:
+    - id: player
+      type: NuclearOption.Networking.Player
+    content.vb: Public Shared Sub RegisterDisconnectedPlayer(player As Player)
+  overload: NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer*
+- uid: NuclearOption.Networking.VoteKickManager.Awake
+  commentId: M:NuclearOption.Networking.VoteKickManager.Awake
+  id: Awake
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: VoteKickManager.Awake()
+  fullName: NuclearOption.Networking.VoteKickManager.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.Awake
+  overload: NuclearOption.Networking.VoteKickManager.Awake*
+- uid: NuclearOption.Networking.VoteKickManager.RequestVoteKick(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.VoteKickManager.RequestVoteKick(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  id: RequestVoteKick(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: RequestVoteKick(CSteamID, INetworkPlayer)
+  nameWithType: VoteKickManager.RequestVoteKick(CSteamID, INetworkPlayer)
+  fullName: NuclearOption.Networking.VoteKickManager.RequestVoteKick(Steamworks.CSteamID, Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: >-
+      [ServerRpc(requireAuthority = false)]
+
+      [RateLimit(Refill = 1, MaxTokens = 5, Penalty = 1)]
+
+      public UniTask<VoteKickState?> RequestVoteKick(CSteamID targetID, INetworkPlayer sender = null)
+    parameters:
+    - id: targetID
+      type: Steamworks.CSteamID
+    - id: sender
+      type: Mirage.INetworkPlayer
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.VoteKickState}}
+    content.vb: >-
+      <ServerRpc(requireAuthority:=False)>
+
+      <RateLimit(Refill:=1, MaxTokens:=5, Penalty:=1)>
+
+      Public Function RequestVoteKick(targetID As CSteamID, sender As INetworkPlayer = Nothing) As UniTask(Of VoteKickState?)
+  overload: NuclearOption.Networking.VoteKickManager.RequestVoteKick*
+  attributes:
+  - type: Mirage.ServerRpcAttribute
+    ctor: Mirage.ServerRpcAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: requireAuthority
+      type: System.Boolean
+      value: false
+  - type: Mirage.RateLimitAttribute
+    ctor: Mirage.RateLimitAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: Refill
+      type: System.Int32
+      value: 1
+    - name: MaxTokens
+      type: System.Int32
+      value: 5
+    - name: Penalty
+      type: System.Int32
+      value: 1
+- uid: NuclearOption.Networking.VoteKickManager.CastVote(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.VoteKickManager.CastVote(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  id: CastVote(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: CastVote(CSteamID, bool, INetworkPlayer)
+  nameWithType: VoteKickManager.CastVote(CSteamID, bool, INetworkPlayer)
+  fullName: NuclearOption.Networking.VoteKickManager.CastVote(Steamworks.CSteamID, bool, Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: >-
+      [ServerRpc(requireAuthority = false)]
+
+      [RateLimit(Refill = 1, MaxTokens = 5, Penalty = 1)]
+
+      public void CastVote(CSteamID targetID, bool voteYes, INetworkPlayer sender = null)
+    parameters:
+    - id: targetID
+      type: Steamworks.CSteamID
+    - id: voteYes
+      type: System.Boolean
+    - id: sender
+      type: Mirage.INetworkPlayer
+    content.vb: >-
+      <ServerRpc(requireAuthority:=False)>
+
+      <RateLimit(Refill:=1, MaxTokens:=5, Penalty:=1)>
+
+      Public Sub CastVote(targetID As CSteamID, voteYes As Boolean, sender As INetworkPlayer = Nothing)
+  overload: NuclearOption.Networking.VoteKickManager.CastVote*
+  attributes:
+  - type: Mirage.ServerRpcAttribute
+    ctor: Mirage.ServerRpcAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: requireAuthority
+      type: System.Boolean
+      value: false
+  - type: Mirage.RateLimitAttribute
+    ctor: Mirage.RateLimitAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: Refill
+      type: System.Int32
+      value: 1
+    - name: MaxTokens
+      type: System.Int32
+      value: 5
+    - name: Penalty
+      type: System.Int32
+      value: 1
+  nameWithType.vb: VoteKickManager.CastVote(CSteamID, Boolean, INetworkPlayer)
+  fullName.vb: NuclearOption.Networking.VoteKickManager.CastVote(Steamworks.CSteamID, Boolean, Mirage.INetworkPlayer)
+  name.vb: CastVote(CSteamID, Boolean, INetworkPlayer)
+- uid: NuclearOption.Networking.VoteKickManager.CancelVote
+  commentId: M:NuclearOption.Networking.VoteKickManager.CancelVote
+  id: CancelVote
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: CancelVote()
+  nameWithType: VoteKickManager.CancelVote()
+  fullName: NuclearOption.Networking.VoteKickManager.CancelVote()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void CancelVote()
+    content.vb: Public Sub CancelVote()
+  overload: NuclearOption.Networking.VoteKickManager.CancelVote*
+- uid: NuclearOption.Networking.VoteKickManager.ExecuteKick(Steamworks.CSteamID)
+  commentId: M:NuclearOption.Networking.VoteKickManager.ExecuteKick(Steamworks.CSteamID)
+  id: ExecuteKick(Steamworks.CSteamID)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: ExecuteKick(CSteamID)
+  nameWithType: VoteKickManager.ExecuteKick(CSteamID)
+  fullName: NuclearOption.Networking.VoteKickManager.ExecuteKick(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void ExecuteKick(CSteamID id)
+    parameters:
+    - id: id
+      type: Steamworks.CSteamID
+    content.vb: Public Sub ExecuteKick(id As CSteamID)
+  overload: NuclearOption.Networking.VoteKickManager.ExecuteKick*
+- uid: NuclearOption.Networking.VoteKickManager.#ctor
+  commentId: M:NuclearOption.Networking.VoteKickManager.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: VoteKickManager()
+  nameWithType: VoteKickManager.VoteKickManager()
+  fullName: NuclearOption.Networking.VoteKickManager.VoteKickManager()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public VoteKickManager()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Networking.VoteKickManager.#ctor*
+  nameWithType.vb: VoteKickManager.New()
+  fullName.vb: NuclearOption.Networking.VoteKickManager.New()
+  name.vb: New()
+- uid: NuclearOption.Networking.VoteKickManager.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  commentId: M:NuclearOption.Networking.VoteKickManager.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  id: SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: SerializeSyncVars(NetworkWriter, bool)
+  nameWithType: VoteKickManager.SerializeSyncVars(NetworkWriter, bool)
+  fullName: NuclearOption.Networking.VoteKickManager.SerializeSyncVars(Mirage.Serialization.NetworkWriter, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: public override bool SerializeSyncVars(NetworkWriter writer, bool initialize)
+    parameters:
+    - id: writer
+      type: Mirage.Serialization.NetworkWriter
+    - id: initialize
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function SerializeSyncVars(writer As NetworkWriter, initialize As Boolean) As Boolean
+  overridden: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  overload: NuclearOption.Networking.VoteKickManager.SerializeSyncVars*
+  nameWithType.vb: VoteKickManager.SerializeSyncVars(NetworkWriter, Boolean)
+  fullName.vb: NuclearOption.Networking.VoteKickManager.SerializeSyncVars(Mirage.Serialization.NetworkWriter, Boolean)
+  name.vb: SerializeSyncVars(NetworkWriter, Boolean)
+- uid: NuclearOption.Networking.VoteKickManager.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  commentId: M:NuclearOption.Networking.VoteKickManager.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  id: DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: DeserializeSyncVars(NetworkReader, bool)
+  nameWithType: VoteKickManager.DeserializeSyncVars(NetworkReader, bool)
+  fullName: NuclearOption.Networking.VoteKickManager.DeserializeSyncVars(Mirage.Serialization.NetworkReader, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: public override void DeserializeSyncVars(NetworkReader reader, bool initialState)
+    parameters:
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: initialState
+      type: System.Boolean
+    content.vb: Public Overrides Sub DeserializeSyncVars(reader As NetworkReader, initialState As Boolean)
+  overridden: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  overload: NuclearOption.Networking.VoteKickManager.DeserializeSyncVars*
+  nameWithType.vb: VoteKickManager.DeserializeSyncVars(NetworkReader, Boolean)
+  fullName.vb: NuclearOption.Networking.VoteKickManager.DeserializeSyncVars(Mirage.Serialization.NetworkReader, Boolean)
+  name.vb: DeserializeSyncVars(NetworkReader, Boolean)
+- uid: NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  id: UserCode_RequestVoteKick_1855498883(Steamworks.CSteamID,Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: UserCode_RequestVoteKick_1855498883(CSteamID, INetworkPlayer)
+  nameWithType: VoteKickManager.UserCode_RequestVoteKick_1855498883(CSteamID, INetworkPlayer)
+  fullName: NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883(Steamworks.CSteamID, Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public UniTask<VoteKickState?> UserCode_RequestVoteKick_1855498883(CSteamID targetID, INetworkPlayer sender)
+    parameters:
+    - id: targetID
+      type: Steamworks.CSteamID
+    - id: sender
+      type: Mirage.INetworkPlayer
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.VoteKickState}}
+    content.vb: Public Function UserCode_RequestVoteKick_1855498883(targetID As CSteamID, sender As INetworkPlayer) As UniTask(Of VoteKickState?)
+  overload: NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883*
+- uid: NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  commentId: M:NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  id: Skeleton_RequestVoteKick_1855498883(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: Skeleton_RequestVoteKick_1855498883(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  nameWithType: VoteKickManager.Skeleton_RequestVoteKick_1855498883(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  fullName: NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: protected static UniTask<VoteKickState?> Skeleton_RequestVoteKick_1855498883(NetworkBehaviour behaviour, NetworkReader reader, INetworkPlayer senderConnection, int replyId)
+    parameters:
+    - id: behaviour
+      type: Mirage.NetworkBehaviour
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: senderConnection
+      type: Mirage.INetworkPlayer
+    - id: replyId
+      type: System.Int32
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.VoteKickState}}
+    content.vb: Protected Shared Function Skeleton_RequestVoteKick_1855498883(behaviour As NetworkBehaviour, reader As NetworkReader, senderConnection As INetworkPlayer, replyId As Integer) As UniTask(Of VoteKickState?)
+  overload: NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883*
+  nameWithType.vb: VoteKickManager.Skeleton_RequestVoteKick_1855498883(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+  fullName.vb: NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, Integer)
+  name.vb: Skeleton_RequestVoteKick_1855498883(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+- uid: NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  id: UserCode_CastVote_2104259060(Steamworks.CSteamID,System.Boolean,Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: UserCode_CastVote_2104259060(CSteamID, bool, INetworkPlayer)
+  nameWithType: VoteKickManager.UserCode_CastVote_2104259060(CSteamID, bool, INetworkPlayer)
+  fullName: NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060(Steamworks.CSteamID, bool, Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void UserCode_CastVote_2104259060(CSteamID targetID, bool voteYes, INetworkPlayer sender)
+    parameters:
+    - id: targetID
+      type: Steamworks.CSteamID
+    - id: voteYes
+      type: System.Boolean
+    - id: sender
+      type: Mirage.INetworkPlayer
+    content.vb: Public Sub UserCode_CastVote_2104259060(targetID As CSteamID, voteYes As Boolean, sender As INetworkPlayer)
+  overload: NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060*
+  nameWithType.vb: VoteKickManager.UserCode_CastVote_2104259060(CSteamID, Boolean, INetworkPlayer)
+  fullName.vb: NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060(Steamworks.CSteamID, Boolean, Mirage.INetworkPlayer)
+  name.vb: UserCode_CastVote_2104259060(CSteamID, Boolean, INetworkPlayer)
+- uid: NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  commentId: M:NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  id: Skeleton_CastVote_2104259060(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: Skeleton_CastVote_2104259060(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  nameWithType: VoteKickManager.Skeleton_CastVote_2104259060(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  fullName: NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: protected static void Skeleton_CastVote_2104259060(NetworkBehaviour behaviour, NetworkReader reader, INetworkPlayer senderConnection, int replyId)
+    parameters:
+    - id: behaviour
+      type: Mirage.NetworkBehaviour
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: senderConnection
+      type: Mirage.INetworkPlayer
+    - id: replyId
+      type: System.Int32
+    content.vb: Protected Shared Sub Skeleton_CastVote_2104259060(behaviour As NetworkBehaviour, reader As NetworkReader, senderConnection As INetworkPlayer, replyId As Integer)
+  overload: NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060*
+  nameWithType.vb: VoteKickManager.Skeleton_CastVote_2104259060(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+  fullName.vb: NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, Integer)
+  name.vb: Skeleton_CastVote_2104259060(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+- uid: NuclearOption.Networking.VoteKickManager.GetRpcCount
+  commentId: M:NuclearOption.Networking.VoteKickManager.GetRpcCount
+  id: GetRpcCount
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: GetRpcCount()
+  nameWithType: VoteKickManager.GetRpcCount()
+  fullName: NuclearOption.Networking.VoteKickManager.GetRpcCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: protected override int GetRpcCount()
+    return:
+      type: System.Int32
+    content.vb: Protected Overrides Function GetRpcCount() As Integer
+  overridden: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.GetRpcCount
+  overload: NuclearOption.Networking.VoteKickManager.GetRpcCount*
+- uid: NuclearOption.Networking.VoteKickManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  commentId: M:NuclearOption.Networking.VoteKickManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  id: RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: RegisterRpc(RemoteCallCollection)
+  nameWithType: VoteKickManager.RegisterRpc(RemoteCallCollection)
+  fullName: NuclearOption.Networking.VoteKickManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: public override void RegisterRpc(RemoteCallCollection collection)
+    parameters:
+    - id: collection
+      type: Mirage.RemoteCalls.RemoteCallCollection
+    content.vb: Public Overrides Sub RegisterRpc(collection As RemoteCallCollection)
+  overridden: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  overload: NuclearOption.Networking.VoteKickManager.RegisterRpc*
+- uid: NuclearOption.Networking.VoteKickManager.ServerConfig
+  commentId: P:NuclearOption.Networking.VoteKickManager.ServerConfig
+  id: ServerConfig
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: ServerConfig
+  nameWithType: VoteKickManager.ServerConfig
+  fullName: NuclearOption.Networking.VoteKickManager.ServerConfig
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public VoteKickConfig ServerConfig { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Networking.VoteKickConfig
+    content.vb: Public ReadOnly Property ServerConfig As VoteKickConfig
+  overload: NuclearOption.Networking.VoteKickManager.ServerConfig*
+- uid: NuclearOption.Networking.VoteKickManager.ClientConfig
+  commentId: P:NuclearOption.Networking.VoteKickManager.ClientConfig
+  id: ClientConfig
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: ClientConfig
+  nameWithType: VoteKickManager.ClientConfig
+  fullName: NuclearOption.Networking.VoteKickManager.ClientConfig
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public VoteKickConfig.ClientConfig ClientConfig { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Networking.VoteKickConfig.ClientConfig
+    content.vb: Public ReadOnly Property ClientConfig As VoteKickConfig.ClientConfig
+  overload: NuclearOption.Networking.VoteKickManager.ClientConfig*
+- uid: NuclearOption.Networking.VoteKickManager.State
+  commentId: P:NuclearOption.Networking.VoteKickManager.State
+  id: State
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: State
+  nameWithType: VoteKickManager.State
+  fullName: NuclearOption.Networking.VoteKickManager.State
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public VoteKickState State { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Networking.VoteKickState
+    content.vb: Public ReadOnly Property State As VoteKickState
+  overload: NuclearOption.Networking.VoteKickManager.State*
+- uid: NuclearOption.Networking.VoteKickManager.Network{ClientConfig}k__BackingField
+  commentId: P:NuclearOption.Networking.VoteKickManager.Network{ClientConfig}k__BackingField
+  id: Network{ClientConfig}k__BackingField
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: Network<ClientConfig>k__BackingField
+  nameWithType: VoteKickManager.Network<ClientConfig>k__BackingField
+  fullName: NuclearOption.Networking.VoteKickManager.Network<ClientConfig>k__BackingField
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public VoteKickConfig.ClientConfig Network<ClientConfig>k__BackingField { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.Networking.VoteKickConfig.ClientConfig
+    content.vb: Public Property Network<ClientConfig>k__BackingField As VoteKickConfig.ClientConfig
+  overload: NuclearOption.Networking.VoteKickManager.Network{ClientConfig}k__BackingField*
+- uid: NuclearOption.Networking.VoteKickManager.Network{State}k__BackingField
+  commentId: P:NuclearOption.Networking.VoteKickManager.Network{State}k__BackingField
+  id: Network{State}k__BackingField
+  parent: NuclearOption.Networking.VoteKickManager
+  langs:
+  - csharp
+  - vb
+  name: Network<State>k__BackingField
+  nameWithType: VoteKickManager.Network<State>k__BackingField
+  fullName: NuclearOption.Networking.VoteKickManager.Network<State>k__BackingField
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public VoteKickState Network<State>k__BackingField { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.Networking.VoteKickState
+    content.vb: Public Property Network<State>k__BackingField As VoteKickState
+  overload: NuclearOption.Networking.VoteKickManager.Network{State}k__BackingField*
+references:
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Mirage.NetworkBehaviour
+  commentId: T:Mirage.NetworkBehaviour
+  parent: Mirage
+  isExternal: true
+  name: NetworkBehaviour
+  nameWithType: NetworkBehaviour
+  fullName: Mirage.NetworkBehaviour
+- uid: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}
+  commentId: T:NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}
+  definition: NetworkSceneSingleton`1
+  href: NuclearOption.Networking.VoteKickManager.html
+  name: NetworkSceneSingleton<VoteKickManager>
+  nameWithType: NetworkSceneSingleton<VoteKickManager>
+  fullName: NetworkSceneSingleton<NuclearOption.Networking.VoteKickManager>
+  nameWithType.vb: NetworkSceneSingleton(Of VoteKickManager)
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Networking.VoteKickManager)
+  name.vb: NetworkSceneSingleton(Of VoteKickManager)
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Networking.VoteKickManager
+    name: VoteKickManager
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickManager.html
+  - name: '>'
+  spec.vb:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.VoteKickManager
+    name: VoteKickManager
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickManager.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NetworkSceneSingleton`1
+  commentId: T:NetworkSceneSingleton`1
+  isExternal: true
+  name: NetworkSceneSingleton<T>
+  nameWithType: NetworkSceneSingleton<T>
+  fullName: NetworkSceneSingleton<T>
+  nameWithType.vb: NetworkSceneSingleton(Of T)
+  fullName.vb: NetworkSceneSingleton(Of T)
+  name.vb: NetworkSceneSingleton(Of T)
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.SafeEvent{NuclearOption.Networking.VoteKickState}
+  commentId: T:NuclearOption.SafeEvent{NuclearOption.Networking.VoteKickState}
+  parent: NuclearOption
+  definition: NuclearOption.SafeEvent`1
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<VoteKickState>
+  nameWithType: SafeEvent<VoteKickState>
+  fullName: NuclearOption.SafeEvent<NuclearOption.Networking.VoteKickState>
+  nameWithType.vb: SafeEvent(Of VoteKickState)
+  fullName.vb: NuclearOption.SafeEvent(Of NuclearOption.Networking.VoteKickState)
+  name.vb: SafeEvent(Of VoteKickState)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - uid: NuclearOption.Networking.VoteKickState
+    name: VoteKickState
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickState.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.VoteKickState
+    name: VoteKickState
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickState.html
+  - name: )
+- uid: NuclearOption.SafeEvent`1
+  commentId: T:NuclearOption.SafeEvent`1
+  isExternal: true
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<T>
+  nameWithType: SafeEvent<T>
+  fullName: NuclearOption.SafeEvent<T>
+  nameWithType.vb: SafeEvent(Of T)
+  fullName.vb: NuclearOption.SafeEvent(Of T)
+  name.vb: SafeEvent(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_RegisterConnectedPlayer_NuclearOption_Networking_Player_
+  name: RegisterConnectedPlayer
+  nameWithType: VoteKickManager.RegisterConnectedPlayer
+  fullName: NuclearOption.Networking.VoteKickManager.RegisterConnectedPlayer
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_RegisterDisconnectedPlayer_NuclearOption_Networking_Player_
+  name: RegisterDisconnectedPlayer
+  nameWithType: VoteKickManager.RegisterDisconnectedPlayer
+  fullName: NuclearOption.Networking.VoteKickManager.RegisterDisconnectedPlayer
+- uid: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.Awake
+  commentId: M:NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.Awake
+  parent: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}
+  definition: NetworkSceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: NetworkSceneSingleton<VoteKickManager>.Awake()
+  fullName: NetworkSceneSingleton<NuclearOption.Networking.VoteKickManager>.Awake()
+  nameWithType.vb: NetworkSceneSingleton(Of VoteKickManager).Awake()
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Networking.VoteKickManager).Awake()
+  spec.csharp:
+  - uid: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Networking.VoteKickManager.Awake*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.Awake
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_Awake
+  name: Awake
+  nameWithType: VoteKickManager.Awake
+  fullName: NuclearOption.Networking.VoteKickManager.Awake
+- uid: NetworkSceneSingleton`1.Awake
+  commentId: M:NetworkSceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: NetworkSceneSingleton<T>.Awake()
+  fullName: NetworkSceneSingleton<T>.Awake()
+  nameWithType.vb: NetworkSceneSingleton(Of T).Awake()
+  fullName.vb: NetworkSceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Networking.VoteKickManager.RequestVoteKick*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.RequestVoteKick
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_RequestVoteKick_Steamworks_CSteamID_Mirage_INetworkPlayer_
+  name: RequestVoteKick
+  nameWithType: VoteKickManager.RequestVoteKick
+  fullName: NuclearOption.Networking.VoteKickManager.RequestVoteKick
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: Mirage.INetworkPlayer
+  commentId: T:Mirage.INetworkPlayer
+  parent: Mirage
+  isExternal: true
+  name: INetworkPlayer
+  nameWithType: INetworkPlayer
+  fullName: Mirage.INetworkPlayer
+- uid: Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.VoteKickState}}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.VoteKickState}}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  href: NuclearOption.Networking.VoteKickState.html
+  name: UniTask<VoteKickState?>
+  nameWithType: UniTask<VoteKickState?>
+  fullName: Cysharp.Threading.Tasks.UniTask<NuclearOption.Networking.VoteKickState?>
+  nameWithType.vb: UniTask(Of VoteKickState?)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of NuclearOption.Networking.VoteKickState?)
+  name.vb: UniTask(Of VoteKickState?)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Networking.VoteKickState
+    name: VoteKickState
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickState.html
+  - name: '?'
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.VoteKickState
+    name: VoteKickState
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickState.html
+  - name: '?'
+  - name: )
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.Networking.VoteKickManager.CastVote*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.CastVote
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_CastVote_Steamworks_CSteamID_System_Boolean_Mirage_INetworkPlayer_
+  name: CastVote
+  nameWithType: VoteKickManager.CastVote
+  fullName: NuclearOption.Networking.VoteKickManager.CastVote
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Networking.VoteKickManager.CancelVote*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.CancelVote
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_CancelVote
+  name: CancelVote
+  nameWithType: VoteKickManager.CancelVote
+  fullName: NuclearOption.Networking.VoteKickManager.CancelVote
+- uid: NuclearOption.Networking.VoteKickManager.ExecuteKick*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.ExecuteKick
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_ExecuteKick_Steamworks_CSteamID_
+  name: ExecuteKick
+  nameWithType: VoteKickManager.ExecuteKick
+  fullName: NuclearOption.Networking.VoteKickManager.ExecuteKick
+- uid: NuclearOption.Networking.VoteKickManager.#ctor*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager__ctor
+  name: VoteKickManager
+  nameWithType: VoteKickManager.VoteKickManager
+  fullName: NuclearOption.Networking.VoteKickManager.VoteKickManager
+  nameWithType.vb: VoteKickManager.New
+  fullName.vb: NuclearOption.Networking.VoteKickManager.New
+  name.vb: New
+- uid: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  commentId: M:Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: SerializeSyncVars(NetworkWriter, bool)
+  nameWithType: NetworkBehaviour.SerializeSyncVars(NetworkWriter, bool)
+  fullName: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter, bool)
+  nameWithType.vb: NetworkBehaviour.SerializeSyncVars(NetworkWriter, Boolean)
+  fullName.vb: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter, Boolean)
+  name.vb: SerializeSyncVars(NetworkWriter, Boolean)
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+    name: SerializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkWriter
+    name: NetworkWriter
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.SerializeSyncVars(Mirage.Serialization.NetworkWriter,System.Boolean)
+    name: SerializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkWriter
+    name: NetworkWriter
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Networking.VoteKickManager.SerializeSyncVars*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.SerializeSyncVars
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_SerializeSyncVars_Mirage_Serialization_NetworkWriter_System_Boolean_
+  name: SerializeSyncVars
+  nameWithType: VoteKickManager.SerializeSyncVars
+  fullName: NuclearOption.Networking.VoteKickManager.SerializeSyncVars
+- uid: Mirage.Serialization.NetworkWriter
+  commentId: T:Mirage.Serialization.NetworkWriter
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkWriter
+  nameWithType: NetworkWriter
+  fullName: Mirage.Serialization.NetworkWriter
+- uid: Mirage.Serialization
+  commentId: N:Mirage.Serialization
+  isExternal: true
+  name: Mirage.Serialization
+  nameWithType: Mirage.Serialization
+  fullName: Mirage.Serialization
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+- uid: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  commentId: M:Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: DeserializeSyncVars(NetworkReader, bool)
+  nameWithType: NetworkBehaviour.DeserializeSyncVars(NetworkReader, bool)
+  fullName: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader, bool)
+  nameWithType.vb: NetworkBehaviour.DeserializeSyncVars(NetworkReader, Boolean)
+  fullName.vb: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader, Boolean)
+  name.vb: DeserializeSyncVars(NetworkReader, Boolean)
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+    name: DeserializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkReader
+    name: NetworkReader
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.DeserializeSyncVars(Mirage.Serialization.NetworkReader,System.Boolean)
+    name: DeserializeSyncVars
+    isExternal: true
+  - name: (
+  - uid: Mirage.Serialization.NetworkReader
+    name: NetworkReader
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Networking.VoteKickManager.DeserializeSyncVars*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.DeserializeSyncVars
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_DeserializeSyncVars_Mirage_Serialization_NetworkReader_System_Boolean_
+  name: DeserializeSyncVars
+  nameWithType: VoteKickManager.DeserializeSyncVars
+  fullName: NuclearOption.Networking.VoteKickManager.DeserializeSyncVars
+- uid: Mirage.Serialization.NetworkReader
+  commentId: T:Mirage.Serialization.NetworkReader
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkReader
+  nameWithType: NetworkReader
+  fullName: Mirage.Serialization.NetworkReader
+- uid: NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_UserCode_RequestVoteKick_1855498883_Steamworks_CSteamID_Mirage_INetworkPlayer_
+  name: UserCode_RequestVoteKick_1855498883
+  nameWithType: VoteKickManager.UserCode_RequestVoteKick_1855498883
+  fullName: NuclearOption.Networking.VoteKickManager.UserCode_RequestVoteKick_1855498883
+- uid: NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_Skeleton_RequestVoteKick_1855498883_Mirage_NetworkBehaviour_Mirage_Serialization_NetworkReader_Mirage_INetworkPlayer_System_Int32_
+  name: Skeleton_RequestVoteKick_1855498883
+  nameWithType: VoteKickManager.Skeleton_RequestVoteKick_1855498883
+  fullName: NuclearOption.Networking.VoteKickManager.Skeleton_RequestVoteKick_1855498883
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_UserCode_CastVote_2104259060_Steamworks_CSteamID_System_Boolean_Mirage_INetworkPlayer_
+  name: UserCode_CastVote_2104259060
+  nameWithType: VoteKickManager.UserCode_CastVote_2104259060
+  fullName: NuclearOption.Networking.VoteKickManager.UserCode_CastVote_2104259060
+- uid: NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_Skeleton_CastVote_2104259060_Mirage_NetworkBehaviour_Mirage_Serialization_NetworkReader_Mirage_INetworkPlayer_System_Int32_
+  name: Skeleton_CastVote_2104259060
+  nameWithType: VoteKickManager.Skeleton_CastVote_2104259060
+  fullName: NuclearOption.Networking.VoteKickManager.Skeleton_CastVote_2104259060
+- uid: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.GetRpcCount
+  commentId: M:NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.GetRpcCount
+  parent: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}
+  definition: NetworkSceneSingleton`1.GetRpcCount
+  name: GetRpcCount()
+  nameWithType: NetworkSceneSingleton<VoteKickManager>.GetRpcCount()
+  fullName: NetworkSceneSingleton<NuclearOption.Networking.VoteKickManager>.GetRpcCount()
+  nameWithType.vb: NetworkSceneSingleton(Of VoteKickManager).GetRpcCount()
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Networking.VoteKickManager).GetRpcCount()
+  spec.csharp:
+  - uid: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton{NuclearOption.Networking.VoteKickManager}.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Networking.VoteKickManager.GetRpcCount*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.GetRpcCount
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_GetRpcCount
+  name: GetRpcCount
+  nameWithType: VoteKickManager.GetRpcCount
+  fullName: NuclearOption.Networking.VoteKickManager.GetRpcCount
+- uid: NetworkSceneSingleton`1.GetRpcCount
+  commentId: M:NetworkSceneSingleton`1.GetRpcCount
+  isExternal: true
+  name: GetRpcCount()
+  nameWithType: NetworkSceneSingleton<T>.GetRpcCount()
+  fullName: NetworkSceneSingleton<T>.GetRpcCount()
+  nameWithType.vb: NetworkSceneSingleton(Of T).GetRpcCount()
+  fullName.vb: NetworkSceneSingleton(Of T).GetRpcCount()
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton`1.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+- uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  commentId: M:Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: RegisterRpc(RemoteCallCollection)
+  nameWithType: NetworkBehaviour.RegisterRpc(RemoteCallCollection)
+  fullName: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+    name: RegisterRpc
+    isExternal: true
+  - name: (
+  - uid: Mirage.RemoteCalls.RemoteCallCollection
+    name: RemoteCallCollection
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+    name: RegisterRpc
+    isExternal: true
+  - name: (
+  - uid: Mirage.RemoteCalls.RemoteCallCollection
+    name: RemoteCallCollection
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Networking.VoteKickManager.RegisterRpc*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.RegisterRpc
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_RegisterRpc_Mirage_RemoteCalls_RemoteCallCollection_
+  name: RegisterRpc
+  nameWithType: VoteKickManager.RegisterRpc
+  fullName: NuclearOption.Networking.VoteKickManager.RegisterRpc
+- uid: Mirage.RemoteCalls.RemoteCallCollection
+  commentId: T:Mirage.RemoteCalls.RemoteCallCollection
+  parent: Mirage.RemoteCalls
+  isExternal: true
+  name: RemoteCallCollection
+  nameWithType: RemoteCallCollection
+  fullName: Mirage.RemoteCalls.RemoteCallCollection
+- uid: Mirage.RemoteCalls
+  commentId: N:Mirage.RemoteCalls
+  isExternal: true
+  name: Mirage.RemoteCalls
+  nameWithType: Mirage.RemoteCalls
+  fullName: Mirage.RemoteCalls
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.RemoteCalls
+    name: RemoteCalls
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.RemoteCalls
+    name: RemoteCalls
+    isExternal: true
+- uid: NuclearOption.Networking.VoteKickManager.ServerConfig*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.ServerConfig
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_ServerConfig
+  name: ServerConfig
+  nameWithType: VoteKickManager.ServerConfig
+  fullName: NuclearOption.Networking.VoteKickManager.ServerConfig
+- uid: NuclearOption.Networking.VoteKickConfig
+  commentId: T:NuclearOption.Networking.VoteKickConfig
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickConfig.html
+  name: VoteKickConfig
+  nameWithType: VoteKickConfig
+  fullName: NuclearOption.Networking.VoteKickConfig
+- uid: NuclearOption.Networking.VoteKickManager.ClientConfig*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.ClientConfig
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_ClientConfig
+  name: ClientConfig
+  nameWithType: VoteKickManager.ClientConfig
+  fullName: NuclearOption.Networking.VoteKickManager.ClientConfig
+- uid: NuclearOption.Networking.VoteKickConfig.ClientConfig
+  commentId: T:NuclearOption.Networking.VoteKickConfig.ClientConfig
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickConfig.html
+  name: VoteKickConfig.ClientConfig
+  nameWithType: VoteKickConfig.ClientConfig
+  fullName: NuclearOption.Networking.VoteKickConfig.ClientConfig
+  spec.csharp:
+  - uid: NuclearOption.Networking.VoteKickConfig
+    name: VoteKickConfig
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickConfig.html
+  - name: .
+  - uid: NuclearOption.Networking.VoteKickConfig.ClientConfig
+    name: ClientConfig
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickConfig.ClientConfig.html
+  spec.vb:
+  - uid: NuclearOption.Networking.VoteKickConfig
+    name: VoteKickConfig
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickConfig.html
+  - name: .
+  - uid: NuclearOption.Networking.VoteKickConfig.ClientConfig
+    name: ClientConfig
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickConfig.ClientConfig.html
+- uid: NuclearOption.Networking.VoteKickManager.State*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.State
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_State
+  name: State
+  nameWithType: VoteKickManager.State
+  fullName: NuclearOption.Networking.VoteKickManager.State
+- uid: NuclearOption.Networking.VoteKickState
+  commentId: T:NuclearOption.Networking.VoteKickState
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickState.html
+  name: VoteKickState
+  nameWithType: VoteKickState
+  fullName: NuclearOption.Networking.VoteKickState
+- uid: NuclearOption.Networking.VoteKickManager.Network{ClientConfig}k__BackingField*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.Network{ClientConfig}k__BackingField
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_Network_ClientConfig_k__BackingField
+  name: Network<ClientConfig>k__BackingField
+  nameWithType: VoteKickManager.Network<ClientConfig>k__BackingField
+  fullName: NuclearOption.Networking.VoteKickManager.Network<ClientConfig>k__BackingField
+- uid: NuclearOption.Networking.VoteKickManager.Network{State}k__BackingField*
+  commentId: Overload:NuclearOption.Networking.VoteKickManager.Network{State}k__BackingField
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickManager.html#NuclearOption_Networking_VoteKickManager_Network_State_k__BackingField
+  name: Network<State>k__BackingField
+  nameWithType: VoteKickManager.Network<State>k__BackingField
+  fullName: NuclearOption.Networking.VoteKickManager.Network<State>k__BackingField

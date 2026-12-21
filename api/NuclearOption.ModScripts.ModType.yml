@@ -1,0 +1,584 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModScripts.ModType
+  commentId: T:NuclearOption.ModScripts.ModType
+  id: ModType
+  parent: NuclearOption.ModScripts
+  children:
+  - NuclearOption.ModScripts.ModType.#ctor(NuclearOption.Workshop.SubscribedItemType,System.String)
+  - NuclearOption.ModScripts.ModType.GetRootFolder
+  - NuclearOption.ModScripts.ModType.GetUploadFiles(System.Collections.Generic.List{System.String},NuclearOption.ModScripts.WorkshopUploadItem)
+  - NuclearOption.ModScripts.ModType.ItemType
+  - NuclearOption.ModScripts.ModType.ListItems
+  - NuclearOption.ModScripts.ModType.Name
+  - NuclearOption.ModScripts.ModType.PopulateItemDropdown(TMPro.TMP_Dropdown)
+  - NuclearOption.ModScripts.ModType.ReadWorkshopId(System.String)
+  - NuclearOption.ModScripts.ModType.TryGetItem(System.String,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  - NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@)
+  - NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  langs:
+  - csharp
+  - vb
+  name: ModType
+  nameWithType: ModType
+  fullName: NuclearOption.ModScripts.ModType
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public abstract class ModType
+    content.vb: Public MustInherit Class ModType
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - NuclearOption.ModScripts.Impl.AircraftLiveryMod
+  - NuclearOption.ModScripts.Impl.MissionMod
+- uid: NuclearOption.ModScripts.ModType.ItemType
+  commentId: F:NuclearOption.ModScripts.ModType.ItemType
+  id: ItemType
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: ItemType
+  nameWithType: ModType.ItemType
+  fullName: NuclearOption.ModScripts.ModType.ItemType
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public readonly SubscribedItemType ItemType
+    return:
+      type: NuclearOption.Workshop.SubscribedItemType
+    content.vb: Public ReadOnly ItemType As SubscribedItemType
+- uid: NuclearOption.ModScripts.ModType.Name
+  commentId: F:NuclearOption.ModScripts.ModType.Name
+  id: Name
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: ModType.Name
+  fullName: NuclearOption.ModScripts.ModType.Name
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public readonly string Name
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Name As String
+- uid: NuclearOption.ModScripts.ModType.#ctor(NuclearOption.Workshop.SubscribedItemType,System.String)
+  commentId: M:NuclearOption.ModScripts.ModType.#ctor(NuclearOption.Workshop.SubscribedItemType,System.String)
+  id: '#ctor(NuclearOption.Workshop.SubscribedItemType,System.String)'
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: ModType(SubscribedItemType, string)
+  nameWithType: ModType.ModType(SubscribedItemType, string)
+  fullName: NuclearOption.ModScripts.ModType.ModType(NuclearOption.Workshop.SubscribedItemType, string)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public ModType(SubscribedItemType itemType, string name)
+    parameters:
+    - id: itemType
+      type: NuclearOption.Workshop.SubscribedItemType
+    - id: name
+      type: System.String
+    content.vb: Public Sub New(itemType As SubscribedItemType, name As String)
+  overload: NuclearOption.ModScripts.ModType.#ctor*
+  nameWithType.vb: ModType.New(SubscribedItemType, String)
+  fullName.vb: NuclearOption.ModScripts.ModType.New(NuclearOption.Workshop.SubscribedItemType, String)
+  name.vb: New(SubscribedItemType, String)
+- uid: NuclearOption.ModScripts.ModType.PopulateItemDropdown(TMPro.TMP_Dropdown)
+  commentId: M:NuclearOption.ModScripts.ModType.PopulateItemDropdown(TMPro.TMP_Dropdown)
+  id: PopulateItemDropdown(TMPro.TMP_Dropdown)
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: PopulateItemDropdown(TMP_Dropdown)
+  nameWithType: ModType.PopulateItemDropdown(TMP_Dropdown)
+  fullName: NuclearOption.ModScripts.ModType.PopulateItemDropdown(TMPro.TMP_Dropdown)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public void PopulateItemDropdown(TMP_Dropdown dropdown)
+    parameters:
+    - id: dropdown
+      type: TMPro.TMP_Dropdown
+    content.vb: Public Sub PopulateItemDropdown(dropdown As TMP_Dropdown)
+  overload: NuclearOption.ModScripts.ModType.PopulateItemDropdown*
+- uid: NuclearOption.ModScripts.ModType.ListItems
+  commentId: M:NuclearOption.ModScripts.ModType.ListItems
+  id: ListItems
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: ListItems()
+  nameWithType: ModType.ListItems()
+  fullName: NuclearOption.ModScripts.ModType.ListItems()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public abstract List<string> ListItems()
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public MustOverride Function ListItems() As List(Of String)
+  overload: NuclearOption.ModScripts.ModType.ListItems*
+- uid: NuclearOption.ModScripts.ModType.TryGetItem(System.String,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  commentId: M:NuclearOption.ModScripts.ModType.TryGetItem(System.String,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  id: TryGetItem(System.String,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: TryGetItem(string, out WorkshopUploadItem, out string)
+  nameWithType: ModType.TryGetItem(string, out WorkshopUploadItem, out string)
+  fullName: NuclearOption.ModScripts.ModType.TryGetItem(string, out NuclearOption.ModScripts.WorkshopUploadItem, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public abstract bool TryGetItem(string itemName, out WorkshopUploadItem item, out string error)
+    parameters:
+    - id: itemName
+      type: System.String
+    - id: item
+      type: NuclearOption.ModScripts.WorkshopUploadItem
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public MustOverride Function TryGetItem(itemName As String, item As WorkshopUploadItem, [error] As String) As Boolean
+  overload: NuclearOption.ModScripts.ModType.TryGetItem*
+  nameWithType.vb: ModType.TryGetItem(String, WorkshopUploadItem, String)
+  fullName.vb: NuclearOption.ModScripts.ModType.TryGetItem(String, NuclearOption.ModScripts.WorkshopUploadItem, String)
+  name.vb: TryGetItem(String, WorkshopUploadItem, String)
+- uid: NuclearOption.ModScripts.ModType.GetUploadFiles(System.Collections.Generic.List{System.String},NuclearOption.ModScripts.WorkshopUploadItem)
+  commentId: M:NuclearOption.ModScripts.ModType.GetUploadFiles(System.Collections.Generic.List{System.String},NuclearOption.ModScripts.WorkshopUploadItem)
+  id: GetUploadFiles(System.Collections.Generic.List{System.String},NuclearOption.ModScripts.WorkshopUploadItem)
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: GetUploadFiles(List<string>, WorkshopUploadItem)
+  nameWithType: ModType.GetUploadFiles(List<string>, WorkshopUploadItem)
+  fullName: NuclearOption.ModScripts.ModType.GetUploadFiles(System.Collections.Generic.List<string>, NuclearOption.ModScripts.WorkshopUploadItem)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public abstract void GetUploadFiles(List<string> outList, WorkshopUploadItem item)
+    parameters:
+    - id: outList
+      type: System.Collections.Generic.List{System.String}
+    - id: item
+      type: NuclearOption.ModScripts.WorkshopUploadItem
+    content.vb: Public MustOverride Sub GetUploadFiles(outList As List(Of String), item As WorkshopUploadItem)
+  overload: NuclearOption.ModScripts.ModType.GetUploadFiles*
+  nameWithType.vb: ModType.GetUploadFiles(List(Of String), WorkshopUploadItem)
+  fullName.vb: NuclearOption.ModScripts.ModType.GetUploadFiles(System.Collections.Generic.List(Of String), NuclearOption.ModScripts.WorkshopUploadItem)
+  name.vb: GetUploadFiles(List(Of String), WorkshopUploadItem)
+- uid: NuclearOption.ModScripts.ModType.GetRootFolder
+  commentId: M:NuclearOption.ModScripts.ModType.GetRootFolder
+  id: GetRootFolder
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: GetRootFolder()
+  nameWithType: ModType.GetRootFolder()
+  fullName: NuclearOption.ModScripts.ModType.GetRootFolder()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: protected abstract string GetRootFolder()
+    return:
+      type: System.String
+    content.vb: Protected MustOverride Function GetRootFolder() As String
+  overload: NuclearOption.ModScripts.ModType.GetRootFolder*
+- uid: NuclearOption.ModScripts.ModType.ReadWorkshopId(System.String)
+  commentId: M:NuclearOption.ModScripts.ModType.ReadWorkshopId(System.String)
+  id: ReadWorkshopId(System.String)
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: ReadWorkshopId(string)
+  nameWithType: ModType.ReadWorkshopId(string)
+  fullName: NuclearOption.ModScripts.ModType.ReadWorkshopId(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public PublishedFileId_t ReadWorkshopId(string itemName)
+    parameters:
+    - id: itemName
+      type: System.String
+    return:
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public Function ReadWorkshopId(itemName As String) As PublishedFileId_t
+  overload: NuclearOption.ModScripts.ModType.ReadWorkshopId*
+  nameWithType.vb: ModType.ReadWorkshopId(String)
+  fullName.vb: NuclearOption.ModScripts.ModType.ReadWorkshopId(String)
+  name.vb: ReadWorkshopId(String)
+- uid: NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@)
+  commentId: M:NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@)
+  id: TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@)
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: TryGetLocalItem(SteamWorkshopItem, out WorkshopUploadItem)
+  nameWithType: ModType.TryGetLocalItem(SteamWorkshopItem, out WorkshopUploadItem)
+  fullName: NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem, out NuclearOption.ModScripts.WorkshopUploadItem)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public bool TryGetLocalItem(SteamWorkshopItem details, out WorkshopUploadItem item)
+    parameters:
+    - id: details
+      type: NuclearOption.Workshop.SteamWorkshopItem
+    - id: item
+      type: NuclearOption.ModScripts.WorkshopUploadItem
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetLocalItem(details As SteamWorkshopItem, item As WorkshopUploadItem) As Boolean
+  overload: NuclearOption.ModScripts.ModType.TryGetLocalItem*
+  nameWithType.vb: ModType.TryGetLocalItem(SteamWorkshopItem, WorkshopUploadItem)
+  fullName.vb: NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem, NuclearOption.ModScripts.WorkshopUploadItem)
+  name.vb: TryGetLocalItem(SteamWorkshopItem, WorkshopUploadItem)
+- uid: NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  commentId: M:NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  id: TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem,NuclearOption.ModScripts.WorkshopUploadItem@,System.String@)
+  parent: NuclearOption.ModScripts.ModType
+  langs:
+  - csharp
+  - vb
+  name: TryGetLocalItem(SteamWorkshopItem, out WorkshopUploadItem, out string)
+  nameWithType: ModType.TryGetLocalItem(SteamWorkshopItem, out WorkshopUploadItem, out string)
+  fullName: NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem, out NuclearOption.ModScripts.WorkshopUploadItem, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public bool TryGetLocalItem(SteamWorkshopItem details, out WorkshopUploadItem item, out string error)
+    parameters:
+    - id: details
+      type: NuclearOption.Workshop.SteamWorkshopItem
+    - id: item
+      type: NuclearOption.ModScripts.WorkshopUploadItem
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetLocalItem(details As SteamWorkshopItem, item As WorkshopUploadItem, [error] As String) As Boolean
+  overload: NuclearOption.ModScripts.ModType.TryGetLocalItem*
+  nameWithType.vb: ModType.TryGetLocalItem(SteamWorkshopItem, WorkshopUploadItem, String)
+  fullName.vb: NuclearOption.ModScripts.ModType.TryGetLocalItem(NuclearOption.Workshop.SteamWorkshopItem, NuclearOption.ModScripts.WorkshopUploadItem, String)
+  name.vb: TryGetLocalItem(SteamWorkshopItem, WorkshopUploadItem, String)
+references:
+- uid: NuclearOption.ModScripts
+  commentId: N:NuclearOption.ModScripts
+  isExternal: true
+  name: NuclearOption.ModScripts
+  nameWithType: NuclearOption.ModScripts
+  fullName: NuclearOption.ModScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Workshop.SubscribedItemType
+  commentId: T:NuclearOption.Workshop.SubscribedItemType
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.SubscribedItemType.html
+  name: SubscribedItemType
+  nameWithType: SubscribedItemType
+  fullName: NuclearOption.Workshop.SubscribedItemType
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.ModScripts.ModType.#ctor*
+  commentId: Overload:NuclearOption.ModScripts.ModType.#ctor
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType__ctor_NuclearOption_Workshop_SubscribedItemType_System_String_
+  name: ModType
+  nameWithType: ModType.ModType
+  fullName: NuclearOption.ModScripts.ModType.ModType
+  nameWithType.vb: ModType.New
+  fullName.vb: NuclearOption.ModScripts.ModType.New
+  name.vb: New
+- uid: NuclearOption.ModScripts.ModType.PopulateItemDropdown*
+  commentId: Overload:NuclearOption.ModScripts.ModType.PopulateItemDropdown
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType_PopulateItemDropdown_TMPro_TMP_Dropdown_
+  name: PopulateItemDropdown
+  nameWithType: ModType.PopulateItemDropdown
+  fullName: NuclearOption.ModScripts.ModType.PopulateItemDropdown
+- uid: TMPro.TMP_Dropdown
+  commentId: T:TMPro.TMP_Dropdown
+  parent: TMPro
+  isExternal: true
+  name: TMP_Dropdown
+  nameWithType: TMP_Dropdown
+  fullName: TMPro.TMP_Dropdown
+- uid: TMPro
+  commentId: N:TMPro
+  isExternal: true
+  name: TMPro
+  nameWithType: TMPro
+  fullName: TMPro
+- uid: NuclearOption.ModScripts.ModType.ListItems*
+  commentId: Overload:NuclearOption.ModScripts.ModType.ListItems
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType_ListItems
+  name: ListItems
+  nameWithType: ModType.ListItems
+  fullName: NuclearOption.ModScripts.ModType.ListItems
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.ModScripts.ModType.TryGetItem*
+  commentId: Overload:NuclearOption.ModScripts.ModType.TryGetItem
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType_TryGetItem_System_String_NuclearOption_ModScripts_WorkshopUploadItem__System_String__
+  name: TryGetItem
+  nameWithType: ModType.TryGetItem
+  fullName: NuclearOption.ModScripts.ModType.TryGetItem
+- uid: NuclearOption.ModScripts.WorkshopUploadItem
+  commentId: T:NuclearOption.ModScripts.WorkshopUploadItem
+  parent: NuclearOption.ModScripts
+  isExternal: true
+  href: NuclearOption.ModScripts.WorkshopUploadItem.html
+  name: WorkshopUploadItem
+  nameWithType: WorkshopUploadItem
+  fullName: NuclearOption.ModScripts.WorkshopUploadItem
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.ModScripts.ModType.GetUploadFiles*
+  commentId: Overload:NuclearOption.ModScripts.ModType.GetUploadFiles
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType_GetUploadFiles_System_Collections_Generic_List_System_String__NuclearOption_ModScripts_WorkshopUploadItem_
+  name: GetUploadFiles
+  nameWithType: ModType.GetUploadFiles
+  fullName: NuclearOption.ModScripts.ModType.GetUploadFiles
+- uid: NuclearOption.ModScripts.ModType.GetRootFolder*
+  commentId: Overload:NuclearOption.ModScripts.ModType.GetRootFolder
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType_GetRootFolder
+  name: GetRootFolder
+  nameWithType: ModType.GetRootFolder
+  fullName: NuclearOption.ModScripts.ModType.GetRootFolder
+- uid: NuclearOption.ModScripts.ModType.ReadWorkshopId*
+  commentId: Overload:NuclearOption.ModScripts.ModType.ReadWorkshopId
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType_ReadWorkshopId_System_String_
+  name: ReadWorkshopId
+  nameWithType: ModType.ReadWorkshopId
+  fullName: NuclearOption.ModScripts.ModType.ReadWorkshopId
+- uid: Steamworks.PublishedFileId_t
+  commentId: T:Steamworks.PublishedFileId_t
+  parent: Steamworks
+  isExternal: true
+  name: PublishedFileId_t
+  nameWithType: PublishedFileId_t
+  fullName: Steamworks.PublishedFileId_t
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.ModScripts.ModType.TryGetLocalItem*
+  commentId: Overload:NuclearOption.ModScripts.ModType.TryGetLocalItem
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html#NuclearOption_ModScripts_ModType_TryGetLocalItem_NuclearOption_Workshop_SteamWorkshopItem_NuclearOption_ModScripts_WorkshopUploadItem__
+  name: TryGetLocalItem
+  nameWithType: ModType.TryGetLocalItem
+  fullName: NuclearOption.ModScripts.ModType.TryGetLocalItem
+- uid: NuclearOption.Workshop.SteamWorkshopItem
+  commentId: T:NuclearOption.Workshop.SteamWorkshopItem
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html
+  name: SteamWorkshopItem
+  nameWithType: SteamWorkshopItem
+  fullName: NuclearOption.Workshop.SteamWorkshopItem

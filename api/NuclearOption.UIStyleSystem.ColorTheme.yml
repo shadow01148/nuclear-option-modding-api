@@ -1,0 +1,1184 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.UIStyleSystem.ColorTheme
+  commentId: T:NuclearOption.UIStyleSystem.ColorTheme
+  id: ColorTheme
+  parent: NuclearOption.UIStyleSystem
+  children:
+  - NuclearOption.UIStyleSystem.ColorTheme.#ctor
+  - NuclearOption.UIStyleSystem.ColorTheme.Alert
+  - NuclearOption.UIStyleSystem.ColorTheme.AllClear
+  - NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly
+  - NuclearOption.UIStyleSystem.ColorTheme.ChatHostile
+  - NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral
+  - NuclearOption.UIStyleSystem.ColorTheme.ChatSystem
+  - NuclearOption.UIStyleSystem.ColorTheme.DetectedPing
+  - NuclearOption.UIStyleSystem.ColorTheme.GetColors
+  - NuclearOption.UIStyleSystem.ColorTheme.Gradient(System.Collections.Generic.List{System.Single},System.Collections.Generic.List{System.Single})
+  - NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash
+  - NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly
+  - NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile
+  - NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral
+  - NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected
+  - NuclearOption.UIStyleSystem.ColorTheme.Id
+  - NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson(System.String)
+  - NuclearOption.UIStyleSystem.ColorTheme.MapBackground
+  - NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly
+  - NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected
+  - NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile
+  - NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected
+  - NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral
+  - NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected
+  - NuclearOption.UIStyleSystem.ColorTheme.PassivePing
+  - NuclearOption.UIStyleSystem.ColorTheme.SaveToJson
+  - NuclearOption.UIStyleSystem.ColorTheme.SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  - NuclearOption.UIStyleSystem.ColorTheme.TargetPing
+  - NuclearOption.UIStyleSystem.ColorTheme.Warning
+  langs:
+  - csharp
+  - vb
+  name: ColorTheme
+  nameWithType: ColorTheme
+  fullName: NuclearOption.UIStyleSystem.ColorTheme
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "NewColorTheme", menuName = "UI Style System/Color Theme")]
+
+      public class ColorTheme : ScriptableObject
+    content.vb: >-
+      <CreateAssetMenu(fileName:="NewColorTheme", menuName:="UI Style System/Color Theme")>
+
+      Public Class ColorTheme Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: NewColorTheme
+    - name: menuName
+      type: System.String
+      value: UI Style System/Color Theme
+- uid: NuclearOption.UIStyleSystem.ColorTheme.GetColors
+  commentId: M:NuclearOption.UIStyleSystem.ColorTheme.GetColors
+  id: GetColors
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: GetColors()
+  nameWithType: ColorTheme.GetColors()
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.GetColors()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public List<Tuple<string, Color, string>> GetColors()
+    return:
+      type: System.Collections.Generic.List{System.Tuple{System.String,UnityEngine.Color,System.String}}
+    content.vb: Public Function GetColors() As List(Of Tuple(Of String, Color, String))
+  overload: NuclearOption.UIStyleSystem.ColorTheme.GetColors*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  commentId: M:NuclearOption.UIStyleSystem.ColorTheme.SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  id: SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: SetColors(List<Color>)
+  nameWithType: ColorTheme.SetColors(List<Color>)
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.SetColors(System.Collections.Generic.List<UnityEngine.Color>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public void SetColors(List<Color> colorMap)
+    parameters:
+    - id: colorMap
+      type: System.Collections.Generic.List{UnityEngine.Color}
+    content.vb: Public Sub SetColors(colorMap As List(Of Color))
+  overload: NuclearOption.UIStyleSystem.ColorTheme.SetColors*
+  nameWithType.vb: ColorTheme.SetColors(List(Of Color))
+  fullName.vb: NuclearOption.UIStyleSystem.ColorTheme.SetColors(System.Collections.Generic.List(Of UnityEngine.Color))
+  name.vb: SetColors(List(Of Color))
+- uid: NuclearOption.UIStyleSystem.ColorTheme.SaveToJson
+  commentId: M:NuclearOption.UIStyleSystem.ColorTheme.SaveToJson
+  id: SaveToJson
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: SaveToJson()
+  nameWithType: ColorTheme.SaveToJson()
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.SaveToJson()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: >-
+      [ContextMenu("Save to JSON")]
+
+      public void SaveToJson()
+    content.vb: >-
+      <ContextMenu("Save to JSON")>
+
+      Public Sub SaveToJson()
+  overload: NuclearOption.UIStyleSystem.ColorTheme.SaveToJson*
+  attributes:
+  - type: UnityEngine.ContextMenu
+    ctor: UnityEngine.ContextMenu.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Save to JSON
+- uid: NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson(System.String)
+  commentId: M:NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson(System.String)
+  id: LoadFromJson(System.String)
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: LoadFromJson(string)
+  nameWithType: ColorTheme.LoadFromJson(string)
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static ColorTheme LoadFromJson(string jsonPath)
+    parameters:
+    - id: jsonPath
+      type: System.String
+    return:
+      type: NuclearOption.UIStyleSystem.ColorTheme
+    content.vb: Public Shared Function LoadFromJson(jsonPath As String) As ColorTheme
+  overload: NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson*
+  nameWithType.vb: ColorTheme.LoadFromJson(String)
+  fullName.vb: NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson(String)
+  name.vb: LoadFromJson(String)
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Gradient(System.Collections.Generic.List{System.Single},System.Collections.Generic.List{System.Single})
+  commentId: M:NuclearOption.UIStyleSystem.ColorTheme.Gradient(System.Collections.Generic.List{System.Single},System.Collections.Generic.List{System.Single})
+  id: Gradient(System.Collections.Generic.List{System.Single},System.Collections.Generic.List{System.Single})
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: Gradient(List<float>, List<float>)
+  nameWithType: ColorTheme.Gradient(List<float>, List<float>)
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Gradient(System.Collections.Generic.List<float>, System.Collections.Generic.List<float>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Gradient Gradient(List<float> sourcePositions = null, List<float> outputPositions = null)
+    parameters:
+    - id: sourcePositions
+      type: System.Collections.Generic.List{System.Single}
+    - id: outputPositions
+      type: System.Collections.Generic.List{System.Single}
+    return:
+      type: UnityEngine.Gradient
+    content.vb: Public Function Gradient(sourcePositions As List(Of Single) = Nothing, outputPositions As List(Of Single) = Nothing) As Gradient
+  overload: NuclearOption.UIStyleSystem.ColorTheme.Gradient*
+  nameWithType.vb: ColorTheme.Gradient(List(Of Single), List(Of Single))
+  fullName.vb: NuclearOption.UIStyleSystem.ColorTheme.Gradient(System.Collections.Generic.List(Of Single), System.Collections.Generic.List(Of Single))
+  name.vb: Gradient(List(Of Single), List(Of Single))
+- uid: NuclearOption.UIStyleSystem.ColorTheme.#ctor
+  commentId: M:NuclearOption.UIStyleSystem.ColorTheme.#ctor
+  id: '#ctor'
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: ColorTheme()
+  nameWithType: ColorTheme.ColorTheme()
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ColorTheme()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public ColorTheme()
+    content.vb: Public Sub New()
+  overload: NuclearOption.UIStyleSystem.ColorTheme.#ctor*
+  nameWithType.vb: ColorTheme.New()
+  fullName.vb: NuclearOption.UIStyleSystem.ColorTheme.New()
+  name.vb: New()
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Id
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.Id
+  id: Id
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: ColorTheme.Id
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Id
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public string Id { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Id As String
+  overload: NuclearOption.UIStyleSystem.ColorTheme.Id*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral
+  id: HudUnitNeutral
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: HudUnitNeutral
+  nameWithType: ColorTheme.HudUnitNeutral
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color HudUnitNeutral { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property HudUnitNeutral As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly
+  id: HudUnitFriendly
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: HudUnitFriendly
+  nameWithType: ColorTheme.HudUnitFriendly
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color HudUnitFriendly { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property HudUnitFriendly As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile
+  id: HudUnitHostile
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: HudUnitHostile
+  nameWithType: ColorTheme.HudUnitHostile
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color HudUnitHostile { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property HudUnitHostile As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected
+  id: HudUnitSelected
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: HudUnitSelected
+  nameWithType: ColorTheme.HudUnitSelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color HudUnitSelected { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property HudUnitSelected As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash
+  id: HudUnitFlash
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: HudUnitFlash
+  nameWithType: ColorTheme.HudUnitFlash
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color HudUnitFlash { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property HudUnitFlash As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral
+  id: MapIconNeutral
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: MapIconNeutral
+  nameWithType: ColorTheme.MapIconNeutral
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color MapIconNeutral { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property MapIconNeutral As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly
+  id: MapIconFriendly
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: MapIconFriendly
+  nameWithType: ColorTheme.MapIconFriendly
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color MapIconFriendly { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property MapIconFriendly As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile
+  id: MapIconHostile
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: MapIconHostile
+  nameWithType: ColorTheme.MapIconHostile
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color MapIconHostile { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property MapIconHostile As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected
+  id: MapIconNeutralSelected
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: MapIconNeutralSelected
+  nameWithType: ColorTheme.MapIconNeutralSelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color MapIconNeutralSelected { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property MapIconNeutralSelected As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected
+  id: MapIconFriendlySelected
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: MapIconFriendlySelected
+  nameWithType: ColorTheme.MapIconFriendlySelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color MapIconFriendlySelected { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property MapIconFriendlySelected As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected
+  id: MapIconHostileSelected
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: MapIconHostileSelected
+  nameWithType: ColorTheme.MapIconHostileSelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color MapIconHostileSelected { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property MapIconHostileSelected As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapBackground
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.MapBackground
+  id: MapBackground
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: MapBackground
+  nameWithType: ColorTheme.MapBackground
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapBackground
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color MapBackground { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property MapBackground As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.MapBackground*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.TargetPing
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.TargetPing
+  id: TargetPing
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: TargetPing
+  nameWithType: ColorTheme.TargetPing
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.TargetPing
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color TargetPing { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property TargetPing As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.TargetPing*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.DetectedPing
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.DetectedPing
+  id: DetectedPing
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: DetectedPing
+  nameWithType: ColorTheme.DetectedPing
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.DetectedPing
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color DetectedPing { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property DetectedPing As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.DetectedPing*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.PassivePing
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.PassivePing
+  id: PassivePing
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: PassivePing
+  nameWithType: ColorTheme.PassivePing
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.PassivePing
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color PassivePing { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property PassivePing As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.PassivePing*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.AllClear
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.AllClear
+  id: AllClear
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: AllClear
+  nameWithType: ColorTheme.AllClear
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.AllClear
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color AllClear { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property AllClear As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.AllClear*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Warning
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.Warning
+  id: Warning
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: Warning
+  nameWithType: ColorTheme.Warning
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Warning
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color Warning { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property Warning As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.Warning*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Alert
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.Alert
+  id: Alert
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: Alert
+  nameWithType: ColorTheme.Alert
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Alert
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color Alert { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property Alert As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.Alert*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral
+  id: ChatNeutral
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: ChatNeutral
+  nameWithType: ColorTheme.ChatNeutral
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color ChatNeutral { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property ChatNeutral As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly
+  id: ChatFriendly
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: ChatFriendly
+  nameWithType: ColorTheme.ChatFriendly
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color ChatFriendly { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property ChatFriendly As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatHostile
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.ChatHostile
+  id: ChatHostile
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: ChatHostile
+  nameWithType: ColorTheme.ChatHostile
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatHostile
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color ChatHostile { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property ChatHostile As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.ChatHostile*
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatSystem
+  commentId: P:NuclearOption.UIStyleSystem.ColorTheme.ChatSystem
+  id: ChatSystem
+  parent: NuclearOption.UIStyleSystem.ColorTheme
+  langs:
+  - csharp
+  - vb
+  name: ChatSystem
+  nameWithType: ColorTheme.ChatSystem
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatSystem
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Color ChatSystem { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Color
+    content.vb: Public ReadOnly Property ChatSystem As Color
+  overload: NuclearOption.UIStyleSystem.ColorTheme.ChatSystem*
+references:
+- uid: NuclearOption.UIStyleSystem
+  commentId: N:NuclearOption.UIStyleSystem
+  isExternal: true
+  name: NuclearOption.UIStyleSystem
+  nameWithType: NuclearOption.UIStyleSystem
+  fullName: NuclearOption.UIStyleSystem
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UIStyleSystem
+    name: UIStyleSystem
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UIStyleSystem
+    name: UIStyleSystem
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.UIStyleSystem.ColorTheme.GetColors*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.GetColors
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_GetColors
+  name: GetColors
+  nameWithType: ColorTheme.GetColors
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.GetColors
+- uid: System.Collections.Generic.List{System.Tuple{System.String,UnityEngine.Color,System.String}}
+  commentId: T:System.Collections.Generic.List{System.Tuple{System.String,UnityEngine.Color,System.String}}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<Tuple<string, Color, string>>
+  nameWithType: List<Tuple<string, Color, string>>
+  fullName: System.Collections.Generic.List<System.Tuple<string, UnityEngine.Color, string>>
+  nameWithType.vb: List(Of Tuple(Of String, Color, String))
+  fullName.vb: System.Collections.Generic.List(Of System.Tuple(Of String, UnityEngine.Color, String))
+  name.vb: List(Of Tuple(Of String, Color, String))
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Tuple`3
+    name: Tuple
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Tuple`3
+    name: Tuple
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.UIStyleSystem.ColorTheme.SetColors*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.SetColors
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_SetColors_System_Collections_Generic_List_UnityEngine_Color__
+  name: SetColors
+  nameWithType: ColorTheme.SetColors
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.SetColors
+- uid: System.Collections.Generic.List{UnityEngine.Color}
+  commentId: T:System.Collections.Generic.List{UnityEngine.Color}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<Color>
+  nameWithType: List<Color>
+  fullName: System.Collections.Generic.List<UnityEngine.Color>
+  nameWithType.vb: List(Of Color)
+  fullName.vb: System.Collections.Generic.List(Of UnityEngine.Color)
+  name.vb: List(Of Color)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UIStyleSystem.ColorTheme.SaveToJson*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.SaveToJson
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_SaveToJson
+  name: SaveToJson
+  nameWithType: ColorTheme.SaveToJson
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.SaveToJson
+- uid: NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_LoadFromJson_System_String_
+  name: LoadFromJson
+  nameWithType: ColorTheme.LoadFromJson
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.LoadFromJson
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.UIStyleSystem.ColorTheme
+  commentId: T:NuclearOption.UIStyleSystem.ColorTheme
+  parent: NuclearOption.UIStyleSystem
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html
+  name: ColorTheme
+  nameWithType: ColorTheme
+  fullName: NuclearOption.UIStyleSystem.ColorTheme
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Gradient*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.Gradient
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_Gradient_System_Collections_Generic_List_System_Single__System_Collections_Generic_List_System_Single__
+  name: Gradient
+  nameWithType: ColorTheme.Gradient
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Gradient
+- uid: System.Collections.Generic.List{System.Single}
+  commentId: T:System.Collections.Generic.List{System.Single}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<float>
+  nameWithType: List<float>
+  fullName: System.Collections.Generic.List<float>
+  nameWithType.vb: List(Of Single)
+  fullName.vb: System.Collections.Generic.List(Of Single)
+  name.vb: List(Of Single)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Gradient
+  commentId: T:UnityEngine.Gradient
+  parent: UnityEngine
+  isExternal: true
+  name: Gradient
+  nameWithType: Gradient
+  fullName: UnityEngine.Gradient
+- uid: NuclearOption.UIStyleSystem.ColorTheme.#ctor*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.#ctor
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme__ctor
+  name: ColorTheme
+  nameWithType: ColorTheme.ColorTheme
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ColorTheme
+  nameWithType.vb: ColorTheme.New
+  fullName.vb: NuclearOption.UIStyleSystem.ColorTheme.New
+  name.vb: New
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Id*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.Id
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_Id
+  name: Id
+  nameWithType: ColorTheme.Id
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Id
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_HudUnitNeutral
+  name: HudUnitNeutral
+  nameWithType: ColorTheme.HudUnitNeutral
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitNeutral
+- uid: UnityEngine.Color
+  commentId: T:UnityEngine.Color
+  parent: UnityEngine
+  isExternal: true
+  name: Color
+  nameWithType: Color
+  fullName: UnityEngine.Color
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_HudUnitFriendly
+  name: HudUnitFriendly
+  nameWithType: ColorTheme.HudUnitFriendly
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFriendly
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_HudUnitHostile
+  name: HudUnitHostile
+  nameWithType: ColorTheme.HudUnitHostile
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitHostile
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_HudUnitSelected
+  name: HudUnitSelected
+  nameWithType: ColorTheme.HudUnitSelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitSelected
+- uid: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_HudUnitFlash
+  name: HudUnitFlash
+  nameWithType: ColorTheme.HudUnitFlash
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.HudUnitFlash
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_MapIconNeutral
+  name: MapIconNeutral
+  nameWithType: ColorTheme.MapIconNeutral
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutral
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_MapIconFriendly
+  name: MapIconFriendly
+  nameWithType: ColorTheme.MapIconFriendly
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendly
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_MapIconHostile
+  name: MapIconHostile
+  nameWithType: ColorTheme.MapIconHostile
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostile
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_MapIconNeutralSelected
+  name: MapIconNeutralSelected
+  nameWithType: ColorTheme.MapIconNeutralSelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconNeutralSelected
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_MapIconFriendlySelected
+  name: MapIconFriendlySelected
+  nameWithType: ColorTheme.MapIconFriendlySelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconFriendlySelected
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_MapIconHostileSelected
+  name: MapIconHostileSelected
+  nameWithType: ColorTheme.MapIconHostileSelected
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapIconHostileSelected
+- uid: NuclearOption.UIStyleSystem.ColorTheme.MapBackground*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.MapBackground
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_MapBackground
+  name: MapBackground
+  nameWithType: ColorTheme.MapBackground
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.MapBackground
+- uid: NuclearOption.UIStyleSystem.ColorTheme.TargetPing*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.TargetPing
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_TargetPing
+  name: TargetPing
+  nameWithType: ColorTheme.TargetPing
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.TargetPing
+- uid: NuclearOption.UIStyleSystem.ColorTheme.DetectedPing*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.DetectedPing
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_DetectedPing
+  name: DetectedPing
+  nameWithType: ColorTheme.DetectedPing
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.DetectedPing
+- uid: NuclearOption.UIStyleSystem.ColorTheme.PassivePing*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.PassivePing
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_PassivePing
+  name: PassivePing
+  nameWithType: ColorTheme.PassivePing
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.PassivePing
+- uid: NuclearOption.UIStyleSystem.ColorTheme.AllClear*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.AllClear
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_AllClear
+  name: AllClear
+  nameWithType: ColorTheme.AllClear
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.AllClear
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Warning*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.Warning
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_Warning
+  name: Warning
+  nameWithType: ColorTheme.Warning
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Warning
+- uid: NuclearOption.UIStyleSystem.ColorTheme.Alert*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.Alert
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_Alert
+  name: Alert
+  nameWithType: ColorTheme.Alert
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.Alert
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_ChatNeutral
+  name: ChatNeutral
+  nameWithType: ColorTheme.ChatNeutral
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatNeutral
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_ChatFriendly
+  name: ChatFriendly
+  nameWithType: ColorTheme.ChatFriendly
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatFriendly
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatHostile*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.ChatHostile
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_ChatHostile
+  name: ChatHostile
+  nameWithType: ColorTheme.ChatHostile
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatHostile
+- uid: NuclearOption.UIStyleSystem.ColorTheme.ChatSystem*
+  commentId: Overload:NuclearOption.UIStyleSystem.ColorTheme.ChatSystem
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ColorTheme.html#NuclearOption_UIStyleSystem_ColorTheme_ChatSystem
+  name: ChatSystem
+  nameWithType: ColorTheme.ChatSystem
+  fullName: NuclearOption.UIStyleSystem.ColorTheme.ChatSystem

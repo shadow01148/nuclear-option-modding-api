@@ -1,0 +1,373 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.ReadTransformJob
+  commentId: T:NuclearOption.Jobs.ReadTransformJob
+  id: ReadTransformJob
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.ReadTransformJob.#ctor(Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues},NuclearOption.Jobs.Ptr{System.Int64})
+  - NuclearOption.Jobs.ReadTransformJob.Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  - NuclearOption.Jobs.ReadTransformJob.timer
+  - NuclearOption.Jobs.ReadTransformJob.values
+  langs:
+  - csharp
+  - vb
+  name: ReadTransformJob
+  nameWithType: ReadTransformJob
+  fullName: NuclearOption.Jobs.ReadTransformJob
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [BurstCompile]
+
+      public struct ReadTransformJob
+    content.vb: >-
+      <BurstCompile>
+
+      Public Structure ReadTransformJob
+  attributes:
+  - type: Unity.Burst.BurstCompileAttribute
+    ctor: Unity.Burst.BurstCompileAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.ReadTransformJob.values
+  commentId: F:NuclearOption.Jobs.ReadTransformJob.values
+  id: values
+  parent: NuclearOption.Jobs.ReadTransformJob
+  langs:
+  - csharp
+  - vb
+  name: values
+  nameWithType: ReadTransformJob.values
+  fullName: NuclearOption.Jobs.ReadTransformJob.values
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [WriteOnly]
+
+      public NativeArray<JobTransformValues> values
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+    content.vb: >-
+      <WriteOnly>
+
+      Public values As NativeArray(Of JobTransformValues)
+  attributes:
+  - type: Unity.Collections.WriteOnlyAttribute
+    ctor: Unity.Collections.WriteOnlyAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.ReadTransformJob.timer
+  commentId: F:NuclearOption.Jobs.ReadTransformJob.timer
+  id: timer
+  parent: NuclearOption.Jobs.ReadTransformJob
+  langs:
+  - csharp
+  - vb
+  name: timer
+  nameWithType: ReadTransformJob.timer
+  fullName: NuclearOption.Jobs.ReadTransformJob.timer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [NativeDisableUnsafePtrRestriction]
+
+      public Ptr<long> timer
+    return:
+      type: NuclearOption.Jobs.Ptr{System.Int64}
+    content.vb: >-
+      <NativeDisableUnsafePtrRestriction>
+
+      Public timer As Ptr(Of Long)
+  attributes:
+  - type: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute
+    ctor: Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.Jobs.ReadTransformJob.#ctor(Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues},NuclearOption.Jobs.Ptr{System.Int64})
+  commentId: M:NuclearOption.Jobs.ReadTransformJob.#ctor(Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues},NuclearOption.Jobs.Ptr{System.Int64})
+  id: '#ctor(Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues},NuclearOption.Jobs.Ptr{System.Int64})'
+  parent: NuclearOption.Jobs.ReadTransformJob
+  langs:
+  - csharp
+  - vb
+  name: ReadTransformJob(NativeArray<JobTransformValues>, Ptr<long>)
+  nameWithType: ReadTransformJob.ReadTransformJob(NativeArray<JobTransformValues>, Ptr<long>)
+  fullName: NuclearOption.Jobs.ReadTransformJob.ReadTransformJob(Unity.Collections.NativeArray<NuclearOption.Jobs.JobTransformValues>, NuclearOption.Jobs.Ptr<long>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public ReadTransformJob(NativeArray<JobTransformValues> values, Ptr<long> timer)
+    parameters:
+    - id: values
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+    - id: timer
+      type: NuclearOption.Jobs.Ptr{System.Int64}
+    content.vb: Public Sub New(values As NativeArray(Of JobTransformValues), timer As Ptr(Of Long))
+  overload: NuclearOption.Jobs.ReadTransformJob.#ctor*
+  nameWithType.vb: ReadTransformJob.New(NativeArray(Of JobTransformValues), Ptr(Of Long))
+  fullName.vb: NuclearOption.Jobs.ReadTransformJob.New(Unity.Collections.NativeArray(Of NuclearOption.Jobs.JobTransformValues), NuclearOption.Jobs.Ptr(Of Long))
+  name.vb: New(NativeArray(Of JobTransformValues), Ptr(Of Long))
+- uid: NuclearOption.Jobs.ReadTransformJob.Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  commentId: M:NuclearOption.Jobs.ReadTransformJob.Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  id: Execute(System.Int32,UnityEngine.Jobs.TransformAccess)
+  parent: NuclearOption.Jobs.ReadTransformJob
+  langs:
+  - csharp
+  - vb
+  name: Execute(int, TransformAccess)
+  nameWithType: ReadTransformJob.Execute(int, TransformAccess)
+  fullName: NuclearOption.Jobs.ReadTransformJob.Execute(int, UnityEngine.Jobs.TransformAccess)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Execute(int i, TransformAccess access)
+    parameters:
+    - id: i
+      type: System.Int32
+    - id: access
+      type: UnityEngine.Jobs.TransformAccess
+    content.vb: Public Sub Execute(i As Integer, access As TransformAccess)
+  overload: NuclearOption.Jobs.ReadTransformJob.Execute*
+  nameWithType.vb: ReadTransformJob.Execute(Integer, TransformAccess)
+  fullName.vb: NuclearOption.Jobs.ReadTransformJob.Execute(Integer, UnityEngine.Jobs.TransformAccess)
+  name.vb: Execute(Integer, TransformAccess)
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.JobTransformValues.html
+  name: NativeArray<JobTransformValues>
+  nameWithType: NativeArray<JobTransformValues>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.JobTransformValues>
+  nameWithType.vb: NativeArray(Of JobTransformValues)
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.JobTransformValues)
+  name.vb: NativeArray(Of JobTransformValues)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: NuclearOption.Jobs.Ptr{System.Int64}
+  commentId: T:NuclearOption.Jobs.Ptr{System.Int64}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<long>
+  nameWithType: Ptr<long>
+  fullName: NuclearOption.Jobs.Ptr<long>
+  nameWithType.vb: Ptr(Of Long)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of Long)
+  name.vb: Ptr(Of Long)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: System.Int64
+    name: long
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int64
+    name: Long
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.ReadTransformJob.#ctor*
+  commentId: Overload:NuclearOption.Jobs.ReadTransformJob.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.ReadTransformJob.html#NuclearOption_Jobs_ReadTransformJob__ctor_Unity_Collections_NativeArray_NuclearOption_Jobs_JobTransformValues__NuclearOption_Jobs_Ptr_System_Int64__
+  name: ReadTransformJob
+  nameWithType: ReadTransformJob.ReadTransformJob
+  fullName: NuclearOption.Jobs.ReadTransformJob.ReadTransformJob
+  nameWithType.vb: ReadTransformJob.New
+  fullName.vb: NuclearOption.Jobs.ReadTransformJob.New
+  name.vb: New
+- uid: NuclearOption.Jobs.ReadTransformJob.Execute*
+  commentId: Overload:NuclearOption.Jobs.ReadTransformJob.Execute
+  isExternal: true
+  href: NuclearOption.Jobs.ReadTransformJob.html#NuclearOption_Jobs_ReadTransformJob_Execute_System_Int32_UnityEngine_Jobs_TransformAccess_
+  name: Execute
+  nameWithType: ReadTransformJob.Execute
+  fullName: NuclearOption.Jobs.ReadTransformJob.Execute
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: UnityEngine.Jobs.TransformAccess
+  commentId: T:UnityEngine.Jobs.TransformAccess
+  parent: UnityEngine.Jobs
+  isExternal: true
+  name: TransformAccess
+  nameWithType: TransformAccess
+  fullName: UnityEngine.Jobs.TransformAccess
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Jobs
+  commentId: N:UnityEngine.Jobs
+  isExternal: true
+  name: UnityEngine.Jobs
+  nameWithType: UnityEngine.Jobs
+  fullName: UnityEngine.Jobs
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true

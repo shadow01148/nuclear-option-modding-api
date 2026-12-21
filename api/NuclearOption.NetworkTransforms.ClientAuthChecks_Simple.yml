@@ -1,0 +1,688 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  commentId: T:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  id: ClientAuthChecks_Simple
+  parent: NuclearOption.NetworkTransforms
+  children:
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.#ctor(NuclearOption.NetworkTransforms.AircraftNetworkTransform,GlobalPosition,System.Double)
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost(System.Single)
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost(System.Single)
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CLIENT_CHECKS_ENABLED_DEFAULT
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.HISTORY_SIZE
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run(NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot@,System.Double,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled(System.Nullable{System.Boolean})
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks(System.Nullable{System.Boolean})
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.speedHistory
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain(GlobalPosition,System.Boolean@)
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount
+  - NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal(System.Double,GlobalPosition,GlobalPosition,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  langs:
+  - csharp
+  - vb
+  name: ClientAuthChecks_Simple
+  nameWithType: ClientAuthChecks_Simple
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public class ClientAuthChecks_Simple
+    content.vb: Public Class ClientAuthChecks_Simple
+  inheritance:
+  - System.Object
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.HISTORY_SIZE
+  commentId: F:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.HISTORY_SIZE
+  id: HISTORY_SIZE
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: HISTORY_SIZE
+  nameWithType: ClientAuthChecks_Simple.HISTORY_SIZE
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.HISTORY_SIZE
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public const int HISTORY_SIZE = 20
+    return:
+      type: System.Int32
+    content.vb: Public Const HISTORY_SIZE As Integer = 20
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.speedHistory
+  commentId: F:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.speedHistory
+  id: speedHistory
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: speedHistory
+  nameWithType: ClientAuthChecks_Simple.speedHistory
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.speedHistory
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public readonly float[] speedHistory
+    return:
+      type: System.Single[]
+    content.vb: Public ReadOnly speedHistory As Single()
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CLIENT_CHECKS_ENABLED_DEFAULT
+  commentId: F:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CLIENT_CHECKS_ENABLED_DEFAULT
+  id: CLIENT_CHECKS_ENABLED_DEFAULT
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: CLIENT_CHECKS_ENABLED_DEFAULT
+  nameWithType: ClientAuthChecks_Simple.CLIENT_CHECKS_ENABLED_DEFAULT
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CLIENT_CHECKS_ENABLED_DEFAULT
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public const bool CLIENT_CHECKS_ENABLED_DEFAULT = false
+    return:
+      type: System.Boolean
+    content.vb: Public Const CLIENT_CHECKS_ENABLED_DEFAULT As Boolean = False
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.#ctor(NuclearOption.NetworkTransforms.AircraftNetworkTransform,GlobalPosition,System.Double)
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.#ctor(NuclearOption.NetworkTransforms.AircraftNetworkTransform,GlobalPosition,System.Double)
+  id: '#ctor(NuclearOption.NetworkTransforms.AircraftNetworkTransform,GlobalPosition,System.Double)'
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: ClientAuthChecks_Simple(AircraftNetworkTransform, GlobalPosition, double)
+  nameWithType: ClientAuthChecks_Simple.ClientAuthChecks_Simple(AircraftNetworkTransform, GlobalPosition, double)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientAuthChecks_Simple(NuclearOption.NetworkTransforms.AircraftNetworkTransform, GlobalPosition, double)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public ClientAuthChecks_Simple(AircraftNetworkTransform owner, GlobalPosition initialPosition, double initialTimestamp)
+    parameters:
+    - id: owner
+      type: NuclearOption.NetworkTransforms.AircraftNetworkTransform
+    - id: initialPosition
+      type: GlobalPosition
+    - id: initialTimestamp
+      type: System.Double
+    content.vb: Public Sub New(owner As AircraftNetworkTransform, initialPosition As GlobalPosition, initialTimestamp As Double)
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.#ctor*
+  nameWithType.vb: ClientAuthChecks_Simple.New(AircraftNetworkTransform, GlobalPosition, Double)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.New(NuclearOption.NetworkTransforms.AircraftNetworkTransform, GlobalPosition, Double)
+  name.vb: New(AircraftNetworkTransform, GlobalPosition, Double)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run(NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot@,System.Double,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run(NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot@,System.Double,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  id: Run(NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot@,System.Double,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: Run(ref NetworkSnapshot, double, out RejectMask, out int, out float, out float)
+  nameWithType: ClientAuthChecks_Simple.Run(ref NetworkTransformBase.NetworkSnapshot, double, out RejectMask, out int, out float, out float)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run(ref NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot, double, out NuclearOption.NetworkTransforms.RejectMask, out int, out float, out float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public bool Run(ref NetworkTransformBase.NetworkSnapshot snapshot, double clientLocalTime, out RejectMask rejectMask, out int errorCost, out float instantSpeed, out float averageSpeed)
+    parameters:
+    - id: snapshot
+      type: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+    - id: clientLocalTime
+      type: System.Double
+    - id: rejectMask
+      type: NuclearOption.NetworkTransforms.RejectMask
+    - id: errorCost
+      type: System.Int32
+    - id: instantSpeed
+      type: System.Single
+    - id: averageSpeed
+      type: System.Single
+    return:
+      type: System.Boolean
+    content.vb: Public Function Run(snapshot As NetworkTransformBase.NetworkSnapshot, clientLocalTime As Double, rejectMask As RejectMask, errorCost As Integer, instantSpeed As Single, averageSpeed As Single) As Boolean
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run*
+  nameWithType.vb: ClientAuthChecks_Simple.Run(NetworkTransformBase.NetworkSnapshot, Double, RejectMask, Integer, Single, Single)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run(NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot, Double, NuclearOption.NetworkTransforms.RejectMask, Integer, Single, Single)
+  name.vb: Run(NetworkSnapshot, Double, RejectMask, Integer, Single, Single)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal(System.Double,GlobalPosition,GlobalPosition,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal(System.Double,GlobalPosition,GlobalPosition,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  id: ValidateInternal(System.Double,GlobalPosition,GlobalPosition,NuclearOption.NetworkTransforms.RejectMask@,System.Int32@,System.Single@,System.Single@)
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: ValidateInternal(double, GlobalPosition, GlobalPosition, out RejectMask, out int, out float, out float)
+  nameWithType: ClientAuthChecks_Simple.ValidateInternal(double, GlobalPosition, GlobalPosition, out RejectMask, out int, out float, out float)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal(double, GlobalPosition, GlobalPosition, out NuclearOption.NetworkTransforms.RejectMask, out int, out float, out float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public bool ValidateInternal(double snapshotTimestamp, GlobalPosition snapshotPosition, GlobalPosition terrainCheckPosition, out RejectMask rejectMask, out int errorCost, out float instantSpeed, out float averageSpeed)
+    parameters:
+    - id: snapshotTimestamp
+      type: System.Double
+    - id: snapshotPosition
+      type: GlobalPosition
+    - id: terrainCheckPosition
+      type: GlobalPosition
+    - id: rejectMask
+      type: NuclearOption.NetworkTransforms.RejectMask
+    - id: errorCost
+      type: System.Int32
+    - id: instantSpeed
+      type: System.Single
+    - id: averageSpeed
+      type: System.Single
+    return:
+      type: System.Boolean
+    content.vb: Public Function ValidateInternal(snapshotTimestamp As Double, snapshotPosition As GlobalPosition, terrainCheckPosition As GlobalPosition, rejectMask As RejectMask, errorCost As Integer, instantSpeed As Single, averageSpeed As Single) As Boolean
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal*
+  nameWithType.vb: ClientAuthChecks_Simple.ValidateInternal(Double, GlobalPosition, GlobalPosition, RejectMask, Integer, Single, Single)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal(Double, GlobalPosition, GlobalPosition, NuclearOption.NetworkTransforms.RejectMask, Integer, Single, Single)
+  name.vb: ValidateInternal(Double, GlobalPosition, GlobalPosition, RejectMask, Integer, Single, Single)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain(GlobalPosition,System.Boolean@)
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain(GlobalPosition,System.Boolean@)
+  id: TestUnderTerrain(GlobalPosition,System.Boolean@)
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: TestUnderTerrain(GlobalPosition, out bool)
+  nameWithType: ClientAuthChecks_Simple.TestUnderTerrain(GlobalPosition, out bool)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain(GlobalPosition, out bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public void TestUnderTerrain(GlobalPosition snapshotPosition, out bool isUnderTerrain)
+    parameters:
+    - id: snapshotPosition
+      type: GlobalPosition
+    - id: isUnderTerrain
+      type: System.Boolean
+    content.vb: Public Sub TestUnderTerrain(snapshotPosition As GlobalPosition, isUnderTerrain As Boolean)
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain*
+  nameWithType.vb: ClientAuthChecks_Simple.TestUnderTerrain(GlobalPosition, Boolean)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain(GlobalPosition, Boolean)
+  name.vb: TestUnderTerrain(GlobalPosition, Boolean)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost(System.Single)
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost(System.Single)
+  id: CalculateUnderTerrainCost(System.Single)
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: CalculateUnderTerrainCost(float)
+  nameWithType: ClientAuthChecks_Simple.CalculateUnderTerrainCost(float)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public static int CalculateUnderTerrainCost(float deltaTime)
+    parameters:
+    - id: deltaTime
+      type: System.Single
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function CalculateUnderTerrainCost(deltaTime As Single) As Integer
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost*
+  nameWithType.vb: ClientAuthChecks_Simple.CalculateUnderTerrainCost(Single)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost(Single)
+  name.vb: CalculateUnderTerrainCost(Single)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost(System.Single)
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost(System.Single)
+  id: CalculateSpeedCost(System.Single)
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: CalculateSpeedCost(float)
+  nameWithType: ClientAuthChecks_Simple.CalculateSpeedCost(float)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public static int CalculateSpeedCost(float percentOfMax)
+    parameters:
+    - id: percentOfMax
+      type: System.Single
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function CalculateSpeedCost(percentOfMax As Single) As Integer
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost*
+  nameWithType.vb: ClientAuthChecks_Simple.CalculateSpeedCost(Single)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost(Single)
+  name.vb: CalculateSpeedCost(Single)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks(System.Nullable{System.Boolean})
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks(System.Nullable{System.Boolean})
+  id: SetRunChecks(System.Nullable{System.Boolean})
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: SetRunChecks(bool?)
+  nameWithType: ClientAuthChecks_Simple.SetRunChecks(bool?)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks(bool?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public static void SetRunChecks(bool? enabled)
+    parameters:
+    - id: enabled
+      type: System.Nullable{System.Boolean}
+    content.vb: Public Shared Sub SetRunChecks(enabled As Boolean?)
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks*
+  nameWithType.vb: ClientAuthChecks_Simple.SetRunChecks(Boolean?)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks(Boolean?)
+  name.vb: SetRunChecks(Boolean?)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled(System.Nullable{System.Boolean})
+  commentId: M:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled(System.Nullable{System.Boolean})
+  id: SetClientChecksEnabled(System.Nullable{System.Boolean})
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: SetClientChecksEnabled(bool?)
+  nameWithType: ClientAuthChecks_Simple.SetClientChecksEnabled(bool?)
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled(bool?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public static void SetClientChecksEnabled(bool? enabled)
+    parameters:
+    - id: enabled
+      type: System.Nullable{System.Boolean}
+    content.vb: Public Shared Sub SetClientChecksEnabled(enabled As Boolean?)
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled*
+  nameWithType.vb: ClientAuthChecks_Simple.SetClientChecksEnabled(Boolean?)
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled(Boolean?)
+  name.vb: SetClientChecksEnabled(Boolean?)
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount
+  commentId: P:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount
+  id: TotalCount
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: TotalCount
+  nameWithType: ClientAuthChecks_Simple.TotalCount
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public int TotalCount { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property TotalCount As Integer
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount*
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount
+  commentId: P:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount
+  id: RejectedCount
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: RejectedCount
+  nameWithType: ClientAuthChecks_Simple.RejectedCount
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public int RejectedCount { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property RejectedCount As Integer
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount*
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled
+  commentId: P:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled
+  id: Enabled
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: Enabled
+  nameWithType: ClientAuthChecks_Simple.Enabled
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public static bool Enabled { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ReadOnly Property Enabled As Boolean
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled*
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled
+  commentId: P:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled
+  id: ClientChecksEnabled
+  parent: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple
+  langs:
+  - csharp
+  - vb
+  name: ClientChecksEnabled
+  nameWithType: ClientAuthChecks_Simple.ClientChecksEnabled
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public static bool ClientChecksEnabled { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ReadOnly Property ClientChecksEnabled As Boolean
+  overload: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled*
+references:
+- uid: NuclearOption.NetworkTransforms
+  commentId: N:NuclearOption.NetworkTransforms
+  isExternal: true
+  name: NuclearOption.NetworkTransforms
+  nameWithType: NuclearOption.NetworkTransforms
+  fullName: NuclearOption.NetworkTransforms
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Single[]
+  isExternal: true
+  name: float[]
+  nameWithType: float[]
+  fullName: float[]
+  nameWithType.vb: Single()
+  fullName.vb: Single()
+  name.vb: Single()
+  spec.csharp:
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: (
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.#ctor*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.#ctor
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple__ctor_NuclearOption_NetworkTransforms_AircraftNetworkTransform_GlobalPosition_System_Double_
+  name: ClientAuthChecks_Simple
+  nameWithType: ClientAuthChecks_Simple.ClientAuthChecks_Simple
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientAuthChecks_Simple
+  nameWithType.vb: ClientAuthChecks_Simple.New
+  fullName.vb: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.New
+  name.vb: New
+- uid: NuclearOption.NetworkTransforms.AircraftNetworkTransform
+  commentId: T:NuclearOption.NetworkTransforms.AircraftNetworkTransform
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.AircraftNetworkTransform.html
+  name: AircraftNetworkTransform
+  nameWithType: AircraftNetworkTransform
+  fullName: NuclearOption.NetworkTransforms.AircraftNetworkTransform
+- uid: GlobalPosition
+  commentId: T:GlobalPosition
+  isExternal: true
+  name: GlobalPosition
+  nameWithType: GlobalPosition
+  fullName: GlobalPosition
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_Run_NuclearOption_NetworkTransforms_NetworkTransformBase_NetworkSnapshot__System_Double_NuclearOption_NetworkTransforms_RejectMask__System_Int32__System_Single__System_Single__
+  name: Run
+  nameWithType: ClientAuthChecks_Simple.Run
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Run
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  commentId: T:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  name: NetworkTransformBase.NetworkSnapshot
+  nameWithType: NetworkTransformBase.NetworkSnapshot
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+    name: NetworkSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.html
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+    name: NetworkSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.html
+- uid: NuclearOption.NetworkTransforms.RejectMask
+  commentId: T:NuclearOption.NetworkTransforms.RejectMask
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.RejectMask.html
+  name: RejectMask
+  nameWithType: RejectMask
+  fullName: NuclearOption.NetworkTransforms.RejectMask
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_ValidateInternal_System_Double_GlobalPosition_GlobalPosition_NuclearOption_NetworkTransforms_RejectMask__System_Int32__System_Single__System_Single__
+  name: ValidateInternal
+  nameWithType: ClientAuthChecks_Simple.ValidateInternal
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ValidateInternal
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_TestUnderTerrain_GlobalPosition_System_Boolean__
+  name: TestUnderTerrain
+  nameWithType: ClientAuthChecks_Simple.TestUnderTerrain
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TestUnderTerrain
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_CalculateUnderTerrainCost_System_Single_
+  name: CalculateUnderTerrainCost
+  nameWithType: ClientAuthChecks_Simple.CalculateUnderTerrainCost
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateUnderTerrainCost
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_CalculateSpeedCost_System_Single_
+  name: CalculateSpeedCost
+  nameWithType: ClientAuthChecks_Simple.CalculateSpeedCost
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.CalculateSpeedCost
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_SetRunChecks_System_Nullable_System_Boolean__
+  name: SetRunChecks
+  nameWithType: ClientAuthChecks_Simple.SetRunChecks
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetRunChecks
+- uid: System.Nullable{System.Boolean}
+  commentId: T:System.Nullable{System.Boolean}
+  parent: System
+  definition: System.Nullable`1
+  name: bool?
+  nameWithType: bool?
+  fullName: bool?
+  nameWithType.vb: Boolean?
+  fullName.vb: Boolean?
+  name.vb: Boolean?
+  spec.csharp:
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_SetClientChecksEnabled_System_Nullable_System_Boolean__
+  name: SetClientChecksEnabled
+  nameWithType: ClientAuthChecks_Simple.SetClientChecksEnabled
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.SetClientChecksEnabled
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_TotalCount
+  name: TotalCount
+  nameWithType: ClientAuthChecks_Simple.TotalCount
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.TotalCount
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_RejectedCount
+  name: RejectedCount
+  nameWithType: ClientAuthChecks_Simple.RejectedCount
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.RejectedCount
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_Enabled
+  name: Enabled
+  nameWithType: ClientAuthChecks_Simple.Enabled
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.Enabled
+- uid: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled*
+  commentId: Overload:NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.html#NuclearOption_NetworkTransforms_ClientAuthChecks_Simple_ClientChecksEnabled
+  name: ClientChecksEnabled
+  nameWithType: ClientAuthChecks_Simple.ClientChecksEnabled
+  fullName: NuclearOption.NetworkTransforms.ClientAuthChecks_Simple.ClientChecksEnabled

@@ -1,0 +1,373 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.PlayerHelper
+  commentId: T:NuclearOption.Networking.PlayerHelper
+  id: PlayerHelper
+  parent: NuclearOption.Networking
+  children:
+  - NuclearOption.Networking.PlayerHelper.CreatePrefab``1
+  - NuclearOption.Networking.PlayerHelper.GetAuthData(Mirage.INetworkPlayer)
+  - NuclearOption.Networking.PlayerHelper.GetPlayer(Unit)
+  - NuclearOption.Networking.PlayerHelper.RegisterPrefab``1(Mirage.ClientObjectManager)
+  - NuclearOption.Networking.PlayerHelper.RegisterPrefabs(Mirage.ClientObjectManager)
+  - NuclearOption.Networking.PlayerHelper.TryGetPlayer``1(Mirage.INetworkPlayer,``0@)
+  langs:
+  - csharp
+  - vb
+  name: PlayerHelper
+  nameWithType: PlayerHelper
+  fullName: NuclearOption.Networking.PlayerHelper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static class PlayerHelper
+    content.vb: Public Module PlayerHelper
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Networking.PlayerHelper.TryGetPlayer``1(Mirage.INetworkPlayer,``0@)
+  commentId: M:NuclearOption.Networking.PlayerHelper.TryGetPlayer``1(Mirage.INetworkPlayer,``0@)
+  id: TryGetPlayer``1(Mirage.INetworkPlayer,``0@)
+  isExtensionMethod: true
+  parent: NuclearOption.Networking.PlayerHelper
+  langs:
+  - csharp
+  - vb
+  name: TryGetPlayer<T>(INetworkPlayer, out T)
+  nameWithType: PlayerHelper.TryGetPlayer<T>(INetworkPlayer, out T)
+  fullName: NuclearOption.Networking.PlayerHelper.TryGetPlayer<T>(Mirage.INetworkPlayer, out T)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: 'public static bool TryGetPlayer<T>(this INetworkPlayer networkPlayer, out T player) where T : BasePlayer'
+    parameters:
+    - id: networkPlayer
+      type: Mirage.INetworkPlayer
+    - id: player
+      type: '{T}'
+    typeParameters:
+    - id: T
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryGetPlayer(Of T As BasePlayer)(networkPlayer As INetworkPlayer, player As T) As Boolean
+  overload: NuclearOption.Networking.PlayerHelper.TryGetPlayer*
+  nameWithType.vb: PlayerHelper.TryGetPlayer(Of T)(INetworkPlayer, T)
+  fullName.vb: NuclearOption.Networking.PlayerHelper.TryGetPlayer(Of T)(Mirage.INetworkPlayer, T)
+  name.vb: TryGetPlayer(Of T)(INetworkPlayer, T)
+- uid: NuclearOption.Networking.PlayerHelper.GetPlayer(Unit)
+  commentId: M:NuclearOption.Networking.PlayerHelper.GetPlayer(Unit)
+  id: GetPlayer(Unit)
+  isExtensionMethod: true
+  parent: NuclearOption.Networking.PlayerHelper
+  langs:
+  - csharp
+  - vb
+  name: GetPlayer(Unit)
+  nameWithType: PlayerHelper.GetPlayer(Unit)
+  fullName: NuclearOption.Networking.PlayerHelper.GetPlayer(Unit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static Player GetPlayer(this Unit unit)
+    parameters:
+    - id: unit
+      type: Unit
+    return:
+      type: NuclearOption.Networking.Player
+    content.vb: Public Shared Function GetPlayer(unit As Unit) As Player
+  overload: NuclearOption.Networking.PlayerHelper.GetPlayer*
+- uid: NuclearOption.Networking.PlayerHelper.GetAuthData(Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.PlayerHelper.GetAuthData(Mirage.INetworkPlayer)
+  id: GetAuthData(Mirage.INetworkPlayer)
+  isExtensionMethod: true
+  parent: NuclearOption.Networking.PlayerHelper
+  langs:
+  - csharp
+  - vb
+  name: GetAuthData(INetworkPlayer)
+  nameWithType: PlayerHelper.GetAuthData(INetworkPlayer)
+  fullName: NuclearOption.Networking.PlayerHelper.GetAuthData(Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static NetworkAuthenticatorNuclearOption.AuthData GetAuthData(this INetworkPlayer networkPlayer)
+    parameters:
+    - id: networkPlayer
+      type: Mirage.INetworkPlayer
+    return:
+      type: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+    content.vb: Public Shared Function GetAuthData(networkPlayer As INetworkPlayer) As NetworkAuthenticatorNuclearOption.AuthData
+  overload: NuclearOption.Networking.PlayerHelper.GetAuthData*
+- uid: NuclearOption.Networking.PlayerHelper.RegisterPrefabs(Mirage.ClientObjectManager)
+  commentId: M:NuclearOption.Networking.PlayerHelper.RegisterPrefabs(Mirage.ClientObjectManager)
+  id: RegisterPrefabs(Mirage.ClientObjectManager)
+  parent: NuclearOption.Networking.PlayerHelper
+  langs:
+  - csharp
+  - vb
+  name: RegisterPrefabs(ClientObjectManager)
+  nameWithType: PlayerHelper.RegisterPrefabs(ClientObjectManager)
+  fullName: NuclearOption.Networking.PlayerHelper.RegisterPrefabs(Mirage.ClientObjectManager)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static void RegisterPrefabs(ClientObjectManager clientObjectManager)
+    parameters:
+    - id: clientObjectManager
+      type: Mirage.ClientObjectManager
+    content.vb: Public Shared Sub RegisterPrefabs(clientObjectManager As ClientObjectManager)
+  overload: NuclearOption.Networking.PlayerHelper.RegisterPrefabs*
+- uid: NuclearOption.Networking.PlayerHelper.RegisterPrefab``1(Mirage.ClientObjectManager)
+  commentId: M:NuclearOption.Networking.PlayerHelper.RegisterPrefab``1(Mirage.ClientObjectManager)
+  id: RegisterPrefab``1(Mirage.ClientObjectManager)
+  parent: NuclearOption.Networking.PlayerHelper
+  langs:
+  - csharp
+  - vb
+  name: RegisterPrefab<T>(ClientObjectManager)
+  nameWithType: PlayerHelper.RegisterPrefab<T>(ClientObjectManager)
+  fullName: NuclearOption.Networking.PlayerHelper.RegisterPrefab<T>(Mirage.ClientObjectManager)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: 'public static void RegisterPrefab<T>(ClientObjectManager clientObjectManager) where T : BasePlayer'
+    parameters:
+    - id: clientObjectManager
+      type: Mirage.ClientObjectManager
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub RegisterPrefab(Of T As BasePlayer)(clientObjectManager As ClientObjectManager)
+  overload: NuclearOption.Networking.PlayerHelper.RegisterPrefab*
+  nameWithType.vb: PlayerHelper.RegisterPrefab(Of T)(ClientObjectManager)
+  fullName.vb: NuclearOption.Networking.PlayerHelper.RegisterPrefab(Of T)(Mirage.ClientObjectManager)
+  name.vb: RegisterPrefab(Of T)(ClientObjectManager)
+- uid: NuclearOption.Networking.PlayerHelper.CreatePrefab``1
+  commentId: M:NuclearOption.Networking.PlayerHelper.CreatePrefab``1
+  id: CreatePrefab``1
+  parent: NuclearOption.Networking.PlayerHelper
+  langs:
+  - csharp
+  - vb
+  name: CreatePrefab<T>()
+  nameWithType: PlayerHelper.CreatePrefab<T>()
+  fullName: NuclearOption.Networking.PlayerHelper.CreatePrefab<T>()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: 'public static T CreatePrefab<T>() where T : BasePlayer'
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Shared Function CreatePrefab(Of T As BasePlayer)() As T
+  overload: NuclearOption.Networking.PlayerHelper.CreatePrefab*
+  nameWithType.vb: PlayerHelper.CreatePrefab(Of T)()
+  fullName.vb: NuclearOption.Networking.PlayerHelper.CreatePrefab(Of T)()
+  name.vb: CreatePrefab(Of T)()
+references:
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Networking.PlayerHelper.TryGetPlayer*
+  commentId: Overload:NuclearOption.Networking.PlayerHelper.TryGetPlayer
+  isExternal: true
+  href: NuclearOption.Networking.PlayerHelper.html#NuclearOption_Networking_PlayerHelper_TryGetPlayer__1_Mirage_INetworkPlayer___0__
+  name: TryGetPlayer
+  nameWithType: PlayerHelper.TryGetPlayer
+  fullName: NuclearOption.Networking.PlayerHelper.TryGetPlayer
+- uid: Mirage.INetworkPlayer
+  commentId: T:Mirage.INetworkPlayer
+  parent: Mirage
+  isExternal: true
+  name: INetworkPlayer
+  nameWithType: INetworkPlayer
+  fullName: Mirage.INetworkPlayer
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: NuclearOption.Networking.PlayerHelper.GetPlayer*
+  commentId: Overload:NuclearOption.Networking.PlayerHelper.GetPlayer
+  isExternal: true
+  href: NuclearOption.Networking.PlayerHelper.html#NuclearOption_Networking_PlayerHelper_GetPlayer_Unit_
+  name: GetPlayer
+  nameWithType: PlayerHelper.GetPlayer
+  fullName: NuclearOption.Networking.PlayerHelper.GetPlayer
+- uid: Unit
+  commentId: T:Unit
+  isExternal: true
+  name: Unit
+  nameWithType: Unit
+  fullName: Unit
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: NuclearOption.Networking.PlayerHelper.GetAuthData*
+  commentId: Overload:NuclearOption.Networking.PlayerHelper.GetAuthData
+  isExternal: true
+  href: NuclearOption.Networking.PlayerHelper.html#NuclearOption_Networking_PlayerHelper_GetAuthData_Mirage_INetworkPlayer_
+  name: GetAuthData
+  nameWithType: PlayerHelper.GetAuthData
+  fullName: NuclearOption.Networking.PlayerHelper.GetAuthData
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+  parent: NuclearOption.Networking.Authentication
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  name: NetworkAuthenticatorNuclearOption.AuthData
+  nameWithType: NetworkAuthenticatorNuclearOption.AuthData
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+  spec.csharp:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+    name: AuthData
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData.html
+  spec.vb:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData
+    name: AuthData
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.AuthData.html
+- uid: NuclearOption.Networking.Authentication
+  commentId: N:NuclearOption.Networking.Authentication
+  isExternal: true
+  name: NuclearOption.Networking.Authentication
+  nameWithType: NuclearOption.Networking.Authentication
+  fullName: NuclearOption.Networking.Authentication
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+- uid: NuclearOption.Networking.PlayerHelper.RegisterPrefabs*
+  commentId: Overload:NuclearOption.Networking.PlayerHelper.RegisterPrefabs
+  isExternal: true
+  href: NuclearOption.Networking.PlayerHelper.html#NuclearOption_Networking_PlayerHelper_RegisterPrefabs_Mirage_ClientObjectManager_
+  name: RegisterPrefabs
+  nameWithType: PlayerHelper.RegisterPrefabs
+  fullName: NuclearOption.Networking.PlayerHelper.RegisterPrefabs
+- uid: Mirage.ClientObjectManager
+  commentId: T:Mirage.ClientObjectManager
+  parent: Mirage
+  isExternal: true
+  name: ClientObjectManager
+  nameWithType: ClientObjectManager
+  fullName: Mirage.ClientObjectManager
+- uid: NuclearOption.Networking.PlayerHelper.RegisterPrefab*
+  commentId: Overload:NuclearOption.Networking.PlayerHelper.RegisterPrefab
+  isExternal: true
+  href: NuclearOption.Networking.PlayerHelper.html#NuclearOption_Networking_PlayerHelper_RegisterPrefab__1_Mirage_ClientObjectManager_
+  name: RegisterPrefab
+  nameWithType: PlayerHelper.RegisterPrefab
+  fullName: NuclearOption.Networking.PlayerHelper.RegisterPrefab
+- uid: NuclearOption.Networking.PlayerHelper.CreatePrefab*
+  commentId: Overload:NuclearOption.Networking.PlayerHelper.CreatePrefab
+  isExternal: true
+  href: NuclearOption.Networking.PlayerHelper.html#NuclearOption_Networking_PlayerHelper_CreatePrefab__1
+  name: CreatePrefab
+  nameWithType: PlayerHelper.CreatePrefab
+  fullName: NuclearOption.Networking.PlayerHelper.CreatePrefab

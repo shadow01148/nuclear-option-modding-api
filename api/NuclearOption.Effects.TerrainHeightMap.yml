@@ -1,0 +1,1630 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Effects.TerrainHeightMap
+  commentId: T:NuclearOption.Effects.TerrainHeightMap
+  id: TerrainHeightMap
+  parent: NuclearOption.Effects
+  children:
+  - NuclearOption.Effects.TerrainHeightMap.#ctor
+  - NuclearOption.Effects.TerrainHeightMap.AutoFindBlockers
+  - NuclearOption.Effects.TerrainHeightMap.AutoFindTerrain
+  - NuclearOption.Effects.TerrainHeightMap.AutoSearchRoot
+  - NuclearOption.Effects.TerrainHeightMap.Awake
+  - NuclearOption.Effects.TerrainHeightMap.BakeWindow(UnityEngine.Rendering.CommandBuffer,UnityEngine.Vector2Int)
+  - NuclearOption.Effects.TerrainHeightMap.blockerHeightMeshThreshold
+  - NuclearOption.Effects.TerrainHeightMap.blockerHeightVertThreshold
+  - NuclearOption.Effects.TerrainHeightMap.blockerMap
+  - NuclearOption.Effects.TerrainHeightMap.blockerPadding
+  - NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter(System.Int32,NuclearOption.Effects.TerrainHeightMap.SubmeshFilter)
+  - NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload
+  - NuclearOption.Effects.TerrainHeightMap.CommandRelease
+  - NuclearOption.Effects.TerrainHeightMap.CommandSetup
+  - NuclearOption.Effects.TerrainHeightMap.detailRenderer
+  - NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds(GlobalPosition,System.Single,System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry},System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry})
+  - NuclearOption.Effects.TerrainHeightMap.gridPadding
+  - NuclearOption.Effects.TerrainHeightMap.height
+  - NuclearOption.Effects.TerrainHeightMap.heightMap
+  - NuclearOption.Effects.TerrainHeightMap.heightProviderMeshProviderThreshold
+  - NuclearOption.Effects.TerrainHeightMap.IsActive
+  - NuclearOption.Effects.TerrainHeightMap.IsDirty
+  - NuclearOption.Effects.TerrainHeightMap.MAX_REASONABLE_VERTS
+  - NuclearOption.Effects.TerrainHeightMap.normalMap
+  - NuclearOption.Effects.TerrainHeightMap.OnMovePosition(NuclearOption.Effects.TerrainHeightMap.RenderFilter,System.Boolean)
+  - NuclearOption.Effects.TerrainHeightMap.RegisterObject(NuclearOption.Effects.TerrainHeightMap.RenderFilter)
+  - NuclearOption.Effects.TerrainHeightMap.SetDirty
+  - NuclearOption.Effects.TerrainHeightMap.spatialCellSize
+  - NuclearOption.Effects.TerrainHeightMap.terrainPhysicMaterials
+  - NuclearOption.Effects.TerrainHeightMap.UnregisterObject(UnityEngine.Renderer)
+  langs:
+  - csharp
+  - vb
+  name: TerrainHeightMap
+  nameWithType: TerrainHeightMap
+  fullName: NuclearOption.Effects.TerrainHeightMap
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: 'public class TerrainHeightMap : SceneSingleton<TerrainHeightMap>'
+    content.vb: Public Class TerrainHeightMap Inherits SceneSingleton(Of TerrainHeightMap)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.Effects.TerrainHeightMap}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Effects.TerrainHeightMap.MAX_REASONABLE_VERTS
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.MAX_REASONABLE_VERTS
+  id: MAX_REASONABLE_VERTS
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: MAX_REASONABLE_VERTS
+  nameWithType: TerrainHeightMap.MAX_REASONABLE_VERTS
+  fullName: NuclearOption.Effects.TerrainHeightMap.MAX_REASONABLE_VERTS
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public const int MAX_REASONABLE_VERTS = 1000
+    return:
+      type: System.Int32
+    content.vb: Public Const MAX_REASONABLE_VERTS As Integer = 1000
+- uid: NuclearOption.Effects.TerrainHeightMap.detailRenderer
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.detailRenderer
+  id: detailRenderer
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: detailRenderer
+  nameWithType: TerrainHeightMap.detailRenderer
+  fullName: NuclearOption.Effects.TerrainHeightMap.detailRenderer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Space]
+
+      [SerializeField]
+
+      public DetailRenderer detailRenderer
+    return:
+      type: NuclearOption.Effects.DetailRenderer
+    content.vb: >-
+      <Space>
+
+      <SerializeField>
+
+      Public detailRenderer As DetailRenderer
+  attributes:
+  - type: UnityEngine.SpaceAttribute
+    ctor: UnityEngine.SpaceAttribute.#ctor
+    arguments: []
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.Effects.TerrainHeightMap.height
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.height
+  id: height
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: height
+  nameWithType: TerrainHeightMap.height
+  fullName: NuclearOption.Effects.TerrainHeightMap.height
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Header("HeightMap")]
+
+      public MinMax height
+    return:
+      type: NuclearOption.Effects.MinMax
+    content.vb: >-
+      <Header("HeightMap")>
+
+      Public height As MinMax
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: HeightMap
+- uid: NuclearOption.Effects.TerrainHeightMap.blockerHeightVertThreshold
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.blockerHeightVertThreshold
+  id: blockerHeightVertThreshold
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: blockerHeightVertThreshold
+  nameWithType: TerrainHeightMap.blockerHeightVertThreshold
+  fullName: NuclearOption.Effects.TerrainHeightMap.blockerHeightVertThreshold
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("If vert is above this height, then ignore it")]
+
+      public float blockerHeightVertThreshold
+    return:
+      type: System.Single
+    content.vb: >-
+      <Tooltip("If vert is above this height, then ignore it")>
+
+      Public blockerHeightVertThreshold As Single
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: If vert is above this height, then ignore it
+- uid: NuclearOption.Effects.TerrainHeightMap.blockerHeightMeshThreshold
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.blockerHeightMeshThreshold
+  id: blockerHeightMeshThreshold
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: blockerHeightMeshThreshold
+  nameWithType: TerrainHeightMap.blockerHeightMeshThreshold
+  fullName: NuclearOption.Effects.TerrainHeightMap.blockerHeightMeshThreshold
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("(for Blockers) If meshBounds.min.y is above this height, then ignore it")]
+
+      public float blockerHeightMeshThreshold
+    return:
+      type: System.Single
+    content.vb: >-
+      <Tooltip("(for Blockers) If meshBounds.min.y is above this height, then ignore it")>
+
+      Public blockerHeightMeshThreshold As Single
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: (for Blockers) If meshBounds.min.y is above this height, then ignore it
+- uid: NuclearOption.Effects.TerrainHeightMap.heightProviderMeshProviderThreshold
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.heightProviderMeshProviderThreshold
+  id: heightProviderMeshProviderThreshold
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: heightProviderMeshProviderThreshold
+  nameWithType: TerrainHeightMap.heightProviderMeshProviderThreshold
+  fullName: NuclearOption.Effects.TerrainHeightMap.heightProviderMeshProviderThreshold
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("(for HeightProvider) If meshBounds.min.y is above this height, then ignore it")]
+
+      public float heightProviderMeshProviderThreshold
+    return:
+      type: System.Single
+    content.vb: >-
+      <Tooltip("(for HeightProvider) If meshBounds.min.y is above this height, then ignore it")>
+
+      Public heightProviderMeshProviderThreshold As Single
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: (for HeightProvider) If meshBounds.min.y is above this height, then ignore it
+- uid: NuclearOption.Effects.TerrainHeightMap.blockerPadding
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.blockerPadding
+  id: blockerPadding
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: blockerPadding
+  nameWithType: TerrainHeightMap.blockerPadding
+  fullName: NuclearOption.Effects.TerrainHeightMap.blockerPadding
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public float blockerPadding
+    return:
+      type: System.Single
+    content.vb: Public blockerPadding As Single
+- uid: NuclearOption.Effects.TerrainHeightMap.spatialCellSize
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.spatialCellSize
+  id: spatialCellSize
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: spatialCellSize
+  nameWithType: TerrainHeightMap.spatialCellSize
+  fullName: NuclearOption.Effects.TerrainHeightMap.spatialCellSize
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Header("Object Grid")]
+
+      [Tooltip("Larger size means less cells need to be checked, but more overdraw if window size is bigger")]
+
+      public float spatialCellSize
+    return:
+      type: System.Single
+    content.vb: >-
+      <Header("Object Grid")>
+
+      <Tooltip("Larger size means less cells need to be checked, but more overdraw if window size is bigger")>
+
+      Public spatialCellSize As Single
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Object Grid
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Larger size means less cells need to be checked, but more overdraw if window size is bigger
+- uid: NuclearOption.Effects.TerrainHeightMap.gridPadding
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.gridPadding
+  id: gridPadding
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: gridPadding
+  nameWithType: TerrainHeightMap.gridPadding
+  fullName: NuclearOption.Effects.TerrainHeightMap.gridPadding
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("Extra cells padding to prevent edge errors")]
+
+      public int gridPadding
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Tooltip("Extra cells padding to prevent edge errors")>
+
+      Public gridPadding As Integer
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Extra cells padding to prevent edge errors
+- uid: NuclearOption.Effects.TerrainHeightMap.AutoSearchRoot
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.AutoSearchRoot
+  id: AutoSearchRoot
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: AutoSearchRoot
+  nameWithType: TerrainHeightMap.AutoSearchRoot
+  fullName: NuclearOption.Effects.TerrainHeightMap.AutoSearchRoot
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Header("Auto Find Renderers")]
+
+      public Transform AutoSearchRoot
+    return:
+      type: UnityEngine.Transform
+    content.vb: >-
+      <Header("Auto Find Renderers")>
+
+      Public AutoSearchRoot As Transform
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Auto Find Renderers
+- uid: NuclearOption.Effects.TerrainHeightMap.AutoFindTerrain
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.AutoFindTerrain
+  id: AutoFindTerrain
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: AutoFindTerrain
+  nameWithType: TerrainHeightMap.AutoFindTerrain
+  fullName: NuclearOption.Effects.TerrainHeightMap.AutoFindTerrain
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public bool AutoFindTerrain
+    return:
+      type: System.Boolean
+    content.vb: Public AutoFindTerrain As Boolean
+- uid: NuclearOption.Effects.TerrainHeightMap.AutoFindBlockers
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.AutoFindBlockers
+  id: AutoFindBlockers
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: AutoFindBlockers
+  nameWithType: TerrainHeightMap.AutoFindBlockers
+  fullName: NuclearOption.Effects.TerrainHeightMap.AutoFindBlockers
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public bool AutoFindBlockers
+    return:
+      type: System.Boolean
+    content.vb: Public AutoFindBlockers As Boolean
+- uid: NuclearOption.Effects.TerrainHeightMap.terrainPhysicMaterials
+  commentId: F:NuclearOption.Effects.TerrainHeightMap.terrainPhysicMaterials
+  id: terrainPhysicMaterials
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: terrainPhysicMaterials
+  nameWithType: TerrainHeightMap.terrainPhysicMaterials
+  fullName: NuclearOption.Effects.TerrainHeightMap.terrainPhysicMaterials
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [SerializeField]
+
+      public PhysicsMaterial[] terrainPhysicMaterials
+    return:
+      type: UnityEngine.PhysicsMaterial[]
+    content.vb: >-
+      <SerializeField>
+
+      Public terrainPhysicMaterials As PhysicsMaterial()
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.Effects.TerrainHeightMap.CommandSetup
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.CommandSetup
+  id: CommandSetup
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: CommandSetup()
+  nameWithType: TerrainHeightMap.CommandSetup()
+  fullName: NuclearOption.Effects.TerrainHeightMap.CommandSetup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void CommandSetup()
+    content.vb: Public Sub CommandSetup()
+  overload: NuclearOption.Effects.TerrainHeightMap.CommandSetup*
+- uid: NuclearOption.Effects.TerrainHeightMap.CommandRelease
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.CommandRelease
+  id: CommandRelease
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: CommandRelease()
+  nameWithType: TerrainHeightMap.CommandRelease()
+  fullName: NuclearOption.Effects.TerrainHeightMap.CommandRelease()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void CommandRelease()
+    content.vb: Public Sub CommandRelease()
+  overload: NuclearOption.Effects.TerrainHeightMap.CommandRelease*
+- uid: NuclearOption.Effects.TerrainHeightMap.Awake
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.Awake
+  id: Awake
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: TerrainHeightMap.Awake()
+  fullName: NuclearOption.Effects.TerrainHeightMap.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.Effects.TerrainHeightMap}.Awake
+  overload: NuclearOption.Effects.TerrainHeightMap.Awake*
+- uid: NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload
+  id: ClearBeforeMapUnload
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: ClearBeforeMapUnload()
+  nameWithType: TerrainHeightMap.ClearBeforeMapUnload()
+  fullName: NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public static void ClearBeforeMapUnload()
+    content.vb: Public Shared Sub ClearBeforeMapUnload()
+  overload: NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload*
+- uid: NuclearOption.Effects.TerrainHeightMap.BakeWindow(UnityEngine.Rendering.CommandBuffer,UnityEngine.Vector2Int)
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.BakeWindow(UnityEngine.Rendering.CommandBuffer,UnityEngine.Vector2Int)
+  id: BakeWindow(UnityEngine.Rendering.CommandBuffer,UnityEngine.Vector2Int)
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: BakeWindow(CommandBuffer, Vector2Int)
+  nameWithType: TerrainHeightMap.BakeWindow(CommandBuffer, Vector2Int)
+  fullName: NuclearOption.Effects.TerrainHeightMap.BakeWindow(UnityEngine.Rendering.CommandBuffer, UnityEngine.Vector2Int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void BakeWindow(CommandBuffer cmd, Vector2Int windowIndex)
+    parameters:
+    - id: cmd
+      type: UnityEngine.Rendering.CommandBuffer
+    - id: windowIndex
+      type: UnityEngine.Vector2Int
+    content.vb: Public Sub BakeWindow(cmd As CommandBuffer, windowIndex As Vector2Int)
+  overload: NuclearOption.Effects.TerrainHeightMap.BakeWindow*
+- uid: NuclearOption.Effects.TerrainHeightMap.RegisterObject(NuclearOption.Effects.TerrainHeightMap.RenderFilter)
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.RegisterObject(NuclearOption.Effects.TerrainHeightMap.RenderFilter)
+  id: RegisterObject(NuclearOption.Effects.TerrainHeightMap.RenderFilter)
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: RegisterObject(RenderFilter)
+  nameWithType: TerrainHeightMap.RegisterObject(TerrainHeightMap.RenderFilter)
+  fullName: NuclearOption.Effects.TerrainHeightMap.RegisterObject(NuclearOption.Effects.TerrainHeightMap.RenderFilter)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void RegisterObject(TerrainHeightMap.RenderFilter r)
+    parameters:
+    - id: r
+      type: NuclearOption.Effects.TerrainHeightMap.RenderFilter
+    content.vb: Public Sub RegisterObject(r As TerrainHeightMap.RenderFilter)
+  overload: NuclearOption.Effects.TerrainHeightMap.RegisterObject*
+- uid: NuclearOption.Effects.TerrainHeightMap.UnregisterObject(UnityEngine.Renderer)
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.UnregisterObject(UnityEngine.Renderer)
+  id: UnregisterObject(UnityEngine.Renderer)
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: UnregisterObject(Renderer)
+  nameWithType: TerrainHeightMap.UnregisterObject(Renderer)
+  fullName: NuclearOption.Effects.TerrainHeightMap.UnregisterObject(UnityEngine.Renderer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void UnregisterObject(Renderer r)
+    parameters:
+    - id: r
+      type: UnityEngine.Renderer
+    content.vb: Public Sub UnregisterObject(r As Renderer)
+  overload: NuclearOption.Effects.TerrainHeightMap.UnregisterObject*
+- uid: NuclearOption.Effects.TerrainHeightMap.SetDirty
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.SetDirty
+  id: SetDirty
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: SetDirty()
+  nameWithType: TerrainHeightMap.SetDirty()
+  fullName: NuclearOption.Effects.TerrainHeightMap.SetDirty()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void SetDirty()
+    content.vb: Public Sub SetDirty()
+  overload: NuclearOption.Effects.TerrainHeightMap.SetDirty*
+- uid: NuclearOption.Effects.TerrainHeightMap.OnMovePosition(NuclearOption.Effects.TerrainHeightMap.RenderFilter,System.Boolean)
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.OnMovePosition(NuclearOption.Effects.TerrainHeightMap.RenderFilter,System.Boolean)
+  id: OnMovePosition(NuclearOption.Effects.TerrainHeightMap.RenderFilter,System.Boolean)
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: OnMovePosition(RenderFilter, bool)
+  nameWithType: TerrainHeightMap.OnMovePosition(TerrainHeightMap.RenderFilter, bool)
+  fullName: NuclearOption.Effects.TerrainHeightMap.OnMovePosition(NuclearOption.Effects.TerrainHeightMap.RenderFilter, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void OnMovePosition(TerrainHeightMap.RenderFilter r, bool show)
+    parameters:
+    - id: r
+      type: NuclearOption.Effects.TerrainHeightMap.RenderFilter
+    - id: show
+      type: System.Boolean
+    content.vb: Public Sub OnMovePosition(r As TerrainHeightMap.RenderFilter, show As Boolean)
+  overload: NuclearOption.Effects.TerrainHeightMap.OnMovePosition*
+  nameWithType.vb: TerrainHeightMap.OnMovePosition(TerrainHeightMap.RenderFilter, Boolean)
+  fullName.vb: NuclearOption.Effects.TerrainHeightMap.OnMovePosition(NuclearOption.Effects.TerrainHeightMap.RenderFilter, Boolean)
+  name.vb: OnMovePosition(RenderFilter, Boolean)
+- uid: NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds(GlobalPosition,System.Single,System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry},System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry})
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds(GlobalPosition,System.Single,System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry},System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry})
+  id: GetObjectsInBounds(GlobalPosition,System.Single,System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry},System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry})
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: GetObjectsInBounds(GlobalPosition, float, List<Entry>, List<Entry>)
+  nameWithType: TerrainHeightMap.GetObjectsInBounds(GlobalPosition, float, List<TerrainHeightMap.Entry>, List<TerrainHeightMap.Entry>)
+  fullName: NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds(GlobalPosition, float, System.Collections.Generic.List<NuclearOption.Effects.TerrainHeightMap.Entry>, System.Collections.Generic.List<NuclearOption.Effects.TerrainHeightMap.Entry>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public void GetObjectsInBounds(GlobalPosition center, float size, List<TerrainHeightMap.Entry> providers, List<TerrainHeightMap.Entry> blockers)
+    parameters:
+    - id: center
+      type: GlobalPosition
+    - id: size
+      type: System.Single
+    - id: providers
+      type: System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry}
+    - id: blockers
+      type: System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry}
+    content.vb: Public Sub GetObjectsInBounds(center As GlobalPosition, size As Single, providers As List(Of TerrainHeightMap.Entry), blockers As List(Of TerrainHeightMap.Entry))
+  overload: NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds*
+  nameWithType.vb: TerrainHeightMap.GetObjectsInBounds(GlobalPosition, Single, List(Of TerrainHeightMap.Entry), List(Of TerrainHeightMap.Entry))
+  fullName.vb: NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds(GlobalPosition, Single, System.Collections.Generic.List(Of NuclearOption.Effects.TerrainHeightMap.Entry), System.Collections.Generic.List(Of NuclearOption.Effects.TerrainHeightMap.Entry))
+  name.vb: GetObjectsInBounds(GlobalPosition, Single, List(Of Entry), List(Of Entry))
+- uid: NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter(System.Int32,NuclearOption.Effects.TerrainHeightMap.SubmeshFilter)
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter(System.Int32,NuclearOption.Effects.TerrainHeightMap.SubmeshFilter)
+  id: CheckSubmeshFilter(System.Int32,NuclearOption.Effects.TerrainHeightMap.SubmeshFilter)
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: CheckSubmeshFilter(int, SubmeshFilter)
+  nameWithType: TerrainHeightMap.CheckSubmeshFilter(int, TerrainHeightMap.SubmeshFilter)
+  fullName: NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter(int, NuclearOption.Effects.TerrainHeightMap.SubmeshFilter)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public static bool CheckSubmeshFilter(int index, TerrainHeightMap.SubmeshFilter filter)
+    parameters:
+    - id: index
+      type: System.Int32
+    - id: filter
+      type: NuclearOption.Effects.TerrainHeightMap.SubmeshFilter
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function CheckSubmeshFilter(index As Integer, filter As TerrainHeightMap.SubmeshFilter) As Boolean
+  overload: NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter*
+  nameWithType.vb: TerrainHeightMap.CheckSubmeshFilter(Integer, TerrainHeightMap.SubmeshFilter)
+  fullName.vb: NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter(Integer, NuclearOption.Effects.TerrainHeightMap.SubmeshFilter)
+  name.vb: CheckSubmeshFilter(Integer, SubmeshFilter)
+- uid: NuclearOption.Effects.TerrainHeightMap.#ctor
+  commentId: M:NuclearOption.Effects.TerrainHeightMap.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: TerrainHeightMap()
+  nameWithType: TerrainHeightMap.TerrainHeightMap()
+  fullName: NuclearOption.Effects.TerrainHeightMap.TerrainHeightMap()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public TerrainHeightMap()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Effects.TerrainHeightMap.#ctor*
+  nameWithType.vb: TerrainHeightMap.New()
+  fullName.vb: NuclearOption.Effects.TerrainHeightMap.New()
+  name.vb: New()
+- uid: NuclearOption.Effects.TerrainHeightMap.IsActive
+  commentId: P:NuclearOption.Effects.TerrainHeightMap.IsActive
+  id: IsActive
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: IsActive
+  nameWithType: TerrainHeightMap.IsActive
+  fullName: NuclearOption.Effects.TerrainHeightMap.IsActive
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public bool IsActive { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsActive As Boolean
+  overload: NuclearOption.Effects.TerrainHeightMap.IsActive*
+- uid: NuclearOption.Effects.TerrainHeightMap.heightMap
+  commentId: P:NuclearOption.Effects.TerrainHeightMap.heightMap
+  id: heightMap
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: heightMap
+  nameWithType: TerrainHeightMap.heightMap
+  fullName: NuclearOption.Effects.TerrainHeightMap.heightMap
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public RenderTexture heightMap { get; }
+    parameters: []
+    return:
+      type: UnityEngine.RenderTexture
+    content.vb: Public ReadOnly Property heightMap As RenderTexture
+  overload: NuclearOption.Effects.TerrainHeightMap.heightMap*
+- uid: NuclearOption.Effects.TerrainHeightMap.normalMap
+  commentId: P:NuclearOption.Effects.TerrainHeightMap.normalMap
+  id: normalMap
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: normalMap
+  nameWithType: TerrainHeightMap.normalMap
+  fullName: NuclearOption.Effects.TerrainHeightMap.normalMap
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public RenderTexture normalMap { get; }
+    parameters: []
+    return:
+      type: UnityEngine.RenderTexture
+    content.vb: Public ReadOnly Property normalMap As RenderTexture
+  overload: NuclearOption.Effects.TerrainHeightMap.normalMap*
+- uid: NuclearOption.Effects.TerrainHeightMap.blockerMap
+  commentId: P:NuclearOption.Effects.TerrainHeightMap.blockerMap
+  id: blockerMap
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: blockerMap
+  nameWithType: TerrainHeightMap.blockerMap
+  fullName: NuclearOption.Effects.TerrainHeightMap.blockerMap
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public RenderTexture blockerMap { get; }
+    parameters: []
+    return:
+      type: UnityEngine.RenderTexture
+    content.vb: Public ReadOnly Property blockerMap As RenderTexture
+  overload: NuclearOption.Effects.TerrainHeightMap.blockerMap*
+- uid: NuclearOption.Effects.TerrainHeightMap.IsDirty
+  commentId: P:NuclearOption.Effects.TerrainHeightMap.IsDirty
+  id: IsDirty
+  parent: NuclearOption.Effects.TerrainHeightMap
+  langs:
+  - csharp
+  - vb
+  name: IsDirty
+  nameWithType: TerrainHeightMap.IsDirty
+  fullName: NuclearOption.Effects.TerrainHeightMap.IsDirty
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public bool IsDirty { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsDirty As Boolean
+  overload: NuclearOption.Effects.TerrainHeightMap.IsDirty*
+references:
+- uid: NuclearOption.Effects
+  commentId: N:NuclearOption.Effects
+  isExternal: true
+  name: NuclearOption.Effects
+  nameWithType: NuclearOption.Effects
+  fullName: NuclearOption.Effects
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.Effects.TerrainHeightMap}
+  commentId: T:SceneSingleton{NuclearOption.Effects.TerrainHeightMap}
+  definition: SceneSingleton`1
+  href: NuclearOption.Effects.TerrainHeightMap.html
+  name: SceneSingleton<TerrainHeightMap>
+  nameWithType: SceneSingleton<TerrainHeightMap>
+  fullName: SceneSingleton<NuclearOption.Effects.TerrainHeightMap>
+  nameWithType.vb: SceneSingleton(Of TerrainHeightMap)
+  fullName.vb: SceneSingleton(Of NuclearOption.Effects.TerrainHeightMap)
+  name.vb: SceneSingleton(Of TerrainHeightMap)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Effects.DetailRenderer
+  commentId: T:NuclearOption.Effects.DetailRenderer
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.DetailRenderer.html
+  name: DetailRenderer
+  nameWithType: DetailRenderer
+  fullName: NuclearOption.Effects.DetailRenderer
+- uid: NuclearOption.Effects.MinMax
+  commentId: T:NuclearOption.Effects.MinMax
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.MinMax.html
+  name: MinMax
+  nameWithType: MinMax
+  fullName: NuclearOption.Effects.MinMax
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: UnityEngine.PhysicsMaterial[]
+  isExternal: true
+  name: PhysicsMaterial[]
+  nameWithType: PhysicsMaterial[]
+  fullName: UnityEngine.PhysicsMaterial[]
+  nameWithType.vb: PhysicsMaterial()
+  fullName.vb: UnityEngine.PhysicsMaterial()
+  name.vb: PhysicsMaterial()
+  spec.csharp:
+  - uid: UnityEngine.PhysicsMaterial
+    name: PhysicsMaterial
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: UnityEngine.PhysicsMaterial
+    name: PhysicsMaterial
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Effects.TerrainHeightMap.CommandSetup*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.CommandSetup
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_CommandSetup
+  name: CommandSetup
+  nameWithType: TerrainHeightMap.CommandSetup
+  fullName: NuclearOption.Effects.TerrainHeightMap.CommandSetup
+- uid: NuclearOption.Effects.TerrainHeightMap.CommandRelease*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.CommandRelease
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_CommandRelease
+  name: CommandRelease
+  nameWithType: TerrainHeightMap.CommandRelease
+  fullName: NuclearOption.Effects.TerrainHeightMap.CommandRelease
+- uid: SceneSingleton{NuclearOption.Effects.TerrainHeightMap}.Awake
+  commentId: M:SceneSingleton{NuclearOption.Effects.TerrainHeightMap}.Awake
+  parent: SceneSingleton{NuclearOption.Effects.TerrainHeightMap}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<TerrainHeightMap>.Awake()
+  fullName: SceneSingleton<NuclearOption.Effects.TerrainHeightMap>.Awake()
+  nameWithType.vb: SceneSingleton(Of TerrainHeightMap).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.Effects.TerrainHeightMap).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.Effects.TerrainHeightMap}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.Effects.TerrainHeightMap}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Effects.TerrainHeightMap.Awake*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.Awake
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_Awake
+  name: Awake
+  nameWithType: TerrainHeightMap.Awake
+  fullName: NuclearOption.Effects.TerrainHeightMap.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_ClearBeforeMapUnload
+  name: ClearBeforeMapUnload
+  nameWithType: TerrainHeightMap.ClearBeforeMapUnload
+  fullName: NuclearOption.Effects.TerrainHeightMap.ClearBeforeMapUnload
+- uid: NuclearOption.Effects.TerrainHeightMap.BakeWindow*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.BakeWindow
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_BakeWindow_UnityEngine_Rendering_CommandBuffer_UnityEngine_Vector2Int_
+  name: BakeWindow
+  nameWithType: TerrainHeightMap.BakeWindow
+  fullName: NuclearOption.Effects.TerrainHeightMap.BakeWindow
+- uid: UnityEngine.Rendering.CommandBuffer
+  commentId: T:UnityEngine.Rendering.CommandBuffer
+  parent: UnityEngine.Rendering
+  isExternal: true
+  name: CommandBuffer
+  nameWithType: CommandBuffer
+  fullName: UnityEngine.Rendering.CommandBuffer
+- uid: UnityEngine.Vector2Int
+  commentId: T:UnityEngine.Vector2Int
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2Int
+  nameWithType: Vector2Int
+  fullName: UnityEngine.Vector2Int
+- uid: UnityEngine.Rendering
+  commentId: N:UnityEngine.Rendering
+  isExternal: true
+  name: UnityEngine.Rendering
+  nameWithType: UnityEngine.Rendering
+  fullName: UnityEngine.Rendering
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Rendering
+    name: Rendering
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Rendering
+    name: Rendering
+    isExternal: true
+- uid: NuclearOption.Effects.TerrainHeightMap.RegisterObject*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.RegisterObject
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_RegisterObject_NuclearOption_Effects_TerrainHeightMap_RenderFilter_
+  name: RegisterObject
+  nameWithType: TerrainHeightMap.RegisterObject
+  fullName: NuclearOption.Effects.TerrainHeightMap.RegisterObject
+- uid: NuclearOption.Effects.TerrainHeightMap.RenderFilter
+  commentId: T:NuclearOption.Effects.TerrainHeightMap.RenderFilter
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html
+  name: TerrainHeightMap.RenderFilter
+  nameWithType: TerrainHeightMap.RenderFilter
+  fullName: NuclearOption.Effects.TerrainHeightMap.RenderFilter
+  spec.csharp:
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: .
+  - uid: NuclearOption.Effects.TerrainHeightMap.RenderFilter
+    name: RenderFilter
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.RenderFilter.html
+  spec.vb:
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: .
+  - uid: NuclearOption.Effects.TerrainHeightMap.RenderFilter
+    name: RenderFilter
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.RenderFilter.html
+- uid: NuclearOption.Effects.TerrainHeightMap.UnregisterObject*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.UnregisterObject
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_UnregisterObject_UnityEngine_Renderer_
+  name: UnregisterObject
+  nameWithType: TerrainHeightMap.UnregisterObject
+  fullName: NuclearOption.Effects.TerrainHeightMap.UnregisterObject
+- uid: UnityEngine.Renderer
+  commentId: T:UnityEngine.Renderer
+  parent: UnityEngine
+  isExternal: true
+  name: Renderer
+  nameWithType: Renderer
+  fullName: UnityEngine.Renderer
+- uid: NuclearOption.Effects.TerrainHeightMap.SetDirty*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.SetDirty
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_SetDirty
+  name: SetDirty
+  nameWithType: TerrainHeightMap.SetDirty
+  fullName: NuclearOption.Effects.TerrainHeightMap.SetDirty
+- uid: NuclearOption.Effects.TerrainHeightMap.OnMovePosition*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.OnMovePosition
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_OnMovePosition_NuclearOption_Effects_TerrainHeightMap_RenderFilter_System_Boolean_
+  name: OnMovePosition
+  nameWithType: TerrainHeightMap.OnMovePosition
+  fullName: NuclearOption.Effects.TerrainHeightMap.OnMovePosition
+- uid: NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_GetObjectsInBounds_GlobalPosition_System_Single_System_Collections_Generic_List_NuclearOption_Effects_TerrainHeightMap_Entry__System_Collections_Generic_List_NuclearOption_Effects_TerrainHeightMap_Entry__
+  name: GetObjectsInBounds
+  nameWithType: TerrainHeightMap.GetObjectsInBounds
+  fullName: NuclearOption.Effects.TerrainHeightMap.GetObjectsInBounds
+- uid: GlobalPosition
+  commentId: T:GlobalPosition
+  isExternal: true
+  name: GlobalPosition
+  nameWithType: GlobalPosition
+  fullName: GlobalPosition
+- uid: System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Effects.TerrainHeightMap.Entry}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Effects.TerrainHeightMap.html
+  name: List<TerrainHeightMap.Entry>
+  nameWithType: List<TerrainHeightMap.Entry>
+  fullName: System.Collections.Generic.List<NuclearOption.Effects.TerrainHeightMap.Entry>
+  nameWithType.vb: List(Of TerrainHeightMap.Entry)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Effects.TerrainHeightMap.Entry)
+  name.vb: List(Of TerrainHeightMap.Entry)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: .
+  - uid: NuclearOption.Effects.TerrainHeightMap.Entry
+    name: Entry
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.Entry.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: .
+  - uid: NuclearOption.Effects.TerrainHeightMap.Entry
+    name: Entry
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.Entry.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_CheckSubmeshFilter_System_Int32_NuclearOption_Effects_TerrainHeightMap_SubmeshFilter_
+  name: CheckSubmeshFilter
+  nameWithType: TerrainHeightMap.CheckSubmeshFilter
+  fullName: NuclearOption.Effects.TerrainHeightMap.CheckSubmeshFilter
+- uid: NuclearOption.Effects.TerrainHeightMap.SubmeshFilter
+  commentId: T:NuclearOption.Effects.TerrainHeightMap.SubmeshFilter
+  parent: NuclearOption.Effects
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html
+  name: TerrainHeightMap.SubmeshFilter
+  nameWithType: TerrainHeightMap.SubmeshFilter
+  fullName: NuclearOption.Effects.TerrainHeightMap.SubmeshFilter
+  spec.csharp:
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: .
+  - uid: NuclearOption.Effects.TerrainHeightMap.SubmeshFilter
+    name: SubmeshFilter
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.SubmeshFilter.html
+  spec.vb:
+  - uid: NuclearOption.Effects.TerrainHeightMap
+    name: TerrainHeightMap
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.html
+  - name: .
+  - uid: NuclearOption.Effects.TerrainHeightMap.SubmeshFilter
+    name: SubmeshFilter
+    isExternal: true
+    href: NuclearOption.Effects.TerrainHeightMap.SubmeshFilter.html
+- uid: NuclearOption.Effects.TerrainHeightMap.#ctor*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.#ctor
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap__ctor
+  name: TerrainHeightMap
+  nameWithType: TerrainHeightMap.TerrainHeightMap
+  fullName: NuclearOption.Effects.TerrainHeightMap.TerrainHeightMap
+  nameWithType.vb: TerrainHeightMap.New
+  fullName.vb: NuclearOption.Effects.TerrainHeightMap.New
+  name.vb: New
+- uid: NuclearOption.Effects.TerrainHeightMap.IsActive*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.IsActive
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_IsActive
+  name: IsActive
+  nameWithType: TerrainHeightMap.IsActive
+  fullName: NuclearOption.Effects.TerrainHeightMap.IsActive
+- uid: NuclearOption.Effects.TerrainHeightMap.heightMap*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.heightMap
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_heightMap
+  name: heightMap
+  nameWithType: TerrainHeightMap.heightMap
+  fullName: NuclearOption.Effects.TerrainHeightMap.heightMap
+- uid: UnityEngine.RenderTexture
+  commentId: T:UnityEngine.RenderTexture
+  parent: UnityEngine
+  isExternal: true
+  name: RenderTexture
+  nameWithType: RenderTexture
+  fullName: UnityEngine.RenderTexture
+- uid: NuclearOption.Effects.TerrainHeightMap.normalMap*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.normalMap
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_normalMap
+  name: normalMap
+  nameWithType: TerrainHeightMap.normalMap
+  fullName: NuclearOption.Effects.TerrainHeightMap.normalMap
+- uid: NuclearOption.Effects.TerrainHeightMap.blockerMap*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.blockerMap
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_blockerMap
+  name: blockerMap
+  nameWithType: TerrainHeightMap.blockerMap
+  fullName: NuclearOption.Effects.TerrainHeightMap.blockerMap
+- uid: NuclearOption.Effects.TerrainHeightMap.IsDirty*
+  commentId: Overload:NuclearOption.Effects.TerrainHeightMap.IsDirty
+  isExternal: true
+  href: NuclearOption.Effects.TerrainHeightMap.html#NuclearOption_Effects_TerrainHeightMap_IsDirty
+  name: IsDirty
+  nameWithType: TerrainHeightMap.IsDirty
+  fullName: NuclearOption.Effects.TerrainHeightMap.IsDirty

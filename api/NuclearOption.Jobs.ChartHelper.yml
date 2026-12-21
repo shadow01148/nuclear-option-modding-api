@@ -1,0 +1,215 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.ChartHelper
+  commentId: T:NuclearOption.Jobs.ChartHelper
+  id: ChartHelper
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.ChartHelper.LogErrorDiscard(System.String)
+  - NuclearOption.Jobs.ChartHelper.SafeRead(System.Single,System.ReadOnlySpan{System.Single})
+  langs:
+  - csharp
+  - vb
+  name: ChartHelper
+  nameWithType: ChartHelper
+  fullName: NuclearOption.Jobs.ChartHelper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static class ChartHelper
+    content.vb: Public Module ChartHelper
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Jobs.ChartHelper.LogErrorDiscard(System.String)
+  commentId: M:NuclearOption.Jobs.ChartHelper.LogErrorDiscard(System.String)
+  id: LogErrorDiscard(System.String)
+  parent: NuclearOption.Jobs.ChartHelper
+  langs:
+  - csharp
+  - vb
+  name: LogErrorDiscard(string)
+  nameWithType: ChartHelper.LogErrorDiscard(string)
+  fullName: NuclearOption.Jobs.ChartHelper.LogErrorDiscard(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: >-
+      [BurstDiscard]
+
+      public static void LogErrorDiscard(string msg)
+    parameters:
+    - id: msg
+      type: System.String
+    content.vb: >-
+      <BurstDiscard>
+
+      Public Shared Sub LogErrorDiscard(msg As String)
+  overload: NuclearOption.Jobs.ChartHelper.LogErrorDiscard*
+  attributes:
+  - type: Unity.Burst.BurstDiscardAttribute
+    ctor: Unity.Burst.BurstDiscardAttribute.#ctor
+    arguments: []
+  nameWithType.vb: ChartHelper.LogErrorDiscard(String)
+  fullName.vb: NuclearOption.Jobs.ChartHelper.LogErrorDiscard(String)
+  name.vb: LogErrorDiscard(String)
+- uid: NuclearOption.Jobs.ChartHelper.SafeRead(System.Single,System.ReadOnlySpan{System.Single})
+  commentId: M:NuclearOption.Jobs.ChartHelper.SafeRead(System.Single,System.ReadOnlySpan{System.Single})
+  id: SafeRead(System.Single,System.ReadOnlySpan{System.Single})
+  parent: NuclearOption.Jobs.ChartHelper
+  langs:
+  - csharp
+  - vb
+  name: SafeRead(float, ReadOnlySpan<float>)
+  nameWithType: ChartHelper.SafeRead(float, ReadOnlySpan<float>)
+  fullName: NuclearOption.Jobs.ChartHelper.SafeRead(float, System.ReadOnlySpan<float>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static float SafeRead(float index, ReadOnlySpan<float> chart)
+    parameters:
+    - id: index
+      type: System.Single
+    - id: chart
+      type: System.ReadOnlySpan{System.Single}
+    return:
+      type: System.Single
+    content.vb: Public Shared Function SafeRead(index As Single, chart As ReadOnlySpan(Of Single)) As Single
+  overload: NuclearOption.Jobs.ChartHelper.SafeRead*
+  nameWithType.vb: ChartHelper.SafeRead(Single, ReadOnlySpan(Of Single))
+  fullName.vb: NuclearOption.Jobs.ChartHelper.SafeRead(Single, System.ReadOnlySpan(Of Single))
+  name.vb: SafeRead(Single, ReadOnlySpan(Of Single))
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Jobs.ChartHelper.LogErrorDiscard*
+  commentId: Overload:NuclearOption.Jobs.ChartHelper.LogErrorDiscard
+  isExternal: true
+  href: NuclearOption.Jobs.ChartHelper.html#NuclearOption_Jobs_ChartHelper_LogErrorDiscard_System_String_
+  name: LogErrorDiscard
+  nameWithType: ChartHelper.LogErrorDiscard
+  fullName: NuclearOption.Jobs.ChartHelper.LogErrorDiscard
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Jobs.ChartHelper.SafeRead*
+  commentId: Overload:NuclearOption.Jobs.ChartHelper.SafeRead
+  isExternal: true
+  href: NuclearOption.Jobs.ChartHelper.html#NuclearOption_Jobs_ChartHelper_SafeRead_System_Single_System_ReadOnlySpan_System_Single__
+  name: SafeRead
+  nameWithType: ChartHelper.SafeRead
+  fullName: NuclearOption.Jobs.ChartHelper.SafeRead
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.ReadOnlySpan{System.Single}
+  commentId: T:System.ReadOnlySpan{System.Single}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  name: ReadOnlySpan<float>
+  nameWithType: ReadOnlySpan<float>
+  fullName: System.ReadOnlySpan<float>
+  nameWithType.vb: ReadOnlySpan(Of Single)
+  fullName.vb: System.ReadOnlySpan(Of Single)
+  name.vb: ReadOnlySpan(Of Single)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System.ReadOnlySpan`1
+  commentId: T:System.ReadOnlySpan`1
+  isExternal: true
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )

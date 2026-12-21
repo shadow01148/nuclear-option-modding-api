@@ -1,0 +1,333 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.SavedMount
+  commentId: T:NuclearOption.SavedMission.SavedMount
+  id: SavedMount
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.SavedMount.#ctor
+  - NuclearOption.SavedMission.SavedMount.Clone
+  - NuclearOption.SavedMission.SavedMount.Empty
+  - NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  - NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  - NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  - NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  langs:
+  - csharp
+  - vb
+  name: SavedMount
+  nameWithType: SavedMount
+  fullName: NuclearOption.SavedMission.SavedMount
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract class SavedMount
+    content.vb: Public MustInherit Class SavedMount
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - NuclearOption.SavedMission.SavedCargoMount
+  - NuclearOption.SavedMission.SavedEmptyMount
+  - NuclearOption.SavedMission.SavedWeaponMount
+- uid: NuclearOption.SavedMission.SavedMount.Empty
+  commentId: F:NuclearOption.SavedMission.SavedMount.Empty
+  id: Empty
+  parent: NuclearOption.SavedMission.SavedMount
+  langs:
+  - csharp
+  - vb
+  name: Empty
+  nameWithType: SavedMount.Empty
+  fullName: NuclearOption.SavedMission.SavedMount.Empty
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static readonly SavedEmptyMount Empty
+    return:
+      type: NuclearOption.SavedMission.SavedEmptyMount
+    content.vb: Public Shared ReadOnly Empty As SavedEmptyMount
+- uid: NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  commentId: M:NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  id: GetWeaponMount(HardpointSet)
+  parent: NuclearOption.SavedMission.SavedMount
+  langs:
+  - csharp
+  - vb
+  name: GetWeaponMount(HardpointSet)
+  nameWithType: SavedMount.GetWeaponMount(HardpointSet)
+  fullName: NuclearOption.SavedMission.SavedMount.GetWeaponMount(HardpointSet)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract Loadout.Mount GetWeaponMount(HardpointSet hardpointSet)
+    parameters:
+    - id: hardpointSet
+      type: HardpointSet
+    return:
+      type: NuclearOption.SavedMission.Loadout.Mount
+    content.vb: Public MustOverride Function GetWeaponMount(hardpointSet As HardpointSet) As Loadout.Mount
+  overload: NuclearOption.SavedMission.SavedMount.GetWeaponMount*
+- uid: NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  commentId: M:NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  id: FromWeaponMount(WeaponMount)
+  parent: NuclearOption.SavedMission.SavedMount
+  langs:
+  - csharp
+  - vb
+  name: FromWeaponMount(WeaponMount)
+  nameWithType: SavedMount.FromWeaponMount(WeaponMount)
+  fullName: NuclearOption.SavedMission.SavedMount.FromWeaponMount(WeaponMount)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static SavedMount FromWeaponMount(WeaponMount mount)
+    parameters:
+    - id: mount
+      type: WeaponMount
+    return:
+      type: NuclearOption.SavedMission.SavedMount
+    content.vb: Public Shared Function FromWeaponMount(mount As WeaponMount) As SavedMount
+  overload: NuclearOption.SavedMission.SavedMount.FromWeaponMount*
+- uid: NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  commentId: M:NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  id: FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  parent: NuclearOption.SavedMission.SavedMount
+  langs:
+  - csharp
+  - vb
+  name: FromMount(Mount)
+  nameWithType: SavedMount.FromMount(Loadout.Mount)
+  fullName: NuclearOption.SavedMission.SavedMount.FromMount(NuclearOption.SavedMission.Loadout.Mount)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static SavedMount FromMount(Loadout.Mount mount)
+    parameters:
+    - id: mount
+      type: NuclearOption.SavedMission.Loadout.Mount
+    return:
+      type: NuclearOption.SavedMission.SavedMount
+    content.vb: Public Shared Function FromMount(mount As Loadout.Mount) As SavedMount
+  overload: NuclearOption.SavedMission.SavedMount.FromMount*
+- uid: NuclearOption.SavedMission.SavedMount.Clone
+  commentId: M:NuclearOption.SavedMission.SavedMount.Clone
+  id: Clone
+  parent: NuclearOption.SavedMission.SavedMount
+  langs:
+  - csharp
+  - vb
+  name: Clone()
+  nameWithType: SavedMount.Clone()
+  fullName: NuclearOption.SavedMission.SavedMount.Clone()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public abstract object Clone()
+    return:
+      type: System.Object
+    content.vb: Public MustOverride Function Clone() As Object
+  overload: NuclearOption.SavedMission.SavedMount.Clone*
+- uid: NuclearOption.SavedMission.SavedMount.#ctor
+  commentId: M:NuclearOption.SavedMission.SavedMount.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SavedMission.SavedMount
+  langs:
+  - csharp
+  - vb
+  name: SavedMount()
+  nameWithType: SavedMount.SavedMount()
+  fullName: NuclearOption.SavedMission.SavedMount.SavedMount()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: protected SavedMount()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.SavedMission.SavedMount.#ctor*
+  nameWithType.vb: SavedMount.New()
+  fullName.vb: NuclearOption.SavedMission.SavedMount.New()
+  name.vb: New()
+- uid: NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  commentId: P:NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  id: MountTypeEnum
+  parent: NuclearOption.SavedMission.SavedMount
+  langs:
+  - csharp
+  - vb
+  name: MountTypeEnum
+  nameWithType: SavedMount.MountTypeEnum
+  fullName: NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract MountType MountTypeEnum { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SavedMission.MountType
+    content.vb: Public MustOverride ReadOnly Property MountTypeEnum As MountType
+  overload: NuclearOption.SavedMission.SavedMount.MountTypeEnum*
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.SavedEmptyMount
+  commentId: T:NuclearOption.SavedMission.SavedEmptyMount
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedEmptyMount.html
+  name: SavedEmptyMount
+  nameWithType: SavedEmptyMount
+  fullName: NuclearOption.SavedMission.SavedEmptyMount
+- uid: NuclearOption.SavedMission.SavedMount.GetWeaponMount*
+  commentId: Overload:NuclearOption.SavedMission.SavedMount.GetWeaponMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_GetWeaponMount_HardpointSet_
+  name: GetWeaponMount
+  nameWithType: SavedMount.GetWeaponMount
+  fullName: NuclearOption.SavedMission.SavedMount.GetWeaponMount
+- uid: HardpointSet
+  commentId: T:HardpointSet
+  isExternal: true
+  name: HardpointSet
+  nameWithType: HardpointSet
+  fullName: HardpointSet
+- uid: NuclearOption.SavedMission.Loadout.Mount
+  commentId: T:NuclearOption.SavedMission.Loadout.Mount
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Loadout.html
+  name: Loadout.Mount
+  nameWithType: Loadout.Mount
+  fullName: NuclearOption.SavedMission.Loadout.Mount
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.Loadout
+    name: Loadout
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.html
+  - name: .
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+  spec.vb:
+  - uid: NuclearOption.SavedMission.Loadout
+    name: Loadout
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.html
+  - name: .
+  - uid: NuclearOption.SavedMission.Loadout.Mount
+    name: Mount
+    isExternal: true
+    href: NuclearOption.SavedMission.Loadout.Mount.html
+- uid: NuclearOption.SavedMission.SavedMount.FromWeaponMount*
+  commentId: Overload:NuclearOption.SavedMission.SavedMount.FromWeaponMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromWeaponMount_WeaponMount_
+  name: FromWeaponMount
+  nameWithType: SavedMount.FromWeaponMount
+  fullName: NuclearOption.SavedMission.SavedMount.FromWeaponMount
+- uid: WeaponMount
+  commentId: T:WeaponMount
+  isExternal: true
+  name: WeaponMount
+  nameWithType: WeaponMount
+  fullName: WeaponMount
+- uid: NuclearOption.SavedMission.SavedMount
+  commentId: T:NuclearOption.SavedMission.SavedMount
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html
+  name: SavedMount
+  nameWithType: SavedMount
+  fullName: NuclearOption.SavedMission.SavedMount
+- uid: NuclearOption.SavedMission.SavedMount.FromMount*
+  commentId: Overload:NuclearOption.SavedMission.SavedMount.FromMount
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_FromMount_NuclearOption_SavedMission_Loadout_Mount_
+  name: FromMount
+  nameWithType: SavedMount.FromMount
+  fullName: NuclearOption.SavedMission.SavedMount.FromMount
+- uid: NuclearOption.SavedMission.SavedMount.Clone*
+  commentId: Overload:NuclearOption.SavedMission.SavedMount.Clone
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_Clone
+  name: Clone
+  nameWithType: SavedMount.Clone
+  fullName: NuclearOption.SavedMission.SavedMount.Clone
+- uid: NuclearOption.SavedMission.SavedMount.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.SavedMount.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount__ctor
+  name: SavedMount
+  nameWithType: SavedMount.SavedMount
+  fullName: NuclearOption.SavedMission.SavedMount.SavedMount
+  nameWithType.vb: SavedMount.New
+  fullName.vb: NuclearOption.SavedMission.SavedMount.New
+  name.vb: New
+- uid: NuclearOption.SavedMission.SavedMount.MountTypeEnum*
+  commentId: Overload:NuclearOption.SavedMission.SavedMount.MountTypeEnum
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedMount.html#NuclearOption_SavedMission_SavedMount_MountTypeEnum
+  name: MountTypeEnum
+  nameWithType: SavedMount.MountTypeEnum
+  fullName: NuclearOption.SavedMission.SavedMount.MountTypeEnum
+- uid: NuclearOption.SavedMission.MountType
+  commentId: T:NuclearOption.SavedMission.MountType
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MountType.html
+  name: MountType
+  nameWithType: MountType
+  fullName: NuclearOption.SavedMission.MountType

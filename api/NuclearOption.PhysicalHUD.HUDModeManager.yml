@@ -1,0 +1,833 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.PhysicalHUD.HUDModeManager
+  commentId: T:NuclearOption.PhysicalHUD.HUDModeManager
+  id: HUDModeManager
+  parent: NuclearOption.PhysicalHUD
+  children:
+  - NuclearOption.PhysicalHUD.HUDModeManager.#ctor
+  - NuclearOption.PhysicalHUD.HUDModeManager.Awake
+  - NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode
+  - NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance
+  - NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter
+  - NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D
+  - NuclearOption.PhysicalHUD.HUDModeManager.OnHUDModeChanged
+  - NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider(NuclearOption.PhysicalHUD.IPhysicalHUDProvider)
+  - NuclearOption.PhysicalHUD.HUDModeManager.SetMode(NuclearOption.PhysicalHUD.HUDMode)
+  - NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode
+  langs:
+  - csharp
+  - vb
+  name: HUDModeManager
+  nameWithType: HUDModeManager
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: 'public class HUDModeManager : SceneSingleton<HUDModeManager>'
+    content.vb: Public Class HUDModeManager Inherits SceneSingleton(Of HUDModeManager)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance
+  commentId: M:NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance
+  id: EnsureInstance
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: EnsureInstance()
+  nameWithType: HUDModeManager.EnsureInstance()
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: >-
+      [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+
+      public static void EnsureInstance()
+    content.vb: >-
+      <RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)>
+
+      Public Shared Sub EnsureInstance()
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance*
+  attributes:
+  - type: UnityEngine.RuntimeInitializeOnLoadMethodAttribute
+    ctor: UnityEngine.RuntimeInitializeOnLoadMethodAttribute.#ctor(UnityEngine.RuntimeInitializeLoadType)
+    arguments:
+    - type: UnityEngine.RuntimeInitializeLoadType
+      value: 0
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.Awake
+  commentId: M:NuclearOption.PhysicalHUD.HUDModeManager.Awake
+  id: Awake
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: HUDModeManager.Awake()
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}.Awake
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.Awake*
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider(NuclearOption.PhysicalHUD.IPhysicalHUDProvider)
+  commentId: M:NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider(NuclearOption.PhysicalHUD.IPhysicalHUDProvider)
+  id: RegisterPhysicalProvider(NuclearOption.PhysicalHUD.IPhysicalHUDProvider)
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: RegisterPhysicalProvider(IPhysicalHUDProvider)
+  nameWithType: HUDModeManager.RegisterPhysicalProvider(IPhysicalHUDProvider)
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider(NuclearOption.PhysicalHUD.IPhysicalHUDProvider)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public void RegisterPhysicalProvider(IPhysicalHUDProvider provider)
+    parameters:
+    - id: provider
+      type: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+    content.vb: Public Sub RegisterPhysicalProvider(provider As IPhysicalHUDProvider)
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider*
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode
+  commentId: M:NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode
+  id: ToggleMode
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: ToggleMode()
+  nameWithType: HUDModeManager.ToggleMode()
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public void ToggleMode()
+    content.vb: Public Sub ToggleMode()
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode*
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.SetMode(NuclearOption.PhysicalHUD.HUDMode)
+  commentId: M:NuclearOption.PhysicalHUD.HUDModeManager.SetMode(NuclearOption.PhysicalHUD.HUDMode)
+  id: SetMode(NuclearOption.PhysicalHUD.HUDMode)
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: SetMode(HUDMode)
+  nameWithType: HUDModeManager.SetMode(HUDMode)
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.SetMode(NuclearOption.PhysicalHUD.HUDMode)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public void SetMode(HUDMode newMode)
+    parameters:
+    - id: newMode
+      type: NuclearOption.PhysicalHUD.HUDMode
+    content.vb: Public Sub SetMode(newMode As HUDMode)
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.SetMode*
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter
+  commentId: M:NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter
+  id: GetActiveHUDCenter
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: GetActiveHUDCenter()
+  nameWithType: HUDModeManager.GetActiveHUDCenter()
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public Transform GetActiveHUDCenter()
+    return:
+      type: UnityEngine.Transform
+    content.vb: Public Function GetActiveHUDCenter() As Transform
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter*
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.#ctor
+  commentId: M:NuclearOption.PhysicalHUD.HUDModeManager.#ctor
+  id: '#ctor'
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: HUDModeManager()
+  nameWithType: HUDModeManager.HUDModeManager()
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.HUDModeManager()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public HUDModeManager()
+    content.vb: Public Sub New()
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.#ctor*
+  nameWithType.vb: HUDModeManager.New()
+  fullName.vb: NuclearOption.PhysicalHUD.HUDModeManager.New()
+  name.vb: New()
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode
+  commentId: P:NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode
+  id: CurrentMode
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: CurrentMode
+  nameWithType: HUDModeManager.CurrentMode
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public HUDMode CurrentMode { get; }
+    parameters: []
+    return:
+      type: NuclearOption.PhysicalHUD.HUDMode
+    content.vb: Public ReadOnly Property CurrentMode As HUDMode
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode*
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D
+  commentId: P:NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D
+  id: IsPhysical3D
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: IsPhysical3D
+  nameWithType: HUDModeManager.IsPhysical3D
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public bool IsPhysical3D { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsPhysical3D As Boolean
+  overload: NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D*
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.OnHUDModeChanged
+  commentId: E:NuclearOption.PhysicalHUD.HUDModeManager.OnHUDModeChanged
+  id: OnHUDModeChanged
+  parent: NuclearOption.PhysicalHUD.HUDModeManager
+  langs:
+  - csharp
+  - vb
+  name: OnHUDModeChanged
+  nameWithType: HUDModeManager.OnHUDModeChanged
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.OnHUDModeChanged
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public static event Action<HUDMode> OnHUDModeChanged
+    return:
+      type: System.Action{NuclearOption.PhysicalHUD.HUDMode}
+    content.vb: Public Shared Event OnHUDModeChanged As Action(Of HUDMode)
+references:
+- uid: NuclearOption.PhysicalHUD
+  commentId: N:NuclearOption.PhysicalHUD
+  isExternal: true
+  name: NuclearOption.PhysicalHUD
+  nameWithType: NuclearOption.PhysicalHUD
+  fullName: NuclearOption.PhysicalHUD
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.PhysicalHUD
+    name: PhysicalHUD
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.PhysicalHUD
+    name: PhysicalHUD
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}
+  commentId: T:SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}
+  definition: SceneSingleton`1
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html
+  name: SceneSingleton<HUDModeManager>
+  nameWithType: SceneSingleton<HUDModeManager>
+  fullName: SceneSingleton<NuclearOption.PhysicalHUD.HUDModeManager>
+  nameWithType.vb: SceneSingleton(Of HUDModeManager)
+  fullName.vb: SceneSingleton(Of NuclearOption.PhysicalHUD.HUDModeManager)
+  name.vb: SceneSingleton(Of HUDModeManager)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.PhysicalHUD.HUDModeManager
+    name: HUDModeManager
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.HUDModeManager.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.PhysicalHUD.HUDModeManager
+    name: HUDModeManager
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.HUDModeManager.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_EnsureInstance
+  name: EnsureInstance
+  nameWithType: HUDModeManager.EnsureInstance
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.EnsureInstance
+- uid: SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}.Awake
+  commentId: M:SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}.Awake
+  parent: SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<HUDModeManager>.Awake()
+  fullName: SceneSingleton<NuclearOption.PhysicalHUD.HUDModeManager>.Awake()
+  nameWithType.vb: SceneSingleton(Of HUDModeManager).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.PhysicalHUD.HUDModeManager).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.PhysicalHUD.HUDModeManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.Awake*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.Awake
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_Awake
+  name: Awake
+  nameWithType: HUDModeManager.Awake
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_RegisterPhysicalProvider_NuclearOption_PhysicalHUD_IPhysicalHUDProvider_
+  name: RegisterPhysicalProvider
+  nameWithType: HUDModeManager.RegisterPhysicalProvider
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.RegisterPhysicalProvider
+- uid: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  commentId: T:NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.html
+  name: IPhysicalHUDProvider
+  nameWithType: IPhysicalHUDProvider
+  fullName: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_ToggleMode
+  name: ToggleMode
+  nameWithType: HUDModeManager.ToggleMode
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.ToggleMode
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.SetMode*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.SetMode
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_SetMode_NuclearOption_PhysicalHUD_HUDMode_
+  name: SetMode
+  nameWithType: HUDModeManager.SetMode
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.SetMode
+- uid: NuclearOption.PhysicalHUD.HUDMode
+  commentId: T:NuclearOption.PhysicalHUD.HUDMode
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDMode.html
+  name: HUDMode
+  nameWithType: HUDMode
+  fullName: NuclearOption.PhysicalHUD.HUDMode
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_GetActiveHUDCenter
+  name: GetActiveHUDCenter
+  nameWithType: HUDModeManager.GetActiveHUDCenter
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.GetActiveHUDCenter
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.#ctor*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.#ctor
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager__ctor
+  name: HUDModeManager
+  nameWithType: HUDModeManager.HUDModeManager
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.HUDModeManager
+  nameWithType.vb: HUDModeManager.New
+  fullName.vb: NuclearOption.PhysicalHUD.HUDModeManager.New
+  name.vb: New
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_CurrentMode
+  name: CurrentMode
+  nameWithType: HUDModeManager.CurrentMode
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.CurrentMode
+- uid: NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D*
+  commentId: Overload:NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.HUDModeManager.html#NuclearOption_PhysicalHUD_HUDModeManager_IsPhysical3D
+  name: IsPhysical3D
+  nameWithType: HUDModeManager.IsPhysical3D
+  fullName: NuclearOption.PhysicalHUD.HUDModeManager.IsPhysical3D
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Action{NuclearOption.PhysicalHUD.HUDMode}
+  commentId: T:System.Action{NuclearOption.PhysicalHUD.HUDMode}
+  parent: System
+  definition: System.Action`1
+  href: NuclearOption.PhysicalHUD.HUDMode.html
+  name: Action<HUDMode>
+  nameWithType: Action<HUDMode>
+  fullName: System.Action<NuclearOption.PhysicalHUD.HUDMode>
+  nameWithType.vb: Action(Of HUDMode)
+  fullName.vb: System.Action(Of NuclearOption.PhysicalHUD.HUDMode)
+  name.vb: Action(Of HUDMode)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.PhysicalHUD.HUDMode
+    name: HUDMode
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.HUDMode.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.PhysicalHUD.HUDMode
+    name: HUDMode
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.HUDMode.html
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )

@@ -1,0 +1,2222 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NodeGraph.GraphEditor
+  commentId: T:NuclearOption.NodeGraph.GraphEditor
+  id: GraphEditor
+  parent: NuclearOption.NodeGraph
+  children:
+  - NuclearOption.NodeGraph.GraphEditor.#ctor
+  - NuclearOption.NodeGraph.GraphEditor.AllNodes
+  - NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom
+  - NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection
+  - NuclearOption.NodeGraph.GraphEditor.Canvas
+  - NuclearOption.NodeGraph.GraphEditor.ClearSelection(System.Boolean)
+  - NuclearOption.NodeGraph.GraphEditor.Connect(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  - NuclearOption.NodeGraph.GraphEditor.ConnectionHitPointCount
+  - NuclearOption.NodeGraph.GraphEditor.Connections
+  - NuclearOption.NodeGraph.GraphEditor.ConnectVisual(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  - NuclearOption.NodeGraph.GraphEditor.ContentTransform
+  - NuclearOption.NodeGraph.GraphEditor.ContextMenu
+  - NuclearOption.NodeGraph.GraphEditor.CurrentLayout
+  - NuclearOption.NodeGraph.GraphEditor.DeleteNode(NuclearOption.NodeGraph.GraphNode)
+  - NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes
+  - NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes
+  - NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphConnection)
+  - NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphPin)
+  - NuclearOption.NodeGraph.GraphEditor.DraggedPin
+  - NuclearOption.NodeGraph.GraphEditor.DuplicateNode(NuclearOption.NodeGraph.GraphNode)
+  - NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections(NuclearOption.NodeGraph.GraphNode,NuclearOption.NodeGraph.GraphNode)
+  - NuclearOption.NodeGraph.GraphEditor.FocusAll
+  - NuclearOption.NodeGraph.GraphEditor.FocusNode(NuclearOption.NodeGraph.GraphNode)
+  - NuclearOption.NodeGraph.GraphEditor.FocusSelected
+  - NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2[])
+  - NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius
+  - NuclearOption.NodeGraph.GraphEditor.i
+  - NuclearOption.NodeGraph.GraphEditor.InstantiateNode(NuclearOption.NodeGraph.GraphNodeData)
+  - NuclearOption.NodeGraph.GraphEditor.OnConnectPins
+  - NuclearOption.NodeGraph.GraphEditor.OnDeleteNode
+  - NuclearOption.NodeGraph.GraphEditor.OnDisconnectPins
+  - NuclearOption.NodeGraph.GraphEditor.OnDuplicateNode
+  - NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal(NuclearOption.NodeGraph.GraphNode,System.Boolean,System.Boolean)
+  - NuclearOption.NodeGraph.GraphEditor.OnSelectionChanged
+  - NuclearOption.NodeGraph.GraphEditor.OpenContextMenu(NuclearOption.NodeGraph.ContextMenuOpenSource,UnityEngine.Vector2)
+  - NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse(NuclearOption.NodeGraph.ContextMenuOpenSource)
+  - NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2)
+  - NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode(NuclearOption.NodeGraph.GraphNode,UnityEngine.Vector2)
+  - NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin(NuclearOption.NodeGraph.GraphPin,UnityEngine.Vector2)
+  - NuclearOption.NodeGraph.GraphEditor.PruneLayout
+  - NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition(UnityEngine.Vector2)
+  - NuclearOption.NodeGraph.GraphEditor.SelectConnection(NuclearOption.NodeGraph.GraphConnection)
+  - NuclearOption.NodeGraph.GraphEditor.SelectedConnection
+  - NuclearOption.NodeGraph.GraphEditor.SelectedNodes
+  - NuclearOption.NodeGraph.GraphEditor.SelectedPin
+  - NuclearOption.NodeGraph.GraphEditor.SelectPin(NuclearOption.NodeGraph.GraphPin)
+  - NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig(NuclearOption.NodeGraph.ContextMenuConfig)
+  - NuclearOption.NodeGraph.GraphEditor.TempDragTarget
+  - NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition(UnityEngine.Vector2,NuclearOption.NodeGraph.GraphConnection@)
+  langs:
+  - csharp
+  - vb
+  name: GraphEditor
+  nameWithType: GraphEditor
+  fullName: NuclearOption.NodeGraph.GraphEditor
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: 'public class GraphEditor : MonoBehaviour'
+    content.vb: Public Class GraphEditor Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.NodeGraph.GraphEditor.ConnectionHitPointCount
+  commentId: F:NuclearOption.NodeGraph.GraphEditor.ConnectionHitPointCount
+  id: ConnectionHitPointCount
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ConnectionHitPointCount
+  nameWithType: GraphEditor.ConnectionHitPointCount
+  fullName: NuclearOption.NodeGraph.GraphEditor.ConnectionHitPointCount
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public const int ConnectionHitPointCount = 16
+    return:
+      type: System.Int32
+    content.vb: Public Const ConnectionHitPointCount As Integer = 16
+- uid: NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal(NuclearOption.NodeGraph.GraphNode,System.Boolean,System.Boolean)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal(NuclearOption.NodeGraph.GraphNode,System.Boolean,System.Boolean)
+  id: OnNodeSelectedInternal(NuclearOption.NodeGraph.GraphNode,System.Boolean,System.Boolean)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OnNodeSelectedInternal(GraphNode, bool, bool)
+  nameWithType: GraphEditor.OnNodeSelectedInternal(GraphNode, bool, bool)
+  fullName: NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal(NuclearOption.NodeGraph.GraphNode, bool, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void OnNodeSelectedInternal(GraphNode node, bool selected, bool notify = true)
+    parameters:
+    - id: node
+      type: NuclearOption.NodeGraph.GraphNode
+    - id: selected
+      type: System.Boolean
+    - id: notify
+      type: System.Boolean
+    content.vb: Public Sub OnNodeSelectedInternal(node As GraphNode, selected As Boolean, notify As Boolean = True)
+  overload: NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal*
+  nameWithType.vb: GraphEditor.OnNodeSelectedInternal(GraphNode, Boolean, Boolean)
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal(NuclearOption.NodeGraph.GraphNode, Boolean, Boolean)
+  name.vb: OnNodeSelectedInternal(GraphNode, Boolean, Boolean)
+- uid: NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection
+  id: ApplyPendingSelection
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ApplyPendingSelection()
+  nameWithType: GraphEditor.ApplyPendingSelection()
+  fullName: NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void ApplyPendingSelection()
+    content.vb: Public Sub ApplyPendingSelection()
+  overload: NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection*
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectPin(NuclearOption.NodeGraph.GraphPin)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.SelectPin(NuclearOption.NodeGraph.GraphPin)
+  id: SelectPin(NuclearOption.NodeGraph.GraphPin)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectPin(GraphPin)
+  nameWithType: GraphEditor.SelectPin(GraphPin)
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectPin(NuclearOption.NodeGraph.GraphPin)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void SelectPin(GraphPin pin)
+    parameters:
+    - id: pin
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public Sub SelectPin(pin As GraphPin)
+  overload: NuclearOption.NodeGraph.GraphEditor.SelectPin*
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectConnection(NuclearOption.NodeGraph.GraphConnection)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.SelectConnection(NuclearOption.NodeGraph.GraphConnection)
+  id: SelectConnection(NuclearOption.NodeGraph.GraphConnection)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectConnection(GraphConnection)
+  nameWithType: GraphEditor.SelectConnection(GraphConnection)
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectConnection(NuclearOption.NodeGraph.GraphConnection)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void SelectConnection(GraphConnection connection)
+    parameters:
+    - id: connection
+      type: NuclearOption.NodeGraph.GraphConnection
+    content.vb: Public Sub SelectConnection(connection As GraphConnection)
+  overload: NuclearOption.NodeGraph.GraphEditor.SelectConnection*
+- uid: NuclearOption.NodeGraph.GraphEditor.ClearSelection(System.Boolean)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.ClearSelection(System.Boolean)
+  id: ClearSelection(System.Boolean)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ClearSelection(bool)
+  nameWithType: GraphEditor.ClearSelection(bool)
+  fullName: NuclearOption.NodeGraph.GraphEditor.ClearSelection(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void ClearSelection(bool notify = true)
+    parameters:
+    - id: notify
+      type: System.Boolean
+    content.vb: Public Sub ClearSelection(notify As Boolean = True)
+  overload: NuclearOption.NodeGraph.GraphEditor.ClearSelection*
+  nameWithType.vb: GraphEditor.ClearSelection(Boolean)
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.ClearSelection(Boolean)
+  name.vb: ClearSelection(Boolean)
+- uid: NuclearOption.NodeGraph.GraphEditor.Connect(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.Connect(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  id: Connect(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: Connect(GraphPin, GraphPin)
+  nameWithType: GraphEditor.Connect(GraphPin, GraphPin)
+  fullName: NuclearOption.NodeGraph.GraphEditor.Connect(NuclearOption.NodeGraph.GraphPin, NuclearOption.NodeGraph.GraphPin)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void Connect(GraphPin source, GraphPin target)
+    parameters:
+    - id: source
+      type: NuclearOption.NodeGraph.GraphPin
+    - id: target
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public Sub Connect(source As GraphPin, target As GraphPin)
+  overload: NuclearOption.NodeGraph.GraphEditor.Connect*
+- uid: NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig(NuclearOption.NodeGraph.ContextMenuConfig)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig(NuclearOption.NodeGraph.ContextMenuConfig)
+  id: SetBackgroundMenuConfig(NuclearOption.NodeGraph.ContextMenuConfig)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: SetBackgroundMenuConfig(ContextMenuConfig)
+  nameWithType: GraphEditor.SetBackgroundMenuConfig(ContextMenuConfig)
+  fullName: NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig(NuclearOption.NodeGraph.ContextMenuConfig)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void SetBackgroundMenuConfig(ContextMenuConfig config)
+    parameters:
+    - id: config
+      type: NuclearOption.NodeGraph.ContextMenuConfig
+    content.vb: Public Sub SetBackgroundMenuConfig(config As ContextMenuConfig)
+  overload: NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig*
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse(NuclearOption.NodeGraph.ContextMenuOpenSource)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse(NuclearOption.NodeGraph.ContextMenuOpenSource)
+  id: OpenContextMenuAtMouse(NuclearOption.NodeGraph.ContextMenuOpenSource)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OpenContextMenuAtMouse(ContextMenuOpenSource)
+  nameWithType: GraphEditor.OpenContextMenuAtMouse(ContextMenuOpenSource)
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse(NuclearOption.NodeGraph.ContextMenuOpenSource)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void OpenContextMenuAtMouse(ContextMenuOpenSource args)
+    parameters:
+    - id: args
+      type: NuclearOption.NodeGraph.ContextMenuOpenSource
+    content.vb: Public Sub OpenContextMenuAtMouse(args As ContextMenuOpenSource)
+  overload: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse*
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenu(NuclearOption.NodeGraph.ContextMenuOpenSource,UnityEngine.Vector2)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.OpenContextMenu(NuclearOption.NodeGraph.ContextMenuOpenSource,UnityEngine.Vector2)
+  id: OpenContextMenu(NuclearOption.NodeGraph.ContextMenuOpenSource,UnityEngine.Vector2)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OpenContextMenu(ContextMenuOpenSource, Vector2)
+  nameWithType: GraphEditor.OpenContextMenu(ContextMenuOpenSource, Vector2)
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenu(NuclearOption.NodeGraph.ContextMenuOpenSource, UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void OpenContextMenu(ContextMenuOpenSource args, Vector2 screenPos)
+    parameters:
+    - id: args
+      type: NuclearOption.NodeGraph.ContextMenuOpenSource
+    - id: screenPos
+      type: UnityEngine.Vector2
+    content.vb: Public Sub OpenContextMenu(args As ContextMenuOpenSource, screenPos As Vector2)
+  overload: NuclearOption.NodeGraph.GraphEditor.OpenContextMenu*
+- uid: NuclearOption.NodeGraph.GraphEditor.InstantiateNode(NuclearOption.NodeGraph.GraphNodeData)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.InstantiateNode(NuclearOption.NodeGraph.GraphNodeData)
+  id: InstantiateNode(NuclearOption.NodeGraph.GraphNodeData)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: InstantiateNode(GraphNodeData)
+  nameWithType: GraphEditor.InstantiateNode(GraphNodeData)
+  fullName: NuclearOption.NodeGraph.GraphEditor.InstantiateNode(NuclearOption.NodeGraph.GraphNodeData)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphNode InstantiateNode(GraphNodeData data)
+    parameters:
+    - id: data
+      type: NuclearOption.NodeGraph.GraphNodeData
+    return:
+      type: NuclearOption.NodeGraph.GraphNode
+    content.vb: Public Function InstantiateNode(data As GraphNodeData) As GraphNode
+  overload: NuclearOption.NodeGraph.GraphEditor.InstantiateNode*
+- uid: NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes
+  id: DestroyAllNodes
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: DestroyAllNodes()
+  nameWithType: GraphEditor.DestroyAllNodes()
+  fullName: NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void DestroyAllNodes()
+    content.vb: Public Sub DestroyAllNodes()
+  overload: NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes*
+- uid: NuclearOption.NodeGraph.GraphEditor.ConnectVisual(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.ConnectVisual(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  id: ConnectVisual(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ConnectVisual(GraphPin, GraphPin)
+  nameWithType: GraphEditor.ConnectVisual(GraphPin, GraphPin)
+  fullName: NuclearOption.NodeGraph.GraphEditor.ConnectVisual(NuclearOption.NodeGraph.GraphPin, NuclearOption.NodeGraph.GraphPin)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void ConnectVisual(GraphPin source, GraphPin target)
+    parameters:
+    - id: source
+      type: NuclearOption.NodeGraph.GraphPin
+    - id: target
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public Sub ConnectVisual(source As GraphPin, target As GraphPin)
+  overload: NuclearOption.NodeGraph.GraphEditor.ConnectVisual*
+- uid: NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition(UnityEngine.Vector2)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition(UnityEngine.Vector2)
+  id: ScreenToLocalPosition(UnityEngine.Vector2)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ScreenToLocalPosition(Vector2)
+  nameWithType: GraphEditor.ScreenToLocalPosition(Vector2)
+  fullName: NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition(UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public Vector2 ScreenToLocalPosition(Vector2 screenPosition)
+    parameters:
+    - id: screenPosition
+      type: UnityEngine.Vector2
+    return:
+      type: UnityEngine.Vector2
+    content.vb: Public Function ScreenToLocalPosition(screenPosition As Vector2) As Vector2
+  overload: NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition*
+- uid: NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition(UnityEngine.Vector2,NuclearOption.NodeGraph.GraphConnection@)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition(UnityEngine.Vector2,NuclearOption.NodeGraph.GraphConnection@)
+  id: TryGetConnectionAtPosition(UnityEngine.Vector2,NuclearOption.NodeGraph.GraphConnection@)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: TryGetConnectionAtPosition(Vector2, out GraphConnection)
+  nameWithType: GraphEditor.TryGetConnectionAtPosition(Vector2, out GraphConnection)
+  fullName: NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition(UnityEngine.Vector2, out NuclearOption.NodeGraph.GraphConnection)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public bool TryGetConnectionAtPosition(Vector2 screenPosition, out GraphConnection connection)
+    parameters:
+    - id: screenPosition
+      type: UnityEngine.Vector2
+    - id: connection
+      type: NuclearOption.NodeGraph.GraphConnection
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetConnectionAtPosition(screenPosition As Vector2, connection As GraphConnection) As Boolean
+  overload: NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition*
+  nameWithType.vb: GraphEditor.TryGetConnectionAtPosition(Vector2, GraphConnection)
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition(UnityEngine.Vector2, NuclearOption.NodeGraph.GraphConnection)
+  name.vb: TryGetConnectionAtPosition(Vector2, GraphConnection)
+- uid: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius
+  id: GetConnectionHitRadius
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: GetConnectionHitRadius()
+  nameWithType: GraphEditor.GetConnectionHitRadius()
+  fullName: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public float GetConnectionHitRadius()
+    return:
+      type: System.Single
+    content.vb: Public Function GetConnectionHitRadius() As Single
+  overload: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius*
+- uid: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2[])
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2[])
+  id: GetConnectionHitPoints(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2[])
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: GetConnectionHitPoints(GraphConnection, Vector2[])
+  nameWithType: GraphEditor.GetConnectionHitPoints(GraphConnection, Vector2[])
+  fullName: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints(NuclearOption.NodeGraph.GraphConnection, UnityEngine.Vector2[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void GetConnectionHitPoints(GraphConnection conn, Vector2[] points)
+    parameters:
+    - id: conn
+      type: NuclearOption.NodeGraph.GraphConnection
+    - id: points
+      type: UnityEngine.Vector2[]
+    content.vb: Public Sub GetConnectionHitPoints(conn As GraphConnection, points As Vector2())
+  overload: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints*
+  nameWithType.vb: GraphEditor.GetConnectionHitPoints(GraphConnection, Vector2())
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints(NuclearOption.NodeGraph.GraphConnection, UnityEngine.Vector2())
+  name.vb: GetConnectionHitPoints(GraphConnection, Vector2())
+- uid: NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes
+  id: DeleteSelectedNodes
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: DeleteSelectedNodes()
+  nameWithType: GraphEditor.DeleteSelectedNodes()
+  fullName: NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void DeleteSelectedNodes()
+    content.vb: Public Sub DeleteSelectedNodes()
+  overload: NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes*
+- uid: NuclearOption.NodeGraph.GraphEditor.DeleteNode(NuclearOption.NodeGraph.GraphNode)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.DeleteNode(NuclearOption.NodeGraph.GraphNode)
+  id: DeleteNode(NuclearOption.NodeGraph.GraphNode)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: DeleteNode(GraphNode)
+  nameWithType: GraphEditor.DeleteNode(GraphNode)
+  fullName: NuclearOption.NodeGraph.GraphEditor.DeleteNode(NuclearOption.NodeGraph.GraphNode)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void DeleteNode(GraphNode node)
+    parameters:
+    - id: node
+      type: NuclearOption.NodeGraph.GraphNode
+    content.vb: Public Sub DeleteNode(node As GraphNode)
+  overload: NuclearOption.NodeGraph.GraphEditor.DeleteNode*
+- uid: NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphConnection)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphConnection)
+  id: Disconnect(NuclearOption.NodeGraph.GraphConnection)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: Disconnect(GraphConnection)
+  nameWithType: GraphEditor.Disconnect(GraphConnection)
+  fullName: NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphConnection)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void Disconnect(GraphConnection connection)
+    parameters:
+    - id: connection
+      type: NuclearOption.NodeGraph.GraphConnection
+    content.vb: Public Sub Disconnect(connection As GraphConnection)
+  overload: NuclearOption.NodeGraph.GraphEditor.Disconnect*
+- uid: NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphPin)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphPin)
+  id: Disconnect(NuclearOption.NodeGraph.GraphPin)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: Disconnect(GraphPin)
+  nameWithType: GraphEditor.Disconnect(GraphPin)
+  fullName: NuclearOption.NodeGraph.GraphEditor.Disconnect(NuclearOption.NodeGraph.GraphPin)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void Disconnect(GraphPin pin)
+    parameters:
+    - id: pin
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public Sub Disconnect(pin As GraphPin)
+  overload: NuclearOption.NodeGraph.GraphEditor.Disconnect*
+- uid: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections(NuclearOption.NodeGraph.GraphNode,NuclearOption.NodeGraph.GraphNode)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections(NuclearOption.NodeGraph.GraphNode,NuclearOption.NodeGraph.GraphNode)
+  id: DuplicateNodeConnections(NuclearOption.NodeGraph.GraphNode,NuclearOption.NodeGraph.GraphNode)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: DuplicateNodeConnections(GraphNode, GraphNode)
+  nameWithType: GraphEditor.DuplicateNodeConnections(GraphNode, GraphNode)
+  fullName: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections(NuclearOption.NodeGraph.GraphNode, NuclearOption.NodeGraph.GraphNode)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void DuplicateNodeConnections(GraphNode originalNode, GraphNode duplicatedNode)
+    parameters:
+    - id: originalNode
+      type: NuclearOption.NodeGraph.GraphNode
+    - id: duplicatedNode
+      type: NuclearOption.NodeGraph.GraphNode
+    content.vb: Public Sub DuplicateNodeConnections(originalNode As GraphNode, duplicatedNode As GraphNode)
+  overload: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections*
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode(NuclearOption.NodeGraph.GraphNode,UnityEngine.Vector2)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode(NuclearOption.NodeGraph.GraphNode,UnityEngine.Vector2)
+  id: OpenContextMenuForNode(NuclearOption.NodeGraph.GraphNode,UnityEngine.Vector2)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OpenContextMenuForNode(GraphNode, Vector2)
+  nameWithType: GraphEditor.OpenContextMenuForNode(GraphNode, Vector2)
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode(NuclearOption.NodeGraph.GraphNode, UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void OpenContextMenuForNode(GraphNode node, Vector2 screenPos)
+    parameters:
+    - id: node
+      type: NuclearOption.NodeGraph.GraphNode
+    - id: screenPos
+      type: UnityEngine.Vector2
+    content.vb: Public Sub OpenContextMenuForNode(node As GraphNode, screenPos As Vector2)
+  overload: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode*
+- uid: NuclearOption.NodeGraph.GraphEditor.DuplicateNode(NuclearOption.NodeGraph.GraphNode)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.DuplicateNode(NuclearOption.NodeGraph.GraphNode)
+  id: DuplicateNode(NuclearOption.NodeGraph.GraphNode)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: DuplicateNode(GraphNode)
+  nameWithType: GraphEditor.DuplicateNode(GraphNode)
+  fullName: NuclearOption.NodeGraph.GraphEditor.DuplicateNode(NuclearOption.NodeGraph.GraphNode)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void DuplicateNode(GraphNode node)
+    parameters:
+    - id: node
+      type: NuclearOption.NodeGraph.GraphNode
+    content.vb: Public Sub DuplicateNode(node As GraphNode)
+  overload: NuclearOption.NodeGraph.GraphEditor.DuplicateNode*
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin(NuclearOption.NodeGraph.GraphPin,UnityEngine.Vector2)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin(NuclearOption.NodeGraph.GraphPin,UnityEngine.Vector2)
+  id: OpenContextMenuForPin(NuclearOption.NodeGraph.GraphPin,UnityEngine.Vector2)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OpenContextMenuForPin(GraphPin, Vector2)
+  nameWithType: GraphEditor.OpenContextMenuForPin(GraphPin, Vector2)
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin(NuclearOption.NodeGraph.GraphPin, UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void OpenContextMenuForPin(GraphPin pin, Vector2 screenPos)
+    parameters:
+    - id: pin
+      type: NuclearOption.NodeGraph.GraphPin
+    - id: screenPos
+      type: UnityEngine.Vector2
+    content.vb: Public Sub OpenContextMenuForPin(pin As GraphPin, screenPos As Vector2)
+  overload: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin*
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2)
+  id: OpenContextMenuForConnection(NuclearOption.NodeGraph.GraphConnection,UnityEngine.Vector2)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OpenContextMenuForConnection(GraphConnection, Vector2)
+  nameWithType: GraphEditor.OpenContextMenuForConnection(GraphConnection, Vector2)
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection(NuclearOption.NodeGraph.GraphConnection, UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void OpenContextMenuForConnection(GraphConnection connection, Vector2 screenPos)
+    parameters:
+    - id: connection
+      type: NuclearOption.NodeGraph.GraphConnection
+    - id: screenPos
+      type: UnityEngine.Vector2
+    content.vb: Public Sub OpenContextMenuForConnection(connection As GraphConnection, screenPos As Vector2)
+  overload: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection*
+- uid: NuclearOption.NodeGraph.GraphEditor.FocusNode(NuclearOption.NodeGraph.GraphNode)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.FocusNode(NuclearOption.NodeGraph.GraphNode)
+  id: FocusNode(NuclearOption.NodeGraph.GraphNode)
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: FocusNode(GraphNode)
+  nameWithType: GraphEditor.FocusNode(GraphNode)
+  fullName: NuclearOption.NodeGraph.GraphEditor.FocusNode(NuclearOption.NodeGraph.GraphNode)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void FocusNode(GraphNode node)
+    parameters:
+    - id: node
+      type: NuclearOption.NodeGraph.GraphNode
+    content.vb: Public Sub FocusNode(node As GraphNode)
+  overload: NuclearOption.NodeGraph.GraphEditor.FocusNode*
+- uid: NuclearOption.NodeGraph.GraphEditor.FocusAll
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.FocusAll
+  id: FocusAll
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: FocusAll()
+  nameWithType: GraphEditor.FocusAll()
+  fullName: NuclearOption.NodeGraph.GraphEditor.FocusAll()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void FocusAll()
+    content.vb: Public Sub FocusAll()
+  overload: NuclearOption.NodeGraph.GraphEditor.FocusAll*
+- uid: NuclearOption.NodeGraph.GraphEditor.FocusSelected
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.FocusSelected
+  id: FocusSelected
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: FocusSelected()
+  nameWithType: GraphEditor.FocusSelected()
+  fullName: NuclearOption.NodeGraph.GraphEditor.FocusSelected()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void FocusSelected()
+    content.vb: Public Sub FocusSelected()
+  overload: NuclearOption.NodeGraph.GraphEditor.FocusSelected*
+- uid: NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom
+  id: ApplyLayoutPanZoom
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ApplyLayoutPanZoom()
+  nameWithType: GraphEditor.ApplyLayoutPanZoom()
+  fullName: NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void ApplyLayoutPanZoom()
+    content.vb: Public Sub ApplyLayoutPanZoom()
+  overload: NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom*
+- uid: NuclearOption.NodeGraph.GraphEditor.PruneLayout
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.PruneLayout
+  id: PruneLayout
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: PruneLayout()
+  nameWithType: GraphEditor.PruneLayout()
+  fullName: NuclearOption.NodeGraph.GraphEditor.PruneLayout()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void PruneLayout()
+    content.vb: Public Sub PruneLayout()
+  overload: NuclearOption.NodeGraph.GraphEditor.PruneLayout*
+- uid: NuclearOption.NodeGraph.GraphEditor.#ctor
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: GraphEditor()
+  nameWithType: GraphEditor.GraphEditor()
+  fullName: NuclearOption.NodeGraph.GraphEditor.GraphEditor()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphEditor()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NodeGraph.GraphEditor.#ctor*
+  nameWithType.vb: GraphEditor.New()
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.New()
+  name.vb: New()
+- uid: NuclearOption.NodeGraph.GraphEditor.TempDragTarget
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.TempDragTarget
+  id: TempDragTarget
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: TempDragTarget
+  nameWithType: GraphEditor.TempDragTarget
+  fullName: NuclearOption.NodeGraph.GraphEditor.TempDragTarget
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public Vector2 TempDragTarget { get; set; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector2
+    content.vb: Public Property TempDragTarget As Vector2
+  overload: NuclearOption.NodeGraph.GraphEditor.TempDragTarget*
+- uid: NuclearOption.NodeGraph.GraphEditor.DraggedPin
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.DraggedPin
+  id: DraggedPin
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: DraggedPin
+  nameWithType: GraphEditor.DraggedPin
+  fullName: NuclearOption.NodeGraph.GraphEditor.DraggedPin
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphPin DraggedPin { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public Property DraggedPin As GraphPin
+  overload: NuclearOption.NodeGraph.GraphEditor.DraggedPin*
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectedPin
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.SelectedPin
+  id: SelectedPin
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectedPin
+  nameWithType: GraphEditor.SelectedPin
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectedPin
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphPin SelectedPin { get; }
+    parameters: []
+    return:
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public ReadOnly Property SelectedPin As GraphPin
+  overload: NuclearOption.NodeGraph.GraphEditor.SelectedPin*
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectedConnection
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.SelectedConnection
+  id: SelectedConnection
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectedConnection
+  nameWithType: GraphEditor.SelectedConnection
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectedConnection
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphConnection? SelectedConnection { get; }
+    parameters: []
+    return:
+      type: System.Nullable{NuclearOption.NodeGraph.GraphConnection}
+    content.vb: Public ReadOnly Property SelectedConnection As GraphConnection?
+  overload: NuclearOption.NodeGraph.GraphEditor.SelectedConnection*
+- uid: NuclearOption.NodeGraph.GraphEditor.Connections
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.Connections
+  id: Connections
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: Connections
+  nameWithType: GraphEditor.Connections
+  fullName: NuclearOption.NodeGraph.GraphEditor.Connections
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public List<GraphConnection> Connections { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphConnection}
+    content.vb: Public ReadOnly Property Connections As List(Of GraphConnection)
+  overload: NuclearOption.NodeGraph.GraphEditor.Connections*
+- uid: NuclearOption.NodeGraph.GraphEditor.AllNodes
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.AllNodes
+  id: AllNodes
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: AllNodes
+  nameWithType: GraphEditor.AllNodes
+  fullName: NuclearOption.NodeGraph.GraphEditor.AllNodes
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public List<GraphNode> AllNodes { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphNode}
+    content.vb: Public ReadOnly Property AllNodes As List(Of GraphNode)
+  overload: NuclearOption.NodeGraph.GraphEditor.AllNodes*
+- uid: NuclearOption.NodeGraph.GraphEditor.Canvas
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.Canvas
+  id: Canvas
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: Canvas
+  nameWithType: GraphEditor.Canvas
+  fullName: NuclearOption.NodeGraph.GraphEditor.Canvas
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public Canvas Canvas { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Canvas
+    content.vb: Public ReadOnly Property Canvas As Canvas
+  overload: NuclearOption.NodeGraph.GraphEditor.Canvas*
+- uid: NuclearOption.NodeGraph.GraphEditor.ContextMenu
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.ContextMenu
+  id: ContextMenu
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ContextMenu
+  nameWithType: GraphEditor.ContextMenu
+  fullName: NuclearOption.NodeGraph.GraphEditor.ContextMenu
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphContextMenu ContextMenu { get; }
+    parameters: []
+    return:
+      type: NuclearOption.NodeGraph.GraphContextMenu
+    content.vb: Public ReadOnly Property ContextMenu As GraphContextMenu
+  overload: NuclearOption.NodeGraph.GraphEditor.ContextMenu*
+- uid: NuclearOption.NodeGraph.GraphEditor.ContentTransform
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.ContentTransform
+  id: ContentTransform
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: ContentTransform
+  nameWithType: GraphEditor.ContentTransform
+  fullName: NuclearOption.NodeGraph.GraphEditor.ContentTransform
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public RectTransform ContentTransform { get; }
+    parameters: []
+    return:
+      type: UnityEngine.RectTransform
+    content.vb: Public ReadOnly Property ContentTransform As RectTransform
+  overload: NuclearOption.NodeGraph.GraphEditor.ContentTransform*
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectedNodes
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.SelectedNodes
+  id: SelectedNodes
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: SelectedNodes
+  nameWithType: GraphEditor.SelectedNodes
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectedNodes
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public IReadOnlyList<GraphNode> SelectedNodes { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{NuclearOption.NodeGraph.GraphNode}
+    content.vb: Public ReadOnly Property SelectedNodes As IReadOnlyList(Of GraphNode)
+  overload: NuclearOption.NodeGraph.GraphEditor.SelectedNodes*
+- uid: NuclearOption.NodeGraph.GraphEditor.CurrentLayout
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.CurrentLayout
+  id: CurrentLayout
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: CurrentLayout
+  nameWithType: GraphEditor.CurrentLayout
+  fullName: NuclearOption.NodeGraph.GraphEditor.CurrentLayout
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphLayoutJson CurrentLayout { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.NodeGraph.GraphLayoutJson
+    content.vb: Public Property CurrentLayout As GraphLayoutJson
+  overload: NuclearOption.NodeGraph.GraphEditor.CurrentLayout*
+- uid: NuclearOption.NodeGraph.GraphEditor.i
+  commentId: P:NuclearOption.NodeGraph.GraphEditor.i
+  id: i
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: i
+  nameWithType: GraphEditor.i
+  fullName: NuclearOption.NodeGraph.GraphEditor.i
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public static GraphEditor i { get; }
+    parameters: []
+    return:
+      type: NuclearOption.NodeGraph.GraphEditor
+    content.vb: Public Shared ReadOnly Property i As GraphEditor
+  overload: NuclearOption.NodeGraph.GraphEditor.i*
+- uid: NuclearOption.NodeGraph.GraphEditor.OnConnectPins
+  commentId: E:NuclearOption.NodeGraph.GraphEditor.OnConnectPins
+  id: OnConnectPins
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OnConnectPins
+  nameWithType: GraphEditor.OnConnectPins
+  fullName: NuclearOption.NodeGraph.GraphEditor.OnConnectPins
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public event GraphEditor.PinConnectionDelegate OnConnectPins
+    return:
+      type: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+    content.vb: Public Event OnConnectPins As GraphEditor.PinConnectionDelegate
+- uid: NuclearOption.NodeGraph.GraphEditor.OnDisconnectPins
+  commentId: E:NuclearOption.NodeGraph.GraphEditor.OnDisconnectPins
+  id: OnDisconnectPins
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OnDisconnectPins
+  nameWithType: GraphEditor.OnDisconnectPins
+  fullName: NuclearOption.NodeGraph.GraphEditor.OnDisconnectPins
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public event GraphEditor.PinConnectionDelegate OnDisconnectPins
+    return:
+      type: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+    content.vb: Public Event OnDisconnectPins As GraphEditor.PinConnectionDelegate
+- uid: NuclearOption.NodeGraph.GraphEditor.OnSelectionChanged
+  commentId: E:NuclearOption.NodeGraph.GraphEditor.OnSelectionChanged
+  id: OnSelectionChanged
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OnSelectionChanged
+  nameWithType: GraphEditor.OnSelectionChanged
+  fullName: NuclearOption.NodeGraph.GraphEditor.OnSelectionChanged
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public event GraphEditor.SelectionChangedDelegate OnSelectionChanged
+    return:
+      type: NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate
+    content.vb: Public Event OnSelectionChanged As GraphEditor.SelectionChangedDelegate
+- uid: NuclearOption.NodeGraph.GraphEditor.OnDeleteNode
+  commentId: E:NuclearOption.NodeGraph.GraphEditor.OnDeleteNode
+  id: OnDeleteNode
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OnDeleteNode
+  nameWithType: GraphEditor.OnDeleteNode
+  fullName: NuclearOption.NodeGraph.GraphEditor.OnDeleteNode
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public event GraphEditor.DeleteNodeDelegate OnDeleteNode
+    return:
+      type: NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate
+    content.vb: Public Event OnDeleteNode As GraphEditor.DeleteNodeDelegate
+- uid: NuclearOption.NodeGraph.GraphEditor.OnDuplicateNode
+  commentId: E:NuclearOption.NodeGraph.GraphEditor.OnDuplicateNode
+  id: OnDuplicateNode
+  parent: NuclearOption.NodeGraph.GraphEditor
+  langs:
+  - csharp
+  - vb
+  name: OnDuplicateNode
+  nameWithType: GraphEditor.OnDuplicateNode
+  fullName: NuclearOption.NodeGraph.GraphEditor.OnDuplicateNode
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public event GraphEditor.DuplicateNodeDelegate OnDuplicateNode
+    return:
+      type: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate
+    content.vb: Public Event OnDuplicateNode As GraphEditor.DuplicateNodeDelegate
+references:
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_OnNodeSelectedInternal_NuclearOption_NodeGraph_GraphNode_System_Boolean_System_Boolean_
+  name: OnNodeSelectedInternal
+  nameWithType: GraphEditor.OnNodeSelectedInternal
+  fullName: NuclearOption.NodeGraph.GraphEditor.OnNodeSelectedInternal
+- uid: NuclearOption.NodeGraph.GraphNode
+  commentId: T:NuclearOption.NodeGraph.GraphNode
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html
+  name: GraphNode
+  nameWithType: GraphNode
+  fullName: NuclearOption.NodeGraph.GraphNode
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_ApplyPendingSelection
+  name: ApplyPendingSelection
+  nameWithType: GraphEditor.ApplyPendingSelection
+  fullName: NuclearOption.NodeGraph.GraphEditor.ApplyPendingSelection
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectPin*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.SelectPin
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_SelectPin_NuclearOption_NodeGraph_GraphPin_
+  name: SelectPin
+  nameWithType: GraphEditor.SelectPin
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectPin
+- uid: NuclearOption.NodeGraph.GraphPin
+  commentId: T:NuclearOption.NodeGraph.GraphPin
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphPin.html
+  name: GraphPin
+  nameWithType: GraphPin
+  fullName: NuclearOption.NodeGraph.GraphPin
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectConnection*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.SelectConnection
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_SelectConnection_NuclearOption_NodeGraph_GraphConnection_
+  name: SelectConnection
+  nameWithType: GraphEditor.SelectConnection
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectConnection
+- uid: NuclearOption.NodeGraph.GraphConnection
+  commentId: T:NuclearOption.NodeGraph.GraphConnection
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphConnection.html
+  name: GraphConnection
+  nameWithType: GraphConnection
+  fullName: NuclearOption.NodeGraph.GraphConnection
+- uid: NuclearOption.NodeGraph.GraphEditor.ClearSelection*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.ClearSelection
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_ClearSelection_System_Boolean_
+  name: ClearSelection
+  nameWithType: GraphEditor.ClearSelection
+  fullName: NuclearOption.NodeGraph.GraphEditor.ClearSelection
+- uid: NuclearOption.NodeGraph.GraphEditor.Connect*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.Connect
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_Connect_NuclearOption_NodeGraph_GraphPin_NuclearOption_NodeGraph_GraphPin_
+  name: Connect
+  nameWithType: GraphEditor.Connect
+  fullName: NuclearOption.NodeGraph.GraphEditor.Connect
+- uid: NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_SetBackgroundMenuConfig_NuclearOption_NodeGraph_ContextMenuConfig_
+  name: SetBackgroundMenuConfig
+  nameWithType: GraphEditor.SetBackgroundMenuConfig
+  fullName: NuclearOption.NodeGraph.GraphEditor.SetBackgroundMenuConfig
+- uid: NuclearOption.NodeGraph.ContextMenuConfig
+  commentId: T:NuclearOption.NodeGraph.ContextMenuConfig
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.ContextMenuConfig.html
+  name: ContextMenuConfig
+  nameWithType: ContextMenuConfig
+  fullName: NuclearOption.NodeGraph.ContextMenuConfig
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_OpenContextMenuAtMouse_NuclearOption_NodeGraph_ContextMenuOpenSource_
+  name: OpenContextMenuAtMouse
+  nameWithType: GraphEditor.OpenContextMenuAtMouse
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuAtMouse
+- uid: NuclearOption.NodeGraph.ContextMenuOpenSource
+  commentId: T:NuclearOption.NodeGraph.ContextMenuOpenSource
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.ContextMenuOpenSource.html
+  name: ContextMenuOpenSource
+  nameWithType: ContextMenuOpenSource
+  fullName: NuclearOption.NodeGraph.ContextMenuOpenSource
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenu*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.OpenContextMenu
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_OpenContextMenu_NuclearOption_NodeGraph_ContextMenuOpenSource_UnityEngine_Vector2_
+  name: OpenContextMenu
+  nameWithType: GraphEditor.OpenContextMenu
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenu
+- uid: UnityEngine.Vector2
+  commentId: T:UnityEngine.Vector2
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: NuclearOption.NodeGraph.GraphEditor.InstantiateNode*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.InstantiateNode
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_InstantiateNode_NuclearOption_NodeGraph_GraphNodeData_
+  name: InstantiateNode
+  nameWithType: GraphEditor.InstantiateNode
+  fullName: NuclearOption.NodeGraph.GraphEditor.InstantiateNode
+- uid: NuclearOption.NodeGraph.GraphNodeData
+  commentId: T:NuclearOption.NodeGraph.GraphNodeData
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNodeData.html
+  name: GraphNodeData
+  nameWithType: GraphNodeData
+  fullName: NuclearOption.NodeGraph.GraphNodeData
+- uid: NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_DestroyAllNodes
+  name: DestroyAllNodes
+  nameWithType: GraphEditor.DestroyAllNodes
+  fullName: NuclearOption.NodeGraph.GraphEditor.DestroyAllNodes
+- uid: NuclearOption.NodeGraph.GraphEditor.ConnectVisual*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.ConnectVisual
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_ConnectVisual_NuclearOption_NodeGraph_GraphPin_NuclearOption_NodeGraph_GraphPin_
+  name: ConnectVisual
+  nameWithType: GraphEditor.ConnectVisual
+  fullName: NuclearOption.NodeGraph.GraphEditor.ConnectVisual
+- uid: NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_ScreenToLocalPosition_UnityEngine_Vector2_
+  name: ScreenToLocalPosition
+  nameWithType: GraphEditor.ScreenToLocalPosition
+  fullName: NuclearOption.NodeGraph.GraphEditor.ScreenToLocalPosition
+- uid: NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_TryGetConnectionAtPosition_UnityEngine_Vector2_NuclearOption_NodeGraph_GraphConnection__
+  name: TryGetConnectionAtPosition
+  nameWithType: GraphEditor.TryGetConnectionAtPosition
+  fullName: NuclearOption.NodeGraph.GraphEditor.TryGetConnectionAtPosition
+- uid: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_GetConnectionHitRadius
+  name: GetConnectionHitRadius
+  nameWithType: GraphEditor.GetConnectionHitRadius
+  fullName: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitRadius
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_GetConnectionHitPoints_NuclearOption_NodeGraph_GraphConnection_UnityEngine_Vector2___
+  name: GetConnectionHitPoints
+  nameWithType: GraphEditor.GetConnectionHitPoints
+  fullName: NuclearOption.NodeGraph.GraphEditor.GetConnectionHitPoints
+- uid: UnityEngine.Vector2[]
+  isExternal: true
+  name: Vector2[]
+  nameWithType: Vector2[]
+  fullName: UnityEngine.Vector2[]
+  nameWithType.vb: Vector2()
+  fullName.vb: UnityEngine.Vector2()
+  name.vb: Vector2()
+  spec.csharp:
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_DeleteSelectedNodes
+  name: DeleteSelectedNodes
+  nameWithType: GraphEditor.DeleteSelectedNodes
+  fullName: NuclearOption.NodeGraph.GraphEditor.DeleteSelectedNodes
+- uid: NuclearOption.NodeGraph.GraphEditor.DeleteNode*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.DeleteNode
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_DeleteNode_NuclearOption_NodeGraph_GraphNode_
+  name: DeleteNode
+  nameWithType: GraphEditor.DeleteNode
+  fullName: NuclearOption.NodeGraph.GraphEditor.DeleteNode
+- uid: NuclearOption.NodeGraph.GraphEditor.Disconnect*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.Disconnect
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_Disconnect_NuclearOption_NodeGraph_GraphConnection_
+  name: Disconnect
+  nameWithType: GraphEditor.Disconnect
+  fullName: NuclearOption.NodeGraph.GraphEditor.Disconnect
+- uid: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_DuplicateNodeConnections_NuclearOption_NodeGraph_GraphNode_NuclearOption_NodeGraph_GraphNode_
+  name: DuplicateNodeConnections
+  nameWithType: GraphEditor.DuplicateNodeConnections
+  fullName: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeConnections
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_OpenContextMenuForNode_NuclearOption_NodeGraph_GraphNode_UnityEngine_Vector2_
+  name: OpenContextMenuForNode
+  nameWithType: GraphEditor.OpenContextMenuForNode
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForNode
+- uid: NuclearOption.NodeGraph.GraphEditor.DuplicateNode*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.DuplicateNode
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_DuplicateNode_NuclearOption_NodeGraph_GraphNode_
+  name: DuplicateNode
+  nameWithType: GraphEditor.DuplicateNode
+  fullName: NuclearOption.NodeGraph.GraphEditor.DuplicateNode
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_OpenContextMenuForPin_NuclearOption_NodeGraph_GraphPin_UnityEngine_Vector2_
+  name: OpenContextMenuForPin
+  nameWithType: GraphEditor.OpenContextMenuForPin
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForPin
+- uid: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_OpenContextMenuForConnection_NuclearOption_NodeGraph_GraphConnection_UnityEngine_Vector2_
+  name: OpenContextMenuForConnection
+  nameWithType: GraphEditor.OpenContextMenuForConnection
+  fullName: NuclearOption.NodeGraph.GraphEditor.OpenContextMenuForConnection
+- uid: NuclearOption.NodeGraph.GraphEditor.FocusNode*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.FocusNode
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_FocusNode_NuclearOption_NodeGraph_GraphNode_
+  name: FocusNode
+  nameWithType: GraphEditor.FocusNode
+  fullName: NuclearOption.NodeGraph.GraphEditor.FocusNode
+- uid: NuclearOption.NodeGraph.GraphEditor.FocusAll*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.FocusAll
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_FocusAll
+  name: FocusAll
+  nameWithType: GraphEditor.FocusAll
+  fullName: NuclearOption.NodeGraph.GraphEditor.FocusAll
+- uid: NuclearOption.NodeGraph.GraphEditor.FocusSelected*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.FocusSelected
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_FocusSelected
+  name: FocusSelected
+  nameWithType: GraphEditor.FocusSelected
+  fullName: NuclearOption.NodeGraph.GraphEditor.FocusSelected
+- uid: NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_ApplyLayoutPanZoom
+  name: ApplyLayoutPanZoom
+  nameWithType: GraphEditor.ApplyLayoutPanZoom
+  fullName: NuclearOption.NodeGraph.GraphEditor.ApplyLayoutPanZoom
+- uid: NuclearOption.NodeGraph.GraphEditor.PruneLayout*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.PruneLayout
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_PruneLayout
+  name: PruneLayout
+  nameWithType: GraphEditor.PruneLayout
+  fullName: NuclearOption.NodeGraph.GraphEditor.PruneLayout
+- uid: NuclearOption.NodeGraph.GraphEditor.#ctor*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.#ctor
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor__ctor
+  name: GraphEditor
+  nameWithType: GraphEditor.GraphEditor
+  fullName: NuclearOption.NodeGraph.GraphEditor.GraphEditor
+  nameWithType.vb: GraphEditor.New
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.New
+  name.vb: New
+- uid: NuclearOption.NodeGraph.GraphEditor.TempDragTarget*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.TempDragTarget
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_TempDragTarget
+  name: TempDragTarget
+  nameWithType: GraphEditor.TempDragTarget
+  fullName: NuclearOption.NodeGraph.GraphEditor.TempDragTarget
+- uid: NuclearOption.NodeGraph.GraphEditor.DraggedPin*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.DraggedPin
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_DraggedPin
+  name: DraggedPin
+  nameWithType: GraphEditor.DraggedPin
+  fullName: NuclearOption.NodeGraph.GraphEditor.DraggedPin
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectedPin*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.SelectedPin
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_SelectedPin
+  name: SelectedPin
+  nameWithType: GraphEditor.SelectedPin
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectedPin
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectedConnection*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.SelectedConnection
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_SelectedConnection
+  name: SelectedConnection
+  nameWithType: GraphEditor.SelectedConnection
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectedConnection
+- uid: System.Nullable{NuclearOption.NodeGraph.GraphConnection}
+  commentId: T:System.Nullable{NuclearOption.NodeGraph.GraphConnection}
+  parent: System
+  definition: System.Nullable`1
+  href: NuclearOption.NodeGraph.GraphConnection.html
+  name: GraphConnection?
+  nameWithType: GraphConnection?
+  fullName: NuclearOption.NodeGraph.GraphConnection?
+  spec.csharp:
+  - uid: NuclearOption.NodeGraph.GraphConnection
+    name: GraphConnection
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphConnection.html
+  - name: '?'
+  spec.vb:
+  - uid: NuclearOption.NodeGraph.GraphConnection
+    name: GraphConnection
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphConnection.html
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.NodeGraph.GraphEditor.Connections*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.Connections
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_Connections
+  name: Connections
+  nameWithType: GraphEditor.Connections
+  fullName: NuclearOption.NodeGraph.GraphEditor.Connections
+- uid: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphConnection}
+  commentId: T:System.Collections.Generic.List{NuclearOption.NodeGraph.GraphConnection}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.NodeGraph.GraphConnection.html
+  name: List<GraphConnection>
+  nameWithType: List<GraphConnection>
+  fullName: System.Collections.Generic.List<NuclearOption.NodeGraph.GraphConnection>
+  nameWithType.vb: List(Of GraphConnection)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.NodeGraph.GraphConnection)
+  name.vb: List(Of GraphConnection)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.NodeGraph.GraphConnection
+    name: GraphConnection
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphConnection.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.NodeGraph.GraphConnection
+    name: GraphConnection
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphConnection.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.NodeGraph.GraphEditor.AllNodes*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.AllNodes
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_AllNodes
+  name: AllNodes
+  nameWithType: GraphEditor.AllNodes
+  fullName: NuclearOption.NodeGraph.GraphEditor.AllNodes
+- uid: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphNode}
+  commentId: T:System.Collections.Generic.List{NuclearOption.NodeGraph.GraphNode}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.NodeGraph.GraphNode.html
+  name: List<GraphNode>
+  nameWithType: List<GraphNode>
+  fullName: System.Collections.Generic.List<NuclearOption.NodeGraph.GraphNode>
+  nameWithType.vb: List(Of GraphNode)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.NodeGraph.GraphNode)
+  name.vb: List(Of GraphNode)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.NodeGraph.GraphNode
+    name: GraphNode
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphNode.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.NodeGraph.GraphNode
+    name: GraphNode
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphNode.html
+  - name: )
+- uid: NuclearOption.NodeGraph.GraphEditor.Canvas*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.Canvas
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_Canvas
+  name: Canvas
+  nameWithType: GraphEditor.Canvas
+  fullName: NuclearOption.NodeGraph.GraphEditor.Canvas
+- uid: UnityEngine.Canvas
+  commentId: T:UnityEngine.Canvas
+  parent: UnityEngine
+  isExternal: true
+  name: Canvas
+  nameWithType: Canvas
+  fullName: UnityEngine.Canvas
+- uid: NuclearOption.NodeGraph.GraphEditor.ContextMenu*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.ContextMenu
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_ContextMenu
+  name: ContextMenu
+  nameWithType: GraphEditor.ContextMenu
+  fullName: NuclearOption.NodeGraph.GraphEditor.ContextMenu
+- uid: NuclearOption.NodeGraph.GraphContextMenu
+  commentId: T:NuclearOption.NodeGraph.GraphContextMenu
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphContextMenu.html
+  name: GraphContextMenu
+  nameWithType: GraphContextMenu
+  fullName: NuclearOption.NodeGraph.GraphContextMenu
+- uid: NuclearOption.NodeGraph.GraphEditor.ContentTransform*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.ContentTransform
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_ContentTransform
+  name: ContentTransform
+  nameWithType: GraphEditor.ContentTransform
+  fullName: NuclearOption.NodeGraph.GraphEditor.ContentTransform
+- uid: UnityEngine.RectTransform
+  commentId: T:UnityEngine.RectTransform
+  parent: UnityEngine
+  isExternal: true
+  name: RectTransform
+  nameWithType: RectTransform
+  fullName: UnityEngine.RectTransform
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectedNodes*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.SelectedNodes
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_SelectedNodes
+  name: SelectedNodes
+  nameWithType: GraphEditor.SelectedNodes
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectedNodes
+- uid: System.Collections.Generic.IReadOnlyList{NuclearOption.NodeGraph.GraphNode}
+  commentId: T:System.Collections.Generic.IReadOnlyList{NuclearOption.NodeGraph.GraphNode}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: NuclearOption.NodeGraph.GraphNode.html
+  name: IReadOnlyList<GraphNode>
+  nameWithType: IReadOnlyList<GraphNode>
+  fullName: System.Collections.Generic.IReadOnlyList<NuclearOption.NodeGraph.GraphNode>
+  nameWithType.vb: IReadOnlyList(Of GraphNode)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of NuclearOption.NodeGraph.GraphNode)
+  name.vb: IReadOnlyList(Of GraphNode)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.NodeGraph.GraphNode
+    name: GraphNode
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphNode.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.NodeGraph.GraphNode
+    name: GraphNode
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphNode.html
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.NodeGraph.GraphEditor.CurrentLayout*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.CurrentLayout
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_CurrentLayout
+  name: CurrentLayout
+  nameWithType: GraphEditor.CurrentLayout
+  fullName: NuclearOption.NodeGraph.GraphEditor.CurrentLayout
+- uid: NuclearOption.NodeGraph.GraphLayoutJson
+  commentId: T:NuclearOption.NodeGraph.GraphLayoutJson
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphLayoutJson.html
+  name: GraphLayoutJson
+  nameWithType: GraphLayoutJson
+  fullName: NuclearOption.NodeGraph.GraphLayoutJson
+- uid: NuclearOption.NodeGraph.GraphEditor.i*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.i
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html#NuclearOption_NodeGraph_GraphEditor_i
+  name: i
+  nameWithType: GraphEditor.i
+  fullName: NuclearOption.NodeGraph.GraphEditor.i
+- uid: NuclearOption.NodeGraph.GraphEditor
+  commentId: T:NuclearOption.NodeGraph.GraphEditor
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html
+  name: GraphEditor
+  nameWithType: GraphEditor
+  fullName: NuclearOption.NodeGraph.GraphEditor
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  commentId: T:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html
+  name: GraphEditor.PinConnectionDelegate
+  nameWithType: GraphEditor.PinConnectionDelegate
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  spec.csharp:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+    name: PinConnectionDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.html
+  spec.vb:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+    name: PinConnectionDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.html
+- uid: NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate
+  commentId: T:NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html
+  name: GraphEditor.SelectionChangedDelegate
+  nameWithType: GraphEditor.SelectionChangedDelegate
+  fullName: NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate
+  spec.csharp:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate
+    name: SelectionChangedDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate.html
+  spec.vb:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate
+    name: SelectionChangedDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.SelectionChangedDelegate.html
+- uid: NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate
+  commentId: T:NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html
+  name: GraphEditor.DeleteNodeDelegate
+  nameWithType: GraphEditor.DeleteNodeDelegate
+  fullName: NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate
+  spec.csharp:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate
+    name: DeleteNodeDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate.html
+  spec.vb:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate
+    name: DeleteNodeDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.DeleteNodeDelegate.html
+- uid: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate
+  commentId: T:NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html
+  name: GraphEditor.DuplicateNodeDelegate
+  nameWithType: GraphEditor.DuplicateNodeDelegate
+  fullName: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate
+  spec.csharp:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate
+    name: DuplicateNodeDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate.html
+  spec.vb:
+  - uid: NuclearOption.NodeGraph.GraphEditor
+    name: GraphEditor
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.html
+  - name: .
+  - uid: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate
+    name: DuplicateNodeDelegate
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphEditor.DuplicateNodeDelegate.html

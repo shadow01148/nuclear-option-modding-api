@@ -1,0 +1,545 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1
+  commentId: T:NuclearOption.MissionEditorScripts.NewPanelBase`1
+  id: NewPanelBase`1
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.NewPanelBase`1.#ctor
+  - NuclearOption.MissionEditorScripts.NewPanelBase`1.CreateItem(`0)
+  - NuclearOption.MissionEditorScripts.NewPanelBase`1.nameField
+  - NuclearOption.MissionEditorScripts.NewPanelBase`1.Panel
+  langs:
+  - csharp
+  - vb
+  name: NewPanelBase<T>
+  nameWithType: NewPanelBase<T>
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public abstract class NewPanelBase<T> : MonoBehaviour, ISidePanel where T : struct, Enum'
+    typeParameters:
+    - id: T
+    content.vb: Public MustInherit Class NewPanelBase(Of T As {Structure, [Enum]}) Inherits MonoBehaviour Implements ISidePanel
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  derivedClasses:
+  - NuclearOption.MissionEditorScripts.NewObjectivePanel
+  - NuclearOption.MissionEditorScripts.NewOutcomePanel
+  implements:
+  - NuclearOption.MissionEditorScripts.ISidePanel
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  nameWithType.vb: NewPanelBase(Of T)
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T)
+  name.vb: NewPanelBase(Of T)
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1.nameField
+  commentId: F:NuclearOption.MissionEditorScripts.NewPanelBase`1.nameField
+  id: nameField
+  parent: NuclearOption.MissionEditorScripts.NewPanelBase`1
+  langs:
+  - csharp
+  - vb
+  name: nameField
+  nameWithType: NewPanelBase<T>.nameField
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>.nameField
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [SerializeField]
+
+      protected TMP_InputField nameField
+    return:
+      type: TMPro.TMP_InputField
+    content.vb: >-
+      <SerializeField>
+
+      Protected nameField As TMP_InputField
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+  nameWithType.vb: NewPanelBase(Of T).nameField
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T).nameField
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1.CreateItem(`0)
+  commentId: M:NuclearOption.MissionEditorScripts.NewPanelBase`1.CreateItem(`0)
+  id: CreateItem(`0)
+  parent: NuclearOption.MissionEditorScripts.NewPanelBase`1
+  langs:
+  - csharp
+  - vb
+  name: CreateItem(T)
+  nameWithType: NewPanelBase<T>.CreateItem(T)
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>.CreateItem(T)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: protected abstract void CreateItem(T type)
+    parameters:
+    - id: type
+      type: '{T}'
+    content.vb: Protected MustOverride Sub CreateItem(type As T)
+  overload: NuclearOption.MissionEditorScripts.NewPanelBase`1.CreateItem*
+  nameWithType.vb: NewPanelBase(Of T).CreateItem(T)
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T).CreateItem(T)
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.NewPanelBase`1.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.NewPanelBase`1
+  langs:
+  - csharp
+  - vb
+  name: NewPanelBase()
+  nameWithType: NewPanelBase<T>.NewPanelBase()
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>.NewPanelBase()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: protected NewPanelBase()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.MissionEditorScripts.NewPanelBase`1.#ctor*
+  nameWithType.vb: NewPanelBase(Of T).New()
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T).New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1.Panel
+  commentId: P:NuclearOption.MissionEditorScripts.NewPanelBase`1.Panel
+  id: Panel
+  parent: NuclearOption.MissionEditorScripts.NewPanelBase`1
+  langs:
+  - csharp
+  - vb
+  name: Panel
+  nameWithType: NewPanelBase<T>.Panel
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>.Panel
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public SidePanel Panel { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.MissionEditorScripts.SidePanel
+    content.vb: Public Property Panel As SidePanel
+  overload: NuclearOption.MissionEditorScripts.NewPanelBase`1.Panel*
+  implements:
+  - NuclearOption.MissionEditorScripts.ISidePanel.Panel
+  nameWithType.vb: NewPanelBase(Of T).Panel
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T).Panel
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: NuclearOption.MissionEditorScripts.ISidePanel
+  commentId: T:NuclearOption.MissionEditorScripts.ISidePanel
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ISidePanel.html
+  name: ISidePanel
+  nameWithType: ISidePanel
+  fullName: NuclearOption.MissionEditorScripts.ISidePanel
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: TMPro.TMP_InputField
+  commentId: T:TMPro.TMP_InputField
+  parent: TMPro
+  isExternal: true
+  name: TMP_InputField
+  nameWithType: TMP_InputField
+  fullName: TMPro.TMP_InputField
+- uid: TMPro
+  commentId: N:TMPro
+  isExternal: true
+  name: TMPro
+  nameWithType: TMPro
+  fullName: TMPro
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1.CreateItem*
+  commentId: Overload:NuclearOption.MissionEditorScripts.NewPanelBase`1.CreateItem
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.NewPanelBase-1.html#NuclearOption_MissionEditorScripts_NewPanelBase_1_CreateItem__0_
+  name: CreateItem
+  nameWithType: NewPanelBase<T>.CreateItem
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>.CreateItem
+  nameWithType.vb: NewPanelBase(Of T).CreateItem
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T).CreateItem
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.NewPanelBase`1.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.NewPanelBase-1.html#NuclearOption_MissionEditorScripts_NewPanelBase_1__ctor
+  name: NewPanelBase
+  nameWithType: NewPanelBase<T>.NewPanelBase
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>.NewPanelBase
+  nameWithType.vb: NewPanelBase(Of T).New
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T).New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.NewPanelBase`1.Panel*
+  commentId: Overload:NuclearOption.MissionEditorScripts.NewPanelBase`1.Panel
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.NewPanelBase-1.html#NuclearOption_MissionEditorScripts_NewPanelBase_1_Panel
+  name: Panel
+  nameWithType: NewPanelBase<T>.Panel
+  fullName: NuclearOption.MissionEditorScripts.NewPanelBase<T>.Panel
+  nameWithType.vb: NewPanelBase(Of T).Panel
+  fullName.vb: NuclearOption.MissionEditorScripts.NewPanelBase(Of T).Panel
+- uid: NuclearOption.MissionEditorScripts.ISidePanel.Panel
+  commentId: P:NuclearOption.MissionEditorScripts.ISidePanel.Panel
+  parent: NuclearOption.MissionEditorScripts.ISidePanel
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ISidePanel.html#NuclearOption_MissionEditorScripts_ISidePanel_Panel
+  name: Panel
+  nameWithType: ISidePanel.Panel
+  fullName: NuclearOption.MissionEditorScripts.ISidePanel.Panel
+- uid: NuclearOption.MissionEditorScripts.SidePanel
+  commentId: T:NuclearOption.MissionEditorScripts.SidePanel
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SidePanel.html
+  name: SidePanel
+  nameWithType: SidePanel
+  fullName: NuclearOption.MissionEditorScripts.SidePanel

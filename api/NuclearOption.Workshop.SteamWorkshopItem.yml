@@ -1,0 +1,988 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Workshop.SteamWorkshopItem
+  commentId: T:NuclearOption.Workshop.SteamWorkshopItem
+  id: SteamWorkshopItem
+  parent: NuclearOption.Workshop
+  children:
+  - NuclearOption.Workshop.SteamWorkshopItem.#ctor(System.String,System.Collections.Generic.IReadOnlyList{System.String},Steamworks.PublishedFileId_t)
+  - NuclearOption.Workshop.SteamWorkshopItem.ContentPath
+  - NuclearOption.Workshop.SteamWorkshopItem.Description
+  - NuclearOption.Workshop.SteamWorkshopItem.GetPreview(System.Threading.CancellationToken)
+  - NuclearOption.Workshop.SteamWorkshopItem.HasTag(System.String)
+  - NuclearOption.Workshop.SteamWorkshopItem.ImagePath
+  - NuclearOption.Workshop.SteamWorkshopItem.IsOwner
+  - NuclearOption.Workshop.SteamWorkshopItem.Name
+  - NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated(Steamworks.PublishedFileId_t)
+  - NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent
+  - NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage
+  - NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage(Steamworks.PublishedFileId_t)
+  - NuclearOption.Workshop.SteamWorkshopItem.OwnerId
+  - NuclearOption.Workshop.SteamWorkshopItem.OwnerName
+  - NuclearOption.Workshop.SteamWorkshopItem.OwnerNameChanged
+  - NuclearOption.Workshop.SteamWorkshopItem.PreviewURL
+  - NuclearOption.Workshop.SteamWorkshopItem.Public
+  - NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName(System.String)
+  - NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync(UnityEngine.UI.Image,System.Threading.CancellationTokenSource@)
+  - NuclearOption.Workshop.SteamWorkshopItem.Subscribed
+  - NuclearOption.Workshop.SteamWorkshopItem.Tags
+  - NuclearOption.Workshop.SteamWorkshopItem.TryGetModType(NuclearOption.ModScripts.ModType@)
+  - NuclearOption.Workshop.SteamWorkshopItem.WorkshopId
+  langs:
+  - csharp
+  - vb
+  name: SteamWorkshopItem
+  nameWithType: SteamWorkshopItem
+  fullName: NuclearOption.Workshop.SteamWorkshopItem
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public class SteamWorkshopItem
+    content.vb: Public Class SteamWorkshopItem
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Workshop.SteamWorkshopItem.Name
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.Name
+  id: Name
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: SteamWorkshopItem.Name
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.Name
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public readonly string Name
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Name As String
+- uid: NuclearOption.Workshop.SteamWorkshopItem.Tags
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.Tags
+  id: Tags
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: Tags
+  nameWithType: SteamWorkshopItem.Tags
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.Tags
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public readonly IReadOnlyList<string> Tags
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: Public ReadOnly Tags As IReadOnlyList(Of String)
+- uid: NuclearOption.Workshop.SteamWorkshopItem.Description
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.Description
+  id: Description
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: Description
+  nameWithType: SteamWorkshopItem.Description
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.Description
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public string Description
+    return:
+      type: System.String
+    content.vb: Public Description As String
+- uid: NuclearOption.Workshop.SteamWorkshopItem.ImagePath
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.ImagePath
+  id: ImagePath
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: ImagePath
+  nameWithType: SteamWorkshopItem.ImagePath
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.ImagePath
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public string ImagePath
+    return:
+      type: System.String
+    content.vb: Public ImagePath As String
+- uid: NuclearOption.Workshop.SteamWorkshopItem.Public
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.Public
+  id: Public
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: Public
+  nameWithType: SteamWorkshopItem.Public
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.Public
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public bool Public
+    return:
+      type: System.Boolean
+    content.vb: Public [Public] As Boolean
+- uid: NuclearOption.Workshop.SteamWorkshopItem.ContentPath
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.ContentPath
+  id: ContentPath
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: ContentPath
+  nameWithType: SteamWorkshopItem.ContentPath
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.ContentPath
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public string ContentPath
+    return:
+      type: System.String
+    content.vb: Public ContentPath As String
+- uid: NuclearOption.Workshop.SteamWorkshopItem.PreviewURL
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.PreviewURL
+  id: PreviewURL
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: PreviewURL
+  nameWithType: SteamWorkshopItem.PreviewURL
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.PreviewURL
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public string PreviewURL
+    return:
+      type: System.String
+    content.vb: Public PreviewURL As String
+- uid: NuclearOption.Workshop.SteamWorkshopItem.Subscribed
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.Subscribed
+  id: Subscribed
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: Subscribed
+  nameWithType: SteamWorkshopItem.Subscribed
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.Subscribed
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public bool Subscribed
+    return:
+      type: System.Boolean
+    content.vb: Public Subscribed As Boolean
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OwnerId
+  commentId: F:NuclearOption.Workshop.SteamWorkshopItem.OwnerId
+  id: OwnerId
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: OwnerId
+  nameWithType: SteamWorkshopItem.OwnerId
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OwnerId
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public CSteamID OwnerId
+    return:
+      type: Steamworks.CSteamID
+    content.vb: Public OwnerId As CSteamID
+- uid: NuclearOption.Workshop.SteamWorkshopItem.#ctor(System.String,System.Collections.Generic.IReadOnlyList{System.String},Steamworks.PublishedFileId_t)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.#ctor(System.String,System.Collections.Generic.IReadOnlyList{System.String},Steamworks.PublishedFileId_t)
+  id: '#ctor(System.String,System.Collections.Generic.IReadOnlyList{System.String},Steamworks.PublishedFileId_t)'
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: SteamWorkshopItem(string, IReadOnlyList<string>, PublishedFileId_t)
+  nameWithType: SteamWorkshopItem.SteamWorkshopItem(string, IReadOnlyList<string>, PublishedFileId_t)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.SteamWorkshopItem(string, System.Collections.Generic.IReadOnlyList<string>, Steamworks.PublishedFileId_t)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public SteamWorkshopItem(string name, IReadOnlyList<string> tags, PublishedFileId_t itemId)
+    parameters:
+    - id: name
+      type: System.String
+    - id: tags
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    - id: itemId
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public Sub New(name As String, tags As IReadOnlyList(Of String), itemId As PublishedFileId_t)
+  overload: NuclearOption.Workshop.SteamWorkshopItem.#ctor*
+  nameWithType.vb: SteamWorkshopItem.New(String, IReadOnlyList(Of String), PublishedFileId_t)
+  fullName.vb: NuclearOption.Workshop.SteamWorkshopItem.New(String, System.Collections.Generic.IReadOnlyList(Of String), Steamworks.PublishedFileId_t)
+  name.vb: New(String, IReadOnlyList(Of String), PublishedFileId_t)
+- uid: NuclearOption.Workshop.SteamWorkshopItem.TryGetModType(NuclearOption.ModScripts.ModType@)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.TryGetModType(NuclearOption.ModScripts.ModType@)
+  id: TryGetModType(NuclearOption.ModScripts.ModType@)
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: TryGetModType(out ModType)
+  nameWithType: SteamWorkshopItem.TryGetModType(out ModType)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.TryGetModType(out NuclearOption.ModScripts.ModType)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public bool TryGetModType(out ModType modType)
+    parameters:
+    - id: modType
+      type: NuclearOption.ModScripts.ModType
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetModType(modType As ModType) As Boolean
+  overload: NuclearOption.Workshop.SteamWorkshopItem.TryGetModType*
+  nameWithType.vb: SteamWorkshopItem.TryGetModType(ModType)
+  fullName.vb: NuclearOption.Workshop.SteamWorkshopItem.TryGetModType(NuclearOption.ModScripts.ModType)
+  name.vb: TryGetModType(ModType)
+- uid: NuclearOption.Workshop.SteamWorkshopItem.HasTag(System.String)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.HasTag(System.String)
+  id: HasTag(System.String)
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: HasTag(string)
+  nameWithType: SteamWorkshopItem.HasTag(string)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.HasTag(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public bool HasTag(string tag)
+    parameters:
+    - id: tag
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function HasTag(tag As String) As Boolean
+  overload: NuclearOption.Workshop.SteamWorkshopItem.HasTag*
+  nameWithType.vb: SteamWorkshopItem.HasTag(String)
+  fullName.vb: NuclearOption.Workshop.SteamWorkshopItem.HasTag(String)
+  name.vb: HasTag(String)
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated(Steamworks.PublishedFileId_t)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated(Steamworks.PublishedFileId_t)
+  id: OnItemCreated(Steamworks.PublishedFileId_t)
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: OnItemCreated(PublishedFileId_t)
+  nameWithType: SteamWorkshopItem.OnItemCreated(PublishedFileId_t)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated(Steamworks.PublishedFileId_t)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public void OnItemCreated(PublishedFileId_t itemId)
+    parameters:
+    - id: itemId
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public Sub OnItemCreated(itemId As PublishedFileId_t)
+  overload: NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName(System.String)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName(System.String)
+  id: SetOwnerName(System.String)
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: SetOwnerName(string)
+  nameWithType: SteamWorkshopItem.SetOwnerName(string)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public void SetOwnerName(string name)
+    parameters:
+    - id: name
+      type: System.String
+    content.vb: Public Sub SetOwnerName(name As String)
+  overload: NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName*
+  nameWithType.vb: SteamWorkshopItem.SetOwnerName(String)
+  fullName.vb: NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName(String)
+  name.vb: SetOwnerName(String)
+- uid: NuclearOption.Workshop.SteamWorkshopItem.GetPreview(System.Threading.CancellationToken)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.GetPreview(System.Threading.CancellationToken)
+  id: GetPreview(System.Threading.CancellationToken)
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: GetPreview(CancellationToken)
+  nameWithType: SteamWorkshopItem.GetPreview(CancellationToken)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.GetPreview(System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public UniTask<Sprite> GetPreview(CancellationToken cancellationToken = default)
+    parameters:
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{UnityEngine.Sprite}
+    content.vb: Public Function GetPreview(cancellationToken As CancellationToken = Nothing) As UniTask(Of Sprite)
+  overload: NuclearOption.Workshop.SteamWorkshopItem.GetPreview*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync(UnityEngine.UI.Image,System.Threading.CancellationTokenSource@)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync(UnityEngine.UI.Image,System.Threading.CancellationTokenSource@)
+  id: SetPreviewImageAsync(UnityEngine.UI.Image,System.Threading.CancellationTokenSource@)
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: SetPreviewImageAsync(Image, ref CancellationTokenSource)
+  nameWithType: SteamWorkshopItem.SetPreviewImageAsync(Image, ref CancellationTokenSource)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync(UnityEngine.UI.Image, ref System.Threading.CancellationTokenSource)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public UniTask SetPreviewImageAsync(Image image, ref CancellationTokenSource cancellationSource)
+    parameters:
+    - id: image
+      type: UnityEngine.UI.Image
+    - id: cancellationSource
+      type: System.Threading.CancellationTokenSource
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Function SetPreviewImageAsync(image As Image, cancellationSource As CancellationTokenSource) As UniTask
+  overload: NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync*
+  nameWithType.vb: SteamWorkshopItem.SetPreviewImageAsync(Image, CancellationTokenSource)
+  fullName.vb: NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync(UnityEngine.UI.Image, System.Threading.CancellationTokenSource)
+  name.vb: SetPreviewImageAsync(Image, CancellationTokenSource)
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage
+  id: OpenSteamPage
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: OpenSteamPage()
+  nameWithType: SteamWorkshopItem.OpenSteamPage()
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public void OpenSteamPage()
+    content.vb: Public Sub OpenSteamPage()
+  overload: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage(Steamworks.PublishedFileId_t)
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage(Steamworks.PublishedFileId_t)
+  id: OpenSteamPage(Steamworks.PublishedFileId_t)
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: OpenSteamPage(PublishedFileId_t)
+  nameWithType: SteamWorkshopItem.OpenSteamPage(PublishedFileId_t)
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage(Steamworks.PublishedFileId_t)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public static void OpenSteamPage(PublishedFileId_t itemId)
+    parameters:
+    - id: itemId
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public Shared Sub OpenSteamPage(itemId As PublishedFileId_t)
+  overload: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent
+  id: OpenLocalContent
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: OpenLocalContent()
+  nameWithType: SteamWorkshopItem.OpenLocalContent()
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public void OpenLocalContent()
+    content.vb: Public Sub OpenLocalContent()
+  overload: NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.IsOwner
+  commentId: M:NuclearOption.Workshop.SteamWorkshopItem.IsOwner
+  id: IsOwner
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: IsOwner()
+  nameWithType: SteamWorkshopItem.IsOwner()
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.IsOwner()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public bool IsOwner()
+    return:
+      type: System.Boolean
+    content.vb: Public Function IsOwner() As Boolean
+  overload: NuclearOption.Workshop.SteamWorkshopItem.IsOwner*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OwnerName
+  commentId: P:NuclearOption.Workshop.SteamWorkshopItem.OwnerName
+  id: OwnerName
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: OwnerName
+  nameWithType: SteamWorkshopItem.OwnerName
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OwnerName
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public string OwnerName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property OwnerName As String
+  overload: NuclearOption.Workshop.SteamWorkshopItem.OwnerName*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.WorkshopId
+  commentId: P:NuclearOption.Workshop.SteamWorkshopItem.WorkshopId
+  id: WorkshopId
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: WorkshopId
+  nameWithType: SteamWorkshopItem.WorkshopId
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.WorkshopId
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public PublishedFileId_t WorkshopId { get; }
+    parameters: []
+    return:
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public ReadOnly Property WorkshopId As PublishedFileId_t
+  overload: NuclearOption.Workshop.SteamWorkshopItem.WorkshopId*
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OwnerNameChanged
+  commentId: E:NuclearOption.Workshop.SteamWorkshopItem.OwnerNameChanged
+  id: OwnerNameChanged
+  parent: NuclearOption.Workshop.SteamWorkshopItem
+  langs:
+  - csharp
+  - vb
+  name: OwnerNameChanged
+  nameWithType: SteamWorkshopItem.OwnerNameChanged
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OwnerNameChanged
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public event Action OwnerNameChanged
+    return:
+      type: System.Action
+    content.vb: Public Event OwnerNameChanged As Action
+references:
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.Workshop.SteamWorkshopItem.#ctor*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.#ctor
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem__ctor_System_String_System_Collections_Generic_IReadOnlyList_System_String__Steamworks_PublishedFileId_t_
+  name: SteamWorkshopItem
+  nameWithType: SteamWorkshopItem.SteamWorkshopItem
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.SteamWorkshopItem
+  nameWithType.vb: SteamWorkshopItem.New
+  fullName.vb: NuclearOption.Workshop.SteamWorkshopItem.New
+  name.vb: New
+- uid: Steamworks.PublishedFileId_t
+  commentId: T:Steamworks.PublishedFileId_t
+  parent: Steamworks
+  isExternal: true
+  name: PublishedFileId_t
+  nameWithType: PublishedFileId_t
+  fullName: Steamworks.PublishedFileId_t
+- uid: NuclearOption.Workshop.SteamWorkshopItem.TryGetModType*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.TryGetModType
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_TryGetModType_NuclearOption_ModScripts_ModType__
+  name: TryGetModType
+  nameWithType: SteamWorkshopItem.TryGetModType
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.TryGetModType
+- uid: NuclearOption.ModScripts.ModType
+  commentId: T:NuclearOption.ModScripts.ModType
+  parent: NuclearOption.ModScripts
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html
+  name: ModType
+  nameWithType: ModType
+  fullName: NuclearOption.ModScripts.ModType
+- uid: NuclearOption.ModScripts
+  commentId: N:NuclearOption.ModScripts
+  isExternal: true
+  name: NuclearOption.ModScripts
+  nameWithType: NuclearOption.ModScripts
+  fullName: NuclearOption.ModScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+- uid: NuclearOption.Workshop.SteamWorkshopItem.HasTag*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.HasTag
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_HasTag_System_String_
+  name: HasTag
+  nameWithType: SteamWorkshopItem.HasTag
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.HasTag
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_OnItemCreated_Steamworks_PublishedFileId_t_
+  name: OnItemCreated
+  nameWithType: SteamWorkshopItem.OnItemCreated
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OnItemCreated
+- uid: NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_SetOwnerName_System_String_
+  name: SetOwnerName
+  nameWithType: SteamWorkshopItem.SetOwnerName
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.SetOwnerName
+- uid: NuclearOption.Workshop.SteamWorkshopItem.GetPreview*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.GetPreview
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_GetPreview_System_Threading_CancellationToken_
+  name: GetPreview
+  nameWithType: SteamWorkshopItem.GetPreview
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.GetPreview
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: Cysharp.Threading.Tasks.UniTask{UnityEngine.Sprite}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{UnityEngine.Sprite}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<Sprite>
+  nameWithType: UniTask<Sprite>
+  fullName: Cysharp.Threading.Tasks.UniTask<UnityEngine.Sprite>
+  nameWithType.vb: UniTask(Of Sprite)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of UnityEngine.Sprite)
+  name.vb: UniTask(Of Sprite)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.Sprite
+    name: Sprite
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.Sprite
+    name: Sprite
+    isExternal: true
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_SetPreviewImageAsync_UnityEngine_UI_Image_System_Threading_CancellationTokenSource__
+  name: SetPreviewImageAsync
+  nameWithType: SteamWorkshopItem.SetPreviewImageAsync
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.SetPreviewImageAsync
+- uid: UnityEngine.UI.Image
+  commentId: T:UnityEngine.UI.Image
+  parent: UnityEngine.UI
+  isExternal: true
+  name: Image
+  nameWithType: Image
+  fullName: UnityEngine.UI.Image
+- uid: System.Threading.CancellationTokenSource
+  commentId: T:System.Threading.CancellationTokenSource
+  parent: System.Threading
+  isExternal: true
+  name: CancellationTokenSource
+  nameWithType: CancellationTokenSource
+  fullName: System.Threading.CancellationTokenSource
+- uid: Cysharp.Threading.Tasks.UniTask
+  commentId: T:Cysharp.Threading.Tasks.UniTask
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTask
+  nameWithType: UniTask
+  fullName: Cysharp.Threading.Tasks.UniTask
+- uid: UnityEngine.UI
+  commentId: N:UnityEngine.UI
+  isExternal: true
+  name: UnityEngine.UI
+  nameWithType: UnityEngine.UI
+  fullName: UnityEngine.UI
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_OpenSteamPage
+  name: OpenSteamPage
+  nameWithType: SteamWorkshopItem.OpenSteamPage
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OpenSteamPage
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_OpenLocalContent
+  name: OpenLocalContent
+  nameWithType: SteamWorkshopItem.OpenLocalContent
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OpenLocalContent
+- uid: NuclearOption.Workshop.SteamWorkshopItem.IsOwner*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.IsOwner
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_IsOwner
+  name: IsOwner
+  nameWithType: SteamWorkshopItem.IsOwner
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.IsOwner
+- uid: NuclearOption.Workshop.SteamWorkshopItem.OwnerName*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.OwnerName
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_OwnerName
+  name: OwnerName
+  nameWithType: SteamWorkshopItem.OwnerName
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.OwnerName
+- uid: NuclearOption.Workshop.SteamWorkshopItem.WorkshopId*
+  commentId: Overload:NuclearOption.Workshop.SteamWorkshopItem.WorkshopId
+  isExternal: true
+  href: NuclearOption.Workshop.SteamWorkshopItem.html#NuclearOption_Workshop_SteamWorkshopItem_WorkshopId
+  name: WorkshopId
+  nameWithType: SteamWorkshopItem.WorkshopId
+  fullName: NuclearOption.Workshop.SteamWorkshopItem.WorkshopId
+- uid: System.Action
+  commentId: T:System.Action
+  parent: System
+  isExternal: true
+  name: Action
+  nameWithType: Action
+  fullName: System.Action

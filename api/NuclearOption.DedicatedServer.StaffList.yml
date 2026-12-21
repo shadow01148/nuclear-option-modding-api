@@ -1,0 +1,331 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.DedicatedServer.StaffList
+  commentId: T:NuclearOption.DedicatedServer.StaffList
+  id: StaffList
+  parent: NuclearOption.DedicatedServer
+  children:
+  - NuclearOption.DedicatedServer.StaffList.#ctor
+  - NuclearOption.DedicatedServer.StaffList.ApplyOnJoin(NuclearOption.Networking.Player)
+  - NuclearOption.DedicatedServer.StaffList.Count
+  - NuclearOption.DedicatedServer.StaffList.Reload(System.String[])
+  - NuclearOption.DedicatedServer.StaffList.TryGet(Steamworks.CSteamID,NuclearOption.DedicatedServer.StaffList.Entry@)
+  langs:
+  - csharp
+  - vb
+  name: StaffList
+  nameWithType: StaffList
+  fullName: NuclearOption.DedicatedServer.StaffList
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public class StaffList
+    content.vb: Public Class StaffList
+  inheritance:
+  - System.Object
+- uid: NuclearOption.DedicatedServer.StaffList.TryGet(Steamworks.CSteamID,NuclearOption.DedicatedServer.StaffList.Entry@)
+  commentId: M:NuclearOption.DedicatedServer.StaffList.TryGet(Steamworks.CSteamID,NuclearOption.DedicatedServer.StaffList.Entry@)
+  id: TryGet(Steamworks.CSteamID,NuclearOption.DedicatedServer.StaffList.Entry@)
+  parent: NuclearOption.DedicatedServer.StaffList
+  langs:
+  - csharp
+  - vb
+  name: TryGet(CSteamID, out Entry)
+  nameWithType: StaffList.TryGet(CSteamID, out StaffList.Entry)
+  fullName: NuclearOption.DedicatedServer.StaffList.TryGet(Steamworks.CSteamID, out NuclearOption.DedicatedServer.StaffList.Entry)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public bool TryGet(CSteamID steamId, out StaffList.Entry entry)
+    parameters:
+    - id: steamId
+      type: Steamworks.CSteamID
+    - id: entry
+      type: NuclearOption.DedicatedServer.StaffList.Entry
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGet(steamId As CSteamID, entry As StaffList.Entry) As Boolean
+  overload: NuclearOption.DedicatedServer.StaffList.TryGet*
+  nameWithType.vb: StaffList.TryGet(CSteamID, StaffList.Entry)
+  fullName.vb: NuclearOption.DedicatedServer.StaffList.TryGet(Steamworks.CSteamID, NuclearOption.DedicatedServer.StaffList.Entry)
+  name.vb: TryGet(CSteamID, Entry)
+- uid: NuclearOption.DedicatedServer.StaffList.Reload(System.String[])
+  commentId: M:NuclearOption.DedicatedServer.StaffList.Reload(System.String[])
+  id: Reload(System.String[])
+  parent: NuclearOption.DedicatedServer.StaffList
+  langs:
+  - csharp
+  - vb
+  name: Reload(string[])
+  nameWithType: StaffList.Reload(string[])
+  fullName: NuclearOption.DedicatedServer.StaffList.Reload(string[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public void Reload(string[] paths)
+    parameters:
+    - id: paths
+      type: System.String[]
+    content.vb: Public Sub Reload(paths As String())
+  overload: NuclearOption.DedicatedServer.StaffList.Reload*
+  nameWithType.vb: StaffList.Reload(String())
+  fullName.vb: NuclearOption.DedicatedServer.StaffList.Reload(String())
+  name.vb: Reload(String())
+- uid: NuclearOption.DedicatedServer.StaffList.ApplyOnJoin(NuclearOption.Networking.Player)
+  commentId: M:NuclearOption.DedicatedServer.StaffList.ApplyOnJoin(NuclearOption.Networking.Player)
+  id: ApplyOnJoin(NuclearOption.Networking.Player)
+  parent: NuclearOption.DedicatedServer.StaffList
+  langs:
+  - csharp
+  - vb
+  name: ApplyOnJoin(Player)
+  nameWithType: StaffList.ApplyOnJoin(Player)
+  fullName: NuclearOption.DedicatedServer.StaffList.ApplyOnJoin(NuclearOption.Networking.Player)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public void ApplyOnJoin(Player player)
+    parameters:
+    - id: player
+      type: NuclearOption.Networking.Player
+    content.vb: Public Sub ApplyOnJoin(player As Player)
+  overload: NuclearOption.DedicatedServer.StaffList.ApplyOnJoin*
+- uid: NuclearOption.DedicatedServer.StaffList.#ctor
+  commentId: M:NuclearOption.DedicatedServer.StaffList.#ctor
+  id: '#ctor'
+  parent: NuclearOption.DedicatedServer.StaffList
+  langs:
+  - csharp
+  - vb
+  name: StaffList()
+  nameWithType: StaffList.StaffList()
+  fullName: NuclearOption.DedicatedServer.StaffList.StaffList()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public StaffList()
+    content.vb: Public Sub New()
+  overload: NuclearOption.DedicatedServer.StaffList.#ctor*
+  nameWithType.vb: StaffList.New()
+  fullName.vb: NuclearOption.DedicatedServer.StaffList.New()
+  name.vb: New()
+- uid: NuclearOption.DedicatedServer.StaffList.Count
+  commentId: P:NuclearOption.DedicatedServer.StaffList.Count
+  id: Count
+  parent: NuclearOption.DedicatedServer.StaffList
+  langs:
+  - csharp
+  - vb
+  name: Count
+  nameWithType: StaffList.Count
+  fullName: NuclearOption.DedicatedServer.StaffList.Count
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public int Count { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property Count As Integer
+  overload: NuclearOption.DedicatedServer.StaffList.Count*
+references:
+- uid: NuclearOption.DedicatedServer
+  commentId: N:NuclearOption.DedicatedServer
+  isExternal: true
+  name: NuclearOption.DedicatedServer
+  nameWithType: NuclearOption.DedicatedServer
+  fullName: NuclearOption.DedicatedServer
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.DedicatedServer.StaffList.TryGet*
+  commentId: Overload:NuclearOption.DedicatedServer.StaffList.TryGet
+  isExternal: true
+  href: NuclearOption.DedicatedServer.StaffList.html#NuclearOption_DedicatedServer_StaffList_TryGet_Steamworks_CSteamID_NuclearOption_DedicatedServer_StaffList_Entry__
+  name: TryGet
+  nameWithType: StaffList.TryGet
+  fullName: NuclearOption.DedicatedServer.StaffList.TryGet
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: NuclearOption.DedicatedServer.StaffList.Entry
+  commentId: T:NuclearOption.DedicatedServer.StaffList.Entry
+  parent: NuclearOption.DedicatedServer
+  isExternal: true
+  href: NuclearOption.DedicatedServer.StaffList.html
+  name: StaffList.Entry
+  nameWithType: StaffList.Entry
+  fullName: NuclearOption.DedicatedServer.StaffList.Entry
+  spec.csharp:
+  - uid: NuclearOption.DedicatedServer.StaffList
+    name: StaffList
+    isExternal: true
+    href: NuclearOption.DedicatedServer.StaffList.html
+  - name: .
+  - uid: NuclearOption.DedicatedServer.StaffList.Entry
+    name: Entry
+    isExternal: true
+    href: NuclearOption.DedicatedServer.StaffList.Entry.html
+  spec.vb:
+  - uid: NuclearOption.DedicatedServer.StaffList
+    name: StaffList
+    isExternal: true
+    href: NuclearOption.DedicatedServer.StaffList.html
+  - name: .
+  - uid: NuclearOption.DedicatedServer.StaffList.Entry
+    name: Entry
+    isExternal: true
+    href: NuclearOption.DedicatedServer.StaffList.Entry.html
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.DedicatedServer.StaffList.Reload*
+  commentId: Overload:NuclearOption.DedicatedServer.StaffList.Reload
+  isExternal: true
+  href: NuclearOption.DedicatedServer.StaffList.html#NuclearOption_DedicatedServer_StaffList_Reload_System_String___
+  name: Reload
+  nameWithType: StaffList.Reload
+  fullName: NuclearOption.DedicatedServer.StaffList.Reload
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.DedicatedServer.StaffList.ApplyOnJoin*
+  commentId: Overload:NuclearOption.DedicatedServer.StaffList.ApplyOnJoin
+  isExternal: true
+  href: NuclearOption.DedicatedServer.StaffList.html#NuclearOption_DedicatedServer_StaffList_ApplyOnJoin_NuclearOption_Networking_Player_
+  name: ApplyOnJoin
+  nameWithType: StaffList.ApplyOnJoin
+  fullName: NuclearOption.DedicatedServer.StaffList.ApplyOnJoin
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: NuclearOption.DedicatedServer.StaffList.#ctor*
+  commentId: Overload:NuclearOption.DedicatedServer.StaffList.#ctor
+  isExternal: true
+  href: NuclearOption.DedicatedServer.StaffList.html#NuclearOption_DedicatedServer_StaffList__ctor
+  name: StaffList
+  nameWithType: StaffList.StaffList
+  fullName: NuclearOption.DedicatedServer.StaffList.StaffList
+  nameWithType.vb: StaffList.New
+  fullName.vb: NuclearOption.DedicatedServer.StaffList.New
+  name.vb: New
+- uid: NuclearOption.DedicatedServer.StaffList.Count*
+  commentId: Overload:NuclearOption.DedicatedServer.StaffList.Count
+  isExternal: true
+  href: NuclearOption.DedicatedServer.StaffList.html#NuclearOption_DedicatedServer_StaffList_Count
+  name: Count
+  nameWithType: StaffList.Count
+  fullName: NuclearOption.DedicatedServer.StaffList.Count
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer

@@ -1,0 +1,809 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.VoteKickUI
+  commentId: T:NuclearOption.Networking.VoteKickUI
+  id: VoteKickUI
+  parent: NuclearOption.Networking
+  children:
+  - NuclearOption.Networking.VoteKickUI.#ctor
+  - NuclearOption.Networking.VoteKickUI.Awake
+  - NuclearOption.Networking.VoteKickUI.CanRequestVoteKick(NuclearOption.Networking.Player,System.String@)
+  - NuclearOption.Networking.VoteKickUI.CastVote(System.Boolean)
+  - NuclearOption.Networking.VoteKickUI.HasVoted
+  - NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown
+  - NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining
+  - NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal(NuclearOption.Networking.Player)
+  - NuclearOption.Networking.VoteKickUI.SetState(NuclearOption.Networking.VoteKickState)
+  - NuclearOption.Networking.VoteKickUI.TryKickOrVote(NuclearOption.Networking.Player,System.String@)
+  langs:
+  - csharp
+  - vb
+  name: VoteKickUI
+  nameWithType: VoteKickUI
+  fullName: NuclearOption.Networking.VoteKickUI
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: 'public class VoteKickUI : SceneSingleton<VoteKickUI>'
+    content.vb: Public Class VoteKickUI Inherits SceneSingleton(Of VoteKickUI)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.Networking.VoteKickUI}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Networking.VoteKickUI.Awake
+  commentId: M:NuclearOption.Networking.VoteKickUI.Awake
+  id: Awake
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: VoteKickUI.Awake()
+  fullName: NuclearOption.Networking.VoteKickUI.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.Networking.VoteKickUI}.Awake
+  overload: NuclearOption.Networking.VoteKickUI.Awake*
+- uid: NuclearOption.Networking.VoteKickUI.SetState(NuclearOption.Networking.VoteKickState)
+  commentId: M:NuclearOption.Networking.VoteKickUI.SetState(NuclearOption.Networking.VoteKickState)
+  id: SetState(NuclearOption.Networking.VoteKickState)
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: SetState(VoteKickState)
+  nameWithType: VoteKickUI.SetState(VoteKickState)
+  fullName: NuclearOption.Networking.VoteKickUI.SetState(NuclearOption.Networking.VoteKickState)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void SetState(VoteKickState state)
+    parameters:
+    - id: state
+      type: NuclearOption.Networking.VoteKickState
+    content.vb: Public Sub SetState(state As VoteKickState)
+  overload: NuclearOption.Networking.VoteKickUI.SetState*
+- uid: NuclearOption.Networking.VoteKickUI.CastVote(System.Boolean)
+  commentId: M:NuclearOption.Networking.VoteKickUI.CastVote(System.Boolean)
+  id: CastVote(System.Boolean)
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: CastVote(bool)
+  nameWithType: VoteKickUI.CastVote(bool)
+  fullName: NuclearOption.Networking.VoteKickUI.CastVote(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void CastVote(bool yes)
+    parameters:
+    - id: yes
+      type: System.Boolean
+    content.vb: Public Sub CastVote(yes As Boolean)
+  overload: NuclearOption.Networking.VoteKickUI.CastVote*
+  nameWithType.vb: VoteKickUI.CastVote(Boolean)
+  fullName.vb: NuclearOption.Networking.VoteKickUI.CastVote(Boolean)
+  name.vb: CastVote(Boolean)
+- uid: NuclearOption.Networking.VoteKickUI.TryKickOrVote(NuclearOption.Networking.Player,System.String@)
+  commentId: M:NuclearOption.Networking.VoteKickUI.TryKickOrVote(NuclearOption.Networking.Player,System.String@)
+  id: TryKickOrVote(NuclearOption.Networking.Player,System.String@)
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: TryKickOrVote(Player, out string)
+  nameWithType: VoteKickUI.TryKickOrVote(Player, out string)
+  fullName: NuclearOption.Networking.VoteKickUI.TryKickOrVote(NuclearOption.Networking.Player, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public bool TryKickOrVote(Player target, out string error)
+    parameters:
+    - id: target
+      type: NuclearOption.Networking.Player
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryKickOrVote(target As Player, [error] As String) As Boolean
+  overload: NuclearOption.Networking.VoteKickUI.TryKickOrVote*
+  nameWithType.vb: VoteKickUI.TryKickOrVote(Player, String)
+  fullName.vb: NuclearOption.Networking.VoteKickUI.TryKickOrVote(NuclearOption.Networking.Player, String)
+  name.vb: TryKickOrVote(Player, String)
+- uid: NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal(NuclearOption.Networking.Player)
+  commentId: M:NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal(NuclearOption.Networking.Player)
+  id: RequestVoteKickLocal(NuclearOption.Networking.Player)
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: RequestVoteKickLocal(Player)
+  nameWithType: VoteKickUI.RequestVoteKickLocal(Player)
+  fullName: NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal(NuclearOption.Networking.Player)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void RequestVoteKickLocal(Player targetPlayer)
+    parameters:
+    - id: targetPlayer
+      type: NuclearOption.Networking.Player
+    content.vb: Public Sub RequestVoteKickLocal(targetPlayer As Player)
+  overload: NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal*
+- uid: NuclearOption.Networking.VoteKickUI.CanRequestVoteKick(NuclearOption.Networking.Player,System.String@)
+  commentId: M:NuclearOption.Networking.VoteKickUI.CanRequestVoteKick(NuclearOption.Networking.Player,System.String@)
+  id: CanRequestVoteKick(NuclearOption.Networking.Player,System.String@)
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: CanRequestVoteKick(Player, out string)
+  nameWithType: VoteKickUI.CanRequestVoteKick(Player, out string)
+  fullName: NuclearOption.Networking.VoteKickUI.CanRequestVoteKick(NuclearOption.Networking.Player, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public bool CanRequestVoteKick(Player targetPlayer, out string error)
+    parameters:
+    - id: targetPlayer
+      type: NuclearOption.Networking.Player
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function CanRequestVoteKick(targetPlayer As Player, [error] As String) As Boolean
+  overload: NuclearOption.Networking.VoteKickUI.CanRequestVoteKick*
+  nameWithType.vb: VoteKickUI.CanRequestVoteKick(Player, String)
+  fullName.vb: NuclearOption.Networking.VoteKickUI.CanRequestVoteKick(NuclearOption.Networking.Player, String)
+  name.vb: CanRequestVoteKick(Player, String)
+- uid: NuclearOption.Networking.VoteKickUI.#ctor
+  commentId: M:NuclearOption.Networking.VoteKickUI.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: VoteKickUI()
+  nameWithType: VoteKickUI.VoteKickUI()
+  fullName: NuclearOption.Networking.VoteKickUI.VoteKickUI()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public VoteKickUI()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Networking.VoteKickUI.#ctor*
+  nameWithType.vb: VoteKickUI.New()
+  fullName.vb: NuclearOption.Networking.VoteKickUI.New()
+  name.vb: New()
+- uid: NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown
+  commentId: P:NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown
+  id: IsLocalRequestOnCooldown
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: IsLocalRequestOnCooldown
+  nameWithType: VoteKickUI.IsLocalRequestOnCooldown
+  fullName: NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public bool IsLocalRequestOnCooldown { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsLocalRequestOnCooldown As Boolean
+  overload: NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown*
+- uid: NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining
+  commentId: P:NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining
+  id: LocalRequestCooldownRemaining
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: LocalRequestCooldownRemaining
+  nameWithType: VoteKickUI.LocalRequestCooldownRemaining
+  fullName: NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public float LocalRequestCooldownRemaining { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property LocalRequestCooldownRemaining As Single
+  overload: NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining*
+- uid: NuclearOption.Networking.VoteKickUI.HasVoted
+  commentId: P:NuclearOption.Networking.VoteKickUI.HasVoted
+  id: HasVoted
+  parent: NuclearOption.Networking.VoteKickUI
+  langs:
+  - csharp
+  - vb
+  name: HasVoted
+  nameWithType: VoteKickUI.HasVoted
+  fullName: NuclearOption.Networking.VoteKickUI.HasVoted
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public bool HasVoted { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property HasVoted As Boolean
+  overload: NuclearOption.Networking.VoteKickUI.HasVoted*
+references:
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.Networking.VoteKickUI}
+  commentId: T:SceneSingleton{NuclearOption.Networking.VoteKickUI}
+  definition: SceneSingleton`1
+  href: NuclearOption.Networking.VoteKickUI.html
+  name: SceneSingleton<VoteKickUI>
+  nameWithType: SceneSingleton<VoteKickUI>
+  fullName: SceneSingleton<NuclearOption.Networking.VoteKickUI>
+  nameWithType.vb: SceneSingleton(Of VoteKickUI)
+  fullName.vb: SceneSingleton(Of NuclearOption.Networking.VoteKickUI)
+  name.vb: SceneSingleton(Of VoteKickUI)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Networking.VoteKickUI
+    name: VoteKickUI
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickUI.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.VoteKickUI
+    name: VoteKickUI
+    isExternal: true
+    href: NuclearOption.Networking.VoteKickUI.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: SceneSingleton{NuclearOption.Networking.VoteKickUI}.Awake
+  commentId: M:SceneSingleton{NuclearOption.Networking.VoteKickUI}.Awake
+  parent: SceneSingleton{NuclearOption.Networking.VoteKickUI}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<VoteKickUI>.Awake()
+  fullName: SceneSingleton<NuclearOption.Networking.VoteKickUI>.Awake()
+  nameWithType.vb: SceneSingleton(Of VoteKickUI).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.Networking.VoteKickUI).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.Networking.VoteKickUI}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.Networking.VoteKickUI}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Networking.VoteKickUI.Awake*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.Awake
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_Awake
+  name: Awake
+  nameWithType: VoteKickUI.Awake
+  fullName: NuclearOption.Networking.VoteKickUI.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Networking.VoteKickUI.SetState*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.SetState
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_SetState_NuclearOption_Networking_VoteKickState_
+  name: SetState
+  nameWithType: VoteKickUI.SetState
+  fullName: NuclearOption.Networking.VoteKickUI.SetState
+- uid: NuclearOption.Networking.VoteKickState
+  commentId: T:NuclearOption.Networking.VoteKickState
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickState.html
+  name: VoteKickState
+  nameWithType: VoteKickState
+  fullName: NuclearOption.Networking.VoteKickState
+- uid: NuclearOption.Networking.VoteKickUI.CastVote*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.CastVote
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_CastVote_System_Boolean_
+  name: CastVote
+  nameWithType: VoteKickUI.CastVote
+  fullName: NuclearOption.Networking.VoteKickUI.CastVote
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Networking.VoteKickUI.TryKickOrVote*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.TryKickOrVote
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_TryKickOrVote_NuclearOption_Networking_Player_System_String__
+  name: TryKickOrVote
+  nameWithType: VoteKickUI.TryKickOrVote
+  fullName: NuclearOption.Networking.VoteKickUI.TryKickOrVote
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_RequestVoteKickLocal_NuclearOption_Networking_Player_
+  name: RequestVoteKickLocal
+  nameWithType: VoteKickUI.RequestVoteKickLocal
+  fullName: NuclearOption.Networking.VoteKickUI.RequestVoteKickLocal
+- uid: NuclearOption.Networking.VoteKickUI.CanRequestVoteKick*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.CanRequestVoteKick
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_CanRequestVoteKick_NuclearOption_Networking_Player_System_String__
+  name: CanRequestVoteKick
+  nameWithType: VoteKickUI.CanRequestVoteKick
+  fullName: NuclearOption.Networking.VoteKickUI.CanRequestVoteKick
+- uid: NuclearOption.Networking.VoteKickUI.#ctor*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI__ctor
+  name: VoteKickUI
+  nameWithType: VoteKickUI.VoteKickUI
+  fullName: NuclearOption.Networking.VoteKickUI.VoteKickUI
+  nameWithType.vb: VoteKickUI.New
+  fullName.vb: NuclearOption.Networking.VoteKickUI.New
+  name.vb: New
+- uid: NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_IsLocalRequestOnCooldown
+  name: IsLocalRequestOnCooldown
+  nameWithType: VoteKickUI.IsLocalRequestOnCooldown
+  fullName: NuclearOption.Networking.VoteKickUI.IsLocalRequestOnCooldown
+- uid: NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_LocalRequestCooldownRemaining
+  name: LocalRequestCooldownRemaining
+  nameWithType: VoteKickUI.LocalRequestCooldownRemaining
+  fullName: NuclearOption.Networking.VoteKickUI.LocalRequestCooldownRemaining
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.Networking.VoteKickUI.HasVoted*
+  commentId: Overload:NuclearOption.Networking.VoteKickUI.HasVoted
+  isExternal: true
+  href: NuclearOption.Networking.VoteKickUI.html#NuclearOption_Networking_VoteKickUI_HasVoted
+  name: HasVoted
+  nameWithType: VoteKickUI.HasVoted
+  fullName: NuclearOption.Networking.VoteKickUI.HasVoted

@@ -1,0 +1,1236 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.UI.DoubleHeadedSlider
+  commentId: T:NuclearOption.UI.DoubleHeadedSlider
+  id: DoubleHeadedSlider
+  parent: NuclearOption.UI
+  children:
+  - NuclearOption.UI.DoubleHeadedSlider.#ctor
+  - NuclearOption.UI.DoubleHeadedSlider.Awake
+  - NuclearOption.UI.DoubleHeadedSlider.Max
+  - NuclearOption.UI.DoubleHeadedSlider.Min
+  - NuclearOption.UI.DoubleHeadedSlider.OnDrag(UnityEngine.EventSystems.PointerEventData)
+  - NuclearOption.UI.DoubleHeadedSlider.OnEnable
+  - NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag(UnityEngine.EventSystems.PointerEventData)
+  - NuclearOption.UI.DoubleHeadedSlider.OnMove(UnityEngine.EventSystems.AxisEventData)
+  - NuclearOption.UI.DoubleHeadedSlider.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  - NuclearOption.UI.DoubleHeadedSlider.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  - NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange
+  - NuclearOption.UI.DoubleHeadedSlider.OnValueChanged
+  - NuclearOption.UI.DoubleHeadedSlider.SetValues(System.Single,System.Single,System.Boolean)
+  - NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(NuclearOption.UI.SliderRange)
+  - NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(System.Single,System.Single)
+  - NuclearOption.UI.DoubleHeadedSlider.SliderDirection
+  - NuclearOption.UI.DoubleHeadedSlider.ValueMax
+  - NuclearOption.UI.DoubleHeadedSlider.ValueMin
+  - NuclearOption.UI.DoubleHeadedSlider.ValueRange
+  - NuclearOption.UI.DoubleHeadedSlider.WholeNumbers
+  langs:
+  - csharp
+  - vb
+  name: DoubleHeadedSlider
+  nameWithType: DoubleHeadedSlider
+  fullName: NuclearOption.UI.DoubleHeadedSlider
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: >-
+      [AddComponentMenu("UI/DoubleHeadedSlider", 531)]
+
+      [RequireComponent(typeof(RectTransform))]
+
+      public class DoubleHeadedSlider : Selectable
+    content.vb: >-
+      <AddComponentMenu("UI/DoubleHeadedSlider", 531)>
+
+      <RequireComponent(GetType(RectTransform))>
+
+      Public Class DoubleHeadedSlider Inherits Selectable
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - UnityEngine.EventSystems.UIBehaviour
+  - UnityEngine.UI.Selectable
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  attributes:
+  - type: UnityEngine.AddComponentMenu
+    ctor: UnityEngine.AddComponentMenu.#ctor(System.String,System.Int32)
+    arguments:
+    - type: System.String
+      value: UI/DoubleHeadedSlider
+    - type: System.Int32
+      value: 531
+- uid: NuclearOption.UI.DoubleHeadedSlider.Awake
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.Awake
+  id: Awake
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: DoubleHeadedSlider.Awake()
+  fullName: NuclearOption.UI.DoubleHeadedSlider.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: UnityEngine.UI.Selectable.Awake
+  overload: NuclearOption.UI.DoubleHeadedSlider.Awake*
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnEnable
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.OnEnable
+  id: OnEnable
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnEnable()
+  nameWithType: DoubleHeadedSlider.OnEnable()
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnEnable()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: protected override void OnEnable()
+    content.vb: Protected Overrides Sub OnEnable()
+  overridden: UnityEngine.UI.Selectable.OnEnable
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnEnable*
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange
+  id: OnRectTransformDimensionsChange
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnRectTransformDimensionsChange()
+  nameWithType: DoubleHeadedSlider.OnRectTransformDimensionsChange()
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: protected override void OnRectTransformDimensionsChange()
+    content.vb: Protected Overrides Sub OnRectTransformDimensionsChange()
+  overridden: UnityEngine.EventSystems.UIBehaviour.OnRectTransformDimensionsChange
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange*
+- uid: NuclearOption.UI.DoubleHeadedSlider.SetValues(System.Single,System.Single,System.Boolean)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.SetValues(System.Single,System.Single,System.Boolean)
+  id: SetValues(System.Single,System.Single,System.Boolean)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: SetValues(float, float, bool)
+  nameWithType: DoubleHeadedSlider.SetValues(float, float, bool)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.SetValues(float, float, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public void SetValues(float newMin, float newMax, bool sendNotification = true)
+    parameters:
+    - id: newMin
+      type: System.Single
+    - id: newMax
+      type: System.Single
+    - id: sendNotification
+      type: System.Boolean
+    content.vb: Public Sub SetValues(newMin As Single, newMax As Single, sendNotification As Boolean = True)
+  overload: NuclearOption.UI.DoubleHeadedSlider.SetValues*
+  nameWithType.vb: DoubleHeadedSlider.SetValues(Single, Single, Boolean)
+  fullName.vb: NuclearOption.UI.DoubleHeadedSlider.SetValues(Single, Single, Boolean)
+  name.vb: SetValues(Single, Single, Boolean)
+- uid: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(NuclearOption.UI.SliderRange)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(NuclearOption.UI.SliderRange)
+  id: SetValuesWithoutNotify(NuclearOption.UI.SliderRange)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: SetValuesWithoutNotify(SliderRange)
+  nameWithType: DoubleHeadedSlider.SetValuesWithoutNotify(SliderRange)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(NuclearOption.UI.SliderRange)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public void SetValuesWithoutNotify(SliderRange sliderRange)
+    parameters:
+    - id: sliderRange
+      type: NuclearOption.UI.SliderRange
+    content.vb: Public Sub SetValuesWithoutNotify(sliderRange As SliderRange)
+  overload: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify*
+- uid: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(System.Single,System.Single)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(System.Single,System.Single)
+  id: SetValuesWithoutNotify(System.Single,System.Single)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: SetValuesWithoutNotify(float, float)
+  nameWithType: DoubleHeadedSlider.SetValuesWithoutNotify(float, float)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(float, float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public void SetValuesWithoutNotify(float newMin, float newMax)
+    parameters:
+    - id: newMin
+      type: System.Single
+    - id: newMax
+      type: System.Single
+    content.vb: Public Sub SetValuesWithoutNotify(newMin As Single, newMax As Single)
+  overload: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify*
+  nameWithType.vb: DoubleHeadedSlider.SetValuesWithoutNotify(Single, Single)
+  fullName.vb: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify(Single, Single)
+  name.vb: SetValuesWithoutNotify(Single, Single)
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag(UnityEngine.EventSystems.PointerEventData)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag(UnityEngine.EventSystems.PointerEventData)
+  id: OnInitializePotentialDrag(UnityEngine.EventSystems.PointerEventData)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnInitializePotentialDrag(PointerEventData)
+  nameWithType: DoubleHeadedSlider.OnInitializePotentialDrag(PointerEventData)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag(UnityEngine.EventSystems.PointerEventData)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: public virtual void OnInitializePotentialDrag(PointerEventData eventData)
+    parameters:
+    - id: eventData
+      type: UnityEngine.EventSystems.PointerEventData
+    content.vb: Public Overridable Sub OnInitializePotentialDrag(eventData As PointerEventData)
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag*
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  id: OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnPointerDown(PointerEventData)
+  nameWithType: DoubleHeadedSlider.OnPointerDown(PointerEventData)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: public override void OnPointerDown(PointerEventData eventData)
+    parameters:
+    - id: eventData
+      type: UnityEngine.EventSystems.PointerEventData
+    content.vb: Public Overrides Sub OnPointerDown(eventData As PointerEventData)
+  overridden: UnityEngine.UI.Selectable.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnPointerDown*
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnDrag(UnityEngine.EventSystems.PointerEventData)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.OnDrag(UnityEngine.EventSystems.PointerEventData)
+  id: OnDrag(UnityEngine.EventSystems.PointerEventData)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnDrag(PointerEventData)
+  nameWithType: DoubleHeadedSlider.OnDrag(PointerEventData)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnDrag(UnityEngine.EventSystems.PointerEventData)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: public virtual void OnDrag(PointerEventData eventData)
+    parameters:
+    - id: eventData
+      type: UnityEngine.EventSystems.PointerEventData
+    content.vb: Public Overridable Sub OnDrag(eventData As PointerEventData)
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnDrag*
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  id: OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnPointerUp(PointerEventData)
+  nameWithType: DoubleHeadedSlider.OnPointerUp(PointerEventData)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: public override void OnPointerUp(PointerEventData eventData)
+    parameters:
+    - id: eventData
+      type: UnityEngine.EventSystems.PointerEventData
+    content.vb: Public Overrides Sub OnPointerUp(eventData As PointerEventData)
+  overridden: UnityEngine.UI.Selectable.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnPointerUp*
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnMove(UnityEngine.EventSystems.AxisEventData)
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.OnMove(UnityEngine.EventSystems.AxisEventData)
+  id: OnMove(UnityEngine.EventSystems.AxisEventData)
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnMove(AxisEventData)
+  nameWithType: DoubleHeadedSlider.OnMove(AxisEventData)
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnMove(UnityEngine.EventSystems.AxisEventData)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  example: []
+  syntax:
+    content: public override void OnMove(AxisEventData eventData)
+    parameters:
+    - id: eventData
+      type: UnityEngine.EventSystems.AxisEventData
+    content.vb: Public Overrides Sub OnMove(eventData As AxisEventData)
+  overridden: UnityEngine.UI.Selectable.OnMove(UnityEngine.EventSystems.AxisEventData)
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnMove*
+- uid: NuclearOption.UI.DoubleHeadedSlider.#ctor
+  commentId: M:NuclearOption.UI.DoubleHeadedSlider.#ctor
+  id: '#ctor'
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: DoubleHeadedSlider()
+  nameWithType: DoubleHeadedSlider.DoubleHeadedSlider()
+  fullName: NuclearOption.UI.DoubleHeadedSlider.DoubleHeadedSlider()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public DoubleHeadedSlider()
+    content.vb: Public Sub New()
+  overload: NuclearOption.UI.DoubleHeadedSlider.#ctor*
+  nameWithType.vb: DoubleHeadedSlider.New()
+  fullName.vb: NuclearOption.UI.DoubleHeadedSlider.New()
+  name.vb: New()
+- uid: NuclearOption.UI.DoubleHeadedSlider.SliderDirection
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.SliderDirection
+  id: SliderDirection
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: SliderDirection
+  nameWithType: DoubleHeadedSlider.SliderDirection
+  fullName: NuclearOption.UI.DoubleHeadedSlider.SliderDirection
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public DoubleHeadedSlider.Direction SliderDirection { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.UI.DoubleHeadedSlider.Direction
+    content.vb: Public Property SliderDirection As DoubleHeadedSlider.Direction
+  overload: NuclearOption.UI.DoubleHeadedSlider.SliderDirection*
+- uid: NuclearOption.UI.DoubleHeadedSlider.Min
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.Min
+  id: Min
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: Min
+  nameWithType: DoubleHeadedSlider.Min
+  fullName: NuclearOption.UI.DoubleHeadedSlider.Min
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public float Min { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property Min As Single
+  overload: NuclearOption.UI.DoubleHeadedSlider.Min*
+- uid: NuclearOption.UI.DoubleHeadedSlider.Max
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.Max
+  id: Max
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: Max
+  nameWithType: DoubleHeadedSlider.Max
+  fullName: NuclearOption.UI.DoubleHeadedSlider.Max
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public float Max { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property Max As Single
+  overload: NuclearOption.UI.DoubleHeadedSlider.Max*
+- uid: NuclearOption.UI.DoubleHeadedSlider.WholeNumbers
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.WholeNumbers
+  id: WholeNumbers
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: WholeNumbers
+  nameWithType: DoubleHeadedSlider.WholeNumbers
+  fullName: NuclearOption.UI.DoubleHeadedSlider.WholeNumbers
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public bool WholeNumbers { get; set; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property WholeNumbers As Boolean
+  overload: NuclearOption.UI.DoubleHeadedSlider.WholeNumbers*
+- uid: NuclearOption.UI.DoubleHeadedSlider.ValueMin
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.ValueMin
+  id: ValueMin
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: ValueMin
+  nameWithType: DoubleHeadedSlider.ValueMin
+  fullName: NuclearOption.UI.DoubleHeadedSlider.ValueMin
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public float ValueMin { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property ValueMin As Single
+  overload: NuclearOption.UI.DoubleHeadedSlider.ValueMin*
+- uid: NuclearOption.UI.DoubleHeadedSlider.ValueMax
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.ValueMax
+  id: ValueMax
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: ValueMax
+  nameWithType: DoubleHeadedSlider.ValueMax
+  fullName: NuclearOption.UI.DoubleHeadedSlider.ValueMax
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public float ValueMax { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property ValueMax As Single
+  overload: NuclearOption.UI.DoubleHeadedSlider.ValueMax*
+- uid: NuclearOption.UI.DoubleHeadedSlider.ValueRange
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.ValueRange
+  id: ValueRange
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: ValueRange
+  nameWithType: DoubleHeadedSlider.ValueRange
+  fullName: NuclearOption.UI.DoubleHeadedSlider.ValueRange
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public SliderRange ValueRange { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.UI.SliderRange
+    content.vb: Public Property ValueRange As SliderRange
+  overload: NuclearOption.UI.DoubleHeadedSlider.ValueRange*
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnValueChanged
+  commentId: P:NuclearOption.UI.DoubleHeadedSlider.OnValueChanged
+  id: OnValueChanged
+  parent: NuclearOption.UI.DoubleHeadedSlider
+  langs:
+  - csharp
+  - vb
+  name: OnValueChanged
+  nameWithType: DoubleHeadedSlider.OnValueChanged
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnValueChanged
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public SliderRangeEvent OnValueChanged { get; }
+    parameters: []
+    return:
+      type: NuclearOption.UI.SliderRangeEvent
+    content.vb: Public ReadOnly Property OnValueChanged As SliderRangeEvent
+  overload: NuclearOption.UI.DoubleHeadedSlider.OnValueChanged*
+references:
+- uid: NuclearOption.UI
+  commentId: N:NuclearOption.UI
+  isExternal: true
+  name: NuclearOption.UI
+  nameWithType: NuclearOption.UI
+  fullName: NuclearOption.UI
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.EventSystems.UIBehaviour
+  commentId: T:UnityEngine.EventSystems.UIBehaviour
+  parent: UnityEngine.EventSystems
+  isExternal: true
+  name: UIBehaviour
+  nameWithType: UIBehaviour
+  fullName: UnityEngine.EventSystems.UIBehaviour
+- uid: UnityEngine.UI.Selectable
+  commentId: T:UnityEngine.UI.Selectable
+  parent: UnityEngine.UI
+  isExternal: true
+  name: Selectable
+  nameWithType: Selectable
+  fullName: UnityEngine.UI.Selectable
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.EventSystems
+  commentId: N:UnityEngine.EventSystems
+  isExternal: true
+  name: UnityEngine.EventSystems
+  nameWithType: UnityEngine.EventSystems
+  fullName: UnityEngine.EventSystems
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+- uid: UnityEngine.UI
+  commentId: N:UnityEngine.UI
+  isExternal: true
+  name: UnityEngine.UI
+  nameWithType: UnityEngine.UI
+  fullName: UnityEngine.UI
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: UnityEngine.UI.Selectable.Awake
+  commentId: M:UnityEngine.UI.Selectable.Awake
+  parent: UnityEngine.UI.Selectable
+  isExternal: true
+  name: Awake()
+  nameWithType: Selectable.Awake()
+  fullName: UnityEngine.UI.Selectable.Awake()
+  spec.csharp:
+  - uid: UnityEngine.UI.Selectable.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.UI.Selectable.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.DoubleHeadedSlider.Awake*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.Awake
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_Awake
+  name: Awake
+  nameWithType: DoubleHeadedSlider.Awake
+  fullName: NuclearOption.UI.DoubleHeadedSlider.Awake
+- uid: UnityEngine.UI.Selectable.OnEnable
+  commentId: M:UnityEngine.UI.Selectable.OnEnable
+  parent: UnityEngine.UI.Selectable
+  isExternal: true
+  name: OnEnable()
+  nameWithType: Selectable.OnEnable()
+  fullName: UnityEngine.UI.Selectable.OnEnable()
+  spec.csharp:
+  - uid: UnityEngine.UI.Selectable.OnEnable
+    name: OnEnable
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.UI.Selectable.OnEnable
+    name: OnEnable
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnEnable*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnEnable
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnEnable
+  name: OnEnable
+  nameWithType: DoubleHeadedSlider.OnEnable
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnEnable
+- uid: UnityEngine.EventSystems.UIBehaviour.OnRectTransformDimensionsChange
+  commentId: M:UnityEngine.EventSystems.UIBehaviour.OnRectTransformDimensionsChange
+  parent: UnityEngine.EventSystems.UIBehaviour
+  isExternal: true
+  name: OnRectTransformDimensionsChange()
+  nameWithType: UIBehaviour.OnRectTransformDimensionsChange()
+  fullName: UnityEngine.EventSystems.UIBehaviour.OnRectTransformDimensionsChange()
+  spec.csharp:
+  - uid: UnityEngine.EventSystems.UIBehaviour.OnRectTransformDimensionsChange
+    name: OnRectTransformDimensionsChange
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.EventSystems.UIBehaviour.OnRectTransformDimensionsChange
+    name: OnRectTransformDimensionsChange
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnRectTransformDimensionsChange
+  name: OnRectTransformDimensionsChange
+  nameWithType: DoubleHeadedSlider.OnRectTransformDimensionsChange
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnRectTransformDimensionsChange
+- uid: NuclearOption.UI.DoubleHeadedSlider.SetValues*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.SetValues
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_SetValues_System_Single_System_Single_System_Boolean_
+  name: SetValues
+  nameWithType: DoubleHeadedSlider.SetValues
+  fullName: NuclearOption.UI.DoubleHeadedSlider.SetValues
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_SetValuesWithoutNotify_NuclearOption_UI_SliderRange_
+  name: SetValuesWithoutNotify
+  nameWithType: DoubleHeadedSlider.SetValuesWithoutNotify
+  fullName: NuclearOption.UI.DoubleHeadedSlider.SetValuesWithoutNotify
+- uid: NuclearOption.UI.SliderRange
+  commentId: T:NuclearOption.UI.SliderRange
+  parent: NuclearOption.UI
+  isExternal: true
+  href: NuclearOption.UI.SliderRange.html
+  name: SliderRange
+  nameWithType: SliderRange
+  fullName: NuclearOption.UI.SliderRange
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnInitializePotentialDrag_UnityEngine_EventSystems_PointerEventData_
+  name: OnInitializePotentialDrag
+  nameWithType: DoubleHeadedSlider.OnInitializePotentialDrag
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnInitializePotentialDrag
+- uid: UnityEngine.EventSystems.PointerEventData
+  commentId: T:UnityEngine.EventSystems.PointerEventData
+  parent: UnityEngine.EventSystems
+  isExternal: true
+  name: PointerEventData
+  nameWithType: PointerEventData
+  fullName: UnityEngine.EventSystems.PointerEventData
+- uid: UnityEngine.UI.Selectable.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  commentId: M:UnityEngine.UI.Selectable.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  parent: UnityEngine.UI.Selectable
+  isExternal: true
+  name: OnPointerDown(PointerEventData)
+  nameWithType: Selectable.OnPointerDown(PointerEventData)
+  fullName: UnityEngine.UI.Selectable.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  spec.csharp:
+  - uid: UnityEngine.UI.Selectable.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+    name: OnPointerDown
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.EventSystems.PointerEventData
+    name: PointerEventData
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.UI.Selectable.OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+    name: OnPointerDown
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.EventSystems.PointerEventData
+    name: PointerEventData
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnPointerDown*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnPointerDown
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnPointerDown_UnityEngine_EventSystems_PointerEventData_
+  name: OnPointerDown
+  nameWithType: DoubleHeadedSlider.OnPointerDown
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnPointerDown
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnDrag*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnDrag
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnDrag_UnityEngine_EventSystems_PointerEventData_
+  name: OnDrag
+  nameWithType: DoubleHeadedSlider.OnDrag
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnDrag
+- uid: UnityEngine.UI.Selectable.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  commentId: M:UnityEngine.UI.Selectable.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  parent: UnityEngine.UI.Selectable
+  isExternal: true
+  name: OnPointerUp(PointerEventData)
+  nameWithType: Selectable.OnPointerUp(PointerEventData)
+  fullName: UnityEngine.UI.Selectable.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  spec.csharp:
+  - uid: UnityEngine.UI.Selectable.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+    name: OnPointerUp
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.EventSystems.PointerEventData
+    name: PointerEventData
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.UI.Selectable.OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+    name: OnPointerUp
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.EventSystems.PointerEventData
+    name: PointerEventData
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnPointerUp*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnPointerUp
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnPointerUp_UnityEngine_EventSystems_PointerEventData_
+  name: OnPointerUp
+  nameWithType: DoubleHeadedSlider.OnPointerUp
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnPointerUp
+- uid: UnityEngine.UI.Selectable.OnMove(UnityEngine.EventSystems.AxisEventData)
+  commentId: M:UnityEngine.UI.Selectable.OnMove(UnityEngine.EventSystems.AxisEventData)
+  parent: UnityEngine.UI.Selectable
+  isExternal: true
+  name: OnMove(AxisEventData)
+  nameWithType: Selectable.OnMove(AxisEventData)
+  fullName: UnityEngine.UI.Selectable.OnMove(UnityEngine.EventSystems.AxisEventData)
+  spec.csharp:
+  - uid: UnityEngine.UI.Selectable.OnMove(UnityEngine.EventSystems.AxisEventData)
+    name: OnMove
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.EventSystems.AxisEventData
+    name: AxisEventData
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.UI.Selectable.OnMove(UnityEngine.EventSystems.AxisEventData)
+    name: OnMove
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.EventSystems.AxisEventData
+    name: AxisEventData
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnMove*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnMove
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnMove_UnityEngine_EventSystems_AxisEventData_
+  name: OnMove
+  nameWithType: DoubleHeadedSlider.OnMove
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnMove
+- uid: UnityEngine.EventSystems.AxisEventData
+  commentId: T:UnityEngine.EventSystems.AxisEventData
+  parent: UnityEngine.EventSystems
+  isExternal: true
+  name: AxisEventData
+  nameWithType: AxisEventData
+  fullName: UnityEngine.EventSystems.AxisEventData
+- uid: NuclearOption.UI.DoubleHeadedSlider.#ctor*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.#ctor
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider__ctor
+  name: DoubleHeadedSlider
+  nameWithType: DoubleHeadedSlider.DoubleHeadedSlider
+  fullName: NuclearOption.UI.DoubleHeadedSlider.DoubleHeadedSlider
+  nameWithType.vb: DoubleHeadedSlider.New
+  fullName.vb: NuclearOption.UI.DoubleHeadedSlider.New
+  name.vb: New
+- uid: NuclearOption.UI.DoubleHeadedSlider.SliderDirection*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.SliderDirection
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_SliderDirection
+  name: SliderDirection
+  nameWithType: DoubleHeadedSlider.SliderDirection
+  fullName: NuclearOption.UI.DoubleHeadedSlider.SliderDirection
+- uid: NuclearOption.UI.DoubleHeadedSlider.Direction
+  commentId: T:NuclearOption.UI.DoubleHeadedSlider.Direction
+  parent: NuclearOption.UI
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html
+  name: DoubleHeadedSlider.Direction
+  nameWithType: DoubleHeadedSlider.Direction
+  fullName: NuclearOption.UI.DoubleHeadedSlider.Direction
+  spec.csharp:
+  - uid: NuclearOption.UI.DoubleHeadedSlider
+    name: DoubleHeadedSlider
+    isExternal: true
+    href: NuclearOption.UI.DoubleHeadedSlider.html
+  - name: .
+  - uid: NuclearOption.UI.DoubleHeadedSlider.Direction
+    name: Direction
+    isExternal: true
+    href: NuclearOption.UI.DoubleHeadedSlider.Direction.html
+  spec.vb:
+  - uid: NuclearOption.UI.DoubleHeadedSlider
+    name: DoubleHeadedSlider
+    isExternal: true
+    href: NuclearOption.UI.DoubleHeadedSlider.html
+  - name: .
+  - uid: NuclearOption.UI.DoubleHeadedSlider.Direction
+    name: Direction
+    isExternal: true
+    href: NuclearOption.UI.DoubleHeadedSlider.Direction.html
+- uid: NuclearOption.UI.DoubleHeadedSlider.Min*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.Min
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_Min
+  name: Min
+  nameWithType: DoubleHeadedSlider.Min
+  fullName: NuclearOption.UI.DoubleHeadedSlider.Min
+- uid: NuclearOption.UI.DoubleHeadedSlider.Max*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.Max
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_Max
+  name: Max
+  nameWithType: DoubleHeadedSlider.Max
+  fullName: NuclearOption.UI.DoubleHeadedSlider.Max
+- uid: NuclearOption.UI.DoubleHeadedSlider.WholeNumbers*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.WholeNumbers
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_WholeNumbers
+  name: WholeNumbers
+  nameWithType: DoubleHeadedSlider.WholeNumbers
+  fullName: NuclearOption.UI.DoubleHeadedSlider.WholeNumbers
+- uid: NuclearOption.UI.DoubleHeadedSlider.ValueMin*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.ValueMin
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_ValueMin
+  name: ValueMin
+  nameWithType: DoubleHeadedSlider.ValueMin
+  fullName: NuclearOption.UI.DoubleHeadedSlider.ValueMin
+- uid: NuclearOption.UI.DoubleHeadedSlider.ValueMax*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.ValueMax
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_ValueMax
+  name: ValueMax
+  nameWithType: DoubleHeadedSlider.ValueMax
+  fullName: NuclearOption.UI.DoubleHeadedSlider.ValueMax
+- uid: NuclearOption.UI.DoubleHeadedSlider.ValueRange*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.ValueRange
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_ValueRange
+  name: ValueRange
+  nameWithType: DoubleHeadedSlider.ValueRange
+  fullName: NuclearOption.UI.DoubleHeadedSlider.ValueRange
+- uid: NuclearOption.UI.DoubleHeadedSlider.OnValueChanged*
+  commentId: Overload:NuclearOption.UI.DoubleHeadedSlider.OnValueChanged
+  isExternal: true
+  href: NuclearOption.UI.DoubleHeadedSlider.html#NuclearOption_UI_DoubleHeadedSlider_OnValueChanged
+  name: OnValueChanged
+  nameWithType: DoubleHeadedSlider.OnValueChanged
+  fullName: NuclearOption.UI.DoubleHeadedSlider.OnValueChanged
+- uid: NuclearOption.UI.SliderRangeEvent
+  commentId: T:NuclearOption.UI.SliderRangeEvent
+  parent: NuclearOption.UI
+  isExternal: true
+  href: NuclearOption.UI.SliderRangeEvent.html
+  name: SliderRangeEvent
+  nameWithType: SliderRangeEvent
+  fullName: NuclearOption.UI.SliderRangeEvent

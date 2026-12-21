@@ -1,0 +1,261 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.ChatCommandSyncHandler
+  commentId: T:NuclearOption.Chat.ChatCommandSyncHandler
+  id: ChatCommandSyncHandler
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.ChatCommandSyncHandler.#ctor(System.Object,System.IntPtr)
+  - NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke(NuclearOption.Chat.ChatCommandContext,System.AsyncCallback,System.Object)
+  - NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke(System.IAsyncResult)
+  - NuclearOption.Chat.ChatCommandSyncHandler.Invoke(NuclearOption.Chat.ChatCommandContext)
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandSyncHandler
+  nameWithType: ChatCommandSyncHandler
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler
+  type: Delegate
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public delegate ChatCommandResult ChatCommandSyncHandler(ChatCommandContext context)
+    parameters:
+    - id: context
+      type: NuclearOption.Chat.ChatCommandContext
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandResult
+    content.vb: Public Delegate Function ChatCommandSyncHandler(context As ChatCommandContext) As ChatCommandResult
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.#ctor(System.Object,System.IntPtr)
+  commentId: M:NuclearOption.Chat.ChatCommandSyncHandler.#ctor(System.Object,System.IntPtr)
+  id: '#ctor(System.Object,System.IntPtr)'
+  parent: NuclearOption.Chat.ChatCommandSyncHandler
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandSyncHandler(object, IntPtr)
+  nameWithType: ChatCommandSyncHandler.ChatCommandSyncHandler(object, IntPtr)
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.ChatCommandSyncHandler(object, System.IntPtr)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatCommandSyncHandler(object @object, IntPtr method)
+    parameters:
+    - id: object
+      type: System.Object
+    - id: method
+      type: System.IntPtr
+    content.vb: Public Sub New([object] As Object, method As IntPtr)
+  overload: NuclearOption.Chat.ChatCommandSyncHandler.#ctor*
+  nameWithType.vb: ChatCommandSyncHandler.New(Object, IntPtr)
+  fullName.vb: NuclearOption.Chat.ChatCommandSyncHandler.New(Object, System.IntPtr)
+  name.vb: New(Object, IntPtr)
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.Invoke(NuclearOption.Chat.ChatCommandContext)
+  commentId: M:NuclearOption.Chat.ChatCommandSyncHandler.Invoke(NuclearOption.Chat.ChatCommandContext)
+  id: Invoke(NuclearOption.Chat.ChatCommandContext)
+  parent: NuclearOption.Chat.ChatCommandSyncHandler
+  langs:
+  - csharp
+  - vb
+  name: Invoke(ChatCommandContext)
+  nameWithType: ChatCommandSyncHandler.Invoke(ChatCommandContext)
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.Invoke(NuclearOption.Chat.ChatCommandContext)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public virtual ChatCommandResult Invoke(ChatCommandContext context)
+    parameters:
+    - id: context
+      type: NuclearOption.Chat.ChatCommandContext
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandResult
+    content.vb: Public Overridable Function Invoke(context As ChatCommandContext) As ChatCommandResult
+  overload: NuclearOption.Chat.ChatCommandSyncHandler.Invoke*
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke(NuclearOption.Chat.ChatCommandContext,System.AsyncCallback,System.Object)
+  commentId: M:NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke(NuclearOption.Chat.ChatCommandContext,System.AsyncCallback,System.Object)
+  id: BeginInvoke(NuclearOption.Chat.ChatCommandContext,System.AsyncCallback,System.Object)
+  parent: NuclearOption.Chat.ChatCommandSyncHandler
+  langs:
+  - csharp
+  - vb
+  name: BeginInvoke(ChatCommandContext, AsyncCallback, object)
+  nameWithType: ChatCommandSyncHandler.BeginInvoke(ChatCommandContext, AsyncCallback, object)
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke(NuclearOption.Chat.ChatCommandContext, System.AsyncCallback, object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public virtual IAsyncResult BeginInvoke(ChatCommandContext context, AsyncCallback callback, object @object)
+    parameters:
+    - id: context
+      type: NuclearOption.Chat.ChatCommandContext
+    - id: callback
+      type: System.AsyncCallback
+    - id: object
+      type: System.Object
+    return:
+      type: System.IAsyncResult
+    content.vb: Public Overridable Function BeginInvoke(context As ChatCommandContext, callback As AsyncCallback, [object] As Object) As IAsyncResult
+  overload: NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke*
+  nameWithType.vb: ChatCommandSyncHandler.BeginInvoke(ChatCommandContext, AsyncCallback, Object)
+  fullName.vb: NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke(NuclearOption.Chat.ChatCommandContext, System.AsyncCallback, Object)
+  name.vb: BeginInvoke(ChatCommandContext, AsyncCallback, Object)
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke(System.IAsyncResult)
+  commentId: M:NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke(System.IAsyncResult)
+  id: EndInvoke(System.IAsyncResult)
+  parent: NuclearOption.Chat.ChatCommandSyncHandler
+  langs:
+  - csharp
+  - vb
+  name: EndInvoke(IAsyncResult)
+  nameWithType: ChatCommandSyncHandler.EndInvoke(IAsyncResult)
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke(System.IAsyncResult)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public virtual ChatCommandResult EndInvoke(IAsyncResult result)
+    parameters:
+    - id: result
+      type: System.IAsyncResult
+    return:
+      type: NuclearOption.ModdingApi.ChatCommandResult
+    content.vb: Public Overridable Function EndInvoke(result As IAsyncResult) As ChatCommandResult
+  overload: NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke*
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: NuclearOption.Chat.ChatCommandContext
+  commentId: T:NuclearOption.Chat.ChatCommandContext
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandContext.html
+  name: ChatCommandContext
+  nameWithType: ChatCommandContext
+  fullName: NuclearOption.Chat.ChatCommandContext
+- uid: NuclearOption.ModdingApi.ChatCommandResult
+  commentId: T:NuclearOption.ModdingApi.ChatCommandResult
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandResult.html
+  name: ChatCommandResult
+  nameWithType: ChatCommandResult
+  fullName: NuclearOption.ModdingApi.ChatCommandResult
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.#ctor*
+  commentId: Overload:NuclearOption.Chat.ChatCommandSyncHandler.#ctor
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandSyncHandler.html#NuclearOption_Chat_ChatCommandSyncHandler__ctor_System_Object_System_IntPtr_
+  name: ChatCommandSyncHandler
+  nameWithType: ChatCommandSyncHandler.ChatCommandSyncHandler
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.ChatCommandSyncHandler
+  nameWithType.vb: ChatCommandSyncHandler.New
+  fullName.vb: NuclearOption.Chat.ChatCommandSyncHandler.New
+  name.vb: New
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IntPtr
+  commentId: T:System.IntPtr
+  parent: System
+  isExternal: true
+  name: IntPtr
+  nameWithType: IntPtr
+  fullName: System.IntPtr
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.Invoke*
+  commentId: Overload:NuclearOption.Chat.ChatCommandSyncHandler.Invoke
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandSyncHandler.html#NuclearOption_Chat_ChatCommandSyncHandler_Invoke_NuclearOption_Chat_ChatCommandContext_
+  name: Invoke
+  nameWithType: ChatCommandSyncHandler.Invoke
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.Invoke
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke*
+  commentId: Overload:NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandSyncHandler.html#NuclearOption_Chat_ChatCommandSyncHandler_BeginInvoke_NuclearOption_Chat_ChatCommandContext_System_AsyncCallback_System_Object_
+  name: BeginInvoke
+  nameWithType: ChatCommandSyncHandler.BeginInvoke
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.BeginInvoke
+- uid: System.AsyncCallback
+  commentId: T:System.AsyncCallback
+  parent: System
+  isExternal: true
+  name: AsyncCallback
+  nameWithType: AsyncCallback
+  fullName: System.AsyncCallback
+- uid: System.IAsyncResult
+  commentId: T:System.IAsyncResult
+  parent: System
+  isExternal: true
+  name: IAsyncResult
+  nameWithType: IAsyncResult
+  fullName: System.IAsyncResult
+- uid: NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke*
+  commentId: Overload:NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandSyncHandler.html#NuclearOption_Chat_ChatCommandSyncHandler_EndInvoke_System_IAsyncResult_
+  name: EndInvoke
+  nameWithType: ChatCommandSyncHandler.EndInvoke
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler.EndInvoke

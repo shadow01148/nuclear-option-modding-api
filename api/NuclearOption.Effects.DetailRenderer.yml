@@ -1,0 +1,815 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Effects.DetailRenderer
+  commentId: T:NuclearOption.Effects.DetailRenderer
+  id: DetailRenderer
+  parent: NuclearOption.Effects
+  children:
+  - NuclearOption.Effects.DetailRenderer.#ctor
+  - NuclearOption.Effects.DetailRenderer.Awake
+  - NuclearOption.Effects.DetailRenderer.DatumShifted
+  - NuclearOption.Effects.DetailRenderer.DebugAlwaysBakeHeight
+  - NuclearOption.Effects.DetailRenderer.DebugDrawWindowBounds
+  - NuclearOption.Effects.DetailRenderer.DebugLogCounts
+  - NuclearOption.Effects.DetailRenderer.IsSupported
+  - NuclearOption.Effects.DetailRenderer.LateUpdateMarker
+  - NuclearOption.Effects.DetailRenderer.WindowIndex
+  - NuclearOption.Effects.DetailRenderer.windowSize
+  - NuclearOption.Effects.DetailRenderer.windowSnapping
+  langs:
+  - csharp
+  - vb
+  name: DetailRenderer
+  nameWithType: DetailRenderer
+  fullName: NuclearOption.Effects.DetailRenderer
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [DefaultExecutionOrder(8)]
+
+      public class DetailRenderer : SceneSingleton<DetailRenderer>
+    content.vb: >-
+      <DefaultExecutionOrder(8)>
+
+      Public Class DetailRenderer Inherits SceneSingleton(Of DetailRenderer)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.Effects.DetailRenderer}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  attributes:
+  - type: UnityEngine.DefaultExecutionOrder
+    ctor: UnityEngine.DefaultExecutionOrder.#ctor(System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 8
+- uid: NuclearOption.Effects.DetailRenderer.LateUpdateMarker
+  commentId: F:NuclearOption.Effects.DetailRenderer.LateUpdateMarker
+  id: LateUpdateMarker
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: LateUpdateMarker
+  nameWithType: DetailRenderer.LateUpdateMarker
+  fullName: NuclearOption.Effects.DetailRenderer.LateUpdateMarker
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public static readonly ProfilerMarker LateUpdateMarker
+    return:
+      type: Unity.Profiling.ProfilerMarker
+    content.vb: Public Shared ReadOnly LateUpdateMarker As ProfilerMarker
+- uid: NuclearOption.Effects.DetailRenderer.DatumShifted
+  commentId: F:NuclearOption.Effects.DetailRenderer.DatumShifted
+  id: DatumShifted
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: DatumShifted
+  nameWithType: DetailRenderer.DatumShifted
+  fullName: NuclearOption.Effects.DetailRenderer.DatumShifted
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public static bool DatumShifted
+    return:
+      type: System.Boolean
+    content.vb: Public Shared DatumShifted As Boolean
+- uid: NuclearOption.Effects.DetailRenderer.windowSnapping
+  commentId: F:NuclearOption.Effects.DetailRenderer.windowSnapping
+  id: windowSnapping
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: windowSnapping
+  nameWithType: DetailRenderer.windowSnapping
+  fullName: NuclearOption.Effects.DetailRenderer.windowSnapping
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("Snap window to nearest unit, rather than rebaking every frame")]
+
+      public int windowSnapping
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Tooltip("Snap window to nearest unit, rather than rebaking every frame")>
+
+      Public windowSnapping As Integer
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Snap window to nearest unit, rather than rebaking every frame
+- uid: NuclearOption.Effects.DetailRenderer.windowSize
+  commentId: F:NuclearOption.Effects.DetailRenderer.windowSize
+  id: windowSize
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: windowSize
+  nameWithType: DetailRenderer.windowSize
+  fullName: NuclearOption.Effects.DetailRenderer.windowSize
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Tooltip("Size of the sliding window around the camera to use for the height map and min/max grass bounds")]
+
+      public int windowSize
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Tooltip("Size of the sliding window around the camera to use for the height map and min/max grass bounds")>
+
+      Public windowSize As Integer
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Size of the sliding window around the camera to use for the height map and min/max grass bounds
+- uid: NuclearOption.Effects.DetailRenderer.DebugAlwaysBakeHeight
+  commentId: F:NuclearOption.Effects.DetailRenderer.DebugAlwaysBakeHeight
+  id: DebugAlwaysBakeHeight
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: DebugAlwaysBakeHeight
+  nameWithType: DetailRenderer.DebugAlwaysBakeHeight
+  fullName: NuclearOption.Effects.DetailRenderer.DebugAlwaysBakeHeight
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: >-
+      [Header("Debug")]
+
+      public bool DebugAlwaysBakeHeight
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Header("Debug")>
+
+      Public DebugAlwaysBakeHeight As Boolean
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Debug
+- uid: NuclearOption.Effects.DetailRenderer.DebugDrawWindowBounds
+  commentId: F:NuclearOption.Effects.DetailRenderer.DebugDrawWindowBounds
+  id: DebugDrawWindowBounds
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: DebugDrawWindowBounds
+  nameWithType: DetailRenderer.DebugDrawWindowBounds
+  fullName: NuclearOption.Effects.DetailRenderer.DebugDrawWindowBounds
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public bool DebugDrawWindowBounds
+    return:
+      type: System.Boolean
+    content.vb: Public DebugDrawWindowBounds As Boolean
+- uid: NuclearOption.Effects.DetailRenderer.DebugLogCounts
+  commentId: F:NuclearOption.Effects.DetailRenderer.DebugLogCounts
+  id: DebugLogCounts
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: DebugLogCounts
+  nameWithType: DetailRenderer.DebugLogCounts
+  fullName: NuclearOption.Effects.DetailRenderer.DebugLogCounts
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public bool DebugLogCounts
+    return:
+      type: System.Boolean
+    content.vb: Public DebugLogCounts As Boolean
+- uid: NuclearOption.Effects.DetailRenderer.IsSupported
+  commentId: M:NuclearOption.Effects.DetailRenderer.IsSupported
+  id: IsSupported
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: IsSupported()
+  nameWithType: DetailRenderer.IsSupported()
+  fullName: NuclearOption.Effects.DetailRenderer.IsSupported()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public static bool IsSupported()
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsSupported() As Boolean
+  overload: NuclearOption.Effects.DetailRenderer.IsSupported*
+- uid: NuclearOption.Effects.DetailRenderer.Awake
+  commentId: M:NuclearOption.Effects.DetailRenderer.Awake
+  id: Awake
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: DetailRenderer.Awake()
+  fullName: NuclearOption.Effects.DetailRenderer.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.Effects.DetailRenderer}.Awake
+  overload: NuclearOption.Effects.DetailRenderer.Awake*
+- uid: NuclearOption.Effects.DetailRenderer.#ctor
+  commentId: M:NuclearOption.Effects.DetailRenderer.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: DetailRenderer()
+  nameWithType: DetailRenderer.DetailRenderer()
+  fullName: NuclearOption.Effects.DetailRenderer.DetailRenderer()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public DetailRenderer()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Effects.DetailRenderer.#ctor*
+  nameWithType.vb: DetailRenderer.New()
+  fullName.vb: NuclearOption.Effects.DetailRenderer.New()
+  name.vb: New()
+- uid: NuclearOption.Effects.DetailRenderer.WindowIndex
+  commentId: P:NuclearOption.Effects.DetailRenderer.WindowIndex
+  id: WindowIndex
+  parent: NuclearOption.Effects.DetailRenderer
+  langs:
+  - csharp
+  - vb
+  name: WindowIndex
+  nameWithType: DetailRenderer.WindowIndex
+  fullName: NuclearOption.Effects.DetailRenderer.WindowIndex
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects
+  syntax:
+    content: public Vector2Int WindowIndex { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector2Int
+    content.vb: Public ReadOnly Property WindowIndex As Vector2Int
+  overload: NuclearOption.Effects.DetailRenderer.WindowIndex*
+references:
+- uid: NuclearOption.Effects
+  commentId: N:NuclearOption.Effects
+  isExternal: true
+  name: NuclearOption.Effects
+  nameWithType: NuclearOption.Effects
+  fullName: NuclearOption.Effects
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.Effects.DetailRenderer}
+  commentId: T:SceneSingleton{NuclearOption.Effects.DetailRenderer}
+  definition: SceneSingleton`1
+  href: NuclearOption.Effects.DetailRenderer.html
+  name: SceneSingleton<DetailRenderer>
+  nameWithType: SceneSingleton<DetailRenderer>
+  fullName: SceneSingleton<NuclearOption.Effects.DetailRenderer>
+  nameWithType.vb: SceneSingleton(Of DetailRenderer)
+  fullName.vb: SceneSingleton(Of NuclearOption.Effects.DetailRenderer)
+  name.vb: SceneSingleton(Of DetailRenderer)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Effects.DetailRenderer
+    name: DetailRenderer
+    isExternal: true
+    href: NuclearOption.Effects.DetailRenderer.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Effects.DetailRenderer
+    name: DetailRenderer
+    isExternal: true
+    href: NuclearOption.Effects.DetailRenderer.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: Unity.Profiling.ProfilerMarker
+  commentId: T:Unity.Profiling.ProfilerMarker
+  parent: Unity.Profiling
+  isExternal: true
+  name: ProfilerMarker
+  nameWithType: ProfilerMarker
+  fullName: Unity.Profiling.ProfilerMarker
+- uid: Unity.Profiling
+  commentId: N:Unity.Profiling
+  isExternal: true
+  name: Unity.Profiling
+  nameWithType: Unity.Profiling
+  fullName: Unity.Profiling
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Profiling
+    name: Profiling
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Profiling
+    name: Profiling
+    isExternal: true
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Effects.DetailRenderer.IsSupported*
+  commentId: Overload:NuclearOption.Effects.DetailRenderer.IsSupported
+  isExternal: true
+  href: NuclearOption.Effects.DetailRenderer.html#NuclearOption_Effects_DetailRenderer_IsSupported
+  name: IsSupported
+  nameWithType: DetailRenderer.IsSupported
+  fullName: NuclearOption.Effects.DetailRenderer.IsSupported
+- uid: SceneSingleton{NuclearOption.Effects.DetailRenderer}.Awake
+  commentId: M:SceneSingleton{NuclearOption.Effects.DetailRenderer}.Awake
+  parent: SceneSingleton{NuclearOption.Effects.DetailRenderer}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<DetailRenderer>.Awake()
+  fullName: SceneSingleton<NuclearOption.Effects.DetailRenderer>.Awake()
+  nameWithType.vb: SceneSingleton(Of DetailRenderer).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.Effects.DetailRenderer).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.Effects.DetailRenderer}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.Effects.DetailRenderer}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Effects.DetailRenderer.Awake*
+  commentId: Overload:NuclearOption.Effects.DetailRenderer.Awake
+  isExternal: true
+  href: NuclearOption.Effects.DetailRenderer.html#NuclearOption_Effects_DetailRenderer_Awake
+  name: Awake
+  nameWithType: DetailRenderer.Awake
+  fullName: NuclearOption.Effects.DetailRenderer.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Effects.DetailRenderer.#ctor*
+  commentId: Overload:NuclearOption.Effects.DetailRenderer.#ctor
+  isExternal: true
+  href: NuclearOption.Effects.DetailRenderer.html#NuclearOption_Effects_DetailRenderer__ctor
+  name: DetailRenderer
+  nameWithType: DetailRenderer.DetailRenderer
+  fullName: NuclearOption.Effects.DetailRenderer.DetailRenderer
+  nameWithType.vb: DetailRenderer.New
+  fullName.vb: NuclearOption.Effects.DetailRenderer.New
+  name.vb: New
+- uid: NuclearOption.Effects.DetailRenderer.WindowIndex*
+  commentId: Overload:NuclearOption.Effects.DetailRenderer.WindowIndex
+  isExternal: true
+  href: NuclearOption.Effects.DetailRenderer.html#NuclearOption_Effects_DetailRenderer_WindowIndex
+  name: WindowIndex
+  nameWithType: DetailRenderer.WindowIndex
+  fullName: NuclearOption.Effects.DetailRenderer.WindowIndex
+- uid: UnityEngine.Vector2Int
+  commentId: T:UnityEngine.Vector2Int
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2Int
+  nameWithType: Vector2Int
+  fullName: UnityEngine.Vector2Int

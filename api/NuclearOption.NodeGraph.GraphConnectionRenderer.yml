@@ -1,0 +1,612 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer
+  commentId: T:NuclearOption.NodeGraph.GraphConnectionRenderer
+  id: GraphConnectionRenderer
+  parent: NuclearOption.NodeGraph
+  children:
+  - NuclearOption.NodeGraph.GraphConnectionRenderer.#ctor
+  - NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier(UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
+  - NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance
+  - NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  langs:
+  - csharp
+  - vb
+  name: GraphConnectionRenderer
+  nameWithType: GraphConnectionRenderer
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: >-
+      [RequireComponent(typeof(CanvasRenderer))]
+
+      public class GraphConnectionRenderer : MaskableGraphic
+    content.vb: >-
+      <RequireComponent(GetType(CanvasRenderer))>
+
+      Public Class GraphConnectionRenderer Inherits MaskableGraphic
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - UnityEngine.EventSystems.UIBehaviour
+  - UnityEngine.UI.Graphic
+  - UnityEngine.UI.MaskableGraphic
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  commentId: M:NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  id: OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  parent: NuclearOption.NodeGraph.GraphConnectionRenderer
+  langs:
+  - csharp
+  - vb
+  name: OnPopulateMesh(VertexHelper)
+  nameWithType: GraphConnectionRenderer.OnPopulateMesh(VertexHelper)
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  example: []
+  syntax:
+    content: protected override void OnPopulateMesh(VertexHelper vh)
+    parameters:
+    - id: vh
+      type: UnityEngine.UI.VertexHelper
+    content.vb: Protected Overrides Sub OnPopulateMesh(vh As VertexHelper)
+  overridden: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  overload: NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh*
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier(UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
+  commentId: M:NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier(UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
+  id: EvaluateCubicBezier(UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
+  parent: NuclearOption.NodeGraph.GraphConnectionRenderer
+  langs:
+  - csharp
+  - vb
+  name: EvaluateCubicBezier(Vector2, Vector2, Vector2, Vector2, float)
+  nameWithType: GraphConnectionRenderer.EvaluateCubicBezier(Vector2, Vector2, Vector2, Vector2, float)
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier(UnityEngine.Vector2, UnityEngine.Vector2, UnityEngine.Vector2, UnityEngine.Vector2, float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public static Vector2 EvaluateCubicBezier(Vector2 p0, Vector2 p1, Vector2 p2, Vector2 p3, float t)
+    parameters:
+    - id: p0
+      type: UnityEngine.Vector2
+    - id: p1
+      type: UnityEngine.Vector2
+    - id: p2
+      type: UnityEngine.Vector2
+    - id: p3
+      type: UnityEngine.Vector2
+    - id: t
+      type: System.Single
+    return:
+      type: UnityEngine.Vector2
+    content.vb: Public Shared Function EvaluateCubicBezier(p0 As Vector2, p1 As Vector2, p2 As Vector2, p3 As Vector2, t As Single) As Vector2
+  overload: NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier*
+  nameWithType.vb: GraphConnectionRenderer.EvaluateCubicBezier(Vector2, Vector2, Vector2, Vector2, Single)
+  fullName.vb: NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier(UnityEngine.Vector2, UnityEngine.Vector2, UnityEngine.Vector2, UnityEngine.Vector2, Single)
+  name.vb: EvaluateCubicBezier(Vector2, Vector2, Vector2, Vector2, Single)
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.#ctor
+  commentId: M:NuclearOption.NodeGraph.GraphConnectionRenderer.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NodeGraph.GraphConnectionRenderer
+  langs:
+  - csharp
+  - vb
+  name: GraphConnectionRenderer()
+  nameWithType: GraphConnectionRenderer.GraphConnectionRenderer()
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.GraphConnectionRenderer()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphConnectionRenderer()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NodeGraph.GraphConnectionRenderer.#ctor*
+  nameWithType.vb: GraphConnectionRenderer.New()
+  fullName.vb: NuclearOption.NodeGraph.GraphConnectionRenderer.New()
+  name.vb: New()
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance
+  commentId: P:NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance
+  id: HandleDistance
+  parent: NuclearOption.NodeGraph.GraphConnectionRenderer
+  langs:
+  - csharp
+  - vb
+  name: HandleDistance
+  nameWithType: GraphConnectionRenderer.HandleDistance
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public float HandleDistance { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property HandleDistance As Single
+  overload: NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance*
+references:
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.EventSystems.UIBehaviour
+  commentId: T:UnityEngine.EventSystems.UIBehaviour
+  parent: UnityEngine.EventSystems
+  isExternal: true
+  name: UIBehaviour
+  nameWithType: UIBehaviour
+  fullName: UnityEngine.EventSystems.UIBehaviour
+- uid: UnityEngine.UI.Graphic
+  commentId: T:UnityEngine.UI.Graphic
+  parent: UnityEngine.UI
+  isExternal: true
+  name: Graphic
+  nameWithType: Graphic
+  fullName: UnityEngine.UI.Graphic
+- uid: UnityEngine.UI.MaskableGraphic
+  commentId: T:UnityEngine.UI.MaskableGraphic
+  parent: UnityEngine.UI
+  isExternal: true
+  name: MaskableGraphic
+  nameWithType: MaskableGraphic
+  fullName: UnityEngine.UI.MaskableGraphic
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.EventSystems
+  commentId: N:UnityEngine.EventSystems
+  isExternal: true
+  name: UnityEngine.EventSystems
+  nameWithType: UnityEngine.EventSystems
+  fullName: UnityEngine.EventSystems
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.EventSystems
+    name: EventSystems
+    isExternal: true
+- uid: UnityEngine.UI
+  commentId: N:UnityEngine.UI
+  isExternal: true
+  name: UnityEngine.UI
+  nameWithType: UnityEngine.UI
+  fullName: UnityEngine.UI
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  commentId: M:UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  parent: UnityEngine.UI.Graphic
+  isExternal: true
+  name: OnPopulateMesh(VertexHelper)
+  nameWithType: Graphic.OnPopulateMesh(VertexHelper)
+  fullName: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+  spec.csharp:
+  - uid: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+    name: OnPopulateMesh
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.UI.VertexHelper
+    name: VertexHelper
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.UI.Graphic.OnPopulateMesh(UnityEngine.UI.VertexHelper)
+    name: OnPopulateMesh
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.UI.VertexHelper
+    name: VertexHelper
+    isExternal: true
+  - name: )
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh*
+  commentId: Overload:NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphConnectionRenderer.html#NuclearOption_NodeGraph_GraphConnectionRenderer_OnPopulateMesh_UnityEngine_UI_VertexHelper_
+  name: OnPopulateMesh
+  nameWithType: GraphConnectionRenderer.OnPopulateMesh
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.OnPopulateMesh
+- uid: UnityEngine.UI.VertexHelper
+  commentId: T:UnityEngine.UI.VertexHelper
+  parent: UnityEngine.UI
+  isExternal: true
+  name: VertexHelper
+  nameWithType: VertexHelper
+  fullName: UnityEngine.UI.VertexHelper
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier*
+  commentId: Overload:NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphConnectionRenderer.html#NuclearOption_NodeGraph_GraphConnectionRenderer_EvaluateCubicBezier_UnityEngine_Vector2_UnityEngine_Vector2_UnityEngine_Vector2_UnityEngine_Vector2_System_Single_
+  name: EvaluateCubicBezier
+  nameWithType: GraphConnectionRenderer.EvaluateCubicBezier
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.EvaluateCubicBezier
+- uid: UnityEngine.Vector2
+  commentId: T:UnityEngine.Vector2
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.#ctor*
+  commentId: Overload:NuclearOption.NodeGraph.GraphConnectionRenderer.#ctor
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphConnectionRenderer.html#NuclearOption_NodeGraph_GraphConnectionRenderer__ctor
+  name: GraphConnectionRenderer
+  nameWithType: GraphConnectionRenderer.GraphConnectionRenderer
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.GraphConnectionRenderer
+  nameWithType.vb: GraphConnectionRenderer.New
+  fullName.vb: NuclearOption.NodeGraph.GraphConnectionRenderer.New
+  name.vb: New
+- uid: NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance*
+  commentId: Overload:NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphConnectionRenderer.html#NuclearOption_NodeGraph_GraphConnectionRenderer_HandleDistance
+  name: HandleDistance
+  nameWithType: GraphConnectionRenderer.HandleDistance
+  fullName: NuclearOption.NodeGraph.GraphConnectionRenderer.HandleDistance

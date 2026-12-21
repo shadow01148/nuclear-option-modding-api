@@ -1,0 +1,506 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.JobPart`2
+  commentId: T:NuclearOption.Jobs.JobPart`2
+  id: JobPart`2
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.JobPart`2.#ctor(`0,NuclearOption.Jobs.Ptr{`1})
+  - NuclearOption.Jobs.JobPart`2.Dispose
+  - NuclearOption.Jobs.JobPart`2.Field
+  - NuclearOption.Jobs.JobPart`2.IndexInJob
+  - NuclearOption.Jobs.JobPart`2.links
+  - NuclearOption.Jobs.JobPart`2.Part
+  - NuclearOption.Jobs.JobPart`2.ToString
+  langs:
+  - csharp
+  - vb
+  name: JobPart<TPart, TField>
+  nameWithType: JobPart<TPart, TField>
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public class JobPart<TPart, TField> : IHasIndexInJob where TPart : MonoBehaviour where TField : unmanaged'
+    typeParameters:
+    - id: TPart
+    - id: TField
+    content.vb: Public Class JobPart(Of TPart As MonoBehaviour, TField As Structure) Implements IHasIndexInJob
+  inheritance:
+  - System.Object
+  implements:
+  - NuclearOption.Jobs.IHasIndexInJob
+  nameWithType.vb: JobPart(Of TPart, TField)
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField)
+  name.vb: JobPart(Of TPart, TField)
+- uid: NuclearOption.Jobs.JobPart`2.Part
+  commentId: F:NuclearOption.Jobs.JobPart`2.Part
+  id: Part
+  parent: NuclearOption.Jobs.JobPart`2
+  langs:
+  - csharp
+  - vb
+  name: Part
+  nameWithType: JobPart<TPart, TField>.Part
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.Part
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly TPart Part
+    return:
+      type: '{TPart}'
+    content.vb: Public ReadOnly Part As TPart
+  nameWithType.vb: JobPart(Of TPart, TField).Part
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).Part
+- uid: NuclearOption.Jobs.JobPart`2.Field
+  commentId: F:NuclearOption.Jobs.JobPart`2.Field
+  id: Field
+  parent: NuclearOption.Jobs.JobPart`2
+  langs:
+  - csharp
+  - vb
+  name: Field
+  nameWithType: JobPart<TPart, TField>.Field
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.Field
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly Ptr<TField> Field
+    return:
+      type: NuclearOption.Jobs.Ptr{{TField}}
+    content.vb: Public ReadOnly Field As Ptr(Of TField)
+  nameWithType.vb: JobPart(Of TPart, TField).Field
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).Field
+- uid: NuclearOption.Jobs.JobPart`2.links
+  commentId: F:NuclearOption.Jobs.JobPart`2.links
+  id: links
+  parent: NuclearOption.Jobs.JobPart`2
+  langs:
+  - csharp
+  - vb
+  name: links
+  nameWithType: JobPart<TPart, TField>.links
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.links
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly List<PtrRefCounter<IndexLink>> links
+    return:
+      type: System.Collections.Generic.List{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+    content.vb: Public ReadOnly links As List(Of PtrRefCounter(Of IndexLink))
+  nameWithType.vb: JobPart(Of TPart, TField).links
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).links
+- uid: NuclearOption.Jobs.JobPart`2.#ctor(`0,NuclearOption.Jobs.Ptr{`1})
+  commentId: M:NuclearOption.Jobs.JobPart`2.#ctor(`0,NuclearOption.Jobs.Ptr{`1})
+  id: '#ctor(`0,NuclearOption.Jobs.Ptr{`1})'
+  parent: NuclearOption.Jobs.JobPart`2
+  langs:
+  - csharp
+  - vb
+  name: JobPart(TPart, Ptr<TField>)
+  nameWithType: JobPart<TPart, TField>.JobPart(TPart, Ptr<TField>)
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.JobPart(TPart, NuclearOption.Jobs.Ptr<TField>)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public JobPart(TPart part, Ptr<TField> field)
+    parameters:
+    - id: part
+      type: '{TPart}'
+    - id: field
+      type: NuclearOption.Jobs.Ptr{{TField}}
+    content.vb: Public Sub New(part As TPart, field As Ptr(Of TField))
+  overload: NuclearOption.Jobs.JobPart`2.#ctor*
+  nameWithType.vb: JobPart(Of TPart, TField).New(TPart, Ptr(Of TField))
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).New(TPart, NuclearOption.Jobs.Ptr(Of TField))
+  name.vb: New(TPart, Ptr(Of TField))
+- uid: NuclearOption.Jobs.JobPart`2.Dispose
+  commentId: M:NuclearOption.Jobs.JobPart`2.Dispose
+  id: Dispose
+  parent: NuclearOption.Jobs.JobPart`2
+  langs:
+  - csharp
+  - vb
+  name: Dispose()
+  nameWithType: JobPart<TPart, TField>.Dispose()
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.Dispose()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public void Dispose()
+    content.vb: Public Sub Dispose()
+  overload: NuclearOption.Jobs.JobPart`2.Dispose*
+  nameWithType.vb: JobPart(Of TPart, TField).Dispose()
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).Dispose()
+- uid: NuclearOption.Jobs.JobPart`2.ToString
+  commentId: M:NuclearOption.Jobs.JobPart`2.ToString
+  id: ToString
+  parent: NuclearOption.Jobs.JobPart`2
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: JobPart<TPart, TField>.ToString()
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.ToString()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: NuclearOption.Jobs.JobPart`2.ToString*
+  nameWithType.vb: JobPart(Of TPart, TField).ToString()
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).ToString()
+- uid: NuclearOption.Jobs.JobPart`2.IndexInJob
+  commentId: P:NuclearOption.Jobs.JobPart`2.IndexInJob
+  id: IndexInJob
+  parent: NuclearOption.Jobs.JobPart`2
+  langs:
+  - csharp
+  - vb
+  name: IndexInJob
+  nameWithType: JobPart<TPart, TField>.IndexInJob
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.IndexInJob
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: public NullableIndex IndexInJob { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.Jobs.NullableIndex
+    content.vb: Public Property IndexInJob As NullableIndex
+  overload: NuclearOption.Jobs.JobPart`2.IndexInJob*
+  implements:
+  - NuclearOption.Jobs.IHasIndexInJob.IndexInJob
+  nameWithType.vb: JobPart(Of TPart, TField).IndexInJob
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).IndexInJob
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.Jobs.IHasIndexInJob
+  commentId: T:NuclearOption.Jobs.IHasIndexInJob
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.IHasIndexInJob.html
+  name: IHasIndexInJob
+  nameWithType: IHasIndexInJob
+  fullName: NuclearOption.Jobs.IHasIndexInJob
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: '{TPart}'
+  commentId: '!:TPart'
+  definition: TPart
+  name: TPart
+  nameWithType: TPart
+  fullName: TPart
+- uid: TPart
+  name: TPart
+  nameWithType: TPart
+  fullName: TPart
+- uid: NuclearOption.Jobs.Ptr{{TField}}
+  commentId: T:NuclearOption.Jobs.Ptr{`1}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<TField>
+  nameWithType: Ptr<TField>
+  fullName: NuclearOption.Jobs.Ptr<TField>
+  nameWithType.vb: Ptr(Of TField)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of TField)
+  name.vb: Ptr(Of TField)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: TField
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TField
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Jobs.PtrRefCounter-1.html
+  name: List<PtrRefCounter<IndexLink>>
+  nameWithType: List<PtrRefCounter<IndexLink>>
+  fullName: System.Collections.Generic.List<NuclearOption.Jobs.PtrRefCounter<NuclearOption.Jobs.IndexLink>>
+  nameWithType.vb: List(Of PtrRefCounter(Of IndexLink))
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Jobs.PtrRefCounter(Of NuclearOption.Jobs.IndexLink))
+  name.vb: List(Of PtrRefCounter(Of IndexLink))
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.IndexLink
+    name: IndexLink
+    isExternal: true
+    href: NuclearOption.Jobs.IndexLink.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.IndexLink
+    name: IndexLink
+    isExternal: true
+    href: NuclearOption.Jobs.IndexLink.html
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.Jobs.JobPart`2.#ctor*
+  commentId: Overload:NuclearOption.Jobs.JobPart`2.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.JobPart-2.html#NuclearOption_Jobs_JobPart_2__ctor__0_NuclearOption_Jobs_Ptr__1__
+  name: JobPart
+  nameWithType: JobPart<TPart, TField>.JobPart
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.JobPart
+  nameWithType.vb: JobPart(Of TPart, TField).New
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).New
+  name.vb: New
+- uid: NuclearOption.Jobs.JobPart`2.Dispose*
+  commentId: Overload:NuclearOption.Jobs.JobPart`2.Dispose
+  isExternal: true
+  href: NuclearOption.Jobs.JobPart-2.html#NuclearOption_Jobs_JobPart_2_Dispose
+  name: Dispose
+  nameWithType: JobPart<TPart, TField>.Dispose
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.Dispose
+  nameWithType.vb: JobPart(Of TPart, TField).Dispose
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).Dispose
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Jobs.JobPart`2.ToString*
+  commentId: Overload:NuclearOption.Jobs.JobPart`2.ToString
+  isExternal: true
+  href: NuclearOption.Jobs.JobPart-2.html#NuclearOption_Jobs_JobPart_2_ToString
+  name: ToString
+  nameWithType: JobPart<TPart, TField>.ToString
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.ToString
+  nameWithType.vb: JobPart(Of TPart, TField).ToString
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Jobs.JobPart`2.IndexInJob*
+  commentId: Overload:NuclearOption.Jobs.JobPart`2.IndexInJob
+  isExternal: true
+  href: NuclearOption.Jobs.JobPart-2.html#NuclearOption_Jobs_JobPart_2_IndexInJob
+  name: IndexInJob
+  nameWithType: JobPart<TPart, TField>.IndexInJob
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>.IndexInJob
+  nameWithType.vb: JobPart(Of TPart, TField).IndexInJob
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField).IndexInJob
+- uid: NuclearOption.Jobs.IHasIndexInJob.IndexInJob
+  commentId: P:NuclearOption.Jobs.IHasIndexInJob.IndexInJob
+  parent: NuclearOption.Jobs.IHasIndexInJob
+  isExternal: true
+  href: NuclearOption.Jobs.IHasIndexInJob.html#NuclearOption_Jobs_IHasIndexInJob_IndexInJob
+  name: IndexInJob
+  nameWithType: IHasIndexInJob.IndexInJob
+  fullName: NuclearOption.Jobs.IHasIndexInJob.IndexInJob
+- uid: NuclearOption.Jobs.NullableIndex
+  commentId: T:NuclearOption.Jobs.NullableIndex
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.NullableIndex.html
+  name: NullableIndex
+  nameWithType: NullableIndex
+  fullName: NuclearOption.Jobs.NullableIndex

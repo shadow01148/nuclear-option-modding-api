@@ -1,0 +1,260 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.ModScripts.ModTypes
+  commentId: T:NuclearOption.ModScripts.ModTypes
+  id: ModTypes
+  parent: NuclearOption.ModScripts
+  children:
+  - NuclearOption.ModScripts.ModTypes.AircraftLivery
+  - NuclearOption.ModScripts.ModTypes.FromItemType(NuclearOption.Workshop.SubscribedItemType)
+  - NuclearOption.ModScripts.ModTypes.Missions
+  - NuclearOption.ModScripts.ModTypes.ModTypesArray
+  langs:
+  - csharp
+  - vb
+  name: ModTypes
+  nameWithType: ModTypes
+  fullName: NuclearOption.ModScripts.ModTypes
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public static class ModTypes
+    content.vb: Public Module ModTypes
+  inheritance:
+  - System.Object
+- uid: NuclearOption.ModScripts.ModTypes.Missions
+  commentId: F:NuclearOption.ModScripts.ModTypes.Missions
+  id: Missions
+  parent: NuclearOption.ModScripts.ModTypes
+  langs:
+  - csharp
+  - vb
+  name: Missions
+  nameWithType: ModTypes.Missions
+  fullName: NuclearOption.ModScripts.ModTypes.Missions
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public static readonly MissionMod Missions
+    return:
+      type: NuclearOption.ModScripts.Impl.MissionMod
+    content.vb: Public Shared ReadOnly Missions As MissionMod
+- uid: NuclearOption.ModScripts.ModTypes.AircraftLivery
+  commentId: F:NuclearOption.ModScripts.ModTypes.AircraftLivery
+  id: AircraftLivery
+  parent: NuclearOption.ModScripts.ModTypes
+  langs:
+  - csharp
+  - vb
+  name: AircraftLivery
+  nameWithType: ModTypes.AircraftLivery
+  fullName: NuclearOption.ModScripts.ModTypes.AircraftLivery
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public static readonly AircraftLiveryMod AircraftLivery
+    return:
+      type: NuclearOption.ModScripts.Impl.AircraftLiveryMod
+    content.vb: Public Shared ReadOnly AircraftLivery As AircraftLiveryMod
+- uid: NuclearOption.ModScripts.ModTypes.ModTypesArray
+  commentId: F:NuclearOption.ModScripts.ModTypes.ModTypesArray
+  id: ModTypesArray
+  parent: NuclearOption.ModScripts.ModTypes
+  langs:
+  - csharp
+  - vb
+  name: ModTypesArray
+  nameWithType: ModTypes.ModTypesArray
+  fullName: NuclearOption.ModScripts.ModTypes.ModTypesArray
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public static readonly ModType[] ModTypesArray
+    return:
+      type: NuclearOption.ModScripts.ModType[]
+    content.vb: Public Shared ReadOnly ModTypesArray As ModType()
+- uid: NuclearOption.ModScripts.ModTypes.FromItemType(NuclearOption.Workshop.SubscribedItemType)
+  commentId: M:NuclearOption.ModScripts.ModTypes.FromItemType(NuclearOption.Workshop.SubscribedItemType)
+  id: FromItemType(NuclearOption.Workshop.SubscribedItemType)
+  parent: NuclearOption.ModScripts.ModTypes
+  langs:
+  - csharp
+  - vb
+  name: FromItemType(SubscribedItemType)
+  nameWithType: ModTypes.FromItemType(SubscribedItemType)
+  fullName: NuclearOption.ModScripts.ModTypes.FromItemType(NuclearOption.Workshop.SubscribedItemType)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.ModScripts
+  syntax:
+    content: public static ModType FromItemType(SubscribedItemType type)
+    parameters:
+    - id: type
+      type: NuclearOption.Workshop.SubscribedItemType
+    return:
+      type: NuclearOption.ModScripts.ModType
+    content.vb: Public Shared Function FromItemType(type As SubscribedItemType) As ModType
+  overload: NuclearOption.ModScripts.ModTypes.FromItemType*
+references:
+- uid: NuclearOption.ModScripts
+  commentId: N:NuclearOption.ModScripts
+  isExternal: true
+  name: NuclearOption.ModScripts
+  nameWithType: NuclearOption.ModScripts
+  fullName: NuclearOption.ModScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.ModScripts.Impl.MissionMod
+  commentId: T:NuclearOption.ModScripts.Impl.MissionMod
+  parent: NuclearOption.ModScripts.Impl
+  isExternal: true
+  href: NuclearOption.ModScripts.Impl.MissionMod.html
+  name: MissionMod
+  nameWithType: MissionMod
+  fullName: NuclearOption.ModScripts.Impl.MissionMod
+- uid: NuclearOption.ModScripts.Impl
+  commentId: N:NuclearOption.ModScripts.Impl
+  isExternal: true
+  name: NuclearOption.ModScripts.Impl
+  nameWithType: NuclearOption.ModScripts.Impl
+  fullName: NuclearOption.ModScripts.Impl
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts.Impl
+    name: Impl
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts
+    name: ModScripts
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModScripts.Impl
+    name: Impl
+    isExternal: true
+- uid: NuclearOption.ModScripts.Impl.AircraftLiveryMod
+  commentId: T:NuclearOption.ModScripts.Impl.AircraftLiveryMod
+  parent: NuclearOption.ModScripts.Impl
+  isExternal: true
+  href: NuclearOption.ModScripts.Impl.AircraftLiveryMod.html
+  name: AircraftLiveryMod
+  nameWithType: AircraftLiveryMod
+  fullName: NuclearOption.ModScripts.Impl.AircraftLiveryMod
+- uid: NuclearOption.ModScripts.ModType[]
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html
+  name: ModType[]
+  nameWithType: ModType[]
+  fullName: NuclearOption.ModScripts.ModType[]
+  nameWithType.vb: ModType()
+  fullName.vb: NuclearOption.ModScripts.ModType()
+  name.vb: ModType()
+  spec.csharp:
+  - uid: NuclearOption.ModScripts.ModType
+    name: ModType
+    isExternal: true
+    href: NuclearOption.ModScripts.ModType.html
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: NuclearOption.ModScripts.ModType
+    name: ModType
+    isExternal: true
+    href: NuclearOption.ModScripts.ModType.html
+  - name: (
+  - name: )
+- uid: NuclearOption.ModScripts.ModTypes.FromItemType*
+  commentId: Overload:NuclearOption.ModScripts.ModTypes.FromItemType
+  isExternal: true
+  href: NuclearOption.ModScripts.ModTypes.html#NuclearOption_ModScripts_ModTypes_FromItemType_NuclearOption_Workshop_SubscribedItemType_
+  name: FromItemType
+  nameWithType: ModTypes.FromItemType
+  fullName: NuclearOption.ModScripts.ModTypes.FromItemType
+- uid: NuclearOption.Workshop.SubscribedItemType
+  commentId: T:NuclearOption.Workshop.SubscribedItemType
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.SubscribedItemType.html
+  name: SubscribedItemType
+  nameWithType: SubscribedItemType
+  fullName: NuclearOption.Workshop.SubscribedItemType
+- uid: NuclearOption.ModScripts.ModType
+  commentId: T:NuclearOption.ModScripts.ModType
+  parent: NuclearOption.ModScripts
+  isExternal: true
+  href: NuclearOption.ModScripts.ModType.html
+  name: ModType
+  nameWithType: ModType
+  fullName: NuclearOption.ModScripts.ModType
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true

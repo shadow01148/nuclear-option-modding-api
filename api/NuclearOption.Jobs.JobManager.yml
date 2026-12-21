@@ -1,0 +1,1086 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.JobManager
+  commentId: T:NuclearOption.Jobs.JobManager
+  id: JobManager
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields})
+  - NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields})
+  - NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields})
+  - NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields})
+  - NuclearOption.Jobs.JobManager.Add(Pilot)
+  - NuclearOption.Jobs.JobManager.Add(Ship)
+  - NuclearOption.Jobs.JobManager.Awake
+  - NuclearOption.Jobs.JobManager.detector
+  - NuclearOption.Jobs.JobManager.IncreaseCapacity(System.Int32,System.Int32,System.Int32)
+  - NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}@)
+  - NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}@)
+  - NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}@)
+  - NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}@)
+  - NuclearOption.Jobs.JobManager.Remove(Pilot)
+  - NuclearOption.Jobs.JobManager.Remove(Ship)
+  langs:
+  - csharp
+  - vb
+  name: JobManager
+  nameWithType: JobManager
+  fullName: NuclearOption.Jobs.JobManager
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public class JobManager : SceneSingleton<JobManager>'
+    content.vb: Public Class JobManager Inherits SceneSingleton(Of JobManager)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.Jobs.JobManager}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Jobs.JobManager.detector
+  commentId: F:NuclearOption.Jobs.JobManager.detector
+  id: detector
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: detector
+  nameWithType: JobManager.detector
+  fullName: NuclearOption.Jobs.JobManager.detector
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly DetectorManager detector
+    return:
+      type: NuclearOption.Jobs.DetectorManager
+    content.vb: Public ReadOnly detector As DetectorManager
+- uid: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields})
+  commentId: M:NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields})
+  id: Add(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields})
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Add(JobPart<AeroPart, AeroPartFields>)
+  nameWithType: JobManager.Add(JobPart<AeroPart, AeroPartFields>)
+  fullName: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart<AeroPart, NuclearOption.Jobs.AeroPartFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Add(JobPart<AeroPart, AeroPartFields> aeroPart)
+    parameters:
+    - id: aeroPart
+      type: NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}
+    content.vb: Public Shared Sub Add(aeroPart As JobPart(Of AeroPart, AeroPartFields))
+  overload: NuclearOption.Jobs.JobManager.Add*
+  nameWithType.vb: JobManager.Add(JobPart(Of AeroPart, AeroPartFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart(Of AeroPart, NuclearOption.Jobs.AeroPartFields))
+  name.vb: Add(JobPart(Of AeroPart, AeroPartFields))
+- uid: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields})
+  commentId: M:NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields})
+  id: Add(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields})
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Add(JobPart<ControlSurface, ControlSurfaceFields>)
+  nameWithType: JobManager.Add(JobPart<ControlSurface, ControlSurfaceFields>)
+  fullName: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart<ControlSurface, NuclearOption.Jobs.ControlSurfaceFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Add(JobPart<ControlSurface, ControlSurfaceFields> controlSurface)
+    parameters:
+    - id: controlSurface
+      type: NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}
+    content.vb: Public Shared Sub Add(controlSurface As JobPart(Of ControlSurface, ControlSurfaceFields))
+  overload: NuclearOption.Jobs.JobManager.Add*
+  nameWithType.vb: JobManager.Add(JobPart(Of ControlSurface, ControlSurfaceFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart(Of ControlSurface, NuclearOption.Jobs.ControlSurfaceFields))
+  name.vb: Add(JobPart(Of ControlSurface, ControlSurfaceFields))
+- uid: NuclearOption.Jobs.JobManager.Add(Ship)
+  commentId: M:NuclearOption.Jobs.JobManager.Add(Ship)
+  id: Add(Ship)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Add(Ship)
+  nameWithType: JobManager.Add(Ship)
+  fullName: NuclearOption.Jobs.JobManager.Add(Ship)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Add(Ship ship)
+    parameters:
+    - id: ship
+      type: Ship
+    content.vb: Public Shared Sub Add(ship As Ship)
+  overload: NuclearOption.Jobs.JobManager.Add*
+- uid: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields})
+  commentId: M:NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields})
+  id: Add(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields})
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Add(JobPart<ShipPart, ShipPartFields>)
+  nameWithType: JobManager.Add(JobPart<ShipPart, ShipPartFields>)
+  fullName: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart<ShipPart, NuclearOption.Jobs.ShipPartFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Add(JobPart<ShipPart, ShipPartFields> shipPart)
+    parameters:
+    - id: shipPart
+      type: NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}
+    content.vb: Public Shared Sub Add(shipPart As JobPart(Of ShipPart, ShipPartFields))
+  overload: NuclearOption.Jobs.JobManager.Add*
+  nameWithType.vb: JobManager.Add(JobPart(Of ShipPart, ShipPartFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart(Of ShipPart, NuclearOption.Jobs.ShipPartFields))
+  name.vb: Add(JobPart(Of ShipPart, ShipPartFields))
+- uid: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields})
+  commentId: M:NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields})
+  id: Add(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields})
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Add(JobPart<GroundVehicle, GroundVehicleFields>)
+  nameWithType: JobManager.Add(JobPart<GroundVehicle, GroundVehicleFields>)
+  fullName: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart<GroundVehicle, NuclearOption.Jobs.GroundVehicleFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Add(JobPart<GroundVehicle, GroundVehicleFields> vehicle)
+    parameters:
+    - id: vehicle
+      type: NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}
+    content.vb: Public Shared Sub Add(vehicle As JobPart(Of GroundVehicle, GroundVehicleFields))
+  overload: NuclearOption.Jobs.JobManager.Add*
+  nameWithType.vb: JobManager.Add(JobPart(Of GroundVehicle, GroundVehicleFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Add(NuclearOption.Jobs.JobPart(Of GroundVehicle, NuclearOption.Jobs.GroundVehicleFields))
+  name.vb: Add(JobPart(Of GroundVehicle, GroundVehicleFields))
+- uid: NuclearOption.Jobs.JobManager.Add(Pilot)
+  commentId: M:NuclearOption.Jobs.JobManager.Add(Pilot)
+  id: Add(Pilot)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Add(Pilot)
+  nameWithType: JobManager.Add(Pilot)
+  fullName: NuclearOption.Jobs.JobManager.Add(Pilot)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Add(Pilot pilot)
+    parameters:
+    - id: pilot
+      type: Pilot
+    content.vb: Public Shared Sub Add(pilot As Pilot)
+  overload: NuclearOption.Jobs.JobManager.Add*
+- uid: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}@)
+  commentId: M:NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}@)
+  id: Remove(NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}@)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Remove(ref JobPart<AeroPart, AeroPartFields>)
+  nameWithType: JobManager.Remove(ref JobPart<AeroPart, AeroPartFields>)
+  fullName: NuclearOption.Jobs.JobManager.Remove(ref NuclearOption.Jobs.JobPart<AeroPart, NuclearOption.Jobs.AeroPartFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Remove(ref JobPart<AeroPart, AeroPartFields> part)
+    parameters:
+    - id: part
+      type: NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}
+    content.vb: Public Shared Sub Remove(part As JobPart(Of AeroPart, AeroPartFields))
+  overload: NuclearOption.Jobs.JobManager.Remove*
+  nameWithType.vb: JobManager.Remove(JobPart(Of AeroPart, AeroPartFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart(Of AeroPart, NuclearOption.Jobs.AeroPartFields))
+  name.vb: Remove(JobPart(Of AeroPart, AeroPartFields))
+- uid: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}@)
+  commentId: M:NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}@)
+  id: Remove(NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}@)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Remove(ref JobPart<ControlSurface, ControlSurfaceFields>)
+  nameWithType: JobManager.Remove(ref JobPart<ControlSurface, ControlSurfaceFields>)
+  fullName: NuclearOption.Jobs.JobManager.Remove(ref NuclearOption.Jobs.JobPart<ControlSurface, NuclearOption.Jobs.ControlSurfaceFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Remove(ref JobPart<ControlSurface, ControlSurfaceFields> part)
+    parameters:
+    - id: part
+      type: NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}
+    content.vb: Public Shared Sub Remove(part As JobPart(Of ControlSurface, ControlSurfaceFields))
+  overload: NuclearOption.Jobs.JobManager.Remove*
+  nameWithType.vb: JobManager.Remove(JobPart(Of ControlSurface, ControlSurfaceFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart(Of ControlSurface, NuclearOption.Jobs.ControlSurfaceFields))
+  name.vb: Remove(JobPart(Of ControlSurface, ControlSurfaceFields))
+- uid: NuclearOption.Jobs.JobManager.Remove(Ship)
+  commentId: M:NuclearOption.Jobs.JobManager.Remove(Ship)
+  id: Remove(Ship)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Remove(Ship)
+  nameWithType: JobManager.Remove(Ship)
+  fullName: NuclearOption.Jobs.JobManager.Remove(Ship)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Remove(Ship ship)
+    parameters:
+    - id: ship
+      type: Ship
+    content.vb: Public Shared Sub Remove(ship As Ship)
+  overload: NuclearOption.Jobs.JobManager.Remove*
+- uid: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}@)
+  commentId: M:NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}@)
+  id: Remove(NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}@)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Remove(ref JobPart<ShipPart, ShipPartFields>)
+  nameWithType: JobManager.Remove(ref JobPart<ShipPart, ShipPartFields>)
+  fullName: NuclearOption.Jobs.JobManager.Remove(ref NuclearOption.Jobs.JobPart<ShipPart, NuclearOption.Jobs.ShipPartFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Remove(ref JobPart<ShipPart, ShipPartFields> part)
+    parameters:
+    - id: part
+      type: NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}
+    content.vb: Public Shared Sub Remove(part As JobPart(Of ShipPart, ShipPartFields))
+  overload: NuclearOption.Jobs.JobManager.Remove*
+  nameWithType.vb: JobManager.Remove(JobPart(Of ShipPart, ShipPartFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart(Of ShipPart, NuclearOption.Jobs.ShipPartFields))
+  name.vb: Remove(JobPart(Of ShipPart, ShipPartFields))
+- uid: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}@)
+  commentId: M:NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}@)
+  id: Remove(NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}@)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Remove(ref JobPart<GroundVehicle, GroundVehicleFields>)
+  nameWithType: JobManager.Remove(ref JobPart<GroundVehicle, GroundVehicleFields>)
+  fullName: NuclearOption.Jobs.JobManager.Remove(ref NuclearOption.Jobs.JobPart<GroundVehicle, NuclearOption.Jobs.GroundVehicleFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Remove(ref JobPart<GroundVehicle, GroundVehicleFields> part)
+    parameters:
+    - id: part
+      type: NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}
+    content.vb: Public Shared Sub Remove(part As JobPart(Of GroundVehicle, GroundVehicleFields))
+  overload: NuclearOption.Jobs.JobManager.Remove*
+  nameWithType.vb: JobManager.Remove(JobPart(Of GroundVehicle, GroundVehicleFields))
+  fullName.vb: NuclearOption.Jobs.JobManager.Remove(NuclearOption.Jobs.JobPart(Of GroundVehicle, NuclearOption.Jobs.GroundVehicleFields))
+  name.vb: Remove(JobPart(Of GroundVehicle, GroundVehicleFields))
+- uid: NuclearOption.Jobs.JobManager.Remove(Pilot)
+  commentId: M:NuclearOption.Jobs.JobManager.Remove(Pilot)
+  id: Remove(Pilot)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Remove(Pilot)
+  nameWithType: JobManager.Remove(Pilot)
+  fullName: NuclearOption.Jobs.JobManager.Remove(Pilot)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void Remove(Pilot pilot)
+    parameters:
+    - id: pilot
+      type: Pilot
+    content.vb: Public Shared Sub Remove(pilot As Pilot)
+  overload: NuclearOption.Jobs.JobManager.Remove*
+- uid: NuclearOption.Jobs.JobManager.IncreaseCapacity(System.Int32,System.Int32,System.Int32)
+  commentId: M:NuclearOption.Jobs.JobManager.IncreaseCapacity(System.Int32,System.Int32,System.Int32)
+  id: IncreaseCapacity(System.Int32,System.Int32,System.Int32)
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: IncreaseCapacity(int, int, int)
+  nameWithType: JobManager.IncreaseCapacity(int, int, int)
+  fullName: NuclearOption.Jobs.JobManager.IncreaseCapacity(int, int, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static int IncreaseCapacity(int currentLength, int neededLength, int min)
+    parameters:
+    - id: currentLength
+      type: System.Int32
+    - id: neededLength
+      type: System.Int32
+    - id: min
+      type: System.Int32
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function IncreaseCapacity(currentLength As Integer, neededLength As Integer, min As Integer) As Integer
+  overload: NuclearOption.Jobs.JobManager.IncreaseCapacity*
+  nameWithType.vb: JobManager.IncreaseCapacity(Integer, Integer, Integer)
+  fullName.vb: NuclearOption.Jobs.JobManager.IncreaseCapacity(Integer, Integer, Integer)
+  name.vb: IncreaseCapacity(Integer, Integer, Integer)
+- uid: NuclearOption.Jobs.JobManager.Awake
+  commentId: M:NuclearOption.Jobs.JobManager.Awake
+  id: Awake
+  parent: NuclearOption.Jobs.JobManager
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: JobManager.Awake()
+  fullName: NuclearOption.Jobs.JobManager.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.Jobs.JobManager}.Awake
+  overload: NuclearOption.Jobs.JobManager.Awake*
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.Jobs.JobManager}
+  commentId: T:SceneSingleton{NuclearOption.Jobs.JobManager}
+  definition: SceneSingleton`1
+  href: NuclearOption.Jobs.JobManager.html
+  name: SceneSingleton<JobManager>
+  nameWithType: SceneSingleton<JobManager>
+  fullName: SceneSingleton<NuclearOption.Jobs.JobManager>
+  nameWithType.vb: SceneSingleton(Of JobManager)
+  fullName.vb: SceneSingleton(Of NuclearOption.Jobs.JobManager)
+  name.vb: SceneSingleton(Of JobManager)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobManager
+    name: JobManager
+    isExternal: true
+    href: NuclearOption.Jobs.JobManager.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobManager
+    name: JobManager
+    isExternal: true
+    href: NuclearOption.Jobs.JobManager.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.Jobs.DetectorManager
+  commentId: T:NuclearOption.Jobs.DetectorManager
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.DetectorManager.html
+  name: DetectorManager
+  nameWithType: DetectorManager
+  fullName: NuclearOption.Jobs.DetectorManager
+- uid: NuclearOption.Jobs.JobManager.Add*
+  commentId: Overload:NuclearOption.Jobs.JobManager.Add
+  isExternal: true
+  href: NuclearOption.Jobs.JobManager.html#NuclearOption_Jobs_JobManager_Add_NuclearOption_Jobs_JobPart_AeroPart_NuclearOption_Jobs_AeroPartFields__
+  name: Add
+  nameWithType: JobManager.Add
+  fullName: NuclearOption.Jobs.JobManager.Add
+- uid: NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}
+  commentId: T:NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobPart`2
+  href: NuclearOption.Jobs.JobPart-2.html
+  name: JobPart<AeroPart, AeroPartFields>
+  nameWithType: JobPart<AeroPart, AeroPartFields>
+  fullName: NuclearOption.Jobs.JobPart<AeroPart, NuclearOption.Jobs.AeroPartFields>
+  nameWithType.vb: JobPart(Of AeroPart, AeroPartFields)
+  fullName.vb: NuclearOption.Jobs.JobPart(Of AeroPart, NuclearOption.Jobs.AeroPartFields)
+  name.vb: JobPart(Of AeroPart, AeroPartFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: AeroPart
+    name: AeroPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: AeroPart
+    name: AeroPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: )
+- uid: NuclearOption.Jobs.JobPart`2
+  commentId: T:NuclearOption.Jobs.JobPart`2
+  isExternal: true
+  href: NuclearOption.Jobs.JobPart-2.html
+  name: JobPart<TPart, TField>
+  nameWithType: JobPart<TPart, TField>
+  fullName: NuclearOption.Jobs.JobPart<TPart, TField>
+  nameWithType.vb: JobPart(Of TPart, TField)
+  fullName.vb: NuclearOption.Jobs.JobPart(Of TPart, TField)
+  name.vb: JobPart(Of TPart, TField)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - name: TPart
+  - name: ','
+  - name: " "
+  - name: TField
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TPart
+  - name: ','
+  - name: " "
+  - name: TField
+  - name: )
+- uid: NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}
+  commentId: T:NuclearOption.Jobs.JobPart{ControlSurface,NuclearOption.Jobs.ControlSurfaceFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobPart`2
+  href: NuclearOption.Jobs.JobPart-2.html
+  name: JobPart<ControlSurface, ControlSurfaceFields>
+  nameWithType: JobPart<ControlSurface, ControlSurfaceFields>
+  fullName: NuclearOption.Jobs.JobPart<ControlSurface, NuclearOption.Jobs.ControlSurfaceFields>
+  nameWithType.vb: JobPart(Of ControlSurface, ControlSurfaceFields)
+  fullName.vb: NuclearOption.Jobs.JobPart(Of ControlSurface, NuclearOption.Jobs.ControlSurfaceFields)
+  name.vb: JobPart(Of ControlSurface, ControlSurfaceFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: ControlSurface
+    name: ControlSurface
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ControlSurface
+    name: ControlSurface
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ControlSurfaceFields
+    name: ControlSurfaceFields
+    isExternal: true
+    href: NuclearOption.Jobs.ControlSurfaceFields.html
+  - name: )
+- uid: Ship
+  commentId: T:Ship
+  isExternal: true
+  name: Ship
+  nameWithType: Ship
+  fullName: Ship
+- uid: NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}
+  commentId: T:NuclearOption.Jobs.JobPart{ShipPart,NuclearOption.Jobs.ShipPartFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobPart`2
+  href: NuclearOption.Jobs.JobPart-2.html
+  name: JobPart<ShipPart, ShipPartFields>
+  nameWithType: JobPart<ShipPart, ShipPartFields>
+  fullName: NuclearOption.Jobs.JobPart<ShipPart, NuclearOption.Jobs.ShipPartFields>
+  nameWithType.vb: JobPart(Of ShipPart, ShipPartFields)
+  fullName.vb: NuclearOption.Jobs.JobPart(Of ShipPart, NuclearOption.Jobs.ShipPartFields)
+  name.vb: JobPart(Of ShipPart, ShipPartFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: ShipPart
+    name: ShipPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ShipPart
+    name: ShipPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.ShipPartFields
+    name: ShipPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.ShipPartFields.html
+  - name: )
+- uid: NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}
+  commentId: T:NuclearOption.Jobs.JobPart{GroundVehicle,NuclearOption.Jobs.GroundVehicleFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobPart`2
+  href: NuclearOption.Jobs.JobPart-2.html
+  name: JobPart<GroundVehicle, GroundVehicleFields>
+  nameWithType: JobPart<GroundVehicle, GroundVehicleFields>
+  fullName: NuclearOption.Jobs.JobPart<GroundVehicle, NuclearOption.Jobs.GroundVehicleFields>
+  nameWithType.vb: JobPart(Of GroundVehicle, GroundVehicleFields)
+  fullName.vb: NuclearOption.Jobs.JobPart(Of GroundVehicle, NuclearOption.Jobs.GroundVehicleFields)
+  name.vb: JobPart(Of GroundVehicle, GroundVehicleFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: GroundVehicle
+    name: GroundVehicle
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.GroundVehicleFields
+    name: GroundVehicleFields
+    isExternal: true
+    href: NuclearOption.Jobs.GroundVehicleFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: GroundVehicle
+    name: GroundVehicle
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.GroundVehicleFields
+    name: GroundVehicleFields
+    isExternal: true
+    href: NuclearOption.Jobs.GroundVehicleFields.html
+  - name: )
+- uid: Pilot
+  commentId: T:Pilot
+  isExternal: true
+  name: Pilot
+  nameWithType: Pilot
+  fullName: Pilot
+- uid: NuclearOption.Jobs.JobManager.Remove*
+  commentId: Overload:NuclearOption.Jobs.JobManager.Remove
+  isExternal: true
+  href: NuclearOption.Jobs.JobManager.html#NuclearOption_Jobs_JobManager_Remove_NuclearOption_Jobs_JobPart_AeroPart_NuclearOption_Jobs_AeroPartFields___
+  name: Remove
+  nameWithType: JobManager.Remove
+  fullName: NuclearOption.Jobs.JobManager.Remove
+- uid: NuclearOption.Jobs.JobManager.IncreaseCapacity*
+  commentId: Overload:NuclearOption.Jobs.JobManager.IncreaseCapacity
+  isExternal: true
+  href: NuclearOption.Jobs.JobManager.html#NuclearOption_Jobs_JobManager_IncreaseCapacity_System_Int32_System_Int32_System_Int32_
+  name: IncreaseCapacity
+  nameWithType: JobManager.IncreaseCapacity
+  fullName: NuclearOption.Jobs.JobManager.IncreaseCapacity
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: SceneSingleton{NuclearOption.Jobs.JobManager}.Awake
+  commentId: M:SceneSingleton{NuclearOption.Jobs.JobManager}.Awake
+  parent: SceneSingleton{NuclearOption.Jobs.JobManager}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<JobManager>.Awake()
+  fullName: SceneSingleton<NuclearOption.Jobs.JobManager>.Awake()
+  nameWithType.vb: SceneSingleton(Of JobManager).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.Jobs.JobManager).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.Jobs.JobManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.Jobs.JobManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Jobs.JobManager.Awake*
+  commentId: Overload:NuclearOption.Jobs.JobManager.Awake
+  isExternal: true
+  href: NuclearOption.Jobs.JobManager.html#NuclearOption_Jobs_JobManager_Awake
+  name: Awake
+  nameWithType: JobManager.Awake
+  fullName: NuclearOption.Jobs.JobManager.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )

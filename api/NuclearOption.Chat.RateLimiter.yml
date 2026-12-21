@@ -1,0 +1,195 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.RateLimiter
+  commentId: T:NuclearOption.Chat.RateLimiter
+  id: RateLimiter
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.RateLimiter.#ctor(System.Int32,System.Single)
+  - NuclearOption.Chat.RateLimiter.OnSend(System.Single)
+  - NuclearOption.Chat.RateLimiter.ShouldLimit(System.Single)
+  langs:
+  - csharp
+  - vb
+  name: RateLimiter
+  nameWithType: RateLimiter
+  fullName: NuclearOption.Chat.RateLimiter
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public class RateLimiter
+    content.vb: Public Class RateLimiter
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Chat.RateLimiter.#ctor(System.Int32,System.Single)
+  commentId: M:NuclearOption.Chat.RateLimiter.#ctor(System.Int32,System.Single)
+  id: '#ctor(System.Int32,System.Single)'
+  parent: NuclearOption.Chat.RateLimiter
+  langs:
+  - csharp
+  - vb
+  name: RateLimiter(int, float)
+  nameWithType: RateLimiter.RateLimiter(int, float)
+  fullName: NuclearOption.Chat.RateLimiter.RateLimiter(int, float)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public RateLimiter(int limit, float timeSpan)
+    parameters:
+    - id: limit
+      type: System.Int32
+    - id: timeSpan
+      type: System.Single
+    content.vb: Public Sub New(limit As Integer, timeSpan As Single)
+  overload: NuclearOption.Chat.RateLimiter.#ctor*
+  nameWithType.vb: RateLimiter.New(Integer, Single)
+  fullName.vb: NuclearOption.Chat.RateLimiter.New(Integer, Single)
+  name.vb: New(Integer, Single)
+- uid: NuclearOption.Chat.RateLimiter.OnSend(System.Single)
+  commentId: M:NuclearOption.Chat.RateLimiter.OnSend(System.Single)
+  id: OnSend(System.Single)
+  parent: NuclearOption.Chat.RateLimiter
+  langs:
+  - csharp
+  - vb
+  name: OnSend(float)
+  nameWithType: RateLimiter.OnSend(float)
+  fullName: NuclearOption.Chat.RateLimiter.OnSend(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void OnSend(float now)
+    parameters:
+    - id: now
+      type: System.Single
+    content.vb: Public Sub OnSend(now As Single)
+  overload: NuclearOption.Chat.RateLimiter.OnSend*
+  nameWithType.vb: RateLimiter.OnSend(Single)
+  fullName.vb: NuclearOption.Chat.RateLimiter.OnSend(Single)
+  name.vb: OnSend(Single)
+- uid: NuclearOption.Chat.RateLimiter.ShouldLimit(System.Single)
+  commentId: M:NuclearOption.Chat.RateLimiter.ShouldLimit(System.Single)
+  id: ShouldLimit(System.Single)
+  parent: NuclearOption.Chat.RateLimiter
+  langs:
+  - csharp
+  - vb
+  name: ShouldLimit(float)
+  nameWithType: RateLimiter.ShouldLimit(float)
+  fullName: NuclearOption.Chat.RateLimiter.ShouldLimit(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool ShouldLimit(float now)
+    parameters:
+    - id: now
+      type: System.Single
+    return:
+      type: System.Boolean
+    content.vb: Public Function ShouldLimit(now As Single) As Boolean
+  overload: NuclearOption.Chat.RateLimiter.ShouldLimit*
+  nameWithType.vb: RateLimiter.ShouldLimit(Single)
+  fullName.vb: NuclearOption.Chat.RateLimiter.ShouldLimit(Single)
+  name.vb: ShouldLimit(Single)
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Chat.RateLimiter.#ctor*
+  commentId: Overload:NuclearOption.Chat.RateLimiter.#ctor
+  isExternal: true
+  href: NuclearOption.Chat.RateLimiter.html#NuclearOption_Chat_RateLimiter__ctor_System_Int32_System_Single_
+  name: RateLimiter
+  nameWithType: RateLimiter.RateLimiter
+  fullName: NuclearOption.Chat.RateLimiter.RateLimiter
+  nameWithType.vb: RateLimiter.New
+  fullName.vb: NuclearOption.Chat.RateLimiter.New
+  name.vb: New
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.Chat.RateLimiter.OnSend*
+  commentId: Overload:NuclearOption.Chat.RateLimiter.OnSend
+  isExternal: true
+  href: NuclearOption.Chat.RateLimiter.html#NuclearOption_Chat_RateLimiter_OnSend_System_Single_
+  name: OnSend
+  nameWithType: RateLimiter.OnSend
+  fullName: NuclearOption.Chat.RateLimiter.OnSend
+- uid: NuclearOption.Chat.RateLimiter.ShouldLimit*
+  commentId: Overload:NuclearOption.Chat.RateLimiter.ShouldLimit
+  isExternal: true
+  href: NuclearOption.Chat.RateLimiter.html#NuclearOption_Chat_RateLimiter_ShouldLimit_System_Single_
+  name: ShouldLimit
+  nameWithType: RateLimiter.ShouldLimit
+  fullName: NuclearOption.Chat.RateLimiter.ShouldLimit
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean

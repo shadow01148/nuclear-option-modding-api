@@ -1,0 +1,422 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.FileUtils
+  commentId: T:NuclearOption.SavedMission.FileUtils
+  id: FileUtils
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.FileUtils.CheckDirectoryExists(System.String)
+  - NuclearOption.SavedMission.FileUtils.CheckOsSafeName(System.String@)
+  - NuclearOption.SavedMission.FileUtils.DeleteDirectory(System.String)
+  - NuclearOption.SavedMission.FileUtils.DeleteFile(System.String)
+  - NuclearOption.SavedMission.FileUtils.IsCaseSensitive
+  - NuclearOption.SavedMission.FileUtils.MoveDirectory(System.String,System.String)
+  - NuclearOption.SavedMission.FileUtils.NamesEqual(System.String,System.String)
+  - NuclearOption.SavedMission.FileUtils.ReadAllTextMarker
+  - NuclearOption.SavedMission.FileUtils.ValidateSaveName(System.String,System.Int32,System.Char)
+  langs:
+  - csharp
+  - vb
+  name: FileUtils
+  nameWithType: FileUtils
+  fullName: NuclearOption.SavedMission.FileUtils
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public class FileUtils
+    content.vb: Public Class FileUtils
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.FileUtils.ReadAllTextMarker
+  commentId: F:NuclearOption.SavedMission.FileUtils.ReadAllTextMarker
+  id: ReadAllTextMarker
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: ReadAllTextMarker
+  nameWithType: FileUtils.ReadAllTextMarker
+  fullName: NuclearOption.SavedMission.FileUtils.ReadAllTextMarker
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static readonly ProfilerMarker ReadAllTextMarker
+    return:
+      type: Unity.Profiling.ProfilerMarker
+    content.vb: Public Shared ReadOnly ReadAllTextMarker As ProfilerMarker
+- uid: NuclearOption.SavedMission.FileUtils.ValidateSaveName(System.String,System.Int32,System.Char)
+  commentId: M:NuclearOption.SavedMission.FileUtils.ValidateSaveName(System.String,System.Int32,System.Char)
+  id: ValidateSaveName(System.String,System.Int32,System.Char)
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: ValidateSaveName(string, int, char)
+  nameWithType: FileUtils.ValidateSaveName(string, int, char)
+  fullName: NuclearOption.SavedMission.FileUtils.ValidateSaveName(string, int, char)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static char ValidateSaveName(string text, int charIndex, char addedChar)
+    parameters:
+    - id: text
+      type: System.String
+    - id: charIndex
+      type: System.Int32
+    - id: addedChar
+      type: System.Char
+    return:
+      type: System.Char
+    content.vb: Public Shared Function ValidateSaveName(text As String, charIndex As Integer, addedChar As Char) As Char
+  overload: NuclearOption.SavedMission.FileUtils.ValidateSaveName*
+  nameWithType.vb: FileUtils.ValidateSaveName(String, Integer, Char)
+  fullName.vb: NuclearOption.SavedMission.FileUtils.ValidateSaveName(String, Integer, Char)
+  name.vb: ValidateSaveName(String, Integer, Char)
+- uid: NuclearOption.SavedMission.FileUtils.CheckOsSafeName(System.String@)
+  commentId: M:NuclearOption.SavedMission.FileUtils.CheckOsSafeName(System.String@)
+  id: CheckOsSafeName(System.String@)
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: CheckOsSafeName(ref string)
+  nameWithType: FileUtils.CheckOsSafeName(ref string)
+  fullName: NuclearOption.SavedMission.FileUtils.CheckOsSafeName(ref string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool CheckOsSafeName(ref string saveName)
+    parameters:
+    - id: saveName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function CheckOsSafeName(saveName As String) As Boolean
+  overload: NuclearOption.SavedMission.FileUtils.CheckOsSafeName*
+  nameWithType.vb: FileUtils.CheckOsSafeName(String)
+  fullName.vb: NuclearOption.SavedMission.FileUtils.CheckOsSafeName(String)
+  name.vb: CheckOsSafeName(String)
+- uid: NuclearOption.SavedMission.FileUtils.DeleteFile(System.String)
+  commentId: M:NuclearOption.SavedMission.FileUtils.DeleteFile(System.String)
+  id: DeleteFile(System.String)
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: DeleteFile(string)
+  nameWithType: FileUtils.DeleteFile(string)
+  fullName: NuclearOption.SavedMission.FileUtils.DeleteFile(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool DeleteFile(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function DeleteFile(path As String) As Boolean
+  overload: NuclearOption.SavedMission.FileUtils.DeleteFile*
+  nameWithType.vb: FileUtils.DeleteFile(String)
+  fullName.vb: NuclearOption.SavedMission.FileUtils.DeleteFile(String)
+  name.vb: DeleteFile(String)
+- uid: NuclearOption.SavedMission.FileUtils.DeleteDirectory(System.String)
+  commentId: M:NuclearOption.SavedMission.FileUtils.DeleteDirectory(System.String)
+  id: DeleteDirectory(System.String)
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: DeleteDirectory(string)
+  nameWithType: FileUtils.DeleteDirectory(string)
+  fullName: NuclearOption.SavedMission.FileUtils.DeleteDirectory(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool DeleteDirectory(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function DeleteDirectory(path As String) As Boolean
+  overload: NuclearOption.SavedMission.FileUtils.DeleteDirectory*
+  nameWithType.vb: FileUtils.DeleteDirectory(String)
+  fullName.vb: NuclearOption.SavedMission.FileUtils.DeleteDirectory(String)
+  name.vb: DeleteDirectory(String)
+- uid: NuclearOption.SavedMission.FileUtils.MoveDirectory(System.String,System.String)
+  commentId: M:NuclearOption.SavedMission.FileUtils.MoveDirectory(System.String,System.String)
+  id: MoveDirectory(System.String,System.String)
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: MoveDirectory(string, string)
+  nameWithType: FileUtils.MoveDirectory(string, string)
+  fullName: NuclearOption.SavedMission.FileUtils.MoveDirectory(string, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void MoveDirectory(string pathOld, string pathNew)
+    parameters:
+    - id: pathOld
+      type: System.String
+    - id: pathNew
+      type: System.String
+    content.vb: Public Shared Sub MoveDirectory(pathOld As String, pathNew As String)
+  overload: NuclearOption.SavedMission.FileUtils.MoveDirectory*
+  nameWithType.vb: FileUtils.MoveDirectory(String, String)
+  fullName.vb: NuclearOption.SavedMission.FileUtils.MoveDirectory(String, String)
+  name.vb: MoveDirectory(String, String)
+- uid: NuclearOption.SavedMission.FileUtils.CheckDirectoryExists(System.String)
+  commentId: M:NuclearOption.SavedMission.FileUtils.CheckDirectoryExists(System.String)
+  id: CheckDirectoryExists(System.String)
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: CheckDirectoryExists(string)
+  nameWithType: FileUtils.CheckDirectoryExists(string)
+  fullName: NuclearOption.SavedMission.FileUtils.CheckDirectoryExists(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void CheckDirectoryExists(string path)
+    parameters:
+    - id: path
+      type: System.String
+    content.vb: Public Shared Sub CheckDirectoryExists(path As String)
+  overload: NuclearOption.SavedMission.FileUtils.CheckDirectoryExists*
+  nameWithType.vb: FileUtils.CheckDirectoryExists(String)
+  fullName.vb: NuclearOption.SavedMission.FileUtils.CheckDirectoryExists(String)
+  name.vb: CheckDirectoryExists(String)
+- uid: NuclearOption.SavedMission.FileUtils.NamesEqual(System.String,System.String)
+  commentId: M:NuclearOption.SavedMission.FileUtils.NamesEqual(System.String,System.String)
+  id: NamesEqual(System.String,System.String)
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: NamesEqual(string, string)
+  nameWithType: FileUtils.NamesEqual(string, string)
+  fullName: NuclearOption.SavedMission.FileUtils.NamesEqual(string, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool NamesEqual(string a, string b)
+    parameters:
+    - id: a
+      type: System.String
+    - id: b
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function NamesEqual(a As String, b As String) As Boolean
+  overload: NuclearOption.SavedMission.FileUtils.NamesEqual*
+  nameWithType.vb: FileUtils.NamesEqual(String, String)
+  fullName.vb: NuclearOption.SavedMission.FileUtils.NamesEqual(String, String)
+  name.vb: NamesEqual(String, String)
+- uid: NuclearOption.SavedMission.FileUtils.IsCaseSensitive
+  commentId: P:NuclearOption.SavedMission.FileUtils.IsCaseSensitive
+  id: IsCaseSensitive
+  parent: NuclearOption.SavedMission.FileUtils
+  langs:
+  - csharp
+  - vb
+  name: IsCaseSensitive
+  nameWithType: FileUtils.IsCaseSensitive
+  fullName: NuclearOption.SavedMission.FileUtils.IsCaseSensitive
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool IsCaseSensitive { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ReadOnly Property IsCaseSensitive As Boolean
+  overload: NuclearOption.SavedMission.FileUtils.IsCaseSensitive*
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Unity.Profiling.ProfilerMarker
+  commentId: T:Unity.Profiling.ProfilerMarker
+  parent: Unity.Profiling
+  isExternal: true
+  name: ProfilerMarker
+  nameWithType: ProfilerMarker
+  fullName: Unity.Profiling.ProfilerMarker
+- uid: Unity.Profiling
+  commentId: N:Unity.Profiling
+  isExternal: true
+  name: Unity.Profiling
+  nameWithType: Unity.Profiling
+  fullName: Unity.Profiling
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Profiling
+    name: Profiling
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Profiling
+    name: Profiling
+    isExternal: true
+- uid: NuclearOption.SavedMission.FileUtils.ValidateSaveName*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.ValidateSaveName
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_ValidateSaveName_System_String_System_Int32_System_Char_
+  name: ValidateSaveName
+  nameWithType: FileUtils.ValidateSaveName
+  fullName: NuclearOption.SavedMission.FileUtils.ValidateSaveName
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Char
+  commentId: T:System.Char
+  parent: System
+  isExternal: true
+  name: char
+  nameWithType: char
+  fullName: char
+  nameWithType.vb: Char
+  fullName.vb: Char
+  name.vb: Char
+- uid: NuclearOption.SavedMission.FileUtils.CheckOsSafeName*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.CheckOsSafeName
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_CheckOsSafeName_System_String__
+  name: CheckOsSafeName
+  nameWithType: FileUtils.CheckOsSafeName
+  fullName: NuclearOption.SavedMission.FileUtils.CheckOsSafeName
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SavedMission.FileUtils.DeleteFile*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.DeleteFile
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_DeleteFile_System_String_
+  name: DeleteFile
+  nameWithType: FileUtils.DeleteFile
+  fullName: NuclearOption.SavedMission.FileUtils.DeleteFile
+- uid: NuclearOption.SavedMission.FileUtils.DeleteDirectory*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.DeleteDirectory
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_DeleteDirectory_System_String_
+  name: DeleteDirectory
+  nameWithType: FileUtils.DeleteDirectory
+  fullName: NuclearOption.SavedMission.FileUtils.DeleteDirectory
+- uid: NuclearOption.SavedMission.FileUtils.MoveDirectory*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.MoveDirectory
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_MoveDirectory_System_String_System_String_
+  name: MoveDirectory
+  nameWithType: FileUtils.MoveDirectory
+  fullName: NuclearOption.SavedMission.FileUtils.MoveDirectory
+- uid: NuclearOption.SavedMission.FileUtils.CheckDirectoryExists*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.CheckDirectoryExists
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_CheckDirectoryExists_System_String_
+  name: CheckDirectoryExists
+  nameWithType: FileUtils.CheckDirectoryExists
+  fullName: NuclearOption.SavedMission.FileUtils.CheckDirectoryExists
+- uid: NuclearOption.SavedMission.FileUtils.NamesEqual*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.NamesEqual
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_NamesEqual_System_String_System_String_
+  name: NamesEqual
+  nameWithType: FileUtils.NamesEqual
+  fullName: NuclearOption.SavedMission.FileUtils.NamesEqual
+- uid: NuclearOption.SavedMission.FileUtils.IsCaseSensitive*
+  commentId: Overload:NuclearOption.SavedMission.FileUtils.IsCaseSensitive
+  isExternal: true
+  href: NuclearOption.SavedMission.FileUtils.html#NuclearOption_SavedMission_FileUtils_IsCaseSensitive
+  name: IsCaseSensitive
+  nameWithType: FileUtils.IsCaseSensitive
+  fullName: NuclearOption.SavedMission.FileUtils.IsCaseSensitive

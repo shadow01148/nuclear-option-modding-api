@@ -1,0 +1,605 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.Lobbies.LobbyList
+  commentId: T:NuclearOption.Networking.Lobbies.LobbyList
+  id: LobbyList
+  parent: NuclearOption.Networking.Lobbies
+  children:
+  - NuclearOption.Networking.Lobbies.LobbyList.#ctor
+  - NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies
+  - NuclearOption.Networking.Lobbies.LobbyList.IconTooltipHover
+  - NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup(NuclearOption.Networking.Lobbies.LobbyInstance)
+  - NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerHover
+  - NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerLimit
+  langs:
+  - csharp
+  - vb
+  name: LobbyList
+  nameWithType: LobbyList
+  fullName: NuclearOption.Networking.Lobbies.LobbyList
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: 'public class LobbyList : MonoBehaviour'
+    content.vb: Public Class LobbyList Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerLimit
+  commentId: F:NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerLimit
+  id: TooManyPlayerLimit
+  parent: NuclearOption.Networking.Lobbies.LobbyList
+  langs:
+  - csharp
+  - vb
+  name: TooManyPlayerLimit
+  nameWithType: LobbyList.TooManyPlayerLimit
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerLimit
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: >-
+      [Header("Too many players")]
+
+      [SerializeField]
+
+      public int TooManyPlayerLimit
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Header("Too many players")>
+
+      <SerializeField>
+
+      Public TooManyPlayerLimit As Integer
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Too many players
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerHover
+  commentId: F:NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerHover
+  id: TooManyPlayerHover
+  parent: NuclearOption.Networking.Lobbies.LobbyList
+  langs:
+  - csharp
+  - vb
+  name: TooManyPlayerHover
+  nameWithType: LobbyList.TooManyPlayerHover
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.TooManyPlayerHover
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: >-
+      [SerializeField]
+
+      public HoverText TooManyPlayerHover
+    return:
+      type: NuclearOption.MissionEditorScripts.Buttons.HoverText
+    content.vb: >-
+      <SerializeField>
+
+      Public TooManyPlayerHover As HoverText
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.Networking.Lobbies.LobbyList.IconTooltipHover
+  commentId: F:NuclearOption.Networking.Lobbies.LobbyList.IconTooltipHover
+  id: IconTooltipHover
+  parent: NuclearOption.Networking.Lobbies.LobbyList
+  langs:
+  - csharp
+  - vb
+  name: IconTooltipHover
+  nameWithType: LobbyList.IconTooltipHover
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.IconTooltipHover
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: >-
+      [SerializeField]
+
+      public HoverText IconTooltipHover
+    return:
+      type: NuclearOption.MissionEditorScripts.Buttons.HoverText
+    content.vb: >-
+      <SerializeField>
+
+      Public IconTooltipHover As HoverText
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup(NuclearOption.Networking.Lobbies.LobbyInstance)
+  commentId: M:NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup(NuclearOption.Networking.Lobbies.LobbyInstance)
+  id: ShowLobbyPopup(NuclearOption.Networking.Lobbies.LobbyInstance)
+  parent: NuclearOption.Networking.Lobbies.LobbyList
+  langs:
+  - csharp
+  - vb
+  name: ShowLobbyPopup(LobbyInstance)
+  nameWithType: LobbyList.ShowLobbyPopup(LobbyInstance)
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup(NuclearOption.Networking.Lobbies.LobbyInstance)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void ShowLobbyPopup(LobbyInstance lobby)
+    parameters:
+    - id: lobby
+      type: NuclearOption.Networking.Lobbies.LobbyInstance
+    content.vb: Public Sub ShowLobbyPopup(lobby As LobbyInstance)
+  overload: NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup*
+- uid: NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies
+  commentId: M:NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies
+  id: GetListOfLobbies
+  parent: NuclearOption.Networking.Lobbies.LobbyList
+  langs:
+  - csharp
+  - vb
+  name: GetListOfLobbies()
+  nameWithType: LobbyList.GetListOfLobbies()
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void GetListOfLobbies()
+    content.vb: Public Sub GetListOfLobbies()
+  overload: NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies*
+- uid: NuclearOption.Networking.Lobbies.LobbyList.#ctor
+  commentId: M:NuclearOption.Networking.Lobbies.LobbyList.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Networking.Lobbies.LobbyList
+  langs:
+  - csharp
+  - vb
+  name: LobbyList()
+  nameWithType: LobbyList.LobbyList()
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.LobbyList()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public LobbyList()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Networking.Lobbies.LobbyList.#ctor*
+  nameWithType.vb: LobbyList.New()
+  fullName.vb: NuclearOption.Networking.Lobbies.LobbyList.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.Networking.Lobbies
+  commentId: N:NuclearOption.Networking.Lobbies
+  isExternal: true
+  name: NuclearOption.Networking.Lobbies
+  nameWithType: NuclearOption.Networking.Lobbies
+  fullName: NuclearOption.Networking.Lobbies
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies
+    name: Lobbies
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies
+    name: Lobbies
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.MissionEditorScripts.Buttons.HoverText
+  commentId: T:NuclearOption.MissionEditorScripts.Buttons.HoverText
+  parent: NuclearOption.MissionEditorScripts.Buttons
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.Buttons.HoverText.html
+  name: HoverText
+  nameWithType: HoverText
+  fullName: NuclearOption.MissionEditorScripts.Buttons.HoverText
+- uid: NuclearOption.MissionEditorScripts.Buttons
+  commentId: N:NuclearOption.MissionEditorScripts.Buttons
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts.Buttons
+  nameWithType: NuclearOption.MissionEditorScripts.Buttons
+  fullName: NuclearOption.MissionEditorScripts.Buttons
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.Buttons
+    name: Buttons
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts.Buttons
+    name: Buttons
+    isExternal: true
+- uid: NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup*
+  commentId: Overload:NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.LobbyList.html#NuclearOption_Networking_Lobbies_LobbyList_ShowLobbyPopup_NuclearOption_Networking_Lobbies_LobbyInstance_
+  name: ShowLobbyPopup
+  nameWithType: LobbyList.ShowLobbyPopup
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.ShowLobbyPopup
+- uid: NuclearOption.Networking.Lobbies.LobbyInstance
+  commentId: T:NuclearOption.Networking.Lobbies.LobbyInstance
+  parent: NuclearOption.Networking.Lobbies
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.LobbyInstance.html
+  name: LobbyInstance
+  nameWithType: LobbyInstance
+  fullName: NuclearOption.Networking.Lobbies.LobbyInstance
+- uid: NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies*
+  commentId: Overload:NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.LobbyList.html#NuclearOption_Networking_Lobbies_LobbyList_GetListOfLobbies
+  name: GetListOfLobbies
+  nameWithType: LobbyList.GetListOfLobbies
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.GetListOfLobbies
+- uid: NuclearOption.Networking.Lobbies.LobbyList.#ctor*
+  commentId: Overload:NuclearOption.Networking.Lobbies.LobbyList.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.LobbyList.html#NuclearOption_Networking_Lobbies_LobbyList__ctor
+  name: LobbyList
+  nameWithType: LobbyList.LobbyList
+  fullName: NuclearOption.Networking.Lobbies.LobbyList.LobbyList
+  nameWithType.vb: LobbyList.New
+  fullName.vb: NuclearOption.Networking.Lobbies.LobbyList.New
+  name.vb: New

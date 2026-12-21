@@ -1,0 +1,447 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  commentId: T:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  id: NetworkTransformBase.NetworkSnapshot
+  parent: NuclearOption.NetworkTransforms
+  children:
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.#ctor(System.Nullable{CompressedInputs},GlobalPosition,UnityEngine.Quaternion,UnityEngine.Vector3)
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ClientInputs
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.extraExtrapolation
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.globalPos
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.rotation
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.timestamp
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid(System.Boolean)
+  - NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.velocity
+  langs:
+  - csharp
+  - vb
+  name: NetworkTransformBase.NetworkSnapshot
+  nameWithType: NetworkTransformBase.NetworkSnapshot
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: >-
+      [NetworkMessage]
+
+      public struct NetworkTransformBase.NetworkSnapshot
+    content.vb: >-
+      <NetworkMessage>
+
+      Public Structure NetworkTransformBase.NetworkSnapshot
+  attributes:
+  - type: Mirage.NetworkMessageAttribute
+    ctor: Mirage.NetworkMessageAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ClientInputs
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ClientInputs
+  id: ClientInputs
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: ClientInputs
+  nameWithType: NetworkTransformBase.NetworkSnapshot.ClientInputs
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ClientInputs
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public CompressedInputs? ClientInputs
+    return:
+      type: System.Nullable{CompressedInputs}
+    content.vb: Public ClientInputs As CompressedInputs?
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.timestamp
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.timestamp
+  id: timestamp
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: timestamp
+  nameWithType: NetworkTransformBase.NetworkSnapshot.timestamp
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.timestamp
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public double? timestamp
+    return:
+      type: System.Nullable{System.Double}
+    content.vb: Public timestamp As Double?
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.extraExtrapolation
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.extraExtrapolation
+  id: extraExtrapolation
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: extraExtrapolation
+  nameWithType: NetworkTransformBase.NetworkSnapshot.extraExtrapolation
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.extraExtrapolation
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public float? extraExtrapolation
+    return:
+      type: System.Nullable{System.Single}
+    content.vb: Public extraExtrapolation As Single?
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.globalPos
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.globalPos
+  id: globalPos
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: globalPos
+  nameWithType: NetworkTransformBase.NetworkSnapshot.globalPos
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.globalPos
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public GlobalPosition globalPos
+    return:
+      type: GlobalPosition
+    content.vb: Public globalPos As GlobalPosition
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.velocity
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.velocity
+  id: velocity
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: velocity
+  nameWithType: NetworkTransformBase.NetworkSnapshot.velocity
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.velocity
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public Vector3Compressed velocity
+    return:
+      type: Vector3Compressed
+    content.vb: Public velocity As Vector3Compressed
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.rotation
+  commentId: F:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.rotation
+  id: rotation
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: rotation
+  nameWithType: NetworkTransformBase.NetworkSnapshot.rotation
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.rotation
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: >-
+      [QuaternionPack(12)]
+
+      public Quaternion rotation
+    return:
+      type: UnityEngine.Quaternion
+    content.vb: >-
+      <QuaternionPack(12)>
+
+      Public rotation As Quaternion
+  attributes:
+  - type: Mirage.Serialization.QuaternionPackAttribute
+    ctor: Mirage.Serialization.QuaternionPackAttribute.#ctor(System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 12
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.#ctor(System.Nullable{CompressedInputs},GlobalPosition,UnityEngine.Quaternion,UnityEngine.Vector3)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.#ctor(System.Nullable{CompressedInputs},GlobalPosition,UnityEngine.Quaternion,UnityEngine.Vector3)
+  id: '#ctor(System.Nullable{CompressedInputs},GlobalPosition,UnityEngine.Quaternion,UnityEngine.Vector3)'
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: NetworkSnapshot(CompressedInputs?, GlobalPosition, Quaternion, Vector3)
+  nameWithType: NetworkTransformBase.NetworkSnapshot.NetworkSnapshot(CompressedInputs?, GlobalPosition, Quaternion, Vector3)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.NetworkSnapshot(CompressedInputs?, GlobalPosition, UnityEngine.Quaternion, UnityEngine.Vector3)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public NetworkSnapshot(CompressedInputs? clientInputs, GlobalPosition globalPos, Quaternion rotation, Vector3 velocity)
+    parameters:
+    - id: clientInputs
+      type: System.Nullable{CompressedInputs}
+    - id: globalPos
+      type: GlobalPosition
+    - id: rotation
+      type: UnityEngine.Quaternion
+    - id: velocity
+      type: UnityEngine.Vector3
+    content.vb: Public Sub New(clientInputs As CompressedInputs?, globalPos As GlobalPosition, rotation As Quaternion, velocity As Vector3)
+  overload: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.#ctor*
+  nameWithType.vb: NetworkTransformBase.NetworkSnapshot.New(CompressedInputs?, GlobalPosition, Quaternion, Vector3)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.New(CompressedInputs?, GlobalPosition, UnityEngine.Quaternion, UnityEngine.Vector3)
+  name.vb: New(CompressedInputs?, GlobalPosition, Quaternion, Vector3)
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal
+  id: ToLocal
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: ToLocal()
+  nameWithType: NetworkTransformBase.NetworkSnapshot.ToLocal()
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public NetworkTransformBase.LocalSnapshot ToLocal()
+    return:
+      type: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+    content.vb: Public Function ToLocal() As NetworkTransformBase.LocalSnapshot
+  overload: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal*
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid(System.Boolean)
+  commentId: M:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid(System.Boolean)
+  id: Valid(System.Boolean)
+  parent: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot
+  langs:
+  - csharp
+  - vb
+  name: Valid(bool)
+  nameWithType: NetworkTransformBase.NetworkSnapshot.Valid(bool)
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NetworkTransforms
+  syntax:
+    content: public bool Valid(bool logErrors)
+    parameters:
+    - id: logErrors
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Function Valid(logErrors As Boolean) As Boolean
+  overload: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid*
+  nameWithType.vb: NetworkTransformBase.NetworkSnapshot.Valid(Boolean)
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid(Boolean)
+  name.vb: Valid(Boolean)
+references:
+- uid: NuclearOption.NetworkTransforms
+  commentId: N:NuclearOption.NetworkTransforms
+  isExternal: true
+  name: NuclearOption.NetworkTransforms
+  nameWithType: NuclearOption.NetworkTransforms
+  fullName: NuclearOption.NetworkTransforms
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NetworkTransforms
+    name: NetworkTransforms
+    isExternal: true
+- uid: System.Nullable{CompressedInputs}
+  commentId: T:System.Nullable{CompressedInputs}
+  parent: System
+  definition: System.Nullable`1
+  name: CompressedInputs?
+  nameWithType: CompressedInputs?
+  fullName: CompressedInputs?
+  spec.csharp:
+  - uid: CompressedInputs
+    name: CompressedInputs
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: CompressedInputs
+    name: CompressedInputs
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Nullable{System.Double}
+  commentId: T:System.Nullable{System.Double}
+  parent: System
+  definition: System.Nullable`1
+  name: double?
+  nameWithType: double?
+  fullName: double?
+  nameWithType.vb: Double?
+  fullName.vb: Double?
+  name.vb: Double?
+  spec.csharp:
+  - uid: System.Double
+    name: double
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: System.Double
+    name: Double
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable{System.Single}
+  commentId: T:System.Nullable{System.Single}
+  parent: System
+  definition: System.Nullable`1
+  name: float?
+  nameWithType: float?
+  fullName: float?
+  nameWithType.vb: Single?
+  fullName.vb: Single?
+  name.vb: Single?
+  spec.csharp:
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: '?'
+- uid: GlobalPosition
+  commentId: T:GlobalPosition
+  isExternal: true
+  name: GlobalPosition
+  nameWithType: GlobalPosition
+  fullName: GlobalPosition
+- uid: Vector3Compressed
+  commentId: T:Vector3Compressed
+  isExternal: true
+  name: Vector3Compressed
+  nameWithType: Vector3Compressed
+  fullName: Vector3Compressed
+- uid: UnityEngine.Quaternion
+  commentId: T:UnityEngine.Quaternion
+  parent: UnityEngine
+  isExternal: true
+  name: Quaternion
+  nameWithType: Quaternion
+  fullName: UnityEngine.Quaternion
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.#ctor*
+  commentId: Overload:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.#ctor
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.html#NuclearOption_NetworkTransforms_NetworkTransformBase_NetworkSnapshot__ctor_System_Nullable_CompressedInputs__GlobalPosition_UnityEngine_Quaternion_UnityEngine_Vector3_
+  name: NetworkSnapshot
+  nameWithType: NetworkTransformBase.NetworkSnapshot.NetworkSnapshot
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.NetworkSnapshot
+  nameWithType.vb: NetworkTransformBase.NetworkSnapshot.New
+  fullName.vb: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.New
+  name.vb: New
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal*
+  commentId: Overload:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.html#NuclearOption_NetworkTransforms_NetworkTransformBase_NetworkSnapshot_ToLocal
+  name: ToLocal
+  nameWithType: NetworkTransformBase.NetworkSnapshot.ToLocal
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.ToLocal
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+  commentId: T:NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+  parent: NuclearOption.NetworkTransforms
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  name: NetworkTransformBase.LocalSnapshot
+  nameWithType: NetworkTransformBase.LocalSnapshot
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+  spec.csharp:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+    name: LocalSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot.html
+  spec.vb:
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase
+    name: NetworkTransformBase
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.html
+  - name: .
+  - uid: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot
+    name: LocalSnapshot
+    isExternal: true
+    href: NuclearOption.NetworkTransforms.NetworkTransformBase.LocalSnapshot.html
+- uid: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid*
+  commentId: Overload:NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid
+  isExternal: true
+  href: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.html#NuclearOption_NetworkTransforms_NetworkTransformBase_NetworkSnapshot_Valid_System_Boolean_
+  name: Valid
+  nameWithType: NetworkTransformBase.NetworkSnapshot.Valid
+  fullName: NuclearOption.NetworkTransforms.NetworkTransformBase.NetworkSnapshot.Valid
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean

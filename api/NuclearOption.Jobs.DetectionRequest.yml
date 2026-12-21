@@ -1,0 +1,238 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.DetectionRequest
+  commentId: T:NuclearOption.Jobs.DetectionRequest
+  id: DetectionRequest
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.DetectionRequest.#ctor(TargetDetector,Unit,IRadarReturn,System.Single,System.Single)
+  - NuclearOption.Jobs.DetectionRequest.Detector
+  - NuclearOption.Jobs.DetectionRequest.GetRaycastCommand
+  - NuclearOption.Jobs.DetectionRequest.ProcessResult(UnityEngine.RaycastHit)
+  - NuclearOption.Jobs.DetectionRequest.target
+  langs:
+  - csharp
+  - vb
+  name: DetectionRequest
+  nameWithType: DetectionRequest
+  fullName: NuclearOption.Jobs.DetectionRequest
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly struct DetectionRequest
+    content.vb: Public Structure DetectionRequest
+- uid: NuclearOption.Jobs.DetectionRequest.Detector
+  commentId: F:NuclearOption.Jobs.DetectionRequest.Detector
+  id: Detector
+  parent: NuclearOption.Jobs.DetectionRequest
+  langs:
+  - csharp
+  - vb
+  name: Detector
+  nameWithType: DetectionRequest.Detector
+  fullName: NuclearOption.Jobs.DetectionRequest.Detector
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly TargetDetector Detector
+    return:
+      type: TargetDetector
+    content.vb: Public ReadOnly Detector As TargetDetector
+- uid: NuclearOption.Jobs.DetectionRequest.target
+  commentId: F:NuclearOption.Jobs.DetectionRequest.target
+  id: target
+  parent: NuclearOption.Jobs.DetectionRequest
+  langs:
+  - csharp
+  - vb
+  name: target
+  nameWithType: DetectionRequest.target
+  fullName: NuclearOption.Jobs.DetectionRequest.target
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public readonly Unit target
+    return:
+      type: Unit
+    content.vb: Public ReadOnly target As Unit
+- uid: NuclearOption.Jobs.DetectionRequest.#ctor(TargetDetector,Unit,IRadarReturn,System.Single,System.Single)
+  commentId: M:NuclearOption.Jobs.DetectionRequest.#ctor(TargetDetector,Unit,IRadarReturn,System.Single,System.Single)
+  id: '#ctor(TargetDetector,Unit,IRadarReturn,System.Single,System.Single)'
+  parent: NuclearOption.Jobs.DetectionRequest
+  langs:
+  - csharp
+  - vb
+  name: DetectionRequest(TargetDetector, Unit, IRadarReturn, float, float)
+  nameWithType: DetectionRequest.DetectionRequest(TargetDetector, Unit, IRadarReturn, float, float)
+  fullName: NuclearOption.Jobs.DetectionRequest.DetectionRequest(TargetDetector, Unit, IRadarReturn, float, float)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public DetectionRequest(TargetDetector detector, Unit target, IRadarReturn radarReturn, float dist, float clutterFactor)
+    parameters:
+    - id: detector
+      type: TargetDetector
+    - id: target
+      type: Unit
+    - id: radarReturn
+      type: IRadarReturn
+    - id: dist
+      type: System.Single
+    - id: clutterFactor
+      type: System.Single
+    content.vb: Public Sub New(detector As TargetDetector, target As Unit, radarReturn As IRadarReturn, dist As Single, clutterFactor As Single)
+  overload: NuclearOption.Jobs.DetectionRequest.#ctor*
+  nameWithType.vb: DetectionRequest.New(TargetDetector, Unit, IRadarReturn, Single, Single)
+  fullName.vb: NuclearOption.Jobs.DetectionRequest.New(TargetDetector, Unit, IRadarReturn, Single, Single)
+  name.vb: New(TargetDetector, Unit, IRadarReturn, Single, Single)
+- uid: NuclearOption.Jobs.DetectionRequest.GetRaycastCommand
+  commentId: M:NuclearOption.Jobs.DetectionRequest.GetRaycastCommand
+  id: GetRaycastCommand
+  parent: NuclearOption.Jobs.DetectionRequest
+  langs:
+  - csharp
+  - vb
+  name: GetRaycastCommand()
+  nameWithType: DetectionRequest.GetRaycastCommand()
+  fullName: NuclearOption.Jobs.DetectionRequest.GetRaycastCommand()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public RaycastCommand GetRaycastCommand()
+    return:
+      type: UnityEngine.RaycastCommand
+    content.vb: Public Function GetRaycastCommand() As RaycastCommand
+  overload: NuclearOption.Jobs.DetectionRequest.GetRaycastCommand*
+- uid: NuclearOption.Jobs.DetectionRequest.ProcessResult(UnityEngine.RaycastHit)
+  commentId: M:NuclearOption.Jobs.DetectionRequest.ProcessResult(UnityEngine.RaycastHit)
+  id: ProcessResult(UnityEngine.RaycastHit)
+  parent: NuclearOption.Jobs.DetectionRequest
+  langs:
+  - csharp
+  - vb
+  name: ProcessResult(RaycastHit)
+  nameWithType: DetectionRequest.ProcessResult(RaycastHit)
+  fullName: NuclearOption.Jobs.DetectionRequest.ProcessResult(UnityEngine.RaycastHit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void ProcessResult(RaycastHit hit)
+    parameters:
+    - id: hit
+      type: UnityEngine.RaycastHit
+    content.vb: Public Sub ProcessResult(hit As RaycastHit)
+  overload: NuclearOption.Jobs.DetectionRequest.ProcessResult*
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: TargetDetector
+  commentId: T:TargetDetector
+  isExternal: true
+  name: TargetDetector
+  nameWithType: TargetDetector
+  fullName: TargetDetector
+- uid: Unit
+  commentId: T:Unit
+  isExternal: true
+  name: Unit
+  nameWithType: Unit
+  fullName: Unit
+- uid: NuclearOption.Jobs.DetectionRequest.#ctor*
+  commentId: Overload:NuclearOption.Jobs.DetectionRequest.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.DetectionRequest.html#NuclearOption_Jobs_DetectionRequest__ctor_TargetDetector_Unit_IRadarReturn_System_Single_System_Single_
+  name: DetectionRequest
+  nameWithType: DetectionRequest.DetectionRequest
+  fullName: NuclearOption.Jobs.DetectionRequest.DetectionRequest
+  nameWithType.vb: DetectionRequest.New
+  fullName.vb: NuclearOption.Jobs.DetectionRequest.New
+  name.vb: New
+- uid: IRadarReturn
+  commentId: T:IRadarReturn
+  isExternal: true
+  name: IRadarReturn
+  nameWithType: IRadarReturn
+  fullName: IRadarReturn
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Jobs.DetectionRequest.GetRaycastCommand*
+  commentId: Overload:NuclearOption.Jobs.DetectionRequest.GetRaycastCommand
+  isExternal: true
+  href: NuclearOption.Jobs.DetectionRequest.html#NuclearOption_Jobs_DetectionRequest_GetRaycastCommand
+  name: GetRaycastCommand
+  nameWithType: DetectionRequest.GetRaycastCommand
+  fullName: NuclearOption.Jobs.DetectionRequest.GetRaycastCommand
+- uid: UnityEngine.RaycastCommand
+  commentId: T:UnityEngine.RaycastCommand
+  parent: UnityEngine
+  isExternal: true
+  name: RaycastCommand
+  nameWithType: RaycastCommand
+  fullName: UnityEngine.RaycastCommand
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.Jobs.DetectionRequest.ProcessResult*
+  commentId: Overload:NuclearOption.Jobs.DetectionRequest.ProcessResult
+  isExternal: true
+  href: NuclearOption.Jobs.DetectionRequest.html#NuclearOption_Jobs_DetectionRequest_ProcessResult_UnityEngine_RaycastHit_
+  name: ProcessResult
+  nameWithType: DetectionRequest.ProcessResult
+  fullName: NuclearOption.Jobs.DetectionRequest.ProcessResult
+- uid: UnityEngine.RaycastHit
+  commentId: T:UnityEngine.RaycastHit
+  parent: UnityEngine
+  isExternal: true
+  name: RaycastHit
+  nameWithType: RaycastHit
+  fullName: UnityEngine.RaycastHit

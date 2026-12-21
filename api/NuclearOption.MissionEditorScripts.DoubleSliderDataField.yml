@@ -1,0 +1,767 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField
+  commentId: T:NuclearOption.MissionEditorScripts.DoubleSliderDataField
+  id: DoubleSliderDataField
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.DoubleSliderDataField.#ctor
+  - NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup
+  - NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable(System.Boolean)
+  - NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup(System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Action{System.Int32,System.Int32})
+  langs:
+  - csharp
+  - vb
+  name: DoubleSliderDataField
+  nameWithType: DoubleSliderDataField
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class DoubleSliderDataField : DataField'
+    content.vb: Public Class DoubleSliderDataField Inherits DataField
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - NuclearOption.MissionEditorScripts.DataField
+  inheritedMembers:
+  - NuclearOption.MissionEditorScripts.DataField.label
+  - NuclearOption.MissionEditorScripts.DataField.LabelLayout
+  - NuclearOption.MissionEditorScripts.DataField.FieldLayout
+  - NuclearOption.MissionEditorScripts.DataField.HideLabel
+  - NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+  - NuclearOption.MissionEditorScripts.DataField.LabelColor
+  - NuclearOption.MissionEditorScripts.DataField.Interactable
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable(System.Boolean)
+  id: SetFieldInteractable(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.DoubleSliderDataField
+  langs:
+  - csharp
+  - vb
+  name: SetFieldInteractable(bool)
+  nameWithType: DoubleSliderDataField.SetFieldInteractable(bool)
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override void SetFieldInteractable(bool value)
+    parameters:
+    - id: value
+      type: System.Boolean
+    content.vb: Protected Overrides Sub SetFieldInteractable(value As Boolean)
+  overridden: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+  overload: NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable*
+  nameWithType.vb: DoubleSliderDataField.SetFieldInteractable(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable(Boolean)
+  name.vb: SetFieldInteractable(Boolean)
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup
+  commentId: M:NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup
+  id: AwakeSetup
+  parent: NuclearOption.MissionEditorScripts.DoubleSliderDataField
+  langs:
+  - csharp
+  - vb
+  name: AwakeSetup()
+  nameWithType: DoubleSliderDataField.AwakeSetup()
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override void AwakeSetup()
+    content.vb: Protected Overrides Sub AwakeSetup()
+  overridden: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+  overload: NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup*
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup(System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Action{System.Int32,System.Int32})
+  commentId: M:NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup(System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Action{System.Int32,System.Int32})
+  id: Setup(System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Action{System.Int32,System.Int32})
+  parent: NuclearOption.MissionEditorScripts.DoubleSliderDataField
+  langs:
+  - csharp
+  - vb
+  name: Setup(string, int, int, int, int, Action<int, int>)
+  nameWithType: DoubleSliderDataField.Setup(string, int, int, int, int, Action<int, int>)
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup(string, int, int, int, int, System.Action<int, int>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Setup(string labelText, int minLimit, int maxLimit, int selectedMin, int selectedMax, Action<int, int> onValueChanged)
+    parameters:
+    - id: labelText
+      type: System.String
+    - id: minLimit
+      type: System.Int32
+    - id: maxLimit
+      type: System.Int32
+    - id: selectedMin
+      type: System.Int32
+    - id: selectedMax
+      type: System.Int32
+    - id: onValueChanged
+      type: System.Action{System.Int32,System.Int32}
+    content.vb: Public Sub Setup(labelText As String, minLimit As Integer, maxLimit As Integer, selectedMin As Integer, selectedMax As Integer, onValueChanged As Action(Of Integer, Integer))
+  overload: NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup*
+  nameWithType.vb: DoubleSliderDataField.Setup(String, Integer, Integer, Integer, Integer, Action(Of Integer, Integer))
+  fullName.vb: NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup(String, Integer, Integer, Integer, Integer, System.Action(Of Integer, Integer))
+  name.vb: Setup(String, Integer, Integer, Integer, Integer, Action(Of Integer, Integer))
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.DoubleSliderDataField.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.DoubleSliderDataField
+  langs:
+  - csharp
+  - vb
+  name: DoubleSliderDataField()
+  nameWithType: DoubleSliderDataField.DoubleSliderDataField()
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.DoubleSliderDataField()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public DoubleSliderDataField()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.DoubleSliderDataField.#ctor*
+  nameWithType.vb: DoubleSliderDataField.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.DoubleSliderDataField.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: NuclearOption.MissionEditorScripts.DataField
+  commentId: T:NuclearOption.MissionEditorScripts.DataField
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html
+  name: DataField
+  nameWithType: DataField
+  fullName: NuclearOption.MissionEditorScripts.DataField
+- uid: NuclearOption.MissionEditorScripts.DataField.label
+  commentId: F:NuclearOption.MissionEditorScripts.DataField.label
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_label
+  name: label
+  nameWithType: DataField.label
+  fullName: NuclearOption.MissionEditorScripts.DataField.label
+- uid: NuclearOption.MissionEditorScripts.DataField.LabelLayout
+  commentId: F:NuclearOption.MissionEditorScripts.DataField.LabelLayout
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_LabelLayout
+  name: LabelLayout
+  nameWithType: DataField.LabelLayout
+  fullName: NuclearOption.MissionEditorScripts.DataField.LabelLayout
+- uid: NuclearOption.MissionEditorScripts.DataField.FieldLayout
+  commentId: F:NuclearOption.MissionEditorScripts.DataField.FieldLayout
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_FieldLayout
+  name: FieldLayout
+  nameWithType: DataField.FieldLayout
+  fullName: NuclearOption.MissionEditorScripts.DataField.FieldLayout
+- uid: NuclearOption.MissionEditorScripts.DataField.HideLabel
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.HideLabel
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_HideLabel
+  name: HideLabel()
+  nameWithType: DataField.HideLabel()
+  fullName: NuclearOption.MissionEditorScripts.DataField.HideLabel()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.HideLabel
+    name: HideLabel
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_HideLabel
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.HideLabel
+    name: HideLabel
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_HideLabel
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetTooltip_NuclearOption_MissionEditorScripts_DataDrawer_System_String_
+  name: SetTooltip(DataDrawer, string)
+  nameWithType: DataField.SetTooltip(DataDrawer, string)
+  fullName: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer, string)
+  nameWithType.vb: DataField.SetTooltip(DataDrawer, String)
+  fullName.vb: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer, String)
+  name.vb: SetTooltip(DataDrawer, String)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+    name: SetTooltip
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetTooltip_NuclearOption_MissionEditorScripts_DataDrawer_System_String_
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.DataDrawer
+    name: DataDrawer
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataDrawer.html
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+    name: SetTooltip
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetTooltip_NuclearOption_MissionEditorScripts_DataDrawer_System_String_
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.DataDrawer
+    name: DataDrawer
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataDrawer.html
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DataField.LabelColor
+  commentId: P:NuclearOption.MissionEditorScripts.DataField.LabelColor
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_LabelColor
+  name: LabelColor
+  nameWithType: DataField.LabelColor
+  fullName: NuclearOption.MissionEditorScripts.DataField.LabelColor
+- uid: NuclearOption.MissionEditorScripts.DataField.Interactable
+  commentId: P:NuclearOption.MissionEditorScripts.DataField.Interactable
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_Interactable
+  name: Interactable
+  nameWithType: DataField.Interactable
+  fullName: NuclearOption.MissionEditorScripts.DataField.Interactable
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetFieldInteractable_System_Boolean_
+  name: SetFieldInteractable(bool)
+  nameWithType: DataField.SetFieldInteractable(bool)
+  fullName: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(bool)
+  nameWithType.vb: DataField.SetFieldInteractable(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(Boolean)
+  name.vb: SetFieldInteractable(Boolean)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+    name: SetFieldInteractable
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetFieldInteractable_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+    name: SetFieldInteractable
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetFieldInteractable_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable*
+  commentId: Overload:NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DoubleSliderDataField.html#NuclearOption_MissionEditorScripts_DoubleSliderDataField_SetFieldInteractable_System_Boolean_
+  name: SetFieldInteractable
+  nameWithType: DoubleSliderDataField.SetFieldInteractable
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.SetFieldInteractable
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_AwakeSetup
+  name: AwakeSetup()
+  nameWithType: DataField.AwakeSetup()
+  fullName: NuclearOption.MissionEditorScripts.DataField.AwakeSetup()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+    name: AwakeSetup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_AwakeSetup
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+    name: AwakeSetup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_AwakeSetup
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DoubleSliderDataField.html#NuclearOption_MissionEditorScripts_DoubleSliderDataField_AwakeSetup
+  name: AwakeSetup
+  nameWithType: DoubleSliderDataField.AwakeSetup
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.AwakeSetup
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DoubleSliderDataField.html#NuclearOption_MissionEditorScripts_DoubleSliderDataField_Setup_System_String_System_Int32_System_Int32_System_Int32_System_Int32_System_Action_System_Int32_System_Int32__
+  name: Setup
+  nameWithType: DoubleSliderDataField.Setup
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.Setup
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Action{System.Int32,System.Int32}
+  commentId: T:System.Action{System.Int32,System.Int32}
+  parent: System
+  definition: System.Action`2
+  name: Action<int, int>
+  nameWithType: Action<int, int>
+  fullName: System.Action<int, int>
+  nameWithType.vb: Action(Of Integer, Integer)
+  fullName.vb: System.Action(Of Integer, Integer)
+  name.vb: Action(Of Integer, Integer)
+  spec.csharp:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: System.Action`2
+  commentId: T:System.Action`2
+  isExternal: true
+  name: Action<T1, T2>
+  nameWithType: Action<T1, T2>
+  fullName: System.Action<T1, T2>
+  nameWithType.vb: Action(Of T1, T2)
+  fullName.vb: System.Action(Of T1, T2)
+  name.vb: Action(Of T1, T2)
+  spec.csharp:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+  - name: <
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DoubleSliderDataField.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.DoubleSliderDataField.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DoubleSliderDataField.html#NuclearOption_MissionEditorScripts_DoubleSliderDataField__ctor
+  name: DoubleSliderDataField
+  nameWithType: DoubleSliderDataField.DoubleSliderDataField
+  fullName: NuclearOption.MissionEditorScripts.DoubleSliderDataField.DoubleSliderDataField
+  nameWithType.vb: DoubleSliderDataField.New
+  fullName.vb: NuclearOption.MissionEditorScripts.DoubleSliderDataField.New
+  name.vb: New

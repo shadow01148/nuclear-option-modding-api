@@ -1,0 +1,1018 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.MissionSaveLoad
+  commentId: T:NuclearOption.SavedMission.MissionSaveLoad
+  id: MissionSaveLoad
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.MissionSaveLoad.AfterSave
+  - NuclearOption.SavedMission.MissionSaveLoad.ClearCache
+  - NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders
+  - NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo(NuclearOption.SavedMission.MissionKey)
+  - NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey(NuclearOption.SavedMission.Mission)
+  - NuclearOption.SavedMission.MissionSaveLoad.LoadDefault
+  - NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.Mission@,System.String@)
+  - NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.MissionQuickLoad@,System.String@)
+  - NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission,System.Boolean)
+  - NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission,System.String@,System.Boolean)
+  - NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  - NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission,System.String,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  - NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion(NuclearOption.SavedMission.Mission,System.String,System.Boolean)
+  - NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.MissionKey)
+  - NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave(NuclearOption.SavedMission.MissionKey)
+  - NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime(System.String)
+  - NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath(NuclearOption.SavedMission.MissionKey,System.String@)
+  - NuclearOption.SavedMission.MissionSaveLoad.TryLoad(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.Mission@,System.String@)
+  - NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout(NuclearOption.SavedMission.Mission)
+  - NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion(NuclearOption.SavedMission.MissionFileInfo@,System.Int32@)
+  - NuclearOption.SavedMission.MissionSaveLoad.TryReadJson(NuclearOption.SavedMission.MissionKey,System.String,NuclearOption.SavedMission.Mission@,System.String@)
+  - NuclearOption.SavedMission.MissionSaveLoad.UNTITLED_NAME
+  - NuclearOption.SavedMission.MissionSaveLoad.ValidateName(System.String@,System.Boolean)
+  langs:
+  - csharp
+  - vb
+  name: MissionSaveLoad
+  nameWithType: MissionSaveLoad
+  fullName: NuclearOption.SavedMission.MissionSaveLoad
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static class MissionSaveLoad
+    content.vb: Public Module MissionSaveLoad
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.MissionSaveLoad.AfterSave
+  commentId: F:NuclearOption.SavedMission.MissionSaveLoad.AfterSave
+  id: AfterSave
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: AfterSave
+  nameWithType: MissionSaveLoad.AfterSave
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.AfterSave
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static readonly SafeEvent<MissionKey> AfterSave
+    return:
+      type: NuclearOption.SafeEvent{NuclearOption.SavedMission.MissionKey}
+    content.vb: Public Shared ReadOnly AfterSave As SafeEvent(Of MissionKey)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.UNTITLED_NAME
+  commentId: F:NuclearOption.SavedMission.MissionSaveLoad.UNTITLED_NAME
+  id: UNTITLED_NAME
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: UNTITLED_NAME
+  nameWithType: MissionSaveLoad.UNTITLED_NAME
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.UNTITLED_NAME
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public const string UNTITLED_NAME = "Untitled Mission"
+    return:
+      type: System.String
+    content.vb: Public Const UNTITLED_NAME As String = "Untitled Mission"
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave(NuclearOption.SavedMission.MissionKey)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave(NuclearOption.SavedMission.MissionKey)
+  id: TriggerAfterSave(NuclearOption.SavedMission.MissionKey)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: TriggerAfterSave(MissionKey)
+  nameWithType: MissionSaveLoad.TriggerAfterSave(MissionKey)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave(NuclearOption.SavedMission.MissionKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void TriggerAfterSave(MissionKey key)
+    parameters:
+    - id: key
+      type: NuclearOption.SavedMission.MissionKey
+    content.vb: Public Shared Sub TriggerAfterSave(key As MissionKey)
+  overload: NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.ClearCache
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.ClearCache
+  id: ClearCache
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: ClearCache()
+  nameWithType: MissionSaveLoad.ClearCache()
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.ClearCache()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void ClearCache()
+    content.vb: Public Shared Sub ClearCache()
+  overload: NuclearOption.SavedMission.MissionSaveLoad.ClearCache*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.ValidateName(System.String@,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.ValidateName(System.String@,System.Boolean)
+  id: ValidateName(System.String@,System.Boolean)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: ValidateName(ref string, bool)
+  nameWithType: MissionSaveLoad.ValidateName(ref string, bool)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.ValidateName(ref string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool ValidateName(ref string saveName, bool allowEmpty)
+    parameters:
+    - id: saveName
+      type: System.String
+    - id: allowEmpty
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function ValidateName(saveName As String, allowEmpty As Boolean) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.ValidateName*
+  nameWithType.vb: MissionSaveLoad.ValidateName(String, Boolean)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.ValidateName(String, Boolean)
+  name.vb: ValidateName(String, Boolean)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey(NuclearOption.SavedMission.Mission)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey(NuclearOption.SavedMission.Mission)
+  id: GetOrCreateUserSaveKey(NuclearOption.SavedMission.Mission)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: GetOrCreateUserSaveKey(Mission)
+  nameWithType: MissionSaveLoad.GetOrCreateUserSaveKey(Mission)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey(NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static MissionKey GetOrCreateUserSaveKey(Mission mission)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    return:
+      type: NuclearOption.SavedMission.MissionKey
+    content.vb: Public Shared Function GetOrCreateUserSaveKey(mission As Mission) As MissionKey
+  overload: NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission,System.Boolean)
+  id: SaveMission(NuclearOption.SavedMission.Mission,System.Boolean)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: SaveMission(Mission, bool)
+  nameWithType: MissionSaveLoad.SaveMission(Mission, bool)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void SaveMission(Mission mission, bool callBeforeSave = true)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: callBeforeSave
+      type: System.Boolean
+    content.vb: Public Shared Sub SaveMission(mission As Mission, callBeforeSave As Boolean = True)
+  overload: NuclearOption.SavedMission.MissionSaveLoad.SaveMission*
+  nameWithType.vb: MissionSaveLoad.SaveMission(Mission, Boolean)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission, Boolean)
+  name.vb: SaveMission(Mission, Boolean)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission,System.String@,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission,System.String@,System.Boolean)
+  id: SaveMission(NuclearOption.SavedMission.Mission,System.String@,System.Boolean)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: SaveMission(Mission, ref string, bool)
+  nameWithType: MissionSaveLoad.SaveMission(Mission, ref string, bool)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission, ref string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void SaveMission(Mission mission, ref string saveName, bool callBeforeSave = true)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: saveName
+      type: System.String
+    - id: callBeforeSave
+      type: System.Boolean
+    content.vb: Public Shared Sub SaveMission(mission As Mission, saveName As String, callBeforeSave As Boolean = True)
+  overload: NuclearOption.SavedMission.MissionSaveLoad.SaveMission*
+  nameWithType.vb: MissionSaveLoad.SaveMission(Mission, String, Boolean)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.SaveMission(NuclearOption.SavedMission.Mission, String, Boolean)
+  name.vb: SaveMission(Mission, String, Boolean)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion(NuclearOption.SavedMission.Mission,System.String,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion(NuclearOption.SavedMission.Mission,System.String,System.Boolean)
+  id: SaveMissionVersion(NuclearOption.SavedMission.Mission,System.String,System.Boolean)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: SaveMissionVersion(Mission, string, bool)
+  nameWithType: MissionSaveLoad.SaveMissionVersion(Mission, string, bool)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion(NuclearOption.SavedMission.Mission, string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void SaveMissionVersion(Mission mission, string versionName, bool callBeforeSave = true)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: versionName
+      type: System.String
+    - id: callBeforeSave
+      type: System.Boolean
+    content.vb: Public Shared Sub SaveMissionVersion(mission As Mission, versionName As String, callBeforeSave As Boolean = True)
+  overload: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion*
+  nameWithType.vb: MissionSaveLoad.SaveMissionVersion(Mission, String, Boolean)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion(NuclearOption.SavedMission.Mission, String, Boolean)
+  name.vb: SaveMissionVersion(Mission, String, Boolean)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  id: SaveMissionTemp(NuclearOption.SavedMission.Mission,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: SaveMissionTemp(Mission, bool, out Mission, out string)
+  nameWithType: MissionSaveLoad.SaveMissionTemp(Mission, bool, out Mission, out string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission, bool, out NuclearOption.SavedMission.Mission, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool SaveMissionTemp(Mission mission, bool runBeforeSave, out Mission missionCopy, out string loadErrors)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: runBeforeSave
+      type: System.Boolean
+    - id: missionCopy
+      type: NuclearOption.SavedMission.Mission
+    - id: loadErrors
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function SaveMissionTemp(mission As Mission, runBeforeSave As Boolean, missionCopy As Mission, loadErrors As String) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp*
+  nameWithType.vb: MissionSaveLoad.SaveMissionTemp(Mission, Boolean, Mission, String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission, Boolean, NuclearOption.SavedMission.Mission, String)
+  name.vb: SaveMissionTemp(Mission, Boolean, Mission, String)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission,System.String,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission,System.String,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  id: SaveMissionTemp(NuclearOption.SavedMission.Mission,System.String,System.Boolean,NuclearOption.SavedMission.Mission@,System.String@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: SaveMissionTemp(Mission, string, bool, out Mission, out string)
+  nameWithType: MissionSaveLoad.SaveMissionTemp(Mission, string, bool, out Mission, out string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission, string, bool, out NuclearOption.SavedMission.Mission, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool SaveMissionTemp(Mission mission, string overrideName, bool runBeforeSave, out Mission missionCopy, out string loadErrors)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: overrideName
+      type: System.String
+    - id: runBeforeSave
+      type: System.Boolean
+    - id: missionCopy
+      type: NuclearOption.SavedMission.Mission
+    - id: loadErrors
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function SaveMissionTemp(mission As Mission, overrideName As String, runBeforeSave As Boolean, missionCopy As Mission, loadErrors As String) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp*
+  nameWithType.vb: MissionSaveLoad.SaveMissionTemp(Mission, String, Boolean, Mission, String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp(NuclearOption.SavedMission.Mission, String, Boolean, NuclearOption.SavedMission.Mission, String)
+  name.vb: SaveMissionTemp(Mission, String, Boolean, Mission, String)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.Mission@,System.String@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.Mission@,System.String@)
+  id: LoadMissionTemp(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.Mission@,System.String@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: LoadMissionTemp(Mission, out Mission, out string)
+  nameWithType: MissionSaveLoad.LoadMissionTemp(Mission, out Mission, out string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp(NuclearOption.SavedMission.Mission, out NuclearOption.SavedMission.Mission, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool LoadMissionTemp(Mission mission, out Mission missionCopy, out string loadErrors)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: missionCopy
+      type: NuclearOption.SavedMission.Mission
+    - id: loadErrors
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function LoadMissionTemp(mission As Mission, missionCopy As Mission, loadErrors As String) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp*
+  nameWithType.vb: MissionSaveLoad.LoadMissionTemp(Mission, Mission, String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.Mission, String)
+  name.vb: LoadMissionTemp(Mission, Mission, String)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryLoad(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.Mission@,System.String@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.TryLoad(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.Mission@,System.String@)
+  id: TryLoad(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.Mission@,System.String@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: TryLoad(MissionKey, out Mission, out string)
+  nameWithType: MissionSaveLoad.TryLoad(MissionKey, out Mission, out string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryLoad(NuclearOption.SavedMission.MissionKey, out NuclearOption.SavedMission.Mission, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool TryLoad(MissionKey item, out Mission mission, out string error)
+    parameters:
+    - id: item
+      type: NuclearOption.SavedMission.MissionKey
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryLoad(item As MissionKey, mission As Mission, [error] As String) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.TryLoad*
+  nameWithType.vb: MissionSaveLoad.TryLoad(MissionKey, Mission, String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.TryLoad(NuclearOption.SavedMission.MissionKey, NuclearOption.SavedMission.Mission, String)
+  name.vb: TryLoad(MissionKey, Mission, String)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.LoadDefault
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.LoadDefault
+  id: LoadDefault
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: LoadDefault()
+  nameWithType: MissionSaveLoad.LoadDefault()
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.LoadDefault()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static Mission LoadDefault()
+    return:
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Shared Function LoadDefault() As Mission
+  overload: NuclearOption.SavedMission.MissionSaveLoad.LoadDefault*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryReadJson(NuclearOption.SavedMission.MissionKey,System.String,NuclearOption.SavedMission.Mission@,System.String@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.TryReadJson(NuclearOption.SavedMission.MissionKey,System.String,NuclearOption.SavedMission.Mission@,System.String@)
+  id: TryReadJson(NuclearOption.SavedMission.MissionKey,System.String,NuclearOption.SavedMission.Mission@,System.String@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: TryReadJson(MissionKey, string, out Mission, out string)
+  nameWithType: MissionSaveLoad.TryReadJson(MissionKey, string, out Mission, out string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryReadJson(NuclearOption.SavedMission.MissionKey, string, out NuclearOption.SavedMission.Mission, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool TryReadJson(MissionKey key, string json, out Mission mission, out string error)
+    parameters:
+    - id: key
+      type: NuclearOption.SavedMission.MissionKey
+    - id: json
+      type: System.String
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryReadJson(key As MissionKey, json As String, mission As Mission, [error] As String) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.TryReadJson*
+  nameWithType.vb: MissionSaveLoad.TryReadJson(MissionKey, String, Mission, String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.TryReadJson(NuclearOption.SavedMission.MissionKey, String, NuclearOption.SavedMission.Mission, String)
+  name.vb: TryReadJson(MissionKey, String, Mission, String)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.MissionQuickLoad@,System.String@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.MissionQuickLoad@,System.String@)
+  id: QuickLoadOne(NuclearOption.SavedMission.MissionKey,NuclearOption.SavedMission.MissionQuickLoad@,System.String@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: QuickLoadOne(MissionKey, out MissionQuickLoad, out string)
+  nameWithType: MissionSaveLoad.QuickLoadOne(MissionKey, out MissionQuickLoad, out string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne(NuclearOption.SavedMission.MissionKey, out NuclearOption.SavedMission.MissionQuickLoad, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool QuickLoadOne(MissionKey key, out MissionQuickLoad mission, out string error)
+    parameters:
+    - id: key
+      type: NuclearOption.SavedMission.MissionKey
+    - id: mission
+      type: NuclearOption.SavedMission.MissionQuickLoad
+    - id: error
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function QuickLoadOne(key As MissionKey, mission As MissionQuickLoad, [error] As String) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne*
+  nameWithType.vb: MissionSaveLoad.QuickLoadOne(MissionKey, MissionQuickLoad, String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne(NuclearOption.SavedMission.MissionKey, NuclearOption.SavedMission.MissionQuickLoad, String)
+  name.vb: QuickLoadOne(MissionKey, MissionQuickLoad, String)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion(NuclearOption.SavedMission.MissionFileInfo@,System.Int32@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion(NuclearOption.SavedMission.MissionFileInfo@,System.Int32@)
+  id: TryQuickLoadVersion(NuclearOption.SavedMission.MissionFileInfo@,System.Int32@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: TryQuickLoadVersion(ref MissionFileInfo, out int)
+  nameWithType: MissionSaveLoad.TryQuickLoadVersion(ref MissionFileInfo, out int)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion(ref NuclearOption.SavedMission.MissionFileInfo, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool TryQuickLoadVersion(ref MissionFileInfo info, out int version)
+    parameters:
+    - id: info
+      type: NuclearOption.SavedMission.MissionFileInfo
+    - id: version
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryQuickLoadVersion(info As MissionFileInfo, version As Integer) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion*
+  nameWithType.vb: MissionSaveLoad.TryQuickLoadVersion(MissionFileInfo, Integer)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion(NuclearOption.SavedMission.MissionFileInfo, Integer)
+  name.vb: TryQuickLoadVersion(MissionFileInfo, Integer)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime(System.String)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime(System.String)
+  id: TryGetLastEditTime(System.String)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: TryGetLastEditTime(string)
+  nameWithType: MissionSaveLoad.TryGetLastEditTime(string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static DateTime? TryGetLastEditTime(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: System.Nullable{System.DateTime}
+    content.vb: Public Shared Function TryGetLastEditTime(path As String) As Date?
+  overload: NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime*
+  nameWithType.vb: MissionSaveLoad.TryGetLastEditTime(String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime(String)
+  name.vb: TryGetLastEditTime(String)
+- uid: NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders
+  id: ConvertMissionToFolders
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: ConvertMissionToFolders()
+  nameWithType: MissionSaveLoad.ConvertMissionToFolders()
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static UniTask ConvertMissionToFolders()
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function ConvertMissionToFolders() As UniTask
+  overload: NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo(NuclearOption.SavedMission.MissionKey)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo(NuclearOption.SavedMission.MissionKey)
+  id: GetFileInfo(NuclearOption.SavedMission.MissionKey)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: GetFileInfo(MissionKey)
+  nameWithType: MissionSaveLoad.GetFileInfo(MissionKey)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo(NuclearOption.SavedMission.MissionKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static MissionFileInfo GetFileInfo(MissionKey key)
+    parameters:
+    - id: key
+      type: NuclearOption.SavedMission.MissionKey
+    return:
+      type: NuclearOption.SavedMission.MissionFileInfo
+    content.vb: Public Shared Function GetFileInfo(key As MissionKey) As MissionFileInfo
+  overload: NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout(NuclearOption.SavedMission.Mission)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout(NuclearOption.SavedMission.Mission)
+  id: TryLoadObjectiveGraphLayout(NuclearOption.SavedMission.Mission)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: TryLoadObjectiveGraphLayout(Mission)
+  nameWithType: MissionSaveLoad.TryLoadObjectiveGraphLayout(Mission)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout(NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void TryLoadObjectiveGraphLayout(Mission missionToLoad)
+    parameters:
+    - id: missionToLoad
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Shared Sub TryLoadObjectiveGraphLayout(missionToLoad As Mission)
+  overload: NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.MissionKey)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.MissionKey)
+  id: SaveObjectiveGraphLayout(NuclearOption.SavedMission.Mission,NuclearOption.SavedMission.MissionKey)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: SaveObjectiveGraphLayout(Mission, MissionKey)
+  nameWithType: MissionSaveLoad.SaveObjectiveGraphLayout(Mission, MissionKey)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout(NuclearOption.SavedMission.Mission, NuclearOption.SavedMission.MissionKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static void SaveObjectiveGraphLayout(Mission mission, MissionKey key)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: key
+      type: NuclearOption.SavedMission.MissionKey
+    content.vb: Public Shared Sub SaveObjectiveGraphLayout(mission As Mission, key As MissionKey)
+  overload: NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout*
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath(NuclearOption.SavedMission.MissionKey,System.String@)
+  commentId: M:NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath(NuclearOption.SavedMission.MissionKey,System.String@)
+  id: TryGetObjectiveGraphLayoutPath(NuclearOption.SavedMission.MissionKey,System.String@)
+  parent: NuclearOption.SavedMission.MissionSaveLoad
+  langs:
+  - csharp
+  - vb
+  name: TryGetObjectiveGraphLayoutPath(MissionKey, out string)
+  nameWithType: MissionSaveLoad.TryGetObjectiveGraphLayoutPath(MissionKey, out string)
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath(NuclearOption.SavedMission.MissionKey, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static bool TryGetObjectiveGraphLayoutPath(MissionKey key, out string path)
+    parameters:
+    - id: key
+      type: NuclearOption.SavedMission.MissionKey
+    - id: path
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryGetObjectiveGraphLayoutPath(key As MissionKey, path As String) As Boolean
+  overload: NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath*
+  nameWithType.vb: MissionSaveLoad.TryGetObjectiveGraphLayoutPath(MissionKey, String)
+  fullName.vb: NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath(NuclearOption.SavedMission.MissionKey, String)
+  name.vb: TryGetObjectiveGraphLayoutPath(MissionKey, String)
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SafeEvent{NuclearOption.SavedMission.MissionKey}
+  commentId: T:NuclearOption.SafeEvent{NuclearOption.SavedMission.MissionKey}
+  parent: NuclearOption
+  definition: NuclearOption.SafeEvent`1
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<MissionKey>
+  nameWithType: SafeEvent<MissionKey>
+  fullName: NuclearOption.SafeEvent<NuclearOption.SavedMission.MissionKey>
+  nameWithType.vb: SafeEvent(Of MissionKey)
+  fullName.vb: NuclearOption.SafeEvent(Of NuclearOption.SavedMission.MissionKey)
+  name.vb: SafeEvent(Of MissionKey)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - uid: NuclearOption.SavedMission.MissionKey
+    name: MissionKey
+    isExternal: true
+    href: NuclearOption.SavedMission.MissionKey.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.MissionKey
+    name: MissionKey
+    isExternal: true
+    href: NuclearOption.SavedMission.MissionKey.html
+  - name: )
+- uid: NuclearOption.SafeEvent`1
+  commentId: T:NuclearOption.SafeEvent`1
+  isExternal: true
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<T>
+  nameWithType: SafeEvent<T>
+  fullName: NuclearOption.SafeEvent<T>
+  nameWithType.vb: SafeEvent(Of T)
+  fullName.vb: NuclearOption.SafeEvent(Of T)
+  name.vb: SafeEvent(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_TriggerAfterSave_NuclearOption_SavedMission_MissionKey_
+  name: TriggerAfterSave
+  nameWithType: MissionSaveLoad.TriggerAfterSave
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TriggerAfterSave
+- uid: NuclearOption.SavedMission.MissionKey
+  commentId: T:NuclearOption.SavedMission.MissionKey
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionKey.html
+  name: MissionKey
+  nameWithType: MissionKey
+  fullName: NuclearOption.SavedMission.MissionKey
+- uid: NuclearOption.SavedMission.MissionSaveLoad.ClearCache*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.ClearCache
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_ClearCache
+  name: ClearCache
+  nameWithType: MissionSaveLoad.ClearCache
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.ClearCache
+- uid: NuclearOption.SavedMission.MissionSaveLoad.ValidateName*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.ValidateName
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_ValidateName_System_String__System_Boolean_
+  name: ValidateName
+  nameWithType: MissionSaveLoad.ValidateName
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.ValidateName
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_GetOrCreateUserSaveKey_NuclearOption_SavedMission_Mission_
+  name: GetOrCreateUserSaveKey
+  nameWithType: MissionSaveLoad.GetOrCreateUserSaveKey
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.GetOrCreateUserSaveKey
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMission*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.SaveMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_SaveMission_NuclearOption_SavedMission_Mission_System_Boolean_
+  name: SaveMission
+  nameWithType: MissionSaveLoad.SaveMission
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMission
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_SaveMissionVersion_NuclearOption_SavedMission_Mission_System_String_System_Boolean_
+  name: SaveMissionVersion
+  nameWithType: MissionSaveLoad.SaveMissionVersion
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionVersion
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_SaveMissionTemp_NuclearOption_SavedMission_Mission_System_Boolean_NuclearOption_SavedMission_Mission__System_String__
+  name: SaveMissionTemp
+  nameWithType: MissionSaveLoad.SaveMissionTemp
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveMissionTemp
+- uid: NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_LoadMissionTemp_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_Mission__System_String__
+  name: LoadMissionTemp
+  nameWithType: MissionSaveLoad.LoadMissionTemp
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.LoadMissionTemp
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryLoad*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.TryLoad
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_TryLoad_NuclearOption_SavedMission_MissionKey_NuclearOption_SavedMission_Mission__System_String__
+  name: TryLoad
+  nameWithType: MissionSaveLoad.TryLoad
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryLoad
+- uid: NuclearOption.SavedMission.MissionSaveLoad.LoadDefault*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.LoadDefault
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_LoadDefault
+  name: LoadDefault
+  nameWithType: MissionSaveLoad.LoadDefault
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.LoadDefault
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryReadJson*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.TryReadJson
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_TryReadJson_NuclearOption_SavedMission_MissionKey_System_String_NuclearOption_SavedMission_Mission__System_String__
+  name: TryReadJson
+  nameWithType: MissionSaveLoad.TryReadJson
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryReadJson
+- uid: NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_QuickLoadOne_NuclearOption_SavedMission_MissionKey_NuclearOption_SavedMission_MissionQuickLoad__System_String__
+  name: QuickLoadOne
+  nameWithType: MissionSaveLoad.QuickLoadOne
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.QuickLoadOne
+- uid: NuclearOption.SavedMission.MissionQuickLoad
+  commentId: T:NuclearOption.SavedMission.MissionQuickLoad
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionQuickLoad.html
+  name: MissionQuickLoad
+  nameWithType: MissionQuickLoad
+  fullName: NuclearOption.SavedMission.MissionQuickLoad
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_TryQuickLoadVersion_NuclearOption_SavedMission_MissionFileInfo__System_Int32__
+  name: TryQuickLoadVersion
+  nameWithType: MissionSaveLoad.TryQuickLoadVersion
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryQuickLoadVersion
+- uid: NuclearOption.SavedMission.MissionFileInfo
+  commentId: T:NuclearOption.SavedMission.MissionFileInfo
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionFileInfo.html
+  name: MissionFileInfo
+  nameWithType: MissionFileInfo
+  fullName: NuclearOption.SavedMission.MissionFileInfo
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_TryGetLastEditTime_System_String_
+  name: TryGetLastEditTime
+  nameWithType: MissionSaveLoad.TryGetLastEditTime
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryGetLastEditTime
+- uid: System.Nullable{System.DateTime}
+  commentId: T:System.Nullable{System.DateTime}
+  parent: System
+  definition: System.Nullable`1
+  name: DateTime?
+  nameWithType: DateTime?
+  fullName: System.DateTime?
+  nameWithType.vb: Date?
+  fullName.vb: Date?
+  name.vb: Date?
+  spec.csharp:
+  - uid: System.DateTime
+    name: DateTime
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: System.DateTime
+    name: Date
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_ConvertMissionToFolders
+  name: ConvertMissionToFolders
+  nameWithType: MissionSaveLoad.ConvertMissionToFolders
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.ConvertMissionToFolders
+- uid: Cysharp.Threading.Tasks.UniTask
+  commentId: T:Cysharp.Threading.Tasks.UniTask
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTask
+  nameWithType: UniTask
+  fullName: Cysharp.Threading.Tasks.UniTask
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_GetFileInfo_NuclearOption_SavedMission_MissionKey_
+  name: GetFileInfo
+  nameWithType: MissionSaveLoad.GetFileInfo
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.GetFileInfo
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_TryLoadObjectiveGraphLayout_NuclearOption_SavedMission_Mission_
+  name: TryLoadObjectiveGraphLayout
+  nameWithType: MissionSaveLoad.TryLoadObjectiveGraphLayout
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryLoadObjectiveGraphLayout
+- uid: NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_SaveObjectiveGraphLayout_NuclearOption_SavedMission_Mission_NuclearOption_SavedMission_MissionKey_
+  name: SaveObjectiveGraphLayout
+  nameWithType: MissionSaveLoad.SaveObjectiveGraphLayout
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.SaveObjectiveGraphLayout
+- uid: NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath*
+  commentId: Overload:NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionSaveLoad.html#NuclearOption_SavedMission_MissionSaveLoad_TryGetObjectiveGraphLayoutPath_NuclearOption_SavedMission_MissionKey_System_String__
+  name: TryGetObjectiveGraphLayoutPath
+  nameWithType: MissionSaveLoad.TryGetObjectiveGraphLayoutPath
+  fullName: NuclearOption.SavedMission.MissionSaveLoad.TryGetObjectiveGraphLayoutPath

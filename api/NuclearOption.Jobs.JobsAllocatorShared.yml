@@ -1,0 +1,698 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.JobsAllocatorShared
+  commentId: T:NuclearOption.Jobs.JobsAllocatorShared
+  id: JobsAllocatorShared
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems
+  - NuclearOption.Jobs.JobsAllocatorShared.Allocators
+  - NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool
+  - NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc``1(NuclearOption.Jobs.PtrArray{``0})
+  - NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  - NuclearOption.Jobs.JobsAllocatorShared.RecordFree``1(NuclearOption.Jobs.PtrArray{``0})
+  - NuclearOption.Jobs.JobsAllocatorShared.RecordFree``1(NuclearOption.Jobs.PtrList{``0})
+  - NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  - NuclearOption.Jobs.JobsAllocatorShared.SortAll
+  - NuclearOption.Jobs.JobsAllocatorShared.SortQueue(System.Collections.Generic.Queue{System.IntPtr})
+  - NuclearOption.Jobs.JobsAllocatorShared.TotalBytes
+  - NuclearOption.Jobs.JobsAllocatorShared.TotalItems
+  langs:
+  - csharp
+  - vb
+  name: JobsAllocatorShared
+  nameWithType: JobsAllocatorShared
+  fullName: NuclearOption.Jobs.JobsAllocatorShared
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static class JobsAllocatorShared
+    content.vb: Public Module JobsAllocatorShared
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Jobs.JobsAllocatorShared.Allocators
+  commentId: F:NuclearOption.Jobs.JobsAllocatorShared.Allocators
+  id: Allocators
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: Allocators
+  nameWithType: JobsAllocatorShared.Allocators
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.Allocators
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static List<JobsAllocator> Allocators
+    return:
+      type: System.Collections.Generic.List{NuclearOption.Jobs.JobsAllocator}
+    content.vb: Public Shared Allocators As List(Of JobsAllocator)
+- uid: NuclearOption.Jobs.JobsAllocatorShared.TotalBytes
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.TotalBytes
+  id: TotalBytes
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: TotalBytes()
+  nameWithType: JobsAllocatorShared.TotalBytes()
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.TotalBytes()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static long TotalBytes()
+    return:
+      type: System.Int64
+    content.vb: Public Shared Function TotalBytes() As Long
+  overload: NuclearOption.Jobs.JobsAllocatorShared.TotalBytes*
+- uid: NuclearOption.Jobs.JobsAllocatorShared.TotalItems
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.TotalItems
+  id: TotalItems
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: TotalItems()
+  nameWithType: JobsAllocatorShared.TotalItems()
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.TotalItems()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static int TotalItems()
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function TotalItems() As Integer
+  overload: NuclearOption.Jobs.JobsAllocatorShared.TotalItems*
+- uid: NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems
+  id: AllocatedItems
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: AllocatedItems()
+  nameWithType: JobsAllocatorShared.AllocatedItems()
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static int AllocatedItems()
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function AllocatedItems() As Integer
+  overload: NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems*
+- uid: NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool
+  id: ItemsInPool
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: ItemsInPool()
+  nameWithType: JobsAllocatorShared.ItemsInPool()
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static int ItemsInPool()
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function ItemsInPool() As Integer
+  overload: NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool*
+- uid: NuclearOption.Jobs.JobsAllocatorShared.SortAll
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.SortAll
+  id: SortAll
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: SortAll()
+  nameWithType: JobsAllocatorShared.SortAll()
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.SortAll()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void SortAll()
+    content.vb: Public Shared Sub SortAll()
+  overload: NuclearOption.Jobs.JobsAllocatorShared.SortAll*
+- uid: NuclearOption.Jobs.JobsAllocatorShared.SortQueue(System.Collections.Generic.Queue{System.IntPtr})
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.SortQueue(System.Collections.Generic.Queue{System.IntPtr})
+  id: SortQueue(System.Collections.Generic.Queue{System.IntPtr})
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: SortQueue(Queue<IntPtr>)
+  nameWithType: JobsAllocatorShared.SortQueue(Queue<IntPtr>)
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.SortQueue(System.Collections.Generic.Queue<System.IntPtr>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public static void SortQueue(Queue<IntPtr> queue)
+    parameters:
+    - id: queue
+      type: System.Collections.Generic.Queue{System.IntPtr}
+    content.vb: Public Shared Sub SortQueue(queue As Queue(Of IntPtr))
+  overload: NuclearOption.Jobs.JobsAllocatorShared.SortQueue*
+  nameWithType.vb: JobsAllocatorShared.SortQueue(Queue(Of IntPtr))
+  fullName.vb: NuclearOption.Jobs.JobsAllocatorShared.SortQueue(System.Collections.Generic.Queue(Of System.IntPtr))
+  name.vb: SortQueue(Queue(Of IntPtr))
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc``1(NuclearOption.Jobs.PtrArray{``0})
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc``1(NuclearOption.Jobs.PtrArray{``0})
+  id: RecordAlloc``1(NuclearOption.Jobs.PtrArray{``0})
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: RecordAlloc<T>(PtrArray<T>)
+  nameWithType: JobsAllocatorShared.RecordAlloc<T>(PtrArray<T>)
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc<T>(NuclearOption.Jobs.PtrArray<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public static void RecordAlloc<T>(PtrArray<T> array) where T : unmanaged'
+    parameters:
+    - id: array
+      type: NuclearOption.Jobs.PtrArray{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub RecordAlloc(Of T As Structure)(array As PtrArray(Of T))
+  overload: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc*
+  nameWithType.vb: JobsAllocatorShared.RecordAlloc(Of T)(PtrArray(Of T))
+  fullName.vb: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc(Of T)(NuclearOption.Jobs.PtrArray(Of T))
+  name.vb: RecordAlloc(Of T)(PtrArray(Of T))
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordFree``1(NuclearOption.Jobs.PtrArray{``0})
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.RecordFree``1(NuclearOption.Jobs.PtrArray{``0})
+  id: RecordFree``1(NuclearOption.Jobs.PtrArray{``0})
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: RecordFree<T>(PtrArray<T>)
+  nameWithType: JobsAllocatorShared.RecordFree<T>(PtrArray<T>)
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordFree<T>(NuclearOption.Jobs.PtrArray<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public static void RecordFree<T>(PtrArray<T> array) where T : unmanaged'
+    parameters:
+    - id: array
+      type: NuclearOption.Jobs.PtrArray{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub RecordFree(Of T As Structure)(array As PtrArray(Of T))
+  overload: NuclearOption.Jobs.JobsAllocatorShared.RecordFree*
+  nameWithType.vb: JobsAllocatorShared.RecordFree(Of T)(PtrArray(Of T))
+  fullName.vb: NuclearOption.Jobs.JobsAllocatorShared.RecordFree(Of T)(NuclearOption.Jobs.PtrArray(Of T))
+  name.vb: RecordFree(Of T)(PtrArray(Of T))
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  id: RecordAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: RecordAlloc<T>(PtrList<T>, int)
+  nameWithType: JobsAllocatorShared.RecordAlloc<T>(PtrList<T>, int)
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc<T>(NuclearOption.Jobs.PtrList<T>, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public static void RecordAlloc<T>(PtrList<T> _, int newCapacity) where T : unmanaged'
+    parameters:
+    - id: _
+      type: NuclearOption.Jobs.PtrList{{T}}
+    - id: newCapacity
+      type: System.Int32
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub RecordAlloc(Of T As Structure)(_ As PtrList(Of T), newCapacity As Integer)
+  overload: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc*
+  nameWithType.vb: JobsAllocatorShared.RecordAlloc(Of T)(PtrList(Of T), Integer)
+  fullName.vb: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc(Of T)(NuclearOption.Jobs.PtrList(Of T), Integer)
+  name.vb: RecordAlloc(Of T)(PtrList(Of T), Integer)
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  id: RecordReAlloc``1(NuclearOption.Jobs.PtrList{``0},System.Int32)
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: RecordReAlloc<T>(PtrList<T>, int)
+  nameWithType: JobsAllocatorShared.RecordReAlloc<T>(PtrList<T>, int)
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc<T>(NuclearOption.Jobs.PtrList<T>, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public static void RecordReAlloc<T>(PtrList<T> list, int newCapacity) where T : unmanaged'
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.PtrList{{T}}
+    - id: newCapacity
+      type: System.Int32
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub RecordReAlloc(Of T As Structure)(list As PtrList(Of T), newCapacity As Integer)
+  overload: NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc*
+  nameWithType.vb: JobsAllocatorShared.RecordReAlloc(Of T)(PtrList(Of T), Integer)
+  fullName.vb: NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc(Of T)(NuclearOption.Jobs.PtrList(Of T), Integer)
+  name.vb: RecordReAlloc(Of T)(PtrList(Of T), Integer)
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordFree``1(NuclearOption.Jobs.PtrList{``0})
+  commentId: M:NuclearOption.Jobs.JobsAllocatorShared.RecordFree``1(NuclearOption.Jobs.PtrList{``0})
+  id: RecordFree``1(NuclearOption.Jobs.PtrList{``0})
+  parent: NuclearOption.Jobs.JobsAllocatorShared
+  langs:
+  - csharp
+  - vb
+  name: RecordFree<T>(PtrList<T>)
+  nameWithType: JobsAllocatorShared.RecordFree<T>(PtrList<T>)
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordFree<T>(NuclearOption.Jobs.PtrList<T>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: 'public static void RecordFree<T>(PtrList<T> list) where T : unmanaged'
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.PtrList{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub RecordFree(Of T As Structure)(list As PtrList(Of T))
+  overload: NuclearOption.Jobs.JobsAllocatorShared.RecordFree*
+  nameWithType.vb: JobsAllocatorShared.RecordFree(Of T)(PtrList(Of T))
+  fullName.vb: NuclearOption.Jobs.JobsAllocatorShared.RecordFree(Of T)(NuclearOption.Jobs.PtrList(Of T))
+  name.vb: RecordFree(Of T)(PtrList(Of T))
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.List{NuclearOption.Jobs.JobsAllocator}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Jobs.JobsAllocator}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Jobs.JobsAllocator.html
+  name: List<JobsAllocator>
+  nameWithType: List<JobsAllocator>
+  fullName: System.Collections.Generic.List<NuclearOption.Jobs.JobsAllocator>
+  nameWithType.vb: List(Of JobsAllocator)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Jobs.JobsAllocator)
+  name.vb: List(Of JobsAllocator)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobsAllocator
+    name: JobsAllocator
+    isExternal: true
+    href: NuclearOption.Jobs.JobsAllocator.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobsAllocator
+    name: JobsAllocator
+    isExternal: true
+    href: NuclearOption.Jobs.JobsAllocator.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.Jobs.JobsAllocatorShared.TotalBytes*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.TotalBytes
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_TotalBytes
+  name: TotalBytes
+  nameWithType: JobsAllocatorShared.TotalBytes
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.TotalBytes
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: NuclearOption.Jobs.JobsAllocatorShared.TotalItems*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.TotalItems
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_TotalItems
+  name: TotalItems
+  nameWithType: JobsAllocatorShared.TotalItems
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.TotalItems
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_AllocatedItems
+  name: AllocatedItems
+  nameWithType: JobsAllocatorShared.AllocatedItems
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.AllocatedItems
+- uid: NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_ItemsInPool
+  name: ItemsInPool
+  nameWithType: JobsAllocatorShared.ItemsInPool
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.ItemsInPool
+- uid: NuclearOption.Jobs.JobsAllocatorShared.SortAll*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.SortAll
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_SortAll
+  name: SortAll
+  nameWithType: JobsAllocatorShared.SortAll
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.SortAll
+- uid: NuclearOption.Jobs.JobsAllocatorShared.SortQueue*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.SortQueue
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_SortQueue_System_Collections_Generic_Queue_System_IntPtr__
+  name: SortQueue
+  nameWithType: JobsAllocatorShared.SortQueue
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.SortQueue
+- uid: System.Collections.Generic.Queue{System.IntPtr}
+  commentId: T:System.Collections.Generic.Queue{System.IntPtr}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.Queue`1
+  name: Queue<IntPtr>
+  nameWithType: Queue<IntPtr>
+  fullName: System.Collections.Generic.Queue<System.IntPtr>
+  nameWithType.vb: Queue(Of IntPtr)
+  fullName.vb: System.Collections.Generic.Queue(Of System.IntPtr)
+  name.vb: Queue(Of IntPtr)
+  spec.csharp:
+  - uid: System.Collections.Generic.Queue`1
+    name: Queue
+    isExternal: true
+  - name: <
+  - uid: System.IntPtr
+    name: IntPtr
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Queue`1
+    name: Queue
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.IntPtr
+    name: IntPtr
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.Queue`1
+  commentId: T:System.Collections.Generic.Queue`1
+  isExternal: true
+  name: Queue<T>
+  nameWithType: Queue<T>
+  fullName: System.Collections.Generic.Queue<T>
+  nameWithType.vb: Queue(Of T)
+  fullName.vb: System.Collections.Generic.Queue(Of T)
+  name.vb: Queue(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.Queue`1
+    name: Queue
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Queue`1
+    name: Queue
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_RecordAlloc__1_NuclearOption_Jobs_PtrArray___0__
+  name: RecordAlloc
+  nameWithType: JobsAllocatorShared.RecordAlloc
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordAlloc
+- uid: NuclearOption.Jobs.PtrArray{{T}}
+  commentId: T:NuclearOption.Jobs.PtrArray{``0}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.PtrArray`1
+  href: NuclearOption.Jobs.PtrArray-1.html
+  name: PtrArray<T>
+  nameWithType: PtrArray<T>
+  fullName: NuclearOption.Jobs.PtrArray<T>
+  nameWithType.vb: PtrArray(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T)
+  name.vb: PtrArray(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrArray`1
+    name: PtrArray
+    isExternal: true
+    href: NuclearOption.Jobs.PtrArray-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrArray`1
+    name: PtrArray
+    isExternal: true
+    href: NuclearOption.Jobs.PtrArray-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrArray`1
+  commentId: T:NuclearOption.Jobs.PtrArray`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.PtrArray-1.html
+  name: PtrArray<T>
+  nameWithType: PtrArray<T>
+  fullName: NuclearOption.Jobs.PtrArray<T>
+  nameWithType.vb: PtrArray(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrArray(Of T)
+  name.vb: PtrArray(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrArray`1
+    name: PtrArray
+    isExternal: true
+    href: NuclearOption.Jobs.PtrArray-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrArray`1
+    name: PtrArray
+    isExternal: true
+    href: NuclearOption.Jobs.PtrArray-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordFree*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.RecordFree
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_RecordFree__1_NuclearOption_Jobs_PtrArray___0__
+  name: RecordFree
+  nameWithType: JobsAllocatorShared.RecordFree
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordFree
+- uid: NuclearOption.Jobs.PtrList{{T}}
+  commentId: T:NuclearOption.Jobs.PtrList{``0}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.PtrList`1
+  href: NuclearOption.Jobs.PtrList-1.html
+  name: PtrList<T>
+  nameWithType: PtrList<T>
+  fullName: NuclearOption.Jobs.PtrList<T>
+  nameWithType.vb: PtrList(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrList(Of T)
+  name.vb: PtrList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrList`1
+    name: PtrList
+    isExternal: true
+    href: NuclearOption.Jobs.PtrList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrList`1
+    name: PtrList
+    isExternal: true
+    href: NuclearOption.Jobs.PtrList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.PtrList`1
+  commentId: T:NuclearOption.Jobs.PtrList`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.PtrList-1.html
+  name: PtrList<T>
+  nameWithType: PtrList<T>
+  fullName: NuclearOption.Jobs.PtrList<T>
+  nameWithType.vb: PtrList(Of T)
+  fullName.vb: NuclearOption.Jobs.PtrList(Of T)
+  name.vb: PtrList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.PtrList`1
+    name: PtrList
+    isExternal: true
+    href: NuclearOption.Jobs.PtrList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.PtrList`1
+    name: PtrList
+    isExternal: true
+    href: NuclearOption.Jobs.PtrList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc*
+  commentId: Overload:NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc
+  isExternal: true
+  href: NuclearOption.Jobs.JobsAllocatorShared.html#NuclearOption_Jobs_JobsAllocatorShared_RecordReAlloc__1_NuclearOption_Jobs_PtrList___0__System_Int32_
+  name: RecordReAlloc
+  nameWithType: JobsAllocatorShared.RecordReAlloc
+  fullName: NuclearOption.Jobs.JobsAllocatorShared.RecordReAlloc

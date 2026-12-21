@@ -1,0 +1,1744 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  commentId: T:NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  id: PhysicalHUDRoot
+  parent: NuclearOption.PhysicalHUD
+  children:
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.#ctor
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.DefaultBaseCollimationDistance
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation(WeaponStation)
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation(WeaponStation)
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.onRootReady
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive(System.Boolean)
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive(System.Boolean)
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick(UnityEngine.Vector3)
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii
+  - NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties(UnityEngine.MaterialPropertyBlock)
+  langs:
+  - csharp
+  - vb
+  name: PhysicalHUDRoot
+  nameWithType: PhysicalHUDRoot
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: >-
+      [DefaultExecutionOrder(3)]
+
+      public class PhysicalHUDRoot : SceneSingleton<PhysicalHUDRoot>, IPhysicalHUDProvider
+    content.vb: >-
+      <DefaultExecutionOrder(3)>
+
+      Public Class PhysicalHUDRoot Inherits SceneSingleton(Of PhysicalHUDRoot) Implements IPhysicalHUDProvider
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}
+  implements:
+  - NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  attributes:
+  - type: UnityEngine.DefaultExecutionOrder
+    ctor: UnityEngine.DefaultExecutionOrder.#ctor(System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 3
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.DefaultBaseCollimationDistance
+  commentId: F:NuclearOption.PhysicalHUD.PhysicalHUDRoot.DefaultBaseCollimationDistance
+  id: DefaultBaseCollimationDistance
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: DefaultBaseCollimationDistance
+  nameWithType: PhysicalHUDRoot.DefaultBaseCollimationDistance
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.DefaultBaseCollimationDistance
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public const float DefaultBaseCollimationDistance = 100
+    return:
+      type: System.Single
+    content.vb: Public Const DefaultBaseCollimationDistance As Single = 100
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.onRootReady
+  commentId: F:NuclearOption.PhysicalHUD.PhysicalHUDRoot.onRootReady
+  id: onRootReady
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: onRootReady
+  nameWithType: PhysicalHUDRoot.onRootReady
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.onRootReady
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public static readonly SafeEvent<PhysicalHUDRoot> onRootReady
+    return:
+      type: NuclearOption.SafeEvent{NuclearOption.PhysicalHUD.PhysicalHUDRoot}
+    content.vb: Public Shared ReadOnly onRootReady As SafeEvent(Of PhysicalHUDRoot)
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive(System.Boolean)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive(System.Boolean)
+  id: SetOverlaysActive(System.Boolean)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: SetOverlaysActive(bool)
+  nameWithType: PhysicalHUDRoot.SetOverlaysActive(bool)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public void SetOverlaysActive(bool active)
+    parameters:
+    - id: active
+      type: System.Boolean
+    content.vb: Public Sub SetOverlaysActive(active As Boolean)
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive*
+  nameWithType.vb: PhysicalHUDRoot.SetOverlaysActive(Boolean)
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive(Boolean)
+  name.vb: SetOverlaysActive(Boolean)
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation(WeaponStation)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation(WeaponStation)
+  id: GetReticlePrefabForStation(WeaponStation)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: GetReticlePrefabForStation(WeaponStation)
+  nameWithType: PhysicalHUDRoot.GetReticlePrefabForStation(WeaponStation)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation(WeaponStation)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public GameObject GetReticlePrefabForStation(WeaponStation weaponStation)
+    parameters:
+    - id: weaponStation
+      type: WeaponStation
+    return:
+      type: UnityEngine.GameObject
+    content.vb: Public Function GetReticlePrefabForStation(weaponStation As WeaponStation) As GameObject
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation(WeaponStation)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation(WeaponStation)
+  id: GetReticleMountForStation(WeaponStation)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: GetReticleMountForStation(WeaponStation)
+  nameWithType: PhysicalHUDRoot.GetReticleMountForStation(WeaponStation)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation(WeaponStation)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public Transform GetReticleMountForStation(WeaponStation weaponStation)
+    parameters:
+    - id: weaponStation
+      type: WeaponStation
+    return:
+      type: UnityEngine.Transform
+    content.vb: Public Function GetReticleMountForStation(weaponStation As WeaponStation) As Transform
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties(UnityEngine.MaterialPropertyBlock)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties(UnityEngine.MaterialPropertyBlock)
+  id: WriteCompositeProperties(UnityEngine.MaterialPropertyBlock)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: WriteCompositeProperties(MaterialPropertyBlock)
+  nameWithType: PhysicalHUDRoot.WriteCompositeProperties(MaterialPropertyBlock)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties(UnityEngine.MaterialPropertyBlock)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public void WriteCompositeProperties(MaterialPropertyBlock mpb)
+    parameters:
+    - id: mpb
+      type: UnityEngine.MaterialPropertyBlock
+    content.vb: Public Sub WriteCompositeProperties(mpb As MaterialPropertyBlock)
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration
+  id: ApplyCameraGlowConfiguration
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: ApplyCameraGlowConfiguration()
+  nameWithType: PhysicalHUDRoot.ApplyCameraGlowConfiguration()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public void ApplyCameraGlowConfiguration()
+    content.vb: Public Sub ApplyCameraGlowConfiguration()
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake
+  id: Awake
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: PhysicalHUDRoot.Awake()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}.Awake
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive(System.Boolean)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive(System.Boolean)
+  id: SetHUDActive(System.Boolean)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: SetHUDActive(bool)
+  nameWithType: PhysicalHUDRoot.SetHUDActive(bool)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: public void SetHUDActive(bool active)
+    parameters:
+    - id: active
+      type: System.Boolean
+    content.vb: Public Sub SetHUDActive(active As Boolean)
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive*
+  implements:
+  - NuclearOption.PhysicalHUD.IPhysicalHUDProvider.SetHUDActive(System.Boolean)
+  nameWithType.vb: PhysicalHUDRoot.SetHUDActive(Boolean)
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive(Boolean)
+  name.vb: SetHUDActive(Boolean)
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick(UnityEngine.Vector3)
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick(UnityEngine.Vector3)
+  id: SetVirtualJoystick(UnityEngine.Vector3)
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: SetVirtualJoystick(Vector3)
+  nameWithType: PhysicalHUDRoot.SetVirtualJoystick(Vector3)
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick(UnityEngine.Vector3)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public void SetVirtualJoystick(Vector3 pos)
+    parameters:
+    - id: pos
+      type: UnityEngine.Vector3
+    content.vb: Public Sub SetVirtualJoystick(pos As Vector3)
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.#ctor
+  commentId: M:NuclearOption.PhysicalHUD.PhysicalHUDRoot.#ctor
+  id: '#ctor'
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: PhysicalHUDRoot()
+  nameWithType: PhysicalHUDRoot.PhysicalHUDRoot()
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.PhysicalHUDRoot()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public PhysicalHUDRoot()
+    content.vb: Public Sub New()
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.#ctor*
+  nameWithType.vb: PhysicalHUDRoot.New()
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDRoot.New()
+  name.vb: New()
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen
+  id: LoadingScreen
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: LoadingScreen
+  nameWithType: PhysicalHUDRoot.LoadingScreen
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public PhysicalLoadingScreen LoadingScreen { get; set; }
+    parameters: []
+    return:
+      type: NuclearOption.PhysicalHUD.PhysicalLoadingScreen
+    content.vb: Public Property LoadingScreen As PhysicalLoadingScreen
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter
+  id: HUDCenter
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: HUDCenter
+  nameWithType: PhysicalHUDRoot.HUDCenter
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: public Transform HUDCenter { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Transform
+    content.vb: Public ReadOnly Property HUDCenter As Transform
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter*
+  implements:
+  - NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HUDCenter
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter
+  id: HMDCenter
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: HMDCenter
+  nameWithType: PhysicalHUDRoot.HMDCenter
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  example: []
+  syntax:
+    content: public Transform HMDCenter { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Transform
+    content.vb: Public ReadOnly Property HMDCenter As Transform
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter*
+  implements:
+  - NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HMDCenter
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController
+  id: HUDCenterController
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: HUDCenterController
+  nameWithType: PhysicalHUDRoot.HUDCenterController
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public PhysicalHUDCenter HUDCenterController { get; }
+    parameters: []
+    return:
+      type: NuclearOption.PhysicalHUD.PhysicalHUDCenter
+    content.vb: Public ReadOnly Property HUDCenterController As PhysicalHUDCenter
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController
+  id: HMDCenterController
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: HMDCenterController
+  nameWithType: PhysicalHUDRoot.HMDCenterController
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public PhysicalHMDCenter HMDCenterController { get; }
+    parameters: []
+    return:
+      type: NuclearOption.PhysicalHUD.PhysicalHMDCenter
+    content.vb: Public ReadOnly Property HMDCenterController As PhysicalHMDCenter
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager
+  id: MarkerManager
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: MarkerManager
+  nameWithType: PhysicalHUDRoot.MarkerManager
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public PhysicalHUDMarkerManager MarkerManager { get; }
+    parameters: []
+    return:
+      type: NuclearOption.PhysicalHUD.PhysicalHUDMarkerManager
+    content.vb: Public ReadOnly Property MarkerManager As PhysicalHUDMarkerManager
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera
+  id: HUDOverlayCamera
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: HUDOverlayCamera
+  nameWithType: PhysicalHUDRoot.HUDOverlayCamera
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public Camera HUDOverlayCamera { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Camera
+    content.vb: Public ReadOnly Property HUDOverlayCamera As Camera
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera
+  id: MainCamera
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: MainCamera
+  nameWithType: PhysicalHUDRoot.MainCamera
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public Camera MainCamera { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Camera
+    content.vb: Public ReadOnly Property MainCamera As Camera
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance
+  id: CollimationDistance
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: CollimationDistance
+  nameWithType: PhysicalHUDRoot.CollimationDistance
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float CollimationDistance { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property CollimationDistance As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance
+  id: BaseCollimationDistance
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: BaseCollimationDistance
+  nameWithType: PhysicalHUDRoot.BaseCollimationDistance
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float BaseCollimationDistance { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property BaseCollimationDistance As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight
+  id: CollimatedHalfHeight
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: CollimatedHalfHeight
+  nameWithType: PhysicalHUDRoot.CollimatedHalfHeight
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float CollimatedHalfHeight { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property CollimatedHalfHeight As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio
+  id: CzmRatio
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: CzmRatio
+  nameWithType: PhysicalHUDRoot.CzmRatio
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float CzmRatio { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property CzmRatio As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold
+  id: DockThreshold
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: DockThreshold
+  nameWithType: PhysicalHUDRoot.DockThreshold
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float DockThreshold { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property DockThreshold As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold
+  id: UndockThreshold
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: UndockThreshold
+  nameWithType: PhysicalHUDRoot.UndockThreshold
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float UndockThreshold { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property UndockThreshold As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft
+  id: CurrentAircraft
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: CurrentAircraft
+  nameWithType: PhysicalHUDRoot.CurrentAircraft
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public Aircraft CurrentAircraft { get; }
+    parameters: []
+    return:
+      type: Aircraft
+    content.vb: Public ReadOnly Property CurrentAircraft As Aircraft
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText
+  id: CanUpdateText
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: CanUpdateText
+  nameWithType: PhysicalHUDRoot.CanUpdateText
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public static bool CanUpdateText { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ReadOnly Property CanUpdateText As Boolean
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture
+  id: HUDRenderTexture
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: HUDRenderTexture
+  nameWithType: PhysicalHUDRoot.HUDRenderTexture
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public RenderTexture HUDRenderTexture { get; }
+    parameters: []
+    return:
+      type: UnityEngine.RenderTexture
+    content.vb: Public ReadOnly Property HUDRenderTexture As RenderTexture
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial
+  id: UnifiedGlowMaterial
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: UnifiedGlowMaterial
+  nameWithType: PhysicalHUDRoot.UnifiedGlowMaterial
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public Material UnifiedGlowMaterial { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Material
+    content.vb: Public ReadOnly Property UnifiedGlowMaterial As Material
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial
+  id: BlurMaterial
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: BlurMaterial
+  nameWithType: PhysicalHUDRoot.BlurMaterial
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public Material BlurMaterial { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Material
+    content.vb: Public ReadOnly Property BlurMaterial As Material
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses
+  id: GlowPasses
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: GlowPasses
+  nameWithType: PhysicalHUDRoot.GlowPasses
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public int GlowPasses { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property GlowPasses As Integer
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius
+  id: GlowRadius
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: GlowRadius
+  nameWithType: PhysicalHUDRoot.GlowRadius
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float GlowRadius { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property GlowRadius As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread
+  id: GlowPassSpread
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: GlowPassSpread
+  nameWithType: PhysicalHUDRoot.GlowPassSpread
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float GlowPassSpread { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property GlowPassSpread As Single
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii
+  id: UseCustomPassRadii
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: UseCustomPassRadii
+  nameWithType: PhysicalHUDRoot.UseCustomPassRadii
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public bool UseCustomPassRadii { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property UseCustomPassRadii As Boolean
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii*
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii
+  commentId: P:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii
+  id: CustomPassRadii
+  parent: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+  langs:
+  - csharp
+  - vb
+  name: CustomPassRadii
+  nameWithType: PhysicalHUDRoot.CustomPassRadii
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.PhysicalHUD
+  syntax:
+    content: public float[] CustomPassRadii { get; }
+    parameters: []
+    return:
+      type: System.Single[]
+    content.vb: Public ReadOnly Property CustomPassRadii As Single()
+  overload: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii*
+references:
+- uid: NuclearOption.PhysicalHUD
+  commentId: N:NuclearOption.PhysicalHUD
+  isExternal: true
+  name: NuclearOption.PhysicalHUD
+  nameWithType: NuclearOption.PhysicalHUD
+  fullName: NuclearOption.PhysicalHUD
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.PhysicalHUD
+    name: PhysicalHUD
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.PhysicalHUD
+    name: PhysicalHUD
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}
+  commentId: T:SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}
+  definition: SceneSingleton`1
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html
+  name: SceneSingleton<PhysicalHUDRoot>
+  nameWithType: SceneSingleton<PhysicalHUDRoot>
+  fullName: SceneSingleton<NuclearOption.PhysicalHUD.PhysicalHUDRoot>
+  nameWithType.vb: SceneSingleton(Of PhysicalHUDRoot)
+  fullName.vb: SceneSingleton(Of NuclearOption.PhysicalHUD.PhysicalHUDRoot)
+  name.vb: SceneSingleton(Of PhysicalHUDRoot)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+    name: PhysicalHUDRoot
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+    name: PhysicalHUDRoot
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html
+  - name: )
+- uid: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  commentId: T:NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.html
+  name: IPhysicalHUDProvider
+  nameWithType: IPhysicalHUDProvider
+  fullName: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: SceneSingleton`1
+  commentId: T:SceneSingleton`1
+  isExternal: true
+  name: SceneSingleton<T>
+  nameWithType: SceneSingleton<T>
+  fullName: SceneSingleton<T>
+  nameWithType.vb: SceneSingleton(Of T)
+  fullName.vb: SceneSingleton(Of T)
+  name.vb: SceneSingleton(Of T)
+  spec.csharp:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: SceneSingleton`1
+    name: SceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.SafeEvent{NuclearOption.PhysicalHUD.PhysicalHUDRoot}
+  commentId: T:NuclearOption.SafeEvent{NuclearOption.PhysicalHUD.PhysicalHUDRoot}
+  parent: NuclearOption
+  definition: NuclearOption.SafeEvent`1
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<PhysicalHUDRoot>
+  nameWithType: SafeEvent<PhysicalHUDRoot>
+  fullName: NuclearOption.SafeEvent<NuclearOption.PhysicalHUD.PhysicalHUDRoot>
+  nameWithType.vb: SafeEvent(Of PhysicalHUDRoot)
+  fullName.vb: NuclearOption.SafeEvent(Of NuclearOption.PhysicalHUD.PhysicalHUDRoot)
+  name.vb: SafeEvent(Of PhysicalHUDRoot)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+    name: PhysicalHUDRoot
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot
+    name: PhysicalHUDRoot
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html
+  - name: )
+- uid: NuclearOption.SafeEvent`1
+  commentId: T:NuclearOption.SafeEvent`1
+  isExternal: true
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<T>
+  nameWithType: SafeEvent<T>
+  fullName: NuclearOption.SafeEvent<T>
+  nameWithType.vb: SafeEvent(Of T)
+  fullName.vb: NuclearOption.SafeEvent(Of T)
+  name.vb: SafeEvent(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_SetOverlaysActive_System_Boolean_
+  name: SetOverlaysActive
+  nameWithType: PhysicalHUDRoot.SetOverlaysActive
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetOverlaysActive
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_GetReticlePrefabForStation_WeaponStation_
+  name: GetReticlePrefabForStation
+  nameWithType: PhysicalHUDRoot.GetReticlePrefabForStation
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticlePrefabForStation
+- uid: WeaponStation
+  commentId: T:WeaponStation
+  isExternal: true
+  name: WeaponStation
+  nameWithType: WeaponStation
+  fullName: WeaponStation
+- uid: UnityEngine.GameObject
+  commentId: T:UnityEngine.GameObject
+  parent: UnityEngine
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_GetReticleMountForStation_WeaponStation_
+  name: GetReticleMountForStation
+  nameWithType: PhysicalHUDRoot.GetReticleMountForStation
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GetReticleMountForStation
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_WriteCompositeProperties_UnityEngine_MaterialPropertyBlock_
+  name: WriteCompositeProperties
+  nameWithType: PhysicalHUDRoot.WriteCompositeProperties
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.WriteCompositeProperties
+- uid: UnityEngine.MaterialPropertyBlock
+  commentId: T:UnityEngine.MaterialPropertyBlock
+  parent: UnityEngine
+  isExternal: true
+  name: MaterialPropertyBlock
+  nameWithType: MaterialPropertyBlock
+  fullName: UnityEngine.MaterialPropertyBlock
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_ApplyCameraGlowConfiguration
+  name: ApplyCameraGlowConfiguration
+  nameWithType: PhysicalHUDRoot.ApplyCameraGlowConfiguration
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.ApplyCameraGlowConfiguration
+- uid: SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}.Awake
+  commentId: M:SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}.Awake
+  parent: SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}
+  definition: SceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: SceneSingleton<PhysicalHUDRoot>.Awake()
+  fullName: SceneSingleton<NuclearOption.PhysicalHUD.PhysicalHUDRoot>.Awake()
+  nameWithType.vb: SceneSingleton(Of PhysicalHUDRoot).Awake()
+  fullName.vb: SceneSingleton(Of NuclearOption.PhysicalHUD.PhysicalHUDRoot).Awake()
+  spec.csharp:
+  - uid: SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton{NuclearOption.PhysicalHUD.PhysicalHUDRoot}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_Awake
+  name: Awake
+  nameWithType: PhysicalHUDRoot.Awake
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.Awake
+- uid: SceneSingleton`1.Awake
+  commentId: M:SceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: SceneSingleton<T>.Awake()
+  fullName: SceneSingleton<T>.Awake()
+  nameWithType.vb: SceneSingleton(Of T).Awake()
+  fullName.vb: SceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: SceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_SetHUDActive_System_Boolean_
+  name: SetHUDActive
+  nameWithType: PhysicalHUDRoot.SetHUDActive
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetHUDActive
+- uid: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.SetHUDActive(System.Boolean)
+  commentId: M:NuclearOption.PhysicalHUD.IPhysicalHUDProvider.SetHUDActive(System.Boolean)
+  parent: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.html#NuclearOption_PhysicalHUD_IPhysicalHUDProvider_SetHUDActive_System_Boolean_
+  name: SetHUDActive(bool)
+  nameWithType: IPhysicalHUDProvider.SetHUDActive(bool)
+  fullName: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.SetHUDActive(bool)
+  nameWithType.vb: IPhysicalHUDProvider.SetHUDActive(Boolean)
+  fullName.vb: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.SetHUDActive(Boolean)
+  name.vb: SetHUDActive(Boolean)
+  spec.csharp:
+  - uid: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.SetHUDActive(System.Boolean)
+    name: SetHUDActive
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.html#NuclearOption_PhysicalHUD_IPhysicalHUDProvider_SetHUDActive_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.SetHUDActive(System.Boolean)
+    name: SetHUDActive
+    isExternal: true
+    href: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.html#NuclearOption_PhysicalHUD_IPhysicalHUDProvider_SetHUDActive_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_SetVirtualJoystick_UnityEngine_Vector3_
+  name: SetVirtualJoystick
+  nameWithType: PhysicalHUDRoot.SetVirtualJoystick
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.SetVirtualJoystick
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.#ctor*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.#ctor
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot__ctor
+  name: PhysicalHUDRoot
+  nameWithType: PhysicalHUDRoot.PhysicalHUDRoot
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.PhysicalHUDRoot
+  nameWithType.vb: PhysicalHUDRoot.New
+  fullName.vb: NuclearOption.PhysicalHUD.PhysicalHUDRoot.New
+  name.vb: New
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_LoadingScreen
+  name: LoadingScreen
+  nameWithType: PhysicalHUDRoot.LoadingScreen
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.LoadingScreen
+- uid: NuclearOption.PhysicalHUD.PhysicalLoadingScreen
+  commentId: T:NuclearOption.PhysicalHUD.PhysicalLoadingScreen
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalLoadingScreen.html
+  name: PhysicalLoadingScreen
+  nameWithType: PhysicalLoadingScreen
+  fullName: NuclearOption.PhysicalHUD.PhysicalLoadingScreen
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_HUDCenter
+  name: HUDCenter
+  nameWithType: PhysicalHUDRoot.HUDCenter
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenter
+- uid: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HUDCenter
+  commentId: P:NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HUDCenter
+  parent: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.html#NuclearOption_PhysicalHUD_IPhysicalHUDProvider_HUDCenter
+  name: HUDCenter
+  nameWithType: IPhysicalHUDProvider.HUDCenter
+  fullName: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HUDCenter
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_HMDCenter
+  name: HMDCenter
+  nameWithType: PhysicalHUDRoot.HMDCenter
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenter
+- uid: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HMDCenter
+  commentId: P:NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HMDCenter
+  parent: NuclearOption.PhysicalHUD.IPhysicalHUDProvider
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.html#NuclearOption_PhysicalHUD_IPhysicalHUDProvider_HMDCenter
+  name: HMDCenter
+  nameWithType: IPhysicalHUDProvider.HMDCenter
+  fullName: NuclearOption.PhysicalHUD.IPhysicalHUDProvider.HMDCenter
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_HUDCenterController
+  name: HUDCenterController
+  nameWithType: PhysicalHUDRoot.HUDCenterController
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDCenterController
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDCenter
+  commentId: T:NuclearOption.PhysicalHUD.PhysicalHUDCenter
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDCenter.html
+  name: PhysicalHUDCenter
+  nameWithType: PhysicalHUDCenter
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDCenter
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_HMDCenterController
+  name: HMDCenterController
+  nameWithType: PhysicalHUDRoot.HMDCenterController
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HMDCenterController
+- uid: NuclearOption.PhysicalHUD.PhysicalHMDCenter
+  commentId: T:NuclearOption.PhysicalHUD.PhysicalHMDCenter
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHMDCenter.html
+  name: PhysicalHMDCenter
+  nameWithType: PhysicalHMDCenter
+  fullName: NuclearOption.PhysicalHUD.PhysicalHMDCenter
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_MarkerManager
+  name: MarkerManager
+  nameWithType: PhysicalHUDRoot.MarkerManager
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MarkerManager
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDMarkerManager
+  commentId: T:NuclearOption.PhysicalHUD.PhysicalHUDMarkerManager
+  parent: NuclearOption.PhysicalHUD
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDMarkerManager.html
+  name: PhysicalHUDMarkerManager
+  nameWithType: PhysicalHUDMarkerManager
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDMarkerManager
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_HUDOverlayCamera
+  name: HUDOverlayCamera
+  nameWithType: PhysicalHUDRoot.HUDOverlayCamera
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDOverlayCamera
+- uid: UnityEngine.Camera
+  commentId: T:UnityEngine.Camera
+  parent: UnityEngine
+  isExternal: true
+  name: Camera
+  nameWithType: Camera
+  fullName: UnityEngine.Camera
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_MainCamera
+  name: MainCamera
+  nameWithType: PhysicalHUDRoot.MainCamera
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.MainCamera
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_CollimationDistance
+  name: CollimationDistance
+  nameWithType: PhysicalHUDRoot.CollimationDistance
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimationDistance
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_BaseCollimationDistance
+  name: BaseCollimationDistance
+  nameWithType: PhysicalHUDRoot.BaseCollimationDistance
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BaseCollimationDistance
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_CollimatedHalfHeight
+  name: CollimatedHalfHeight
+  nameWithType: PhysicalHUDRoot.CollimatedHalfHeight
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CollimatedHalfHeight
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_CzmRatio
+  name: CzmRatio
+  nameWithType: PhysicalHUDRoot.CzmRatio
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CzmRatio
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_DockThreshold
+  name: DockThreshold
+  nameWithType: PhysicalHUDRoot.DockThreshold
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.DockThreshold
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_UndockThreshold
+  name: UndockThreshold
+  nameWithType: PhysicalHUDRoot.UndockThreshold
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UndockThreshold
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_CurrentAircraft
+  name: CurrentAircraft
+  nameWithType: PhysicalHUDRoot.CurrentAircraft
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CurrentAircraft
+- uid: Aircraft
+  commentId: T:Aircraft
+  isExternal: true
+  name: Aircraft
+  nameWithType: Aircraft
+  fullName: Aircraft
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_CanUpdateText
+  name: CanUpdateText
+  nameWithType: PhysicalHUDRoot.CanUpdateText
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CanUpdateText
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_HUDRenderTexture
+  name: HUDRenderTexture
+  nameWithType: PhysicalHUDRoot.HUDRenderTexture
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.HUDRenderTexture
+- uid: UnityEngine.RenderTexture
+  commentId: T:UnityEngine.RenderTexture
+  parent: UnityEngine
+  isExternal: true
+  name: RenderTexture
+  nameWithType: RenderTexture
+  fullName: UnityEngine.RenderTexture
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_UnifiedGlowMaterial
+  name: UnifiedGlowMaterial
+  nameWithType: PhysicalHUDRoot.UnifiedGlowMaterial
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UnifiedGlowMaterial
+- uid: UnityEngine.Material
+  commentId: T:UnityEngine.Material
+  parent: UnityEngine
+  isExternal: true
+  name: Material
+  nameWithType: Material
+  fullName: UnityEngine.Material
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_BlurMaterial
+  name: BlurMaterial
+  nameWithType: PhysicalHUDRoot.BlurMaterial
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.BlurMaterial
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_GlowPasses
+  name: GlowPasses
+  nameWithType: PhysicalHUDRoot.GlowPasses
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPasses
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_GlowRadius
+  name: GlowRadius
+  nameWithType: PhysicalHUDRoot.GlowRadius
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowRadius
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_GlowPassSpread
+  name: GlowPassSpread
+  nameWithType: PhysicalHUDRoot.GlowPassSpread
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.GlowPassSpread
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_UseCustomPassRadii
+  name: UseCustomPassRadii
+  nameWithType: PhysicalHUDRoot.UseCustomPassRadii
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.UseCustomPassRadii
+- uid: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii*
+  commentId: Overload:NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii
+  isExternal: true
+  href: NuclearOption.PhysicalHUD.PhysicalHUDRoot.html#NuclearOption_PhysicalHUD_PhysicalHUDRoot_CustomPassRadii
+  name: CustomPassRadii
+  nameWithType: PhysicalHUDRoot.CustomPassRadii
+  fullName: NuclearOption.PhysicalHUD.PhysicalHUDRoot.CustomPassRadii
+- uid: System.Single[]
+  isExternal: true
+  name: float[]
+  nameWithType: float[]
+  fullName: float[]
+  nameWithType.vb: Single()
+  fullName.vb: Single()
+  name.vb: Single()
+  spec.csharp:
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: (
+  - name: )

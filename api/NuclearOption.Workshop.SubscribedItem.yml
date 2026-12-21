@@ -1,0 +1,180 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Workshop.SubscribedItem
+  commentId: T:NuclearOption.Workshop.SubscribedItem
+  id: SubscribedItem
+  parent: NuclearOption.Workshop
+  children:
+  - NuclearOption.Workshop.SubscribedItem.#ctor(Steamworks.PublishedFileId_t,System.String,NuclearOption.Workshop.WorkshopJson)
+  - NuclearOption.Workshop.SubscribedItem.Folder
+  - NuclearOption.Workshop.SubscribedItem.Id
+  - NuclearOption.Workshop.SubscribedItem.Workshop
+  langs:
+  - csharp
+  - vb
+  name: SubscribedItem
+  nameWithType: SubscribedItem
+  fullName: NuclearOption.Workshop.SubscribedItem
+  type: Struct
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public readonly struct SubscribedItem
+    content.vb: Public Structure SubscribedItem
+- uid: NuclearOption.Workshop.SubscribedItem.Id
+  commentId: F:NuclearOption.Workshop.SubscribedItem.Id
+  id: Id
+  parent: NuclearOption.Workshop.SubscribedItem
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: SubscribedItem.Id
+  fullName: NuclearOption.Workshop.SubscribedItem.Id
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public readonly PublishedFileId_t Id
+    return:
+      type: Steamworks.PublishedFileId_t
+    content.vb: Public ReadOnly Id As PublishedFileId_t
+- uid: NuclearOption.Workshop.SubscribedItem.Folder
+  commentId: F:NuclearOption.Workshop.SubscribedItem.Folder
+  id: Folder
+  parent: NuclearOption.Workshop.SubscribedItem
+  langs:
+  - csharp
+  - vb
+  name: Folder
+  nameWithType: SubscribedItem.Folder
+  fullName: NuclearOption.Workshop.SubscribedItem.Folder
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public readonly string Folder
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Folder As String
+- uid: NuclearOption.Workshop.SubscribedItem.Workshop
+  commentId: F:NuclearOption.Workshop.SubscribedItem.Workshop
+  id: Workshop
+  parent: NuclearOption.Workshop.SubscribedItem
+  langs:
+  - csharp
+  - vb
+  name: Workshop
+  nameWithType: SubscribedItem.Workshop
+  fullName: NuclearOption.Workshop.SubscribedItem.Workshop
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public readonly WorkshopJson Workshop
+    return:
+      type: NuclearOption.Workshop.WorkshopJson
+    content.vb: Public ReadOnly Workshop As WorkshopJson
+- uid: NuclearOption.Workshop.SubscribedItem.#ctor(Steamworks.PublishedFileId_t,System.String,NuclearOption.Workshop.WorkshopJson)
+  commentId: M:NuclearOption.Workshop.SubscribedItem.#ctor(Steamworks.PublishedFileId_t,System.String,NuclearOption.Workshop.WorkshopJson)
+  id: '#ctor(Steamworks.PublishedFileId_t,System.String,NuclearOption.Workshop.WorkshopJson)'
+  parent: NuclearOption.Workshop.SubscribedItem
+  langs:
+  - csharp
+  - vb
+  name: SubscribedItem(PublishedFileId_t, string, WorkshopJson)
+  nameWithType: SubscribedItem.SubscribedItem(PublishedFileId_t, string, WorkshopJson)
+  fullName: NuclearOption.Workshop.SubscribedItem.SubscribedItem(Steamworks.PublishedFileId_t, string, NuclearOption.Workshop.WorkshopJson)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Workshop
+  syntax:
+    content: public SubscribedItem(PublishedFileId_t itemId, string folder, WorkshopJson workshop)
+    parameters:
+    - id: itemId
+      type: Steamworks.PublishedFileId_t
+    - id: folder
+      type: System.String
+    - id: workshop
+      type: NuclearOption.Workshop.WorkshopJson
+    content.vb: Public Sub New(itemId As PublishedFileId_t, folder As String, workshop As WorkshopJson)
+  overload: NuclearOption.Workshop.SubscribedItem.#ctor*
+  nameWithType.vb: SubscribedItem.New(PublishedFileId_t, String, WorkshopJson)
+  fullName.vb: NuclearOption.Workshop.SubscribedItem.New(Steamworks.PublishedFileId_t, String, NuclearOption.Workshop.WorkshopJson)
+  name.vb: New(PublishedFileId_t, String, WorkshopJson)
+references:
+- uid: NuclearOption.Workshop
+  commentId: N:NuclearOption.Workshop
+  isExternal: true
+  name: NuclearOption.Workshop
+  nameWithType: NuclearOption.Workshop
+  fullName: NuclearOption.Workshop
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Workshop
+    name: Workshop
+    isExternal: true
+- uid: Steamworks.PublishedFileId_t
+  commentId: T:Steamworks.PublishedFileId_t
+  parent: Steamworks
+  isExternal: true
+  name: PublishedFileId_t
+  nameWithType: PublishedFileId_t
+  fullName: Steamworks.PublishedFileId_t
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Workshop.WorkshopJson
+  commentId: T:NuclearOption.Workshop.WorkshopJson
+  parent: NuclearOption.Workshop
+  isExternal: true
+  href: NuclearOption.Workshop.WorkshopJson.html
+  name: WorkshopJson
+  nameWithType: WorkshopJson
+  fullName: NuclearOption.Workshop.WorkshopJson
+- uid: NuclearOption.Workshop.SubscribedItem.#ctor*
+  commentId: Overload:NuclearOption.Workshop.SubscribedItem.#ctor
+  isExternal: true
+  href: NuclearOption.Workshop.SubscribedItem.html#NuclearOption_Workshop_SubscribedItem__ctor_Steamworks_PublishedFileId_t_System_String_NuclearOption_Workshop_WorkshopJson_
+  name: SubscribedItem
+  nameWithType: SubscribedItem.SubscribedItem
+  fullName: NuclearOption.Workshop.SubscribedItem.SubscribedItem
+  nameWithType.vb: SubscribedItem.New
+  fullName.vb: NuclearOption.Workshop.SubscribedItem.New
+  name.vb: New

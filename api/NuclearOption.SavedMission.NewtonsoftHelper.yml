@@ -1,0 +1,213 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.NewtonsoftHelper
+  commentId: T:NuclearOption.SavedMission.NewtonsoftHelper
+  id: NewtonsoftHelper
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.NewtonsoftHelper.Default
+  - NuclearOption.SavedMission.NewtonsoftHelper.FromJson``1(System.String)
+  - NuclearOption.SavedMission.NewtonsoftHelper.ToJson(System.Object,System.Boolean)
+  langs:
+  - csharp
+  - vb
+  name: NewtonsoftHelper
+  nameWithType: NewtonsoftHelper
+  fullName: NuclearOption.SavedMission.NewtonsoftHelper
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public class NewtonsoftHelper
+    content.vb: Public Class NewtonsoftHelper
+  inheritance:
+  - System.Object
+- uid: NuclearOption.SavedMission.NewtonsoftHelper.Default
+  commentId: F:NuclearOption.SavedMission.NewtonsoftHelper.Default
+  id: Default
+  parent: NuclearOption.SavedMission.NewtonsoftHelper
+  langs:
+  - csharp
+  - vb
+  name: Default
+  nameWithType: NewtonsoftHelper.Default
+  fullName: NuclearOption.SavedMission.NewtonsoftHelper.Default
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static readonly JsonSerializerSettings Default
+    return:
+      type: Newtonsoft.Json.JsonSerializerSettings
+    content.vb: Public Shared ReadOnly [Default] As JsonSerializerSettings
+- uid: NuclearOption.SavedMission.NewtonsoftHelper.ToJson(System.Object,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.NewtonsoftHelper.ToJson(System.Object,System.Boolean)
+  id: ToJson(System.Object,System.Boolean)
+  parent: NuclearOption.SavedMission.NewtonsoftHelper
+  langs:
+  - csharp
+  - vb
+  name: ToJson(object, bool)
+  nameWithType: NewtonsoftHelper.ToJson(object, bool)
+  fullName: NuclearOption.SavedMission.NewtonsoftHelper.ToJson(object, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static string ToJson(object obj, bool prettyPrint = false)
+    parameters:
+    - id: obj
+      type: System.Object
+    - id: prettyPrint
+      type: System.Boolean
+    return:
+      type: System.String
+    content.vb: Public Shared Function ToJson(obj As Object, prettyPrint As Boolean = False) As String
+  overload: NuclearOption.SavedMission.NewtonsoftHelper.ToJson*
+  nameWithType.vb: NewtonsoftHelper.ToJson(Object, Boolean)
+  fullName.vb: NuclearOption.SavedMission.NewtonsoftHelper.ToJson(Object, Boolean)
+  name.vb: ToJson(Object, Boolean)
+- uid: NuclearOption.SavedMission.NewtonsoftHelper.FromJson``1(System.String)
+  commentId: M:NuclearOption.SavedMission.NewtonsoftHelper.FromJson``1(System.String)
+  id: FromJson``1(System.String)
+  parent: NuclearOption.SavedMission.NewtonsoftHelper
+  langs:
+  - csharp
+  - vb
+  name: FromJson<T>(string)
+  nameWithType: NewtonsoftHelper.FromJson<T>(string)
+  fullName: NuclearOption.SavedMission.NewtonsoftHelper.FromJson<T>(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static T FromJson<T>(string json)
+    parameters:
+    - id: json
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Shared Function FromJson(Of T)(json As String) As T
+  overload: NuclearOption.SavedMission.NewtonsoftHelper.FromJson*
+  nameWithType.vb: NewtonsoftHelper.FromJson(Of T)(String)
+  fullName.vb: NuclearOption.SavedMission.NewtonsoftHelper.FromJson(Of T)(String)
+  name.vb: FromJson(Of T)(String)
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Newtonsoft.Json.JsonSerializerSettings
+  commentId: T:Newtonsoft.Json.JsonSerializerSettings
+  parent: Newtonsoft.Json
+  isExternal: true
+  name: JsonSerializerSettings
+  nameWithType: JsonSerializerSettings
+  fullName: Newtonsoft.Json.JsonSerializerSettings
+- uid: Newtonsoft.Json
+  commentId: N:Newtonsoft.Json
+  isExternal: true
+  name: Newtonsoft.Json
+  nameWithType: Newtonsoft.Json
+  fullName: Newtonsoft.Json
+  spec.csharp:
+  - uid: Newtonsoft
+    name: Newtonsoft
+    isExternal: true
+  - name: .
+  - uid: Newtonsoft.Json
+    name: Json
+    isExternal: true
+  spec.vb:
+  - uid: Newtonsoft
+    name: Newtonsoft
+    isExternal: true
+  - name: .
+  - uid: Newtonsoft.Json
+    name: Json
+    isExternal: true
+- uid: NuclearOption.SavedMission.NewtonsoftHelper.ToJson*
+  commentId: Overload:NuclearOption.SavedMission.NewtonsoftHelper.ToJson
+  isExternal: true
+  href: NuclearOption.SavedMission.NewtonsoftHelper.html#NuclearOption_SavedMission_NewtonsoftHelper_ToJson_System_Object_System_Boolean_
+  name: ToJson
+  nameWithType: NewtonsoftHelper.ToJson
+  fullName: NuclearOption.SavedMission.NewtonsoftHelper.ToJson
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SavedMission.NewtonsoftHelper.FromJson*
+  commentId: Overload:NuclearOption.SavedMission.NewtonsoftHelper.FromJson
+  isExternal: true
+  href: NuclearOption.SavedMission.NewtonsoftHelper.html#NuclearOption_SavedMission_NewtonsoftHelper_FromJson__1_System_String_
+  name: FromJson
+  nameWithType: NewtonsoftHelper.FromJson
+  fullName: NuclearOption.SavedMission.NewtonsoftHelper.FromJson
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T

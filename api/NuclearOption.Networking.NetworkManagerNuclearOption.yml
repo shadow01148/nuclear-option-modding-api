@@ -1,0 +1,2199 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption
+  commentId: T:NuclearOption.Networking.NetworkManagerNuclearOption
+  id: NetworkManagerNuclearOption
+  parent: NuclearOption.Networking
+  children:
+  - NuclearOption.Networking.NetworkManagerNuclearOption.#ctor
+  - NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex(Mirage.INetworkPlayer)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator
+  - NuclearOption.Networking.NetworkManagerNuclearOption.Awake
+  - NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager
+  - NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad(System.Threading.CancellationToken)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers
+  - NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName
+  - NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage(NuclearOption.Networking.HostEndedMessage)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage(NuclearOption.Networking.ServerLoadingProgressMessage)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers(System.Int32@)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded
+  - NuclearOption.Networking.NetworkManagerNuclearOption.i
+  - NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded
+  - NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene
+  - NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer(Mirage.INetworkPlayer)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync(NuclearOption.Networking.Player)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene(System.String,System.Boolean)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap(System.String)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.MapKey
+  - NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup
+  - NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer
+  - NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission
+  - NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange
+  - NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll
+  - NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne(Mirage.INetworkPlayer)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage
+  - NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage(System.String)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single})
+  - NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart(NuclearOption.SavedMission.Mission)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer(System.Boolean)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission(NuclearOption.SavedMission.Mission,NetworkMission.State)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.StartClient(NuclearOption.Networking.ConnectOptions)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.StartHost(NuclearOption.Networking.HostOptions)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync(NuclearOption.Networking.HostOptions)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad
+  - NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager
+  - NuclearOption.Networking.NetworkManagerNuclearOption.Stop(System.Boolean)
+  - NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync(System.Boolean)
+  langs:
+  - csharp
+  - vb
+  name: NetworkManagerNuclearOption
+  nameWithType: NetworkManagerNuclearOption
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: 'public class NetworkManagerNuclearOption : NetworkManager'
+    content.vb: Public Class NetworkManagerNuclearOption Inherits NetworkManager
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Mirage.NetworkManager
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad
+  id: StartLoad
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: StartLoad()
+  nameWithType: NetworkManagerNuclearOption.StartLoad()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static void StartLoad()
+    content.vb: Public Shared Sub StartLoad()
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad(System.Threading.CancellationToken)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad(System.Threading.CancellationToken)
+  id: FinishLoad(System.Threading.CancellationToken)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: FinishLoad(CancellationToken)
+  nameWithType: NetworkManagerNuclearOption.FinishLoad(CancellationToken)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad(System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static UniTask FinishLoad(CancellationToken cancel)
+    parameters:
+    - id: cancel
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function FinishLoad(cancel As CancellationToken) As UniTask
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer(System.Boolean)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer(System.Boolean)
+  id: SetModdedServer(System.Boolean)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SetModdedServer(bool)
+  nameWithType: NetworkManagerNuclearOption.SetModdedServer(bool)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void SetModdedServer(bool value)
+    parameters:
+    - id: value
+      type: System.Boolean
+    content.vb: Public Sub SetModdedServer(value As Boolean)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer*
+  nameWithType.vb: NetworkManagerNuclearOption.SetModdedServer(Boolean)
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer(Boolean)
+  name.vb: SetModdedServer(Boolean)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Awake
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.Awake
+  id: Awake
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: NetworkManagerNuclearOption.Awake()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void Awake()
+    content.vb: Public Sub Awake()
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.Awake*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart(NuclearOption.SavedMission.Mission)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart(NuclearOption.SavedMission.Mission)
+  id: ServerMissionStart(NuclearOption.SavedMission.Mission)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ServerMissionStart(Mission)
+  nameWithType: NetworkManagerNuclearOption.ServerMissionStart(Mission)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart(NuclearOption.SavedMission.Mission)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void ServerMissionStart(Mission mission)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    content.vb: Public Sub ServerMissionStart(mission As Mission)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission(NuclearOption.SavedMission.Mission,NetworkMission.State)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission(NuclearOption.SavedMission.Mission,NetworkMission.State)
+  id: SetNetworkMission(NuclearOption.SavedMission.Mission,NetworkMission.State)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SetNetworkMission(Mission, State)
+  nameWithType: NetworkManagerNuclearOption.SetNetworkMission(Mission, NetworkMission.State)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission(NuclearOption.SavedMission.Mission, NetworkMission.State)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void SetNetworkMission(Mission mission, NetworkMission.State state)
+    parameters:
+    - id: mission
+      type: NuclearOption.SavedMission.Mission
+    - id: state
+      type: NetworkMission.State
+    content.vb: Public Sub SetNetworkMission(mission As Mission, state As NetworkMission.State)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex(Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex(Mirage.INetworkPlayer)
+  id: AssignPlayerIndex(Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: AssignPlayerIndex(INetworkPlayer)
+  nameWithType: NetworkManagerNuclearOption.AssignPlayerIndex(INetworkPlayer)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex(Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void AssignPlayerIndex(INetworkPlayer player)
+    parameters:
+    - id: player
+      type: Mirage.INetworkPlayer
+    content.vb: Public Sub AssignPlayerIndex(player As INetworkPlayer)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange
+  id: ResetPlayerIndicesOnMissionChange
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ResetPlayerIndicesOnMissionChange()
+  nameWithType: NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void ResetPlayerIndicesOnMissionChange()
+    content.vb: Public Sub ResetPlayerIndicesOnMissionChange()
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne(Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne(Mirage.INetworkPlayer)
+  id: SendLoadMapMessageOne(Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SendLoadMapMessageOne(INetworkPlayer)
+  nameWithType: NetworkManagerNuclearOption.SendLoadMapMessageOne(INetworkPlayer)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne(Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void SendLoadMapMessageOne(INetworkPlayer player)
+    parameters:
+    - id: player
+      type: Mirage.INetworkPlayer
+    content.vb: Public Sub SendLoadMapMessageOne(player As INetworkPlayer)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll
+  id: SendLoadMapMessageAll
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SendLoadMapMessageAll()
+  nameWithType: NetworkManagerNuclearOption.SendLoadMapMessageAll()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void SendLoadMapMessageAll()
+    content.vb: Public Sub SendLoadMapMessageAll()
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage
+  id: SendLoadWaitingMessage
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SendLoadWaitingMessage()
+  nameWithType: NetworkManagerNuclearOption.SendLoadWaitingMessage()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void SendLoadWaitingMessage()
+    content.vb: Public Sub SendLoadWaitingMessage()
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage(System.String)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage(System.String)
+  id: SendServerLoadingMessage(System.String)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SendServerLoadingMessage(string)
+  nameWithType: NetworkManagerNuclearOption.SendServerLoadingMessage(string)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void SendServerLoadingMessage(string message)
+    parameters:
+    - id: message
+      type: System.String
+    content.vb: Public Sub SendServerLoadingMessage(message As String)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage*
+  nameWithType.vb: NetworkManagerNuclearOption.SendServerLoadingMessage(String)
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage(String)
+  name.vb: SendServerLoadingMessage(String)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene(System.String,System.Boolean)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene(System.String,System.Boolean)
+  id: LoadSystemScene(System.String,System.Boolean)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: LoadSystemScene(string, bool)
+  nameWithType: NetworkManagerNuclearOption.LoadSystemScene(string, bool)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public UniTask<bool> LoadSystemScene(string scene, bool warnIfAlreadyLoaded)
+    parameters:
+    - id: scene
+      type: System.String
+    - id: warnIfAlreadyLoaded
+      type: System.Boolean
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.Boolean}
+    content.vb: Public Function LoadSystemScene(scene As String, warnIfAlreadyLoaded As Boolean) As UniTask(Of Boolean)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene*
+  nameWithType.vb: NetworkManagerNuclearOption.LoadSystemScene(String, Boolean)
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene(String, Boolean)
+  name.vb: LoadSystemScene(String, Boolean)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup
+  id: MemoryCleanup
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: MemoryCleanup()
+  nameWithType: NetworkManagerNuclearOption.MemoryCleanup()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static UniTask MemoryCleanup()
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function MemoryCleanup() As UniTask
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap(System.String)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap(System.String)
+  id: LogMonoHeap(System.String)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: LogMonoHeap(string)
+  nameWithType: NetworkManagerNuclearOption.LogMonoHeap(string)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static void LogMonoHeap(string format)
+    parameters:
+    - id: format
+      type: System.String
+    content.vb: Public Shared Sub LogMonoHeap(format As String)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap*
+  nameWithType.vb: NetworkManagerNuclearOption.LogMonoHeap(String)
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap(String)
+  name.vb: LogMonoHeap(String)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync(NuclearOption.Networking.Player)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync(NuclearOption.Networking.Player)
+  id: KickPlayerAsync(NuclearOption.Networking.Player)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: KickPlayerAsync(Player)
+  nameWithType: NetworkManagerNuclearOption.KickPlayerAsync(Player)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync(NuclearOption.Networking.Player)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public UniTaskVoid KickPlayerAsync(Player player)
+    parameters:
+    - id: player
+      type: NuclearOption.Networking.Player
+    return:
+      type: Cysharp.Threading.Tasks.UniTaskVoid
+    content.vb: Public Function KickPlayerAsync(player As Player) As UniTaskVoid
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer(Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer(Mirage.INetworkPlayer)
+  id: KickPlayer(Mirage.INetworkPlayer)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: KickPlayer(INetworkPlayer)
+  nameWithType: NetworkManagerNuclearOption.KickPlayer(INetworkPlayer)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer(Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void KickPlayer(INetworkPlayer conn)
+    parameters:
+    - id: conn
+      type: Mirage.INetworkPlayer
+    content.vb: Public Sub KickPlayer(conn As INetworkPlayer)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartHost(NuclearOption.Networking.HostOptions)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.StartHost(NuclearOption.Networking.HostOptions)
+  id: StartHost(NuclearOption.Networking.HostOptions)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: StartHost(HostOptions)
+  nameWithType: NetworkManagerNuclearOption.StartHost(HostOptions)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartHost(NuclearOption.Networking.HostOptions)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void StartHost(HostOptions options)
+    parameters:
+    - id: options
+      type: NuclearOption.Networking.HostOptions
+    content.vb: Public Sub StartHost(options As HostOptions)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.StartHost*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync(NuclearOption.Networking.HostOptions)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync(NuclearOption.Networking.HostOptions)
+  id: StartHostAsync(NuclearOption.Networking.HostOptions)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: StartHostAsync(HostOptions)
+  nameWithType: NetworkManagerNuclearOption.StartHostAsync(HostOptions)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync(NuclearOption.Networking.HostOptions)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public UniTask StartHostAsync(HostOptions options)
+    parameters:
+    - id: options
+      type: NuclearOption.Networking.HostOptions
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Function StartHostAsync(options As HostOptions) As UniTask
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single})
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single})
+  id: ServerLoadMapScene(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single})
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ServerLoadMapScene(MapKey, IProgress<float>)
+  nameWithType: NetworkManagerNuclearOption.ServerLoadMapScene(MapKey, IProgress<float>)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene(NuclearOption.SceneLoading.MapKey, System.IProgress<float>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public UniTask<(bool success, MapLoader.LoadResult result)> ServerLoadMapScene(MapKey mapKey, IProgress<float> progress)
+    parameters:
+    - id: mapKey
+      type: NuclearOption.SceneLoading.MapKey
+    - id: progress
+      type: System.IProgress{System.Single}
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.ValueTuple{System.Boolean,NuclearOption.SceneLoading.MapLoader.LoadResult}}
+    content.vb: Public Function ServerLoadMapScene(mapKey As MapKey, progress As IProgress(Of Single)) As UniTask(Of (success As Boolean, result As MapLoader.LoadResult))
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene*
+  nameWithType.vb: NetworkManagerNuclearOption.ServerLoadMapScene(MapKey, IProgress(Of Single))
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene(NuclearOption.SceneLoading.MapKey, System.IProgress(Of Single))
+  name.vb: ServerLoadMapScene(MapKey, IProgress(Of Single))
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded
+  id: Host_SceneLoaded
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: Host_SceneLoaded()
+  nameWithType: NetworkManagerNuclearOption.Host_SceneLoaded()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void Host_SceneLoaded()
+    content.vb: Public Sub Host_SceneLoaded()
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartClient(NuclearOption.Networking.ConnectOptions)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.StartClient(NuclearOption.Networking.ConnectOptions)
+  id: StartClient(NuclearOption.Networking.ConnectOptions)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: StartClient(ConnectOptions)
+  nameWithType: NetworkManagerNuclearOption.StartClient(ConnectOptions)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartClient(NuclearOption.Networking.ConnectOptions)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void StartClient(ConnectOptions options)
+    parameters:
+    - id: options
+      type: NuclearOption.Networking.ConnectOptions
+    content.vb: Public Sub StartClient(options As ConnectOptions)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.StartClient*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Stop(System.Boolean)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.Stop(System.Boolean)
+  id: Stop(System.Boolean)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: Stop(bool)
+  nameWithType: NetworkManagerNuclearOption.Stop(bool)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Stop(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void Stop(bool setDisconnectReason)
+    parameters:
+    - id: setDisconnectReason
+      type: System.Boolean
+    content.vb: Public Sub [Stop](setDisconnectReason As Boolean)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.Stop*
+  nameWithType.vb: NetworkManagerNuclearOption.Stop(Boolean)
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.Stop(Boolean)
+  name.vb: Stop(Boolean)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync(System.Boolean)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync(System.Boolean)
+  id: StopAsync(System.Boolean)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: StopAsync(bool)
+  nameWithType: NetworkManagerNuclearOption.StopAsync(bool)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public UniTask StopAsync(bool setDisconnectReason)
+    parameters:
+    - id: setDisconnectReason
+      type: System.Boolean
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Function StopAsync(setDisconnectReason As Boolean) As UniTask
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync*
+  nameWithType.vb: NetworkManagerNuclearOption.StopAsync(Boolean)
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync(Boolean)
+  name.vb: StopAsync(Boolean)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage(NuclearOption.Networking.HostEndedMessage)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage(NuclearOption.Networking.HostEndedMessage)
+  id: HandleHostEndedMessage(NuclearOption.Networking.HostEndedMessage)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: HandleHostEndedMessage(HostEndedMessage)
+  nameWithType: NetworkManagerNuclearOption.HandleHostEndedMessage(HostEndedMessage)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage(NuclearOption.Networking.HostEndedMessage)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static void HandleHostEndedMessage(HostEndedMessage msg)
+    parameters:
+    - id: msg
+      type: NuclearOption.Networking.HostEndedMessage
+    content.vb: Public Shared Sub HandleHostEndedMessage(msg As HostEndedMessage)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage(NuclearOption.Networking.ServerLoadingProgressMessage)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage(NuclearOption.Networking.ServerLoadingProgressMessage)
+  id: HandleWaitingSceneProgressMessage(NuclearOption.Networking.ServerLoadingProgressMessage)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: HandleWaitingSceneProgressMessage(ServerLoadingProgressMessage)
+  nameWithType: NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage(ServerLoadingProgressMessage)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage(NuclearOption.Networking.ServerLoadingProgressMessage)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public void HandleWaitingSceneProgressMessage(ServerLoadingProgressMessage msg)
+    parameters:
+    - id: msg
+      type: NuclearOption.Networking.ServerLoadingProgressMessage
+    content.vb: Public Sub HandleWaitingSceneProgressMessage(msg As ServerLoadingProgressMessage)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers(System.Int32@)
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers(System.Int32@)
+  id: HasOtherPlayers(System.Int32@)
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: HasOtherPlayers(out int)
+  nameWithType: NetworkManagerNuclearOption.HasOtherPlayers(out int)
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers(out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static bool HasOtherPlayers(out int numberOfPlayers)
+    parameters:
+    - id: numberOfPlayers
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function HasOtherPlayers(numberOfPlayers As Integer) As Boolean
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers*
+  nameWithType.vb: NetworkManagerNuclearOption.HasOtherPlayers(Integer)
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers(Integer)
+  name.vb: HasOtherPlayers(Integer)
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName
+  id: GetHostSteamName
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: GetHostSteamName()
+  nameWithType: NetworkManagerNuclearOption.GetHostSteamName()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static string GetHostSteamName()
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetHostSteamName() As String
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.#ctor
+  commentId: M:NuclearOption.Networking.NetworkManagerNuclearOption.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: NetworkManagerNuclearOption()
+  nameWithType: NetworkManagerNuclearOption.NetworkManagerNuclearOption()
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.NetworkManagerNuclearOption()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public NetworkManagerNuclearOption()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.#ctor*
+  nameWithType.vb: NetworkManagerNuclearOption.New()
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.New()
+  name.vb: New()
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.i
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.i
+  id: i
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: i
+  nameWithType: NetworkManagerNuclearOption.i
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.i
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static NetworkManagerNuclearOption i { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Networking.NetworkManagerNuclearOption
+    content.vb: Public Shared ReadOnly Property i As NetworkManagerNuclearOption
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.i*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded
+  id: IsLoaded
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: IsLoaded
+  nameWithType: NetworkManagerNuclearOption.IsLoaded
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static bool IsLoaded { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ReadOnly Property IsLoaded As Boolean
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer
+  id: ModdedServer
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: ModdedServer
+  nameWithType: NetworkManagerNuclearOption.ModdedServer
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static bool? ModdedServer { get; }
+    parameters: []
+    return:
+      type: System.Nullable{System.Boolean}
+    content.vb: Public Shared ReadOnly Property ModdedServer As Boolean?
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission
+  id: NetworkMission
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: NetworkMission
+  nameWithType: NetworkManagerNuclearOption.NetworkMission
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public NetworkMission NetworkMission { get; }
+    parameters: []
+    return:
+      type: NetworkMission
+    content.vb: Public ReadOnly Property NetworkMission As NetworkMission
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.MapKey
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.MapKey
+  id: MapKey
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: MapKey
+  nameWithType: NetworkManagerNuclearOption.MapKey
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.MapKey
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public MapKey? MapKey { get; }
+    parameters: []
+    return:
+      type: System.Nullable{NuclearOption.SceneLoading.MapKey}
+    content.vb: Public ReadOnly Property MapKey As MapKey?
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.MapKey*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene
+  id: IsLoadingScene
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: IsLoadingScene
+  nameWithType: NetworkManagerNuclearOption.IsLoadingScene
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public static bool IsLoadingScene { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Shared ReadOnly Property IsLoadingScene As Boolean
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers
+  id: GamePlayers
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: GamePlayers
+  nameWithType: NetworkManagerNuclearOption.GamePlayers
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public List<Player> GamePlayers { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{NuclearOption.Networking.Player}
+    content.vb: Public ReadOnly Property GamePlayers As List(Of Player)
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager
+  id: DedicatedServerManager
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: DedicatedServerManager
+  nameWithType: NetworkManagerNuclearOption.DedicatedServerManager
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public DedicatedServerManager DedicatedServerManager { get; }
+    parameters: []
+    return:
+      type: NuclearOption.DedicatedServer.DedicatedServerManager
+    content.vb: Public ReadOnly Property DedicatedServerManager As DedicatedServerManager
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator
+  id: Authenticator
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: Authenticator
+  nameWithType: NetworkManagerNuclearOption.Authenticator
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public NetworkAuthenticatorNuclearOption Authenticator { get; }
+    parameters: []
+    return:
+      type: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    content.vb: Public ReadOnly Property Authenticator As NetworkAuthenticatorNuclearOption
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator*
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager
+  commentId: P:NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager
+  id: SteamManager
+  parent: NuclearOption.Networking.NetworkManagerNuclearOption
+  langs:
+  - csharp
+  - vb
+  name: SteamManager
+  nameWithType: NetworkManagerNuclearOption.SteamManager
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking
+  syntax:
+    content: public SteamManager SteamManager { get; }
+    parameters: []
+    return:
+      type: SteamManager
+    content.vb: Public ReadOnly Property SteamManager As SteamManager
+  overload: NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager*
+references:
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Mirage.NetworkManager
+  commentId: T:Mirage.NetworkManager
+  parent: Mirage
+  isExternal: true
+  name: NetworkManager
+  nameWithType: NetworkManager
+  fullName: Mirage.NetworkManager
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_StartLoad
+  name: StartLoad
+  nameWithType: NetworkManagerNuclearOption.StartLoad
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartLoad
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_FinishLoad_System_Threading_CancellationToken_
+  name: FinishLoad
+  nameWithType: NetworkManagerNuclearOption.FinishLoad
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.FinishLoad
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: Cysharp.Threading.Tasks.UniTask
+  commentId: T:Cysharp.Threading.Tasks.UniTask
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTask
+  nameWithType: UniTask
+  fullName: Cysharp.Threading.Tasks.UniTask
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_SetModdedServer_System_Boolean_
+  name: SetModdedServer
+  nameWithType: NetworkManagerNuclearOption.SetModdedServer
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SetModdedServer
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Awake*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.Awake
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_Awake
+  name: Awake
+  nameWithType: NetworkManagerNuclearOption.Awake
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Awake
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_ServerMissionStart_NuclearOption_SavedMission_Mission_
+  name: ServerMissionStart
+  nameWithType: NetworkManagerNuclearOption.ServerMissionStart
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ServerMissionStart
+- uid: NuclearOption.SavedMission.Mission
+  commentId: T:NuclearOption.SavedMission.Mission
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Mission.html
+  name: Mission
+  nameWithType: Mission
+  fullName: NuclearOption.SavedMission.Mission
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_SetNetworkMission_NuclearOption_SavedMission_Mission_NetworkMission_State_
+  name: SetNetworkMission
+  nameWithType: NetworkManagerNuclearOption.SetNetworkMission
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SetNetworkMission
+- uid: NetworkMission.State
+  commentId: T:NetworkMission.State
+  isExternal: true
+  name: NetworkMission.State
+  nameWithType: NetworkMission.State
+  fullName: NetworkMission.State
+  spec.csharp:
+  - uid: NetworkMission
+    name: NetworkMission
+    isExternal: true
+  - name: .
+  - uid: NetworkMission.State
+    name: State
+    isExternal: true
+  spec.vb:
+  - uid: NetworkMission
+    name: NetworkMission
+    isExternal: true
+  - name: .
+  - uid: NetworkMission.State
+    name: State
+    isExternal: true
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_AssignPlayerIndex_Mirage_INetworkPlayer_
+  name: AssignPlayerIndex
+  nameWithType: NetworkManagerNuclearOption.AssignPlayerIndex
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.AssignPlayerIndex
+- uid: Mirage.INetworkPlayer
+  commentId: T:Mirage.INetworkPlayer
+  parent: Mirage
+  isExternal: true
+  name: INetworkPlayer
+  nameWithType: INetworkPlayer
+  fullName: Mirage.INetworkPlayer
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_ResetPlayerIndicesOnMissionChange
+  name: ResetPlayerIndicesOnMissionChange
+  nameWithType: NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ResetPlayerIndicesOnMissionChange
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_SendLoadMapMessageOne_Mirage_INetworkPlayer_
+  name: SendLoadMapMessageOne
+  nameWithType: NetworkManagerNuclearOption.SendLoadMapMessageOne
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageOne
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_SendLoadMapMessageAll
+  name: SendLoadMapMessageAll
+  nameWithType: NetworkManagerNuclearOption.SendLoadMapMessageAll
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadMapMessageAll
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_SendLoadWaitingMessage
+  name: SendLoadWaitingMessage
+  nameWithType: NetworkManagerNuclearOption.SendLoadWaitingMessage
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendLoadWaitingMessage
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_SendServerLoadingMessage_System_String_
+  name: SendServerLoadingMessage
+  nameWithType: NetworkManagerNuclearOption.SendServerLoadingMessage
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SendServerLoadingMessage
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_LoadSystemScene_System_String_System_Boolean_
+  name: LoadSystemScene
+  nameWithType: NetworkManagerNuclearOption.LoadSystemScene
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.LoadSystemScene
+- uid: Cysharp.Threading.Tasks.UniTask{System.Boolean}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{System.Boolean}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<bool>
+  nameWithType: UniTask<bool>
+  fullName: Cysharp.Threading.Tasks.UniTask<bool>
+  nameWithType.vb: UniTask(Of Boolean)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of Boolean)
+  name.vb: UniTask(Of Boolean)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_MemoryCleanup
+  name: MemoryCleanup
+  nameWithType: NetworkManagerNuclearOption.MemoryCleanup
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.MemoryCleanup
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_LogMonoHeap_System_String_
+  name: LogMonoHeap
+  nameWithType: NetworkManagerNuclearOption.LogMonoHeap
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.LogMonoHeap
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_KickPlayerAsync_NuclearOption_Networking_Player_
+  name: KickPlayerAsync
+  nameWithType: NetworkManagerNuclearOption.KickPlayerAsync
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayerAsync
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: Cysharp.Threading.Tasks.UniTaskVoid
+  commentId: T:Cysharp.Threading.Tasks.UniTaskVoid
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTaskVoid
+  nameWithType: UniTaskVoid
+  fullName: Cysharp.Threading.Tasks.UniTaskVoid
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_KickPlayer_Mirage_INetworkPlayer_
+  name: KickPlayer
+  nameWithType: NetworkManagerNuclearOption.KickPlayer
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.KickPlayer
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartHost*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.StartHost
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_StartHost_NuclearOption_Networking_HostOptions_
+  name: StartHost
+  nameWithType: NetworkManagerNuclearOption.StartHost
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartHost
+- uid: NuclearOption.Networking.HostOptions
+  commentId: T:NuclearOption.Networking.HostOptions
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.HostOptions.html
+  name: HostOptions
+  nameWithType: HostOptions
+  fullName: NuclearOption.Networking.HostOptions
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_StartHostAsync_NuclearOption_Networking_HostOptions_
+  name: StartHostAsync
+  nameWithType: NetworkManagerNuclearOption.StartHostAsync
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartHostAsync
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_ServerLoadMapScene_NuclearOption_SceneLoading_MapKey_System_IProgress_System_Single__
+  name: ServerLoadMapScene
+  nameWithType: NetworkManagerNuclearOption.ServerLoadMapScene
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ServerLoadMapScene
+- uid: NuclearOption.SceneLoading.MapKey
+  commentId: T:NuclearOption.SceneLoading.MapKey
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey
+  nameWithType: MapKey
+  fullName: NuclearOption.SceneLoading.MapKey
+- uid: System.IProgress{System.Single}
+  commentId: T:System.IProgress{System.Single}
+  parent: System
+  definition: System.IProgress`1
+  name: IProgress<float>
+  nameWithType: IProgress<float>
+  fullName: System.IProgress<float>
+  nameWithType.vb: IProgress(Of Single)
+  fullName.vb: System.IProgress(Of Single)
+  name.vb: IProgress(Of Single)
+  spec.csharp:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: Cysharp.Threading.Tasks.UniTask{System.ValueTuple{System.Boolean,NuclearOption.SceneLoading.MapLoader.LoadResult}}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{System.ValueTuple{System.Boolean,NuclearOption.SceneLoading.MapLoader.LoadResult}}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  href: NuclearOption.SceneLoading.MapLoader.html
+  name: UniTask<(bool success, MapLoader.LoadResult result)>
+  nameWithType: UniTask<(bool success, MapLoader.LoadResult result)>
+  fullName: Cysharp.Threading.Tasks.UniTask<(bool success, NuclearOption.SceneLoading.MapLoader.LoadResult result)>
+  nameWithType.vb: UniTask(Of (success As Boolean, result As MapLoader.LoadResult))
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of (success As Boolean, result As NuclearOption.SceneLoading.MapLoader.LoadResult))
+  name.vb: UniTask(Of (success As Boolean, result As MapLoader.LoadResult))
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.SceneLoading.MapLoader.LoadResult}.success
+    name: success
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SceneLoading.MapLoader
+    name: MapLoader
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.html
+  - name: .
+  - uid: NuclearOption.SceneLoading.MapLoader.LoadResult
+    name: LoadResult
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.LoadResult.html
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.SceneLoading.MapLoader.LoadResult}.result
+    name: result
+    isExternal: true
+  - name: )
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: (
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.SceneLoading.MapLoader.LoadResult}.success
+    name: success
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,NuclearOption.SceneLoading.MapLoader.LoadResult}.result
+    name: result
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: NuclearOption.SceneLoading.MapLoader
+    name: MapLoader
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.html
+  - name: .
+  - uid: NuclearOption.SceneLoading.MapLoader.LoadResult
+    name: LoadResult
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.LoadResult.html
+  - name: )
+  - name: )
+- uid: NuclearOption.SceneLoading
+  commentId: N:NuclearOption.SceneLoading
+  isExternal: true
+  name: NuclearOption.SceneLoading
+  nameWithType: NuclearOption.SceneLoading
+  fullName: NuclearOption.SceneLoading
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+- uid: System.IProgress`1
+  commentId: T:System.IProgress`1
+  isExternal: true
+  name: IProgress<T>
+  nameWithType: IProgress<T>
+  fullName: System.IProgress<T>
+  nameWithType.vb: IProgress(Of T)
+  fullName.vb: System.IProgress(Of T)
+  name.vb: IProgress(Of T)
+  spec.csharp:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_Host_SceneLoaded
+  name: Host_SceneLoaded
+  nameWithType: NetworkManagerNuclearOption.Host_SceneLoaded
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Host_SceneLoaded
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StartClient*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.StartClient
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_StartClient_NuclearOption_Networking_ConnectOptions_
+  name: StartClient
+  nameWithType: NetworkManagerNuclearOption.StartClient
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StartClient
+- uid: NuclearOption.Networking.ConnectOptions
+  commentId: T:NuclearOption.Networking.ConnectOptions
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.ConnectOptions.html
+  name: ConnectOptions
+  nameWithType: ConnectOptions
+  fullName: NuclearOption.Networking.ConnectOptions
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Stop*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.Stop
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_Stop_System_Boolean_
+  name: Stop
+  nameWithType: NetworkManagerNuclearOption.Stop
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Stop
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_StopAsync_System_Boolean_
+  name: StopAsync
+  nameWithType: NetworkManagerNuclearOption.StopAsync
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.StopAsync
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_HandleHostEndedMessage_NuclearOption_Networking_HostEndedMessage_
+  name: HandleHostEndedMessage
+  nameWithType: NetworkManagerNuclearOption.HandleHostEndedMessage
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.HandleHostEndedMessage
+- uid: NuclearOption.Networking.HostEndedMessage
+  commentId: T:NuclearOption.Networking.HostEndedMessage
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.HostEndedMessage.html
+  name: HostEndedMessage
+  nameWithType: HostEndedMessage
+  fullName: NuclearOption.Networking.HostEndedMessage
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_HandleWaitingSceneProgressMessage_NuclearOption_Networking_ServerLoadingProgressMessage_
+  name: HandleWaitingSceneProgressMessage
+  nameWithType: NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.HandleWaitingSceneProgressMessage
+- uid: NuclearOption.Networking.ServerLoadingProgressMessage
+  commentId: T:NuclearOption.Networking.ServerLoadingProgressMessage
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.ServerLoadingProgressMessage.html
+  name: ServerLoadingProgressMessage
+  nameWithType: ServerLoadingProgressMessage
+  fullName: NuclearOption.Networking.ServerLoadingProgressMessage
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_HasOtherPlayers_System_Int32__
+  name: HasOtherPlayers
+  nameWithType: NetworkManagerNuclearOption.HasOtherPlayers
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.HasOtherPlayers
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_GetHostSteamName
+  name: GetHostSteamName
+  nameWithType: NetworkManagerNuclearOption.GetHostSteamName
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.GetHostSteamName
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.#ctor*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption__ctor
+  name: NetworkManagerNuclearOption
+  nameWithType: NetworkManagerNuclearOption.NetworkManagerNuclearOption
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.NetworkManagerNuclearOption
+  nameWithType.vb: NetworkManagerNuclearOption.New
+  fullName.vb: NuclearOption.Networking.NetworkManagerNuclearOption.New
+  name.vb: New
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.i*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.i
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_i
+  name: i
+  nameWithType: NetworkManagerNuclearOption.i
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.i
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption
+  commentId: T:NuclearOption.Networking.NetworkManagerNuclearOption
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html
+  name: NetworkManagerNuclearOption
+  nameWithType: NetworkManagerNuclearOption
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_IsLoaded
+  name: IsLoaded
+  nameWithType: NetworkManagerNuclearOption.IsLoaded
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoaded
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_ModdedServer
+  name: ModdedServer
+  nameWithType: NetworkManagerNuclearOption.ModdedServer
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.ModdedServer
+- uid: System.Nullable{System.Boolean}
+  commentId: T:System.Nullable{System.Boolean}
+  parent: System
+  definition: System.Nullable`1
+  name: bool?
+  nameWithType: bool?
+  fullName: bool?
+  nameWithType.vb: Boolean?
+  fullName.vb: Boolean?
+  name.vb: Boolean?
+  spec.csharp:
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_NetworkMission
+  name: NetworkMission
+  nameWithType: NetworkManagerNuclearOption.NetworkMission
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.NetworkMission
+- uid: NetworkMission
+  commentId: T:NetworkMission
+  isExternal: true
+  name: NetworkMission
+  nameWithType: NetworkMission
+  fullName: NetworkMission
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.MapKey*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.MapKey
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_MapKey
+  name: MapKey
+  nameWithType: NetworkManagerNuclearOption.MapKey
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.MapKey
+- uid: System.Nullable{NuclearOption.SceneLoading.MapKey}
+  commentId: T:System.Nullable{NuclearOption.SceneLoading.MapKey}
+  parent: System
+  definition: System.Nullable`1
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey?
+  nameWithType: MapKey?
+  fullName: NuclearOption.SceneLoading.MapKey?
+  spec.csharp:
+  - uid: NuclearOption.SceneLoading.MapKey
+    name: MapKey
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.html
+  - name: '?'
+  spec.vb:
+  - uid: NuclearOption.SceneLoading.MapKey
+    name: MapKey
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapKey.html
+  - name: '?'
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_IsLoadingScene
+  name: IsLoadingScene
+  nameWithType: NetworkManagerNuclearOption.IsLoadingScene
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.IsLoadingScene
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_GamePlayers
+  name: GamePlayers
+  nameWithType: NetworkManagerNuclearOption.GamePlayers
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.GamePlayers
+- uid: System.Collections.Generic.List{NuclearOption.Networking.Player}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Networking.Player}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Networking.Player.html
+  name: List<Player>
+  nameWithType: List<Player>
+  fullName: System.Collections.Generic.List<NuclearOption.Networking.Player>
+  nameWithType.vb: List(Of Player)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Networking.Player)
+  name.vb: List(Of Player)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Networking.Player
+    name: Player
+    isExternal: true
+    href: NuclearOption.Networking.Player.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.Player
+    name: Player
+    isExternal: true
+    href: NuclearOption.Networking.Player.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_DedicatedServerManager
+  name: DedicatedServerManager
+  nameWithType: NetworkManagerNuclearOption.DedicatedServerManager
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.DedicatedServerManager
+- uid: NuclearOption.DedicatedServer.DedicatedServerManager
+  commentId: T:NuclearOption.DedicatedServer.DedicatedServerManager
+  parent: NuclearOption.DedicatedServer
+  isExternal: true
+  href: NuclearOption.DedicatedServer.DedicatedServerManager.html
+  name: DedicatedServerManager
+  nameWithType: DedicatedServerManager
+  fullName: NuclearOption.DedicatedServer.DedicatedServerManager
+- uid: NuclearOption.DedicatedServer
+  commentId: N:NuclearOption.DedicatedServer
+  isExternal: true
+  name: NuclearOption.DedicatedServer
+  nameWithType: NuclearOption.DedicatedServer
+  fullName: NuclearOption.DedicatedServer
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_Authenticator
+  name: Authenticator
+  nameWithType: NetworkManagerNuclearOption.Authenticator
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.Authenticator
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+  parent: NuclearOption.Networking.Authentication
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  name: NetworkAuthenticatorNuclearOption
+  nameWithType: NetworkAuthenticatorNuclearOption
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+- uid: NuclearOption.Networking.Authentication
+  commentId: N:NuclearOption.Networking.Authentication
+  isExternal: true
+  name: NuclearOption.Networking.Authentication
+  nameWithType: NuclearOption.Networking.Authentication
+  fullName: NuclearOption.Networking.Authentication
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager*
+  commentId: Overload:NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html#NuclearOption_Networking_NetworkManagerNuclearOption_SteamManager
+  name: SteamManager
+  nameWithType: NetworkManagerNuclearOption.SteamManager
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption.SteamManager
+- uid: SteamManager
+  commentId: T:SteamManager
+  isExternal: true
+  name: SteamManager
+  nameWithType: SteamManager
+  fullName: SteamManager

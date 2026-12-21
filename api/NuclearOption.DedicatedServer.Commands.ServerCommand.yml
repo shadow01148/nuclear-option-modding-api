@@ -1,0 +1,259 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand
+  commentId: T:NuclearOption.DedicatedServer.Commands.ServerCommand
+  id: ServerCommand
+  parent: NuclearOption.DedicatedServer.Commands
+  children:
+  - NuclearOption.DedicatedServer.Commands.ServerCommand.#ctor(System.String,NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate)
+  - NuclearOption.DedicatedServer.Commands.ServerCommand.Name
+  - NuclearOption.DedicatedServer.Commands.ServerCommand.Run(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  langs:
+  - csharp
+  - vb
+  name: ServerCommand
+  nameWithType: ServerCommand
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public class ServerCommand
+    content.vb: Public Class ServerCommand
+  inheritance:
+  - System.Object
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.Name
+  commentId: F:NuclearOption.DedicatedServer.Commands.ServerCommand.Name
+  id: Name
+  parent: NuclearOption.DedicatedServer.Commands.ServerCommand
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: ServerCommand.Name
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.Name
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public readonly string Name
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Name As String
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.#ctor(System.String,NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate)
+  commentId: M:NuclearOption.DedicatedServer.Commands.ServerCommand.#ctor(System.String,NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate)
+  id: '#ctor(System.String,NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate)'
+  parent: NuclearOption.DedicatedServer.Commands.ServerCommand
+  langs:
+  - csharp
+  - vb
+  name: ServerCommand(string, CommandDelegate)
+  nameWithType: ServerCommand.ServerCommand(string, ServerCommand.CommandDelegate)
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.ServerCommand(string, NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public ServerCommand(string name, ServerCommand.CommandDelegate action)
+    parameters:
+    - id: name
+      type: System.String
+    - id: action
+      type: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+    content.vb: Public Sub New(name As String, action As ServerCommand.CommandDelegate)
+  overload: NuclearOption.DedicatedServer.Commands.ServerCommand.#ctor*
+  nameWithType.vb: ServerCommand.New(String, ServerCommand.CommandDelegate)
+  fullName.vb: NuclearOption.DedicatedServer.Commands.ServerCommand.New(String, NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate)
+  name.vb: New(String, CommandDelegate)
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.Run(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  commentId: M:NuclearOption.DedicatedServer.Commands.ServerCommand.Run(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  id: Run(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands,System.String[])
+  parent: NuclearOption.DedicatedServer.Commands.ServerCommand
+  langs:
+  - csharp
+  - vb
+  name: Run(ServerRemoteCommands, string[])
+  nameWithType: ServerCommand.Run(ServerRemoteCommands, string[])
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.Run(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands, string[])
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer.Commands
+  syntax:
+    content: public CommandResponse Run(ServerRemoteCommands server, string[] arguments)
+    parameters:
+    - id: server
+      type: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+    - id: arguments
+      type: System.String[]
+    return:
+      type: NuclearOption.ModdingApi.CommandResponse
+    content.vb: Public Function Run(server As ServerRemoteCommands, arguments As String()) As CommandResponse
+  overload: NuclearOption.DedicatedServer.Commands.ServerCommand.Run*
+  nameWithType.vb: ServerCommand.Run(ServerRemoteCommands, String())
+  fullName.vb: NuclearOption.DedicatedServer.Commands.ServerCommand.Run(NuclearOption.DedicatedServer.Commands.ServerRemoteCommands, String())
+  name.vb: Run(ServerRemoteCommands, String())
+references:
+- uid: NuclearOption.DedicatedServer.Commands
+  commentId: N:NuclearOption.DedicatedServer.Commands
+  isExternal: true
+  name: NuclearOption.DedicatedServer.Commands
+  nameWithType: NuclearOption.DedicatedServer.Commands
+  fullName: NuclearOption.DedicatedServer.Commands
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer.Commands
+    name: Commands
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer.Commands
+    name: Commands
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.#ctor*
+  commentId: Overload:NuclearOption.DedicatedServer.Commands.ServerCommand.#ctor
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerCommand.html#NuclearOption_DedicatedServer_Commands_ServerCommand__ctor_System_String_NuclearOption_DedicatedServer_Commands_ServerCommand_CommandDelegate_
+  name: ServerCommand
+  nameWithType: ServerCommand.ServerCommand
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.ServerCommand
+  nameWithType.vb: ServerCommand.New
+  fullName.vb: NuclearOption.DedicatedServer.Commands.ServerCommand.New
+  name.vb: New
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  commentId: T:NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  parent: NuclearOption.DedicatedServer.Commands
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerCommand.html
+  name: ServerCommand.CommandDelegate
+  nameWithType: ServerCommand.CommandDelegate
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+  spec.csharp:
+  - uid: NuclearOption.DedicatedServer.Commands.ServerCommand
+    name: ServerCommand
+    isExternal: true
+    href: NuclearOption.DedicatedServer.Commands.ServerCommand.html
+  - name: .
+  - uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+    name: CommandDelegate
+    isExternal: true
+    href: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.html
+  spec.vb:
+  - uid: NuclearOption.DedicatedServer.Commands.ServerCommand
+    name: ServerCommand
+    isExternal: true
+    href: NuclearOption.DedicatedServer.Commands.ServerCommand.html
+  - name: .
+  - uid: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate
+    name: CommandDelegate
+    isExternal: true
+    href: NuclearOption.DedicatedServer.Commands.ServerCommand.CommandDelegate.html
+- uid: NuclearOption.DedicatedServer.Commands.ServerCommand.Run*
+  commentId: Overload:NuclearOption.DedicatedServer.Commands.ServerCommand.Run
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerCommand.html#NuclearOption_DedicatedServer_Commands_ServerCommand_Run_NuclearOption_DedicatedServer_Commands_ServerRemoteCommands_System_String___
+  name: Run
+  nameWithType: ServerCommand.Run
+  fullName: NuclearOption.DedicatedServer.Commands.ServerCommand.Run
+- uid: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+  commentId: T:NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+  parent: NuclearOption.DedicatedServer.Commands
+  isExternal: true
+  href: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands.html
+  name: ServerRemoteCommands
+  nameWithType: ServerRemoteCommands
+  fullName: NuclearOption.DedicatedServer.Commands.ServerRemoteCommands
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.ModdingApi.CommandResponse
+  commentId: T:NuclearOption.ModdingApi.CommandResponse
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.CommandResponse.html
+  name: CommandResponse
+  nameWithType: CommandResponse
+  fullName: NuclearOption.ModdingApi.CommandResponse
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true

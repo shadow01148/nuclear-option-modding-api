@@ -1,0 +1,1508 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1
+  commentId: T:NuclearOption.SavedMission.ValueWrapperEnumSubset`1
+  id: ValueWrapperEnumSubset`1
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor(`0,`0[])
+  - NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor(`0[])
+  - NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Options
+  - NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Subset
+  langs:
+  - csharp
+  - vb
+  name: ValueWrapperEnumSubset<T>
+  nameWithType: ValueWrapperEnumSubset<T>
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public class ValueWrapperEnumSubset<T> : ValueWrapper<T>, IValueWrapper<T>, IValueWrapper<int>, IValueWrapper where T : unmanaged, Enum'
+    typeParameters:
+    - id: T
+    content.vb: Public Class ValueWrapperEnumSubset(Of T As {Structure, [Enum]}) Inherits ValueWrapper(Of T) Implements IValueWrapper(Of T), IValueWrapper(Of Integer), IValueWrapper
+  inheritance:
+  - System.Object
+  - NuclearOption.SavedMission.ValueWrapper
+  - NuclearOption.SavedMission.ValueWrapper{{T}}
+  implements:
+  - NuclearOption.SavedMission.IValueWrapper{{T}}
+  - NuclearOption.SavedMission.IValueWrapper{System.Int32}
+  - NuclearOption.SavedMission.IValueWrapper
+  inheritedMembers:
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.GetValueRef
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChange(System.Object,System.Action)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{{T}}.OnChangeDelegate)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.UnregisterOnChange(System.Object)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{{T}}.OnChangeDelegate)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{{T}}.OnChangeDelegate)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.SetValue({T},System.Object,System.Boolean)
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.ToString
+  - NuclearOption.SavedMission.ValueWrapper{{T}}.Value
+  - NuclearOption.SavedMission.ValueWrapper.FromCallback``2({TValue},System.Action{{TValue}})
+  - NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,{TValue},System.Action{{TValue}})
+  nameWithType.vb: ValueWrapperEnumSubset(Of T)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T)
+  name.vb: ValueWrapperEnumSubset(Of T)
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor(`0[])
+  commentId: M:NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor(`0[])
+  id: '#ctor(`0[])'
+  parent: NuclearOption.SavedMission.ValueWrapperEnumSubset`1
+  langs:
+  - csharp
+  - vb
+  name: ValueWrapperEnumSubset(T[])
+  nameWithType: ValueWrapperEnumSubset<T>.ValueWrapperEnumSubset(T[])
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>.ValueWrapperEnumSubset(T[])
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public ValueWrapperEnumSubset(T[] subset)
+    parameters:
+    - id: subset
+      type: '{T}[]'
+    content.vb: Public Sub New(subset As T())
+  overload: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor*
+  nameWithType.vb: ValueWrapperEnumSubset(Of T).New(T())
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T).New(T())
+  name.vb: New(T())
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor(`0,`0[])
+  commentId: M:NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor(`0,`0[])
+  id: '#ctor(`0,`0[])'
+  parent: NuclearOption.SavedMission.ValueWrapperEnumSubset`1
+  langs:
+  - csharp
+  - vb
+  name: ValueWrapperEnumSubset(T, T[])
+  nameWithType: ValueWrapperEnumSubset<T>.ValueWrapperEnumSubset(T, T[])
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>.ValueWrapperEnumSubset(T, T[])
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public ValueWrapperEnumSubset(T value, T[] subset)
+    parameters:
+    - id: value
+      type: '{T}'
+    - id: subset
+      type: '{T}[]'
+    content.vb: Public Sub New(value As T, subset As T())
+  overload: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor*
+  nameWithType.vb: ValueWrapperEnumSubset(Of T).New(T, T())
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T).New(T, T())
+  name.vb: New(T, T())
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Options
+  commentId: P:NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Options
+  id: Options
+  parent: NuclearOption.SavedMission.ValueWrapperEnumSubset`1
+  langs:
+  - csharp
+  - vb
+  name: Options
+  nameWithType: ValueWrapperEnumSubset<T>.Options
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>.Options
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public List<string> Options { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public ReadOnly Property Options As List(Of String)
+  overload: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Options*
+  nameWithType.vb: ValueWrapperEnumSubset(Of T).Options
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T).Options
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Subset
+  commentId: P:NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Subset
+  id: Subset
+  parent: NuclearOption.SavedMission.ValueWrapperEnumSubset`1
+  langs:
+  - csharp
+  - vb
+  name: Subset
+  nameWithType: ValueWrapperEnumSubset<T>.Subset
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>.Subset
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public T[] Subset { get; }
+    parameters: []
+    return:
+      type: '{T}[]'
+    content.vb: Public ReadOnly Property Subset As T()
+  overload: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Subset*
+  nameWithType.vb: ValueWrapperEnumSubset(Of T).Subset
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T).Subset
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.SavedMission.ValueWrapper
+  commentId: T:NuclearOption.SavedMission.ValueWrapper
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper.html
+  name: ValueWrapper
+  nameWithType: ValueWrapper
+  fullName: NuclearOption.SavedMission.ValueWrapper
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}
+  commentId: T:NuclearOption.SavedMission.ValueWrapper{`0}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.ValueWrapper`1
+  href: NuclearOption.SavedMission.ValueWrapper-1.html
+  name: ValueWrapper<T>
+  nameWithType: ValueWrapper<T>
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>
+  nameWithType.vb: ValueWrapper(Of T)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T)
+  name.vb: ValueWrapper(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1
+    name: ValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1
+    name: ValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper{{T}}
+  commentId: T:NuclearOption.SavedMission.IValueWrapper{`0}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.IValueWrapper`1
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<T>
+  nameWithType: IValueWrapper<T>
+  fullName: NuclearOption.SavedMission.IValueWrapper<T>
+  nameWithType.vb: IValueWrapper(Of T)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of T)
+  name.vb: IValueWrapper(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper{System.Int32}
+  commentId: T:NuclearOption.SavedMission.IValueWrapper{System.Int32}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.IValueWrapper`1
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<int>
+  nameWithType: IValueWrapper<int>
+  fullName: NuclearOption.SavedMission.IValueWrapper<int>
+  nameWithType.vb: IValueWrapper(Of Integer)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of Integer)
+  name.vb: IValueWrapper(Of Integer)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper
+  commentId: T:NuclearOption.SavedMission.IValueWrapper
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.IValueWrapper.html
+  name: IValueWrapper
+  nameWithType: IValueWrapper
+  fullName: NuclearOption.SavedMission.IValueWrapper
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.GetValueRef
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.GetValueRef
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.GetValueRef
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_GetValueRef
+  name: GetValueRef()
+  nameWithType: ValueWrapper<T>.GetValueRef()
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.GetValueRef()
+  nameWithType.vb: ValueWrapper(Of T).GetValueRef()
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).GetValueRef()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.GetValueRef
+    name: GetValueRef
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_GetValueRef
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.GetValueRef
+    name: GetValueRef
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_GetValueRef
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChange(System.Object,System.Action)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChange(System.Object,System.Action)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,System.Action)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_System_Action_
+  name: RegisterOnChange(object, Action)
+  nameWithType: ValueWrapper<T>.RegisterOnChange(object, Action)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChange(object, System.Action)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChange(Object, Action)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChange(Object, System.Action)
+  name.vb: RegisterOnChange(Object, Action)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChange(System.Object,System.Action)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_System_Action_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChange(System.Object,System.Action)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_System_Action_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{{T}}.OnChangeDelegate)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  name: RegisterOnChange(object, OnChangeDelegate)
+  nameWithType: ValueWrapper<T>.RegisterOnChange(object, ValueWrapper<T>.OnChangeDelegate)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChange(object, NuclearOption.SavedMission.ValueWrapper<T>.OnChangeDelegate)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChange(Object, ValueWrapper(Of T).OnChangeDelegate)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChange(Object, NuclearOption.SavedMission.ValueWrapper(Of T).OnChangeDelegate)
+  name.vb: RegisterOnChange(Object, OnChangeDelegate)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.UnregisterOnChange(System.Object)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.UnregisterOnChange(System.Object)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.UnregisterOnChange(System.Object)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_UnregisterOnChange_System_Object_
+  name: UnregisterOnChange(object)
+  nameWithType: ValueWrapper<T>.UnregisterOnChange(object)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.UnregisterOnChange(object)
+  nameWithType.vb: ValueWrapper(Of T).UnregisterOnChange(Object)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).UnregisterOnChange(Object)
+  name.vb: UnregisterOnChange(Object)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.UnregisterOnChange(System.Object)
+    name: UnregisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_UnregisterOnChange_System_Object_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.UnregisterOnChange(System.Object)
+    name: UnregisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_UnregisterOnChange_System_Object_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_System_Action_
+  name: RegisterOnChangeWithAutoDestroy(Component, Action)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(Component, Action)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.Component, System.Action)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(Component, Action)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.Component, System.Action)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_System_Action_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_System_Action_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_System_Action_
+  name: RegisterOnChangeWithAutoDestroy(GameObject, Action)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(GameObject, Action)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, System.Action)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(GameObject, Action)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, System.Action)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_System_Action_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_System_Action_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{{T}}.OnChangeDelegate)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  name: RegisterOnChangeWithAutoDestroy(Component, OnChangeDelegate)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(Component, ValueWrapper<T>.OnChangeDelegate)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.Component, NuclearOption.SavedMission.ValueWrapper<T>.OnChangeDelegate)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(Component, ValueWrapper(Of T).OnChangeDelegate)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.Component, NuclearOption.SavedMission.ValueWrapper(Of T).OnChangeDelegate)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{{T}}.OnChangeDelegate)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  name: RegisterOnChangeWithAutoDestroy(GameObject, OnChangeDelegate)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(GameObject, ValueWrapper<T>.OnChangeDelegate)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, NuclearOption.SavedMission.ValueWrapper<T>.OnChangeDelegate)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(GameObject, ValueWrapper(Of T).OnChangeDelegate)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, NuclearOption.SavedMission.ValueWrapper(Of T).OnChangeDelegate)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.SetValue({T},System.Object,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.SetValue(`0,System.Object,System.Boolean)
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.SetValue(`0,System.Object,System.Boolean)
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_SetValue__0_System_Object_System_Boolean_
+  name: SetValue(T, object, bool)
+  nameWithType: ValueWrapper<T>.SetValue(T, object, bool)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.SetValue(T, object, bool)
+  nameWithType.vb: ValueWrapper(Of T).SetValue(T, Object, Boolean)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).SetValue(T, Object, Boolean)
+  name.vb: SetValue(T, Object, Boolean)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.SetValue(`0,System.Object,System.Boolean)
+    name: SetValue
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_SetValue__0_System_Object_System_Boolean_
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.SetValue(`0,System.Object,System.Boolean)
+    name: SetValue
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_SetValue__0_System_Object_System_Boolean_
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.ToString
+  commentId: M:NuclearOption.SavedMission.ValueWrapper{`0}.ToString
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.ToString
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_ToString
+  name: ToString()
+  nameWithType: ValueWrapper<T>.ToString()
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.ToString()
+  nameWithType.vb: ValueWrapper(Of T).ToString()
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).ToString()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_ToString
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper{`0}.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_ToString
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper{{T}}.Value
+  commentId: P:NuclearOption.SavedMission.ValueWrapper{`0}.Value
+  parent: NuclearOption.SavedMission.ValueWrapper{{T}}
+  definition: NuclearOption.SavedMission.ValueWrapper`1.Value
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_Value
+  name: Value
+  nameWithType: ValueWrapper<T>.Value
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.Value
+  nameWithType.vb: ValueWrapper(Of T).Value
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).Value
+- uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2({TValue},System.Action{{TValue}})
+  commentId: M:NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+  parent: NuclearOption.SavedMission.ValueWrapper
+  definition: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+  href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2___1_System_Action___1__
+  name: FromCallback<TWrapper, TValue>(TValue, Action<TValue>)
+  nameWithType: ValueWrapper.FromCallback<TWrapper, TValue>(TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapper.FromCallback<TWrapper, TValue>(TValue, System.Action<TValue>)
+  nameWithType.vb: ValueWrapper.FromCallback(Of TWrapper, TValue)(TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.FromCallback(Of TWrapper, TValue)(TValue, System.Action(Of TValue))
+  name.vb: FromCallback(Of TWrapper, TValue)(TValue, Action(Of TValue))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2___1_System_Action___1__
+  - name: <
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  - name: (
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: TValue
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2___1_System_Action___1__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: (
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,{TValue},System.Action{{TValue}})
+  commentId: M:NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+  parent: NuclearOption.SavedMission.ValueWrapper
+  definition: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+  href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2_System_Object___1_System_Action___1__
+  name: FromCallback<TWrapper, TValue>(object, TValue, Action<TValue>)
+  nameWithType: ValueWrapper.FromCallback<TWrapper, TValue>(object, TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapper.FromCallback<TWrapper, TValue>(object, TValue, System.Action<TValue>)
+  nameWithType.vb: ValueWrapper.FromCallback(Of TWrapper, TValue)(Object, TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.FromCallback(Of TWrapper, TValue)(Object, TValue, System.Action(Of TValue))
+  name.vb: FromCallback(Of TWrapper, TValue)(Object, TValue, Action(Of TValue))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2_System_Object___1_System_Action___1__
+  - name: <
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: TValue
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2_System_Object___1_System_Action___1__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.ValueWrapper`1
+  commentId: T:NuclearOption.SavedMission.ValueWrapper`1
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html
+  name: ValueWrapper<T>
+  nameWithType: ValueWrapper<T>
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>
+  nameWithType.vb: ValueWrapper(Of T)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T)
+  name.vb: ValueWrapper(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1
+    name: ValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1
+    name: ValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper`1
+  commentId: T:NuclearOption.SavedMission.IValueWrapper`1
+  isExternal: true
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<T>
+  nameWithType: IValueWrapper<T>
+  fullName: NuclearOption.SavedMission.IValueWrapper<T>
+  nameWithType.vb: IValueWrapper(Of T)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of T)
+  name.vb: IValueWrapper(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.GetValueRef
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.GetValueRef
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_GetValueRef
+  name: GetValueRef()
+  nameWithType: ValueWrapper<T>.GetValueRef()
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.GetValueRef()
+  nameWithType.vb: ValueWrapper(Of T).GetValueRef()
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).GetValueRef()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.GetValueRef
+    name: GetValueRef
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_GetValueRef
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.GetValueRef
+    name: GetValueRef
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_GetValueRef
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,System.Action)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,System.Action)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_System_Action_
+  name: RegisterOnChange(object, Action)
+  nameWithType: ValueWrapper<T>.RegisterOnChange(object, Action)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChange(object, System.Action)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChange(Object, Action)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChange(Object, System.Action)
+  name.vb: RegisterOnChange(Object, Action)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,System.Action)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_System_Action_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,System.Action)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_System_Action_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  name: RegisterOnChange(object, OnChangeDelegate)
+  nameWithType: ValueWrapper<T>.RegisterOnChange(object, ValueWrapper<T>.OnChangeDelegate)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChange(object, NuclearOption.SavedMission.ValueWrapper<T>.OnChangeDelegate)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChange(Object, ValueWrapper(Of T).OnChangeDelegate)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChange(Object, NuclearOption.SavedMission.ValueWrapper(Of T).OnChangeDelegate)
+  name.vb: RegisterOnChange(Object, OnChangeDelegate)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChange(System.Object,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChange_System_Object_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.UnregisterOnChange(System.Object)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.UnregisterOnChange(System.Object)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_UnregisterOnChange_System_Object_
+  name: UnregisterOnChange(object)
+  nameWithType: ValueWrapper<T>.UnregisterOnChange(object)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.UnregisterOnChange(object)
+  nameWithType.vb: ValueWrapper(Of T).UnregisterOnChange(Object)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).UnregisterOnChange(Object)
+  name.vb: UnregisterOnChange(Object)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.UnregisterOnChange(System.Object)
+    name: UnregisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_UnregisterOnChange_System_Object_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.UnregisterOnChange(System.Object)
+    name: UnregisterOnChange
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_UnregisterOnChange_System_Object_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_System_Action_
+  name: RegisterOnChangeWithAutoDestroy(Component, Action)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(Component, Action)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.Component, System.Action)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(Component, Action)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.Component, System.Action)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_System_Action_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_System_Action_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_System_Action_
+  name: RegisterOnChangeWithAutoDestroy(GameObject, Action)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(GameObject, Action)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, System.Action)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(GameObject, Action)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, System.Action)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_System_Action_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,System.Action)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_System_Action_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  name: RegisterOnChangeWithAutoDestroy(Component, OnChangeDelegate)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(Component, ValueWrapper<T>.OnChangeDelegate)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.Component, NuclearOption.SavedMission.ValueWrapper<T>.OnChangeDelegate)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(Component, ValueWrapper(Of T).OnChangeDelegate)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.Component, NuclearOption.SavedMission.ValueWrapper(Of T).OnChangeDelegate)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.Component,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_Component_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  name: RegisterOnChangeWithAutoDestroy(GameObject, OnChangeDelegate)
+  nameWithType: ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(GameObject, ValueWrapper<T>.OnChangeDelegate)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, NuclearOption.SavedMission.ValueWrapper<T>.OnChangeDelegate)
+  nameWithType.vb: ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(GameObject, ValueWrapper(Of T).OnChangeDelegate)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject, NuclearOption.SavedMission.ValueWrapper(Of T).OnChangeDelegate)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.RegisterOnChangeWithAutoDestroy(UnityEngine.GameObject,NuclearOption.SavedMission.ValueWrapper{`0}.OnChangeDelegate)
+    name: RegisterOnChangeWithAutoDestroy
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_RegisterOnChangeWithAutoDestroy_UnityEngine_GameObject_NuclearOption_SavedMission_ValueWrapper__0__OnChangeDelegate_
+  - name: (
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.OnChangeDelegate
+    name: OnChangeDelegate
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.OnChangeDelegate.html
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.SetValue(`0,System.Object,System.Boolean)
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.SetValue(`0,System.Object,System.Boolean)
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_SetValue__0_System_Object_System_Boolean_
+  name: SetValue(T, object, bool)
+  nameWithType: ValueWrapper<T>.SetValue(T, object, bool)
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.SetValue(T, object, bool)
+  nameWithType.vb: ValueWrapper(Of T).SetValue(T, Object, Boolean)
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).SetValue(T, Object, Boolean)
+  name.vb: SetValue(T, Object, Boolean)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.SetValue(`0,System.Object,System.Boolean)
+    name: SetValue
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_SetValue__0_System_Object_System_Boolean_
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.SetValue(`0,System.Object,System.Boolean)
+    name: SetValue
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_SetValue__0_System_Object_System_Boolean_
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.ToString
+  commentId: M:NuclearOption.SavedMission.ValueWrapper`1.ToString
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_ToString
+  name: ToString()
+  nameWithType: ValueWrapper<T>.ToString()
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.ToString()
+  nameWithType.vb: ValueWrapper(Of T).ToString()
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).ToString()
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_ToString
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper`1.ToString
+    name: ToString
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_ToString
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper`1.Value
+  commentId: P:NuclearOption.SavedMission.ValueWrapper`1.Value
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper-1.html#NuclearOption_SavedMission_ValueWrapper_1_Value
+  name: Value
+  nameWithType: ValueWrapper<T>.Value
+  fullName: NuclearOption.SavedMission.ValueWrapper<T>.Value
+  nameWithType.vb: ValueWrapper(Of T).Value
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper(Of T).Value
+- uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+  commentId: M:NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2___1_System_Action___1__
+  name: FromCallback<TWrapper, TValue>(TValue, Action<TValue>)
+  nameWithType: ValueWrapper.FromCallback<TWrapper, TValue>(TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapper.FromCallback<TWrapper, TValue>(TValue, System.Action<TValue>)
+  nameWithType.vb: ValueWrapper.FromCallback(Of TWrapper, TValue)(TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.FromCallback(Of TWrapper, TValue)(TValue, System.Action(Of TValue))
+  name.vb: FromCallback(Of TWrapper, TValue)(TValue, Action(Of TValue))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2___1_System_Action___1__
+  - name: <
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  - name: (
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: TValue
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2___1_System_Action___1__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: (
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+  commentId: M:NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2_System_Object___1_System_Action___1__
+  name: FromCallback<TWrapper, TValue>(object, TValue, Action<TValue>)
+  nameWithType: ValueWrapper.FromCallback<TWrapper, TValue>(object, TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapper.FromCallback<TWrapper, TValue>(object, TValue, System.Action<TValue>)
+  nameWithType.vb: ValueWrapper.FromCallback(Of TWrapper, TValue)(Object, TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapper.FromCallback(Of TWrapper, TValue)(Object, TValue, System.Action(Of TValue))
+  name.vb: FromCallback(Of TWrapper, TValue)(Object, TValue, Action(Of TValue))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2_System_Object___1_System_Action___1__
+  - name: <
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: TValue
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapper.FromCallback``2(System.Object,``1,System.Action{``1})
+    name: FromCallback
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapper.html#NuclearOption_SavedMission_ValueWrapper_FromCallback__2_System_Object___1_System_Action___1__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.ValueWrapperEnumSubset`1.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperEnumSubset-1.html#NuclearOption_SavedMission_ValueWrapperEnumSubset_1__ctor__0___
+  name: ValueWrapperEnumSubset
+  nameWithType: ValueWrapperEnumSubset<T>.ValueWrapperEnumSubset
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>.ValueWrapperEnumSubset
+  nameWithType.vb: ValueWrapperEnumSubset(Of T).New
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T).New
+  name.vb: New
+- uid: '{T}[]'
+  isExternal: true
+  name: T[]
+  nameWithType: T[]
+  fullName: T[]
+  nameWithType.vb: T()
+  fullName.vb: T()
+  name.vb: T()
+  spec.csharp:
+  - name: T
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - name: T
+  - name: (
+  - name: )
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Options*
+  commentId: Overload:NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Options
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperEnumSubset-1.html#NuclearOption_SavedMission_ValueWrapperEnumSubset_1_Options
+  name: Options
+  nameWithType: ValueWrapperEnumSubset<T>.Options
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>.Options
+  nameWithType.vb: ValueWrapperEnumSubset(Of T).Options
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T).Options
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Subset*
+  commentId: Overload:NuclearOption.SavedMission.ValueWrapperEnumSubset`1.Subset
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperEnumSubset-1.html#NuclearOption_SavedMission_ValueWrapperEnumSubset_1_Subset
+  name: Subset
+  nameWithType: ValueWrapperEnumSubset<T>.Subset
+  fullName: NuclearOption.SavedMission.ValueWrapperEnumSubset<T>.Subset
+  nameWithType.vb: ValueWrapperEnumSubset(Of T).Subset
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperEnumSubset(Of T).Subset

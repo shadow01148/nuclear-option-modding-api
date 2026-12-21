@@ -1,0 +1,424 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge
+  id: NetworkAuthenticatorNuclearOption.Challenge
+  parent: NuclearOption.Networking.Authentication
+  children:
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.#ctor(NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check(NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse)
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.PasswordChallenge
+  - NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult(System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: NetworkAuthenticatorNuclearOption.Challenge
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public class NetworkAuthenticatorNuclearOption.Challenge
+    content.vb: Public Class NetworkAuthenticatorNuclearOption.Challenge
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.PasswordChallenge
+  commentId: F:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.PasswordChallenge
+  id: PasswordChallenge
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge
+  langs:
+  - csharp
+  - vb
+  name: PasswordChallenge
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge.PasswordChallenge
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.PasswordChallenge
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public readonly LobbyPassword.PasswordChallenge PasswordChallenge
+    return:
+      type: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge
+    content.vb: Public ReadOnly PasswordChallenge As LobbyPassword.PasswordChallenge
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.#ctor(NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.#ctor(NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge)
+  id: '#ctor(NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge)'
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge
+  langs:
+  - csharp
+  - vb
+  name: Challenge(PasswordChallenge)
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge.Challenge(LobbyPassword.PasswordChallenge)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Challenge(NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public Challenge(LobbyPassword.PasswordChallenge passwordChallenge)
+    parameters:
+    - id: passwordChallenge
+      type: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge
+    content.vb: Public Sub New(passwordChallenge As LobbyPassword.PasswordChallenge)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.#ctor*
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.Challenge.New(LobbyPassword.PasswordChallenge)
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.New(NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge)
+  name.vb: New(PasswordChallenge)
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult(System.Threading.CancellationToken)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult(System.Threading.CancellationToken)
+  id: WaitForResult(System.Threading.CancellationToken)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge
+  langs:
+  - csharp
+  - vb
+  name: WaitForResult(CancellationToken)
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge.WaitForResult(CancellationToken)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult(System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public UniTask<(bool success, string failReason)> WaitForResult(CancellationToken cancellation)
+    parameters:
+    - id: cancellation
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.ValueTuple{System.Boolean,System.String}}
+    content.vb: Public Function WaitForResult(cancellation As CancellationToken) As UniTask(Of (success As Boolean, failReason As String))
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult*
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check(NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse)
+  commentId: M:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check(NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse)
+  id: Check(NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse)
+  parent: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge
+  langs:
+  - csharp
+  - vb
+  name: Check(PasswordResponse)
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge.Check(NetworkAuthenticatorNuclearOption.PasswordResponse)
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check(NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Authentication
+  syntax:
+    content: public void Check(NetworkAuthenticatorNuclearOption.PasswordResponse response)
+    parameters:
+    - id: response
+      type: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse
+    content.vb: Public Sub Check(response As NetworkAuthenticatorNuclearOption.PasswordResponse)
+  overload: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check*
+references:
+- uid: NuclearOption.Networking.Authentication
+  commentId: N:NuclearOption.Networking.Authentication
+  isExternal: true
+  name: NuclearOption.Networking.Authentication
+  nameWithType: NuclearOption.Networking.Authentication
+  fullName: NuclearOption.Networking.Authentication
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Authentication
+    name: Authentication
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge
+  commentId: T:NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge
+  parent: NuclearOption.Networking.Lobbies
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.LobbyPassword.html
+  name: LobbyPassword.PasswordChallenge
+  nameWithType: LobbyPassword.PasswordChallenge
+  fullName: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge
+  spec.csharp:
+  - uid: NuclearOption.Networking.Lobbies.LobbyPassword
+    name: LobbyPassword
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.LobbyPassword.html
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge
+    name: PasswordChallenge
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge.html
+  spec.vb:
+  - uid: NuclearOption.Networking.Lobbies.LobbyPassword
+    name: LobbyPassword
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.LobbyPassword.html
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge
+    name: PasswordChallenge
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.LobbyPassword.PasswordChallenge.html
+- uid: NuclearOption.Networking.Lobbies
+  commentId: N:NuclearOption.Networking.Lobbies
+  isExternal: true
+  name: NuclearOption.Networking.Lobbies
+  nameWithType: NuclearOption.Networking.Lobbies
+  fullName: NuclearOption.Networking.Lobbies
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies
+    name: Lobbies
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies
+    name: Lobbies
+    isExternal: true
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.#ctor*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_Challenge__ctor_NuclearOption_Networking_Lobbies_LobbyPassword_PasswordChallenge_
+  name: Challenge
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge.Challenge
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Challenge
+  nameWithType.vb: NetworkAuthenticatorNuclearOption.Challenge.New
+  fullName.vb: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.New
+  name.vb: New
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_Challenge_WaitForResult_System_Threading_CancellationToken_
+  name: WaitForResult
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge.WaitForResult
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.WaitForResult
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: Cysharp.Threading.Tasks.UniTask{System.ValueTuple{System.Boolean,System.String}}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{System.ValueTuple{System.Boolean,System.String}}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<(bool success, string failReason)>
+  nameWithType: UniTask<(bool success, string failReason)>
+  fullName: Cysharp.Threading.Tasks.UniTask<(bool success, string failReason)>
+  nameWithType.vb: UniTask(Of (success As Boolean, failReason As String))
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of (success As Boolean, failReason As String))
+  name.vb: UniTask(Of (success As Boolean, failReason As String))
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,System.String}.success
+    name: success
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,System.String}.failReason
+    name: failReason
+    isExternal: true
+  - name: )
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: (
+  - uid: System.ValueTuple{System.Boolean,System.String}.success
+    name: success
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.ValueTuple{System.Boolean,System.String}.failReason
+    name: failReason
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check*
+  commentId: Overload:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.html#NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_Challenge_Check_NuclearOption_Networking_Authentication_NetworkAuthenticatorNuclearOption_PasswordResponse_
+  name: Check
+  nameWithType: NetworkAuthenticatorNuclearOption.Challenge.Check
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.Challenge.Check
+- uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse
+  commentId: T:NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse
+  parent: NuclearOption.Networking.Authentication
+  isExternal: true
+  href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  name: NetworkAuthenticatorNuclearOption.PasswordResponse
+  nameWithType: NetworkAuthenticatorNuclearOption.PasswordResponse
+  fullName: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse
+  spec.csharp:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse
+    name: PasswordResponse
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse.html
+  spec.vb:
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption
+    name: NetworkAuthenticatorNuclearOption
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.html
+  - name: .
+  - uid: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse
+    name: PasswordResponse
+    isExternal: true
+    href: NuclearOption.Networking.Authentication.NetworkAuthenticatorNuclearOption.PasswordResponse.html

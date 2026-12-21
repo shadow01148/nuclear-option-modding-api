@@ -1,0 +1,300 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.PlayerModeFlags
+  commentId: T:NuclearOption.SavedMission.PlayerModeFlags
+  id: PlayerModeFlags
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.PlayerModeFlags.Multiplayer
+  - NuclearOption.SavedMission.PlayerModeFlags.SingleAndMultiplayer
+  - NuclearOption.SavedMission.PlayerModeFlags.SinglePlayer
+  langs:
+  - csharp
+  - vb
+  name: PlayerModeFlags
+  nameWithType: PlayerModeFlags
+  fullName: NuclearOption.SavedMission.PlayerModeFlags
+  type: Enum
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: >-
+      [Flags]
+
+      public enum PlayerModeFlags
+    content.vb: >-
+      <Flags>
+
+      Public Enum PlayerModeFlags
+  extensionMethods:
+  - NuclearOption.SavedMission.PlayerModeFlags.NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1
+  - NuclearOption.SavedMission.PlayerModeFlags.NuclearOption.SavedMission.PlayerModeExtensions.ToMode
+  attributes:
+  - type: System.FlagsAttribute
+    ctor: System.FlagsAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SavedMission.PlayerModeFlags.SinglePlayer
+  commentId: F:NuclearOption.SavedMission.PlayerModeFlags.SinglePlayer
+  id: SinglePlayer
+  parent: NuclearOption.SavedMission.PlayerModeFlags
+  langs:
+  - csharp
+  - vb
+  name: SinglePlayer
+  nameWithType: PlayerModeFlags.SinglePlayer
+  fullName: NuclearOption.SavedMission.PlayerModeFlags.SinglePlayer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: SinglePlayer = 1
+    return:
+      type: NuclearOption.SavedMission.PlayerModeFlags
+- uid: NuclearOption.SavedMission.PlayerModeFlags.Multiplayer
+  commentId: F:NuclearOption.SavedMission.PlayerModeFlags.Multiplayer
+  id: Multiplayer
+  parent: NuclearOption.SavedMission.PlayerModeFlags
+  langs:
+  - csharp
+  - vb
+  name: Multiplayer
+  nameWithType: PlayerModeFlags.Multiplayer
+  fullName: NuclearOption.SavedMission.PlayerModeFlags.Multiplayer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: Multiplayer = 2
+    return:
+      type: NuclearOption.SavedMission.PlayerModeFlags
+- uid: NuclearOption.SavedMission.PlayerModeFlags.SingleAndMultiplayer
+  commentId: F:NuclearOption.SavedMission.PlayerModeFlags.SingleAndMultiplayer
+  id: SingleAndMultiplayer
+  parent: NuclearOption.SavedMission.PlayerModeFlags
+  langs:
+  - csharp
+  - vb
+  name: SingleAndMultiplayer
+  nameWithType: PlayerModeFlags.SingleAndMultiplayer
+  fullName: NuclearOption.SavedMission.PlayerModeFlags.SingleAndMultiplayer
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: SingleAndMultiplayer = SinglePlayer | Multiplayer
+    return:
+      type: NuclearOption.SavedMission.PlayerModeFlags
+    content.vb: SingleAndMultiplayer = SinglePlayer Or Multiplayer
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.SavedMission.PlayerModeFlags.NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1
+  commentId: M:NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(``0)
+  parent: NuclearOption.MissionEditorScripts.EnumNames
+  definition: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(``0)
+  href: NuclearOption.MissionEditorScripts.EnumNames.html#NuclearOption_MissionEditorScripts_EnumNames_ToNicifyString__1___0_
+  name: ToNicifyString<PlayerModeFlags>(PlayerModeFlags)
+  nameWithType: EnumNames.ToNicifyString<PlayerModeFlags>(PlayerModeFlags)
+  fullName: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString<NuclearOption.SavedMission.PlayerModeFlags>(NuclearOption.SavedMission.PlayerModeFlags)
+  nameWithType.vb: EnumNames.ToNicifyString(Of PlayerModeFlags)(PlayerModeFlags)
+  fullName.vb: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString(Of NuclearOption.SavedMission.PlayerModeFlags)(NuclearOption.SavedMission.PlayerModeFlags)
+  name.vb: ToNicifyString(Of PlayerModeFlags)(PlayerModeFlags)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(NuclearOption.SavedMission.PlayerModeFlags)
+    name: ToNicifyString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EnumNames.html#NuclearOption_MissionEditorScripts_EnumNames_ToNicifyString__1___0_
+  - name: <
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: '>'
+  - name: (
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(NuclearOption.SavedMission.PlayerModeFlags)
+    name: ToNicifyString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EnumNames.html#NuclearOption_MissionEditorScripts_EnumNames_ToNicifyString__1___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: )
+  - name: (
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: )
+- uid: NuclearOption.SavedMission.PlayerModeFlags.NuclearOption.SavedMission.PlayerModeExtensions.ToMode
+  commentId: M:NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+  parent: NuclearOption.SavedMission.PlayerModeExtensions
+  definition: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+  href: NuclearOption.SavedMission.PlayerModeExtensions.html#NuclearOption_SavedMission_PlayerModeExtensions_ToMode_NuclearOption_SavedMission_PlayerModeFlags_
+  name: ToMode(PlayerModeFlags)
+  nameWithType: PlayerModeExtensions.ToMode(PlayerModeFlags)
+  fullName: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+    name: ToMode
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeExtensions.html#NuclearOption_SavedMission_PlayerModeExtensions_ToMode_NuclearOption_SavedMission_PlayerModeFlags_
+  - name: (
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+    name: ToMode
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeExtensions.html#NuclearOption_SavedMission_PlayerModeExtensions_ToMode_NuclearOption_SavedMission_PlayerModeFlags_
+  - name: (
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(``0)
+  commentId: M:NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(``0)
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EnumNames.html#NuclearOption_MissionEditorScripts_EnumNames_ToNicifyString__1___0_
+  name: ToNicifyString<T>(T)
+  nameWithType: EnumNames.ToNicifyString<T>(T)
+  fullName: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString<T>(T)
+  nameWithType.vb: EnumNames.ToNicifyString(Of T)(T)
+  fullName.vb: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString(Of T)(T)
+  name.vb: ToNicifyString(Of T)(T)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(``0)
+    name: ToNicifyString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EnumNames.html#NuclearOption_MissionEditorScripts_EnumNames_ToNicifyString__1___0_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.EnumNames.ToNicifyString``1(``0)
+    name: ToNicifyString
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.EnumNames.html#NuclearOption_MissionEditorScripts_EnumNames_ToNicifyString__1___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.EnumNames
+  commentId: T:NuclearOption.MissionEditorScripts.EnumNames
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EnumNames.html
+  name: EnumNames
+  nameWithType: EnumNames
+  fullName: NuclearOption.MissionEditorScripts.EnumNames
+- uid: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+  commentId: M:NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+  isExternal: true
+  href: NuclearOption.SavedMission.PlayerModeExtensions.html#NuclearOption_SavedMission_PlayerModeExtensions_ToMode_NuclearOption_SavedMission_PlayerModeFlags_
+  name: ToMode(PlayerModeFlags)
+  nameWithType: PlayerModeExtensions.ToMode(PlayerModeFlags)
+  fullName: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+    name: ToMode
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeExtensions.html#NuclearOption_SavedMission_PlayerModeExtensions_ToMode_NuclearOption_SavedMission_PlayerModeFlags_
+  - name: (
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.PlayerModeExtensions.ToMode(NuclearOption.SavedMission.PlayerModeFlags)
+    name: ToMode
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeExtensions.html#NuclearOption_SavedMission_PlayerModeExtensions_ToMode_NuclearOption_SavedMission_PlayerModeFlags_
+  - name: (
+  - uid: NuclearOption.SavedMission.PlayerModeFlags
+    name: PlayerModeFlags
+    isExternal: true
+    href: NuclearOption.SavedMission.PlayerModeFlags.html
+  - name: )
+- uid: NuclearOption.SavedMission.PlayerModeExtensions
+  commentId: T:NuclearOption.SavedMission.PlayerModeExtensions
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.PlayerModeExtensions.html
+  name: PlayerModeExtensions
+  nameWithType: PlayerModeExtensions
+  fullName: NuclearOption.SavedMission.PlayerModeExtensions
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: NuclearOption.SavedMission.PlayerModeFlags
+  commentId: T:NuclearOption.SavedMission.PlayerModeFlags
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.PlayerModeFlags.html
+  name: PlayerModeFlags
+  nameWithType: PlayerModeFlags
+  fullName: NuclearOption.SavedMission.PlayerModeFlags

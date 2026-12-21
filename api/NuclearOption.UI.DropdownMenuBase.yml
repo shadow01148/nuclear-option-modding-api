@@ -1,0 +1,909 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.UI.DropdownMenuBase
+  commentId: T:NuclearOption.UI.DropdownMenuBase
+  id: DropdownMenuBase
+  parent: NuclearOption.UI
+  children:
+  - NuclearOption.UI.DropdownMenuBase.#ctor
+  - NuclearOption.UI.DropdownMenuBase.AnimateMenu(System.Boolean,System.Nullable{UnityEngine.Vector2},System.Threading.CancellationToken)
+  - NuclearOption.UI.DropdownMenuBase.Awake
+  - NuclearOption.UI.DropdownMenuBase.dropdownPanel
+  - NuclearOption.UI.DropdownMenuBase.HideMenu
+  - NuclearOption.UI.DropdownMenuBase.HideMenuAsync
+  - NuclearOption.UI.DropdownMenuBase.HideMenuAsync(System.Threading.CancellationToken)
+  - NuclearOption.UI.DropdownMenuBase.OnDestroy
+  - NuclearOption.UI.DropdownMenuBase.OnHidePanel
+  - NuclearOption.UI.DropdownMenuBase.OnShowPanel
+  - NuclearOption.UI.DropdownMenuBase.ParentRectTransform
+  - NuclearOption.UI.DropdownMenuBase.ResetCancel
+  - NuclearOption.UI.DropdownMenuBase.ShowMenuAsync
+  - NuclearOption.UI.DropdownMenuBase.ShowMenuAsync(UnityEngine.Vector2)
+  langs:
+  - csharp
+  - vb
+  name: DropdownMenuBase
+  nameWithType: DropdownMenuBase
+  fullName: NuclearOption.UI.DropdownMenuBase
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: 'public abstract class DropdownMenuBase : MonoBehaviour'
+    content.vb: Public MustInherit Class DropdownMenuBase Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  derivedClasses:
+  - NuclearOption.UI.HoverMenuBase
+  - NuclearOption.UI.RightClickDropdownMenuBase
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.UI.DropdownMenuBase.dropdownPanel
+  commentId: F:NuclearOption.UI.DropdownMenuBase.dropdownPanel
+  id: dropdownPanel
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: dropdownPanel
+  nameWithType: DropdownMenuBase.dropdownPanel
+  fullName: NuclearOption.UI.DropdownMenuBase.dropdownPanel
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: >-
+      [Header("Menu Settings")]
+
+      [SerializeField]
+
+      protected GameObject dropdownPanel
+    return:
+      type: UnityEngine.GameObject
+    content.vb: >-
+      <Header("Menu Settings")>
+
+      <SerializeField>
+
+      Protected dropdownPanel As GameObject
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Menu Settings
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.UI.DropdownMenuBase.OnShowPanel
+  commentId: M:NuclearOption.UI.DropdownMenuBase.OnShowPanel
+  id: OnShowPanel
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: OnShowPanel()
+  nameWithType: DropdownMenuBase.OnShowPanel()
+  fullName: NuclearOption.UI.DropdownMenuBase.OnShowPanel()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected virtual void OnShowPanel()
+    content.vb: Protected Overridable Sub OnShowPanel()
+  overload: NuclearOption.UI.DropdownMenuBase.OnShowPanel*
+- uid: NuclearOption.UI.DropdownMenuBase.OnHidePanel
+  commentId: M:NuclearOption.UI.DropdownMenuBase.OnHidePanel
+  id: OnHidePanel
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: OnHidePanel()
+  nameWithType: DropdownMenuBase.OnHidePanel()
+  fullName: NuclearOption.UI.DropdownMenuBase.OnHidePanel()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected virtual void OnHidePanel()
+    content.vb: Protected Overridable Sub OnHidePanel()
+  overload: NuclearOption.UI.DropdownMenuBase.OnHidePanel*
+- uid: NuclearOption.UI.DropdownMenuBase.Awake
+  commentId: M:NuclearOption.UI.DropdownMenuBase.Awake
+  id: Awake
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: DropdownMenuBase.Awake()
+  fullName: NuclearOption.UI.DropdownMenuBase.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected virtual void Awake()
+    content.vb: Protected Overridable Sub Awake()
+  overload: NuclearOption.UI.DropdownMenuBase.Awake*
+- uid: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync
+  commentId: M:NuclearOption.UI.DropdownMenuBase.ShowMenuAsync
+  id: ShowMenuAsync
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: ShowMenuAsync()
+  nameWithType: DropdownMenuBase.ShowMenuAsync()
+  fullName: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected UniTask ShowMenuAsync()
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Protected Function ShowMenuAsync() As UniTask
+  overload: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync*
+- uid: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync(UnityEngine.Vector2)
+  commentId: M:NuclearOption.UI.DropdownMenuBase.ShowMenuAsync(UnityEngine.Vector2)
+  id: ShowMenuAsync(UnityEngine.Vector2)
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: ShowMenuAsync(Vector2)
+  nameWithType: DropdownMenuBase.ShowMenuAsync(Vector2)
+  fullName: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync(UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected UniTask ShowMenuAsync(Vector2 targetPos)
+    parameters:
+    - id: targetPos
+      type: UnityEngine.Vector2
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Protected Function ShowMenuAsync(targetPos As Vector2) As UniTask
+  overload: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync*
+- uid: NuclearOption.UI.DropdownMenuBase.HideMenuAsync
+  commentId: M:NuclearOption.UI.DropdownMenuBase.HideMenuAsync
+  id: HideMenuAsync
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: HideMenuAsync()
+  nameWithType: DropdownMenuBase.HideMenuAsync()
+  fullName: NuclearOption.UI.DropdownMenuBase.HideMenuAsync()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected UniTaskVoid HideMenuAsync()
+    return:
+      type: Cysharp.Threading.Tasks.UniTaskVoid
+    content.vb: Protected Function HideMenuAsync() As UniTaskVoid
+  overload: NuclearOption.UI.DropdownMenuBase.HideMenuAsync*
+- uid: NuclearOption.UI.DropdownMenuBase.HideMenuAsync(System.Threading.CancellationToken)
+  commentId: M:NuclearOption.UI.DropdownMenuBase.HideMenuAsync(System.Threading.CancellationToken)
+  id: HideMenuAsync(System.Threading.CancellationToken)
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: HideMenuAsync(CancellationToken)
+  nameWithType: DropdownMenuBase.HideMenuAsync(CancellationToken)
+  fullName: NuclearOption.UI.DropdownMenuBase.HideMenuAsync(System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected UniTask HideMenuAsync(CancellationToken token)
+    parameters:
+    - id: token
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Protected Function HideMenuAsync(token As CancellationToken) As UniTask
+  overload: NuclearOption.UI.DropdownMenuBase.HideMenuAsync*
+- uid: NuclearOption.UI.DropdownMenuBase.AnimateMenu(System.Boolean,System.Nullable{UnityEngine.Vector2},System.Threading.CancellationToken)
+  commentId: M:NuclearOption.UI.DropdownMenuBase.AnimateMenu(System.Boolean,System.Nullable{UnityEngine.Vector2},System.Threading.CancellationToken)
+  id: AnimateMenu(System.Boolean,System.Nullable{UnityEngine.Vector2},System.Threading.CancellationToken)
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: AnimateMenu(bool, Vector2?, CancellationToken)
+  nameWithType: DropdownMenuBase.AnimateMenu(bool, Vector2?, CancellationToken)
+  fullName: NuclearOption.UI.DropdownMenuBase.AnimateMenu(bool, UnityEngine.Vector2?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected UniTask AnimateMenu(bool show, Vector2? _targetPos, CancellationToken token)
+    parameters:
+    - id: show
+      type: System.Boolean
+    - id: _targetPos
+      type: System.Nullable{UnityEngine.Vector2}
+    - id: token
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Protected Function AnimateMenu(show As Boolean, _targetPos As Vector2?, token As CancellationToken) As UniTask
+  overload: NuclearOption.UI.DropdownMenuBase.AnimateMenu*
+  nameWithType.vb: DropdownMenuBase.AnimateMenu(Boolean, Vector2?, CancellationToken)
+  fullName.vb: NuclearOption.UI.DropdownMenuBase.AnimateMenu(Boolean, UnityEngine.Vector2?, System.Threading.CancellationToken)
+  name.vb: AnimateMenu(Boolean, Vector2?, CancellationToken)
+- uid: NuclearOption.UI.DropdownMenuBase.ResetCancel
+  commentId: M:NuclearOption.UI.DropdownMenuBase.ResetCancel
+  id: ResetCancel
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: ResetCancel()
+  nameWithType: DropdownMenuBase.ResetCancel()
+  fullName: NuclearOption.UI.DropdownMenuBase.ResetCancel()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected CancellationToken ResetCancel()
+    return:
+      type: System.Threading.CancellationToken
+    content.vb: Protected Function ResetCancel() As CancellationToken
+  overload: NuclearOption.UI.DropdownMenuBase.ResetCancel*
+- uid: NuclearOption.UI.DropdownMenuBase.OnDestroy
+  commentId: M:NuclearOption.UI.DropdownMenuBase.OnDestroy
+  id: OnDestroy
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: OnDestroy()
+  nameWithType: DropdownMenuBase.OnDestroy()
+  fullName: NuclearOption.UI.DropdownMenuBase.OnDestroy()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected virtual void OnDestroy()
+    content.vb: Protected Overridable Sub OnDestroy()
+  overload: NuclearOption.UI.DropdownMenuBase.OnDestroy*
+- uid: NuclearOption.UI.DropdownMenuBase.HideMenu
+  commentId: M:NuclearOption.UI.DropdownMenuBase.HideMenu
+  id: HideMenu
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: HideMenu()
+  nameWithType: DropdownMenuBase.HideMenu()
+  fullName: NuclearOption.UI.DropdownMenuBase.HideMenu()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected virtual void HideMenu()
+    content.vb: Protected Overridable Sub HideMenu()
+  overload: NuclearOption.UI.DropdownMenuBase.HideMenu*
+- uid: NuclearOption.UI.DropdownMenuBase.#ctor
+  commentId: M:NuclearOption.UI.DropdownMenuBase.#ctor
+  id: '#ctor'
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: DropdownMenuBase()
+  nameWithType: DropdownMenuBase.DropdownMenuBase()
+  fullName: NuclearOption.UI.DropdownMenuBase.DropdownMenuBase()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: protected DropdownMenuBase()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.UI.DropdownMenuBase.#ctor*
+  nameWithType.vb: DropdownMenuBase.New()
+  fullName.vb: NuclearOption.UI.DropdownMenuBase.New()
+  name.vb: New()
+- uid: NuclearOption.UI.DropdownMenuBase.ParentRectTransform
+  commentId: P:NuclearOption.UI.DropdownMenuBase.ParentRectTransform
+  id: ParentRectTransform
+  parent: NuclearOption.UI.DropdownMenuBase
+  langs:
+  - csharp
+  - vb
+  name: ParentRectTransform
+  nameWithType: DropdownMenuBase.ParentRectTransform
+  fullName: NuclearOption.UI.DropdownMenuBase.ParentRectTransform
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UI
+  syntax:
+    content: public RectTransform ParentRectTransform { get; }
+    parameters: []
+    return:
+      type: UnityEngine.RectTransform
+    content.vb: Public ReadOnly Property ParentRectTransform As RectTransform
+  overload: NuclearOption.UI.DropdownMenuBase.ParentRectTransform*
+references:
+- uid: NuclearOption.UI
+  commentId: N:NuclearOption.UI
+  isExternal: true
+  name: NuclearOption.UI
+  nameWithType: NuclearOption.UI
+  fullName: NuclearOption.UI
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UI
+    name: UI
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: UnityEngine.GameObject
+  commentId: T:UnityEngine.GameObject
+  parent: UnityEngine
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: NuclearOption.UI.DropdownMenuBase.OnShowPanel*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.OnShowPanel
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_OnShowPanel
+  name: OnShowPanel
+  nameWithType: DropdownMenuBase.OnShowPanel
+  fullName: NuclearOption.UI.DropdownMenuBase.OnShowPanel
+- uid: NuclearOption.UI.DropdownMenuBase.OnHidePanel*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.OnHidePanel
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_OnHidePanel
+  name: OnHidePanel
+  nameWithType: DropdownMenuBase.OnHidePanel
+  fullName: NuclearOption.UI.DropdownMenuBase.OnHidePanel
+- uid: NuclearOption.UI.DropdownMenuBase.Awake*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.Awake
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_Awake
+  name: Awake
+  nameWithType: DropdownMenuBase.Awake
+  fullName: NuclearOption.UI.DropdownMenuBase.Awake
+- uid: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.ShowMenuAsync
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_ShowMenuAsync
+  name: ShowMenuAsync
+  nameWithType: DropdownMenuBase.ShowMenuAsync
+  fullName: NuclearOption.UI.DropdownMenuBase.ShowMenuAsync
+- uid: Cysharp.Threading.Tasks.UniTask
+  commentId: T:Cysharp.Threading.Tasks.UniTask
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTask
+  nameWithType: UniTask
+  fullName: Cysharp.Threading.Tasks.UniTask
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: UnityEngine.Vector2
+  commentId: T:UnityEngine.Vector2
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: NuclearOption.UI.DropdownMenuBase.HideMenuAsync*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.HideMenuAsync
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_HideMenuAsync
+  name: HideMenuAsync
+  nameWithType: DropdownMenuBase.HideMenuAsync
+  fullName: NuclearOption.UI.DropdownMenuBase.HideMenuAsync
+- uid: Cysharp.Threading.Tasks.UniTaskVoid
+  commentId: T:Cysharp.Threading.Tasks.UniTaskVoid
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTaskVoid
+  nameWithType: UniTaskVoid
+  fullName: Cysharp.Threading.Tasks.UniTaskVoid
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: NuclearOption.UI.DropdownMenuBase.AnimateMenu*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.AnimateMenu
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_AnimateMenu_System_Boolean_System_Nullable_UnityEngine_Vector2__System_Threading_CancellationToken_
+  name: AnimateMenu
+  nameWithType: DropdownMenuBase.AnimateMenu
+  fullName: NuclearOption.UI.DropdownMenuBase.AnimateMenu
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Nullable{UnityEngine.Vector2}
+  commentId: T:System.Nullable{UnityEngine.Vector2}
+  parent: System
+  definition: System.Nullable`1
+  name: Vector2?
+  nameWithType: Vector2?
+  fullName: UnityEngine.Vector2?
+  spec.csharp:
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.UI.DropdownMenuBase.ResetCancel*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.ResetCancel
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_ResetCancel
+  name: ResetCancel
+  nameWithType: DropdownMenuBase.ResetCancel
+  fullName: NuclearOption.UI.DropdownMenuBase.ResetCancel
+- uid: NuclearOption.UI.DropdownMenuBase.OnDestroy*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.OnDestroy
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_OnDestroy
+  name: OnDestroy
+  nameWithType: DropdownMenuBase.OnDestroy
+  fullName: NuclearOption.UI.DropdownMenuBase.OnDestroy
+- uid: NuclearOption.UI.DropdownMenuBase.HideMenu*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.HideMenu
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_HideMenu
+  name: HideMenu
+  nameWithType: DropdownMenuBase.HideMenu
+  fullName: NuclearOption.UI.DropdownMenuBase.HideMenu
+- uid: NuclearOption.UI.DropdownMenuBase.#ctor*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.#ctor
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase__ctor
+  name: DropdownMenuBase
+  nameWithType: DropdownMenuBase.DropdownMenuBase
+  fullName: NuclearOption.UI.DropdownMenuBase.DropdownMenuBase
+  nameWithType.vb: DropdownMenuBase.New
+  fullName.vb: NuclearOption.UI.DropdownMenuBase.New
+  name.vb: New
+- uid: NuclearOption.UI.DropdownMenuBase.ParentRectTransform*
+  commentId: Overload:NuclearOption.UI.DropdownMenuBase.ParentRectTransform
+  isExternal: true
+  href: NuclearOption.UI.DropdownMenuBase.html#NuclearOption_UI_DropdownMenuBase_ParentRectTransform
+  name: ParentRectTransform
+  nameWithType: DropdownMenuBase.ParentRectTransform
+  fullName: NuclearOption.UI.DropdownMenuBase.ParentRectTransform
+- uid: UnityEngine.RectTransform
+  commentId: T:UnityEngine.RectTransform
+  parent: UnityEngine
+  isExternal: true
+  name: RectTransform
+  nameWithType: RectTransform
+  fullName: UnityEngine.RectTransform

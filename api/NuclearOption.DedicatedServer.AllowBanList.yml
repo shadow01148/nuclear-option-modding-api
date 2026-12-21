@@ -1,0 +1,730 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.DedicatedServer.AllowBanList
+  commentId: T:NuclearOption.DedicatedServer.AllowBanList
+  id: AllowBanList
+  parent: NuclearOption.DedicatedServer
+  children:
+  - NuclearOption.DedicatedServer.AllowBanList.#ctor
+  - NuclearOption.DedicatedServer.AllowBanList.Add(Steamworks.CSteamID,System.String)
+  - NuclearOption.DedicatedServer.AllowBanList.AppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  - NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(NuclearOption.DedicatedServer.AllowBanList,System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  - NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  - NuclearOption.DedicatedServer.AllowBanList.Clear
+  - NuclearOption.DedicatedServer.AllowBanList.Contains(Steamworks.CSteamID)
+  - NuclearOption.DedicatedServer.AllowBanList.GetItems
+  - NuclearOption.DedicatedServer.AllowBanList.Load(System.String,System.Boolean)
+  - NuclearOption.DedicatedServer.AllowBanList.Load(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}},System.Boolean)
+  - NuclearOption.DedicatedServer.AllowBanList.Remove(Steamworks.CSteamID)
+  - NuclearOption.DedicatedServer.AllowBanList.RemoveId(System.String,Steamworks.CSteamID,System.Boolean)
+  - NuclearOption.DedicatedServer.AllowBanList.Save(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}})
+  langs:
+  - csharp
+  - vb
+  name: AllowBanList
+  nameWithType: AllowBanList
+  fullName: NuclearOption.DedicatedServer.AllowBanList
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public class AllowBanList
+    content.vb: Public Class AllowBanList
+  inheritance:
+  - System.Object
+- uid: NuclearOption.DedicatedServer.AllowBanList.GetItems
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.GetItems
+  id: GetItems
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: GetItems()
+  nameWithType: AllowBanList.GetItems()
+  fullName: NuclearOption.DedicatedServer.AllowBanList.GetItems()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public IEnumerable<(CSteamID id, string reason)> GetItems()
+    return:
+      type: System.Collections.Generic.IEnumerable{System.ValueTuple{Steamworks.CSteamID,System.String}}
+    content.vb: Public Function GetItems() As IEnumerable(Of (id As CSteamID, reason As String))
+  overload: NuclearOption.DedicatedServer.AllowBanList.GetItems*
+- uid: NuclearOption.DedicatedServer.AllowBanList.Contains(Steamworks.CSteamID)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.Contains(Steamworks.CSteamID)
+  id: Contains(Steamworks.CSteamID)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: Contains(CSteamID)
+  nameWithType: AllowBanList.Contains(CSteamID)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Contains(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public bool Contains(CSteamID id)
+    parameters:
+    - id: id
+      type: Steamworks.CSteamID
+    return:
+      type: System.Boolean
+    content.vb: Public Function Contains(id As CSteamID) As Boolean
+  overload: NuclearOption.DedicatedServer.AllowBanList.Contains*
+- uid: NuclearOption.DedicatedServer.AllowBanList.Add(Steamworks.CSteamID,System.String)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.Add(Steamworks.CSteamID,System.String)
+  id: Add(Steamworks.CSteamID,System.String)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: Add(CSteamID, string)
+  nameWithType: AllowBanList.Add(CSteamID, string)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Add(Steamworks.CSteamID, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public void Add(CSteamID id, string reason)
+    parameters:
+    - id: id
+      type: Steamworks.CSteamID
+    - id: reason
+      type: System.String
+    content.vb: Public Sub Add(id As CSteamID, reason As String)
+  overload: NuclearOption.DedicatedServer.AllowBanList.Add*
+  nameWithType.vb: AllowBanList.Add(CSteamID, String)
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.Add(Steamworks.CSteamID, String)
+  name.vb: Add(CSteamID, String)
+- uid: NuclearOption.DedicatedServer.AllowBanList.Remove(Steamworks.CSteamID)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.Remove(Steamworks.CSteamID)
+  id: Remove(Steamworks.CSteamID)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: Remove(CSteamID)
+  nameWithType: AllowBanList.Remove(CSteamID)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Remove(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public void Remove(CSteamID id)
+    parameters:
+    - id: id
+      type: Steamworks.CSteamID
+    content.vb: Public Sub Remove(id As CSteamID)
+  overload: NuclearOption.DedicatedServer.AllowBanList.Remove*
+- uid: NuclearOption.DedicatedServer.AllowBanList.Clear
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.Clear
+  id: Clear
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: Clear()
+  nameWithType: AllowBanList.Clear()
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Clear()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public void Clear()
+    content.vb: Public Sub Clear()
+  overload: NuclearOption.DedicatedServer.AllowBanList.Clear*
+- uid: NuclearOption.DedicatedServer.AllowBanList.Load(System.String,System.Boolean)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.Load(System.String,System.Boolean)
+  id: Load(System.String,System.Boolean)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: Load(string, bool)
+  nameWithType: AllowBanList.Load(string, bool)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Load(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public void Load(string path, bool allowMissing = false)
+    parameters:
+    - id: path
+      type: System.String
+    - id: allowMissing
+      type: System.Boolean
+    content.vb: Public Sub Load(path As String, allowMissing As Boolean = False)
+  overload: NuclearOption.DedicatedServer.AllowBanList.Load*
+  nameWithType.vb: AllowBanList.Load(String, Boolean)
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.Load(String, Boolean)
+  name.vb: Load(String, Boolean)
+- uid: NuclearOption.DedicatedServer.AllowBanList.Load(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}},System.Boolean)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.Load(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}},System.Boolean)
+  id: Load(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}},System.Boolean)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: Load(string, List<(CSteamID, string reason)>, bool)
+  nameWithType: AllowBanList.Load(string, List<(CSteamID, string reason)>, bool)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Load(string, System.Collections.Generic.List<(Steamworks.CSteamID, string reason)>, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public static void Load(string path, List<(CSteamID, string reason)> banned, bool allowMissing = false)
+    parameters:
+    - id: path
+      type: System.String
+    - id: banned
+      type: System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}}
+    - id: allowMissing
+      type: System.Boolean
+    content.vb: Public Shared Sub Load(path As String, banned As List(Of (CSteamID, reason As String)), allowMissing As Boolean = False)
+  overload: NuclearOption.DedicatedServer.AllowBanList.Load*
+  nameWithType.vb: AllowBanList.Load(String, List(Of (CSteamID, reason As String)), Boolean)
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.Load(String, System.Collections.Generic.List(Of (Steamworks.CSteamID, reason As String)), Boolean)
+  name.vb: Load(String, List(Of (CSteamID, reason As String)), Boolean)
+- uid: NuclearOption.DedicatedServer.AllowBanList.Save(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}})
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.Save(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}})
+  id: Save(System.String,System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}})
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: Save(string, List<(CSteamID id, string reason)>)
+  nameWithType: AllowBanList.Save(string, List<(CSteamID id, string reason)>)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Save(string, System.Collections.Generic.List<(Steamworks.CSteamID id, string reason)>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public static void Save(string path, List<(CSteamID id, string reason)> banned)
+    parameters:
+    - id: path
+      type: System.String
+    - id: banned
+      type: System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}}
+    content.vb: Public Shared Sub Save(path As String, banned As List(Of (id As CSteamID, reason As String)))
+  overload: NuclearOption.DedicatedServer.AllowBanList.Save*
+  nameWithType.vb: AllowBanList.Save(String, List(Of (id As CSteamID, reason As String)))
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.Save(String, System.Collections.Generic.List(Of (id As Steamworks.CSteamID, reason As String)))
+  name.vb: Save(String, List(Of (id As CSteamID, reason As String)))
+- uid: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  id: BanAndAppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: BanAndAppendId(string, CSteamID, string, bool)
+  nameWithType: AllowBanList.BanAndAppendId(string, CSteamID, string, bool)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(string, Steamworks.CSteamID, string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public void BanAndAppendId(string path, CSteamID id, string reason, bool createIfMissing = false)
+    parameters:
+    - id: path
+      type: System.String
+    - id: id
+      type: Steamworks.CSteamID
+    - id: reason
+      type: System.String
+    - id: createIfMissing
+      type: System.Boolean
+    content.vb: Public Sub BanAndAppendId(path As String, id As CSteamID, reason As String, createIfMissing As Boolean = False)
+  overload: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId*
+  nameWithType.vb: AllowBanList.BanAndAppendId(String, CSteamID, String, Boolean)
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(String, Steamworks.CSteamID, String, Boolean)
+  name.vb: BanAndAppendId(String, CSteamID, String, Boolean)
+- uid: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(NuclearOption.DedicatedServer.AllowBanList,System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(NuclearOption.DedicatedServer.AllowBanList,System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  id: BanAndAppendId(NuclearOption.DedicatedServer.AllowBanList,System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: BanAndAppendId(AllowBanList, string, CSteamID, string, bool)
+  nameWithType: AllowBanList.BanAndAppendId(AllowBanList, string, CSteamID, string, bool)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(NuclearOption.DedicatedServer.AllowBanList, string, Steamworks.CSteamID, string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public static void BanAndAppendId(AllowBanList list, string path, CSteamID id, string reason, bool createIfMissing = false)
+    parameters:
+    - id: list
+      type: NuclearOption.DedicatedServer.AllowBanList
+    - id: path
+      type: System.String
+    - id: id
+      type: Steamworks.CSteamID
+    - id: reason
+      type: System.String
+    - id: createIfMissing
+      type: System.Boolean
+    content.vb: Public Shared Sub BanAndAppendId(list As AllowBanList, path As String, id As CSteamID, reason As String, createIfMissing As Boolean = False)
+  overload: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId*
+  nameWithType.vb: AllowBanList.BanAndAppendId(AllowBanList, String, CSteamID, String, Boolean)
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId(NuclearOption.DedicatedServer.AllowBanList, String, Steamworks.CSteamID, String, Boolean)
+  name.vb: BanAndAppendId(AllowBanList, String, CSteamID, String, Boolean)
+- uid: NuclearOption.DedicatedServer.AllowBanList.AppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.AppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  id: AppendId(System.String,Steamworks.CSteamID,System.String,System.Boolean)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: AppendId(string, CSteamID, string, bool)
+  nameWithType: AllowBanList.AppendId(string, CSteamID, string, bool)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.AppendId(string, Steamworks.CSteamID, string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public static void AppendId(string path, CSteamID id, string reason, bool createIfMissing = false)
+    parameters:
+    - id: path
+      type: System.String
+    - id: id
+      type: Steamworks.CSteamID
+    - id: reason
+      type: System.String
+    - id: createIfMissing
+      type: System.Boolean
+    content.vb: Public Shared Sub AppendId(path As String, id As CSteamID, reason As String, createIfMissing As Boolean = False)
+  overload: NuclearOption.DedicatedServer.AllowBanList.AppendId*
+  nameWithType.vb: AllowBanList.AppendId(String, CSteamID, String, Boolean)
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.AppendId(String, Steamworks.CSteamID, String, Boolean)
+  name.vb: AppendId(String, CSteamID, String, Boolean)
+- uid: NuclearOption.DedicatedServer.AllowBanList.RemoveId(System.String,Steamworks.CSteamID,System.Boolean)
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.RemoveId(System.String,Steamworks.CSteamID,System.Boolean)
+  id: RemoveId(System.String,Steamworks.CSteamID,System.Boolean)
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: RemoveId(string, CSteamID, bool)
+  nameWithType: AllowBanList.RemoveId(string, CSteamID, bool)
+  fullName: NuclearOption.DedicatedServer.AllowBanList.RemoveId(string, Steamworks.CSteamID, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public static void RemoveId(string path, CSteamID id, bool allowMissing = false)
+    parameters:
+    - id: path
+      type: System.String
+    - id: id
+      type: Steamworks.CSteamID
+    - id: allowMissing
+      type: System.Boolean
+    content.vb: Public Shared Sub RemoveId(path As String, id As CSteamID, allowMissing As Boolean = False)
+  overload: NuclearOption.DedicatedServer.AllowBanList.RemoveId*
+  nameWithType.vb: AllowBanList.RemoveId(String, CSteamID, Boolean)
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.RemoveId(String, Steamworks.CSteamID, Boolean)
+  name.vb: RemoveId(String, CSteamID, Boolean)
+- uid: NuclearOption.DedicatedServer.AllowBanList.#ctor
+  commentId: M:NuclearOption.DedicatedServer.AllowBanList.#ctor
+  id: '#ctor'
+  parent: NuclearOption.DedicatedServer.AllowBanList
+  langs:
+  - csharp
+  - vb
+  name: AllowBanList()
+  nameWithType: AllowBanList.AllowBanList()
+  fullName: NuclearOption.DedicatedServer.AllowBanList.AllowBanList()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.DedicatedServer
+  syntax:
+    content: public AllowBanList()
+    content.vb: Public Sub New()
+  overload: NuclearOption.DedicatedServer.AllowBanList.#ctor*
+  nameWithType.vb: AllowBanList.New()
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.DedicatedServer
+  commentId: N:NuclearOption.DedicatedServer
+  isExternal: true
+  name: NuclearOption.DedicatedServer
+  nameWithType: NuclearOption.DedicatedServer
+  fullName: NuclearOption.DedicatedServer
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.DedicatedServer
+    name: DedicatedServer
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.DedicatedServer.AllowBanList.GetItems*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.GetItems
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_GetItems
+  name: GetItems
+  nameWithType: AllowBanList.GetItems
+  fullName: NuclearOption.DedicatedServer.AllowBanList.GetItems
+- uid: System.Collections.Generic.IEnumerable{System.ValueTuple{Steamworks.CSteamID,System.String}}
+  commentId: T:System.Collections.Generic.IEnumerable{System.ValueTuple{Steamworks.CSteamID,System.String}}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  name: IEnumerable<(CSteamID id, string reason)>
+  nameWithType: IEnumerable<(CSteamID id, string reason)>
+  fullName: System.Collections.Generic.IEnumerable<(Steamworks.CSteamID id, string reason)>
+  nameWithType.vb: IEnumerable(Of (id As CSteamID, reason As String))
+  fullName.vb: System.Collections.Generic.IEnumerable(Of (id As Steamworks.CSteamID, reason As String))
+  name.vb: IEnumerable(Of (id As CSteamID, reason As String))
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - name: (
+  - uid: Steamworks.CSteamID
+    name: CSteamID
+    isExternal: true
+  - name: " "
+  - uid: System.ValueTuple{Steamworks.CSteamID,System.String}.id
+    name: id
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: " "
+  - uid: System.ValueTuple{Steamworks.CSteamID,System.String}.reason
+    name: reason
+    isExternal: true
+  - name: )
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: (
+  - uid: System.ValueTuple{Steamworks.CSteamID,System.String}.id
+    name: id
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: Steamworks.CSteamID
+    name: CSteamID
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.ValueTuple{Steamworks.CSteamID,System.String}.reason
+    name: reason
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.DedicatedServer.AllowBanList.Contains*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.Contains
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_Contains_Steamworks_CSteamID_
+  name: Contains
+  nameWithType: AllowBanList.Contains
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Contains
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: NuclearOption.DedicatedServer.AllowBanList.Add*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.Add
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_Add_Steamworks_CSteamID_System_String_
+  name: Add
+  nameWithType: AllowBanList.Add
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Add
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.DedicatedServer.AllowBanList.Remove*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.Remove
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_Remove_Steamworks_CSteamID_
+  name: Remove
+  nameWithType: AllowBanList.Remove
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Remove
+- uid: NuclearOption.DedicatedServer.AllowBanList.Clear*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.Clear
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_Clear
+  name: Clear
+  nameWithType: AllowBanList.Clear
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Clear
+- uid: NuclearOption.DedicatedServer.AllowBanList.Load*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.Load
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_Load_System_String_System_Boolean_
+  name: Load
+  nameWithType: AllowBanList.Load
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Load
+- uid: System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}}
+  commentId: T:System.Collections.Generic.List{System.ValueTuple{Steamworks.CSteamID,System.String}}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<(CSteamID, string reason)>
+  nameWithType: List<(CSteamID, string reason)>
+  fullName: System.Collections.Generic.List<(Steamworks.CSteamID, string reason)>
+  nameWithType.vb: List(Of (CSteamID, reason As String))
+  fullName.vb: System.Collections.Generic.List(Of (Steamworks.CSteamID, reason As String))
+  name.vb: List(Of (CSteamID, reason As String))
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: (
+  - uid: Steamworks.CSteamID
+    name: CSteamID
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: " "
+  - uid: System.ValueTuple{Steamworks.CSteamID,System.String}.reason
+    name: reason
+    isExternal: true
+  - name: )
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: (
+  - uid: Steamworks.CSteamID
+    name: CSteamID
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.ValueTuple{Steamworks.CSteamID,System.String}.reason
+    name: reason
+    isExternal: true
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.DedicatedServer.AllowBanList.Save*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.Save
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_Save_System_String_System_Collections_Generic_List_System_ValueTuple_Steamworks_CSteamID_System_String___
+  name: Save
+  nameWithType: AllowBanList.Save
+  fullName: NuclearOption.DedicatedServer.AllowBanList.Save
+- uid: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_BanAndAppendId_System_String_Steamworks_CSteamID_System_String_System_Boolean_
+  name: BanAndAppendId
+  nameWithType: AllowBanList.BanAndAppendId
+  fullName: NuclearOption.DedicatedServer.AllowBanList.BanAndAppendId
+- uid: NuclearOption.DedicatedServer.AllowBanList
+  commentId: T:NuclearOption.DedicatedServer.AllowBanList
+  parent: NuclearOption.DedicatedServer
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html
+  name: AllowBanList
+  nameWithType: AllowBanList
+  fullName: NuclearOption.DedicatedServer.AllowBanList
+- uid: NuclearOption.DedicatedServer.AllowBanList.AppendId*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.AppendId
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_AppendId_System_String_Steamworks_CSteamID_System_String_System_Boolean_
+  name: AppendId
+  nameWithType: AllowBanList.AppendId
+  fullName: NuclearOption.DedicatedServer.AllowBanList.AppendId
+- uid: NuclearOption.DedicatedServer.AllowBanList.RemoveId*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.RemoveId
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList_RemoveId_System_String_Steamworks_CSteamID_System_Boolean_
+  name: RemoveId
+  nameWithType: AllowBanList.RemoveId
+  fullName: NuclearOption.DedicatedServer.AllowBanList.RemoveId
+- uid: NuclearOption.DedicatedServer.AllowBanList.#ctor*
+  commentId: Overload:NuclearOption.DedicatedServer.AllowBanList.#ctor
+  isExternal: true
+  href: NuclearOption.DedicatedServer.AllowBanList.html#NuclearOption_DedicatedServer_AllowBanList__ctor
+  name: AllowBanList
+  nameWithType: AllowBanList.AllowBanList
+  fullName: NuclearOption.DedicatedServer.AllowBanList.AllowBanList
+  nameWithType.vb: AllowBanList.New
+  fullName.vb: NuclearOption.DedicatedServer.AllowBanList.New
+  name.vb: New

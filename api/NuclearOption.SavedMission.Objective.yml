@@ -1,0 +1,1545 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.Objective
+  commentId: T:NuclearOption.SavedMission.Objective
+  id: Objective
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.Objective.#ctor(NuclearOption.SavedMission.SavedObjective)
+  - NuclearOption.SavedMission.Objective.AddPins(NuclearOption.NodeGraph.GraphNodeData)
+  - NuclearOption.SavedMission.Objective.Cleanup
+  - NuclearOption.SavedMission.Objective.ClientOnlyUpdate
+  - NuclearOption.SavedMission.Objective.Complete
+  - NuclearOption.SavedMission.Objective.CompletePercent
+  - NuclearOption.SavedMission.Objective.CreateEditorUpdate(UnityEngine.Canvas,NuclearOption.MissionEditorScripts.UIPrefabs)
+  - NuclearOption.SavedMission.Objective.DataReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  - NuclearOption.SavedMission.Objective.DrawData(NuclearOption.MissionEditorScripts.DataDrawer)
+  - NuclearOption.SavedMission.Objective.DuplicateFrom(NuclearOption.SavedMission.Objective)
+  - NuclearOption.SavedMission.Objective.FactionHQ
+  - NuclearOption.SavedMission.Objective.FactionLabelOverride
+  - NuclearOption.SavedMission.Objective.FactionWrapper
+  - NuclearOption.SavedMission.Objective.Load(NuclearOption.SavedMission.MissionLookups)
+  - NuclearOption.SavedMission.Objective.MissionManager
+  - NuclearOption.SavedMission.Objective.NeedsFaction
+  - NuclearOption.SavedMission.Objective.OnRenamed
+  - NuclearOption.SavedMission.Objective.OnStart
+  - NuclearOption.SavedMission.Objective.Outcomes
+  - NuclearOption.SavedMission.Objective.ReceiveNetworkData(System.Collections.Generic.List{System.Int32})
+  - NuclearOption.SavedMission.Objective.ReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  - NuclearOption.SavedMission.Objective.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  - NuclearOption.SavedMission.Objective.Rename(System.String)
+  - NuclearOption.SavedMission.Objective.Save
+  - NuclearOption.SavedMission.Objective.SavedObjective
+  - NuclearOption.SavedMission.Objective.Status
+  - NuclearOption.SavedMission.Objective.ToString
+  - NuclearOption.SavedMission.Objective.ToUIString(System.Boolean)
+  - NuclearOption.SavedMission.Objective.UpdateAndCheck
+  langs:
+  - csharp
+  - vb
+  name: Objective
+  nameWithType: Objective
+  fullName: NuclearOption.SavedMission.Objective
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: 'public abstract class Objective : ISaveableReference, IHasFaction'
+    content.vb: Public MustInherit Class Objective Implements ISaveableReference, IHasFaction
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - NuclearOption.SavedMission.Objectives.CompleteOrderObjective`1
+  - NuclearOption.SavedMission.Objectives.CrashAircraftObjective
+  - NuclearOption.SavedMission.Objectives.DialogueBoxObjective
+  - NuclearOption.SavedMission.Objectives.FactionScoreObjective
+  - NuclearOption.SavedMission.Objectives.NoObjective
+  - NuclearOption.SavedMission.Objectives.ReachUnitsObjective
+  - NuclearOption.SavedMission.Objectives.SuccessfulSortieObjective
+  implements:
+  - NuclearOption.SavedMission.ISaveableReference
+  - NuclearOption.SavedMission.IHasFaction
+  extensionMethods:
+  - NuclearOption.SavedMission.ISaveableReference.NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed
+  - NuclearOption.SavedMission.Objective.NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1
+  - NuclearOption.SavedMission.Objective.NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(NuclearOption.SavedMission.ISaveableReference)
+- uid: NuclearOption.SavedMission.Objective.SavedObjective
+  commentId: F:NuclearOption.SavedMission.Objective.SavedObjective
+  id: SavedObjective
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: SavedObjective
+  nameWithType: Objective.SavedObjective
+  fullName: NuclearOption.SavedMission.Objective.SavedObjective
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public readonly SavedObjective SavedObjective
+    return:
+      type: NuclearOption.SavedMission.SavedObjective
+    content.vb: Public ReadOnly SavedObjective As SavedObjective
+- uid: NuclearOption.SavedMission.Objective.FactionWrapper
+  commentId: F:NuclearOption.SavedMission.Objective.FactionWrapper
+  id: FactionWrapper
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: FactionWrapper
+  nameWithType: Objective.FactionWrapper
+  fullName: NuclearOption.SavedMission.Objective.FactionWrapper
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public readonly ValueWrapperString FactionWrapper
+    return:
+      type: NuclearOption.SavedMission.ValueWrapperString
+    content.vb: Public ReadOnly FactionWrapper As ValueWrapperString
+- uid: NuclearOption.SavedMission.Objective.Status
+  commentId: F:NuclearOption.SavedMission.Objective.Status
+  id: Status
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Status
+  nameWithType: Objective.Status
+  fullName: NuclearOption.SavedMission.Objective.Status
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public ObjectiveStatus Status
+    return:
+      type: NuclearOption.SavedMission.ObjectiveStatus
+    content.vb: Public Status As ObjectiveStatus
+- uid: NuclearOption.SavedMission.Objective.Outcomes
+  commentId: F:NuclearOption.SavedMission.Objective.Outcomes
+  id: Outcomes
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Outcomes
+  nameWithType: Objective.Outcomes
+  fullName: NuclearOption.SavedMission.Objective.Outcomes
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public readonly List<Outcome> Outcomes
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.Outcome}
+    content.vb: Public ReadOnly Outcomes As List(Of Outcome)
+- uid: NuclearOption.SavedMission.Objective.MissionManager
+  commentId: F:NuclearOption.SavedMission.Objective.MissionManager
+  id: MissionManager
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: MissionManager
+  nameWithType: Objective.MissionManager
+  fullName: NuclearOption.SavedMission.Objective.MissionManager
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public MissionManager MissionManager
+    return:
+      type: MissionManager
+    content.vb: Public MissionManager As MissionManager
+- uid: NuclearOption.SavedMission.Objective.#ctor(NuclearOption.SavedMission.SavedObjective)
+  commentId: M:NuclearOption.SavedMission.Objective.#ctor(NuclearOption.SavedMission.SavedObjective)
+  id: '#ctor(NuclearOption.SavedMission.SavedObjective)'
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Objective(SavedObjective)
+  nameWithType: Objective.Objective(SavedObjective)
+  fullName: NuclearOption.SavedMission.Objective.Objective(NuclearOption.SavedMission.SavedObjective)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public Objective(SavedObjective savedObjective)
+    parameters:
+    - id: savedObjective
+      type: NuclearOption.SavedMission.SavedObjective
+    content.vb: Public Sub New(savedObjective As SavedObjective)
+  overload: NuclearOption.SavedMission.Objective.#ctor*
+  nameWithType.vb: Objective.New(SavedObjective)
+  fullName.vb: NuclearOption.SavedMission.Objective.New(NuclearOption.SavedMission.SavedObjective)
+  name.vb: New(SavedObjective)
+- uid: NuclearOption.SavedMission.Objective.CreateEditorUpdate(UnityEngine.Canvas,NuclearOption.MissionEditorScripts.UIPrefabs)
+  commentId: M:NuclearOption.SavedMission.Objective.CreateEditorUpdate(UnityEngine.Canvas,NuclearOption.MissionEditorScripts.UIPrefabs)
+  id: CreateEditorUpdate(UnityEngine.Canvas,NuclearOption.MissionEditorScripts.UIPrefabs)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: CreateEditorUpdate(Canvas, UIPrefabs)
+  nameWithType: Objective.CreateEditorUpdate(Canvas, UIPrefabs)
+  fullName: NuclearOption.SavedMission.Objective.CreateEditorUpdate(UnityEngine.Canvas, NuclearOption.MissionEditorScripts.UIPrefabs)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual IObjectiveEditorUpdate CreateEditorUpdate(Canvas canvas, UIPrefabs prefabs)
+    parameters:
+    - id: canvas
+      type: UnityEngine.Canvas
+    - id: prefabs
+      type: NuclearOption.MissionEditorScripts.UIPrefabs
+    return:
+      type: NuclearOption.SavedMission.IObjectiveEditorUpdate
+    content.vb: Public Overridable Function CreateEditorUpdate(canvas As Canvas, prefabs As UIPrefabs) As IObjectiveEditorUpdate
+  overload: NuclearOption.SavedMission.Objective.CreateEditorUpdate*
+- uid: NuclearOption.SavedMission.Objective.Rename(System.String)
+  commentId: M:NuclearOption.SavedMission.Objective.Rename(System.String)
+  id: Rename(System.String)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Rename(string)
+  nameWithType: Objective.Rename(string)
+  fullName: NuclearOption.SavedMission.Objective.Rename(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public void Rename(string newName)
+    parameters:
+    - id: newName
+      type: System.String
+    content.vb: Public Sub Rename(newName As String)
+  overload: NuclearOption.SavedMission.Objective.Rename*
+  implements:
+  - NuclearOption.SavedMission.ISaveableReference.Rename(System.String)
+  nameWithType.vb: Objective.Rename(String)
+  fullName.vb: NuclearOption.SavedMission.Objective.Rename(String)
+  name.vb: Rename(String)
+- uid: NuclearOption.SavedMission.Objective.OnStart
+  commentId: M:NuclearOption.SavedMission.Objective.OnStart
+  id: OnStart
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: OnStart()
+  nameWithType: Objective.OnStart()
+  fullName: NuclearOption.SavedMission.Objective.OnStart()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract void OnStart()
+    content.vb: Public MustOverride Sub OnStart()
+  overload: NuclearOption.SavedMission.Objective.OnStart*
+- uid: NuclearOption.SavedMission.Objective.Cleanup
+  commentId: M:NuclearOption.SavedMission.Objective.Cleanup
+  id: Cleanup
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Cleanup()
+  nameWithType: Objective.Cleanup()
+  fullName: NuclearOption.SavedMission.Objective.Cleanup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual void Cleanup()
+    content.vb: Public Overridable Sub Cleanup()
+  overload: NuclearOption.SavedMission.Objective.Cleanup*
+- uid: NuclearOption.SavedMission.Objective.UpdateAndCheck
+  commentId: M:NuclearOption.SavedMission.Objective.UpdateAndCheck
+  id: UpdateAndCheck
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: UpdateAndCheck()
+  nameWithType: Objective.UpdateAndCheck()
+  fullName: NuclearOption.SavedMission.Objective.UpdateAndCheck()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract bool UpdateAndCheck()
+    return:
+      type: System.Boolean
+    content.vb: Public MustOverride Function UpdateAndCheck() As Boolean
+  overload: NuclearOption.SavedMission.Objective.UpdateAndCheck*
+- uid: NuclearOption.SavedMission.Objective.ClientOnlyUpdate
+  commentId: M:NuclearOption.SavedMission.Objective.ClientOnlyUpdate
+  id: ClientOnlyUpdate
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: ClientOnlyUpdate()
+  nameWithType: Objective.ClientOnlyUpdate()
+  fullName: NuclearOption.SavedMission.Objective.ClientOnlyUpdate()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract void ClientOnlyUpdate()
+    content.vb: Public MustOverride Sub ClientOnlyUpdate()
+  overload: NuclearOption.SavedMission.Objective.ClientOnlyUpdate*
+- uid: NuclearOption.SavedMission.Objective.DuplicateFrom(NuclearOption.SavedMission.Objective)
+  commentId: M:NuclearOption.SavedMission.Objective.DuplicateFrom(NuclearOption.SavedMission.Objective)
+  id: DuplicateFrom(NuclearOption.SavedMission.Objective)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: DuplicateFrom(Objective)
+  nameWithType: Objective.DuplicateFrom(Objective)
+  fullName: NuclearOption.SavedMission.Objective.DuplicateFrom(NuclearOption.SavedMission.Objective)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual void DuplicateFrom(Objective original)
+    parameters:
+    - id: original
+      type: NuclearOption.SavedMission.Objective
+    content.vb: Public Overridable Sub DuplicateFrom(original As Objective)
+  overload: NuclearOption.SavedMission.Objective.DuplicateFrom*
+- uid: NuclearOption.SavedMission.Objective.Load(NuclearOption.SavedMission.MissionLookups)
+  commentId: M:NuclearOption.SavedMission.Objective.Load(NuclearOption.SavedMission.MissionLookups)
+  id: Load(NuclearOption.SavedMission.MissionLookups)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Load(MissionLookups)
+  nameWithType: Objective.Load(MissionLookups)
+  fullName: NuclearOption.SavedMission.Objective.Load(NuclearOption.SavedMission.MissionLookups)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual void Load(MissionLookups lookups)
+    parameters:
+    - id: lookups
+      type: NuclearOption.SavedMission.MissionLookups
+    content.vb: Public Overridable Sub Load(lookups As MissionLookups)
+  overload: NuclearOption.SavedMission.Objective.Load*
+- uid: NuclearOption.SavedMission.Objective.Save
+  commentId: M:NuclearOption.SavedMission.Objective.Save
+  id: Save
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Save()
+  nameWithType: Objective.Save()
+  fullName: NuclearOption.SavedMission.Objective.Save()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual void Save()
+    content.vb: Public Overridable Sub Save()
+  overload: NuclearOption.SavedMission.Objective.Save*
+- uid: NuclearOption.SavedMission.Objective.ReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.Objective.ReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  id: ReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: ReferenceDestroyed(ISaveableReference)
+  nameWithType: Objective.ReferenceDestroyed(ISaveableReference)
+  fullName: NuclearOption.SavedMission.Objective.ReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void ReferenceDestroyed(ISaveableReference reference)
+    parameters:
+    - id: reference
+      type: NuclearOption.SavedMission.ISaveableReference
+    content.vb: Public Sub ReferenceDestroyed(reference As ISaveableReference)
+  overload: NuclearOption.SavedMission.Objective.ReferenceDestroyed*
+- uid: NuclearOption.SavedMission.Objective.DataReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.Objective.DataReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  id: DataReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: DataReferenceDestroyed(ISaveableReference)
+  nameWithType: Objective.DataReferenceDestroyed(ISaveableReference)
+  fullName: NuclearOption.SavedMission.Objective.DataReferenceDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: protected abstract void DataReferenceDestroyed(ISaveableReference reference)
+    parameters:
+    - id: reference
+      type: NuclearOption.SavedMission.ISaveableReference
+    content.vb: Protected MustOverride Sub DataReferenceDestroyed(reference As ISaveableReference)
+  overload: NuclearOption.SavedMission.Objective.DataReferenceDestroyed*
+- uid: NuclearOption.SavedMission.Objective.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.Objective.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  id: ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference,NuclearOption.SavedMission.ISaveableReference)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: ReferenceReplaced(ISaveableReference, ISaveableReference)
+  nameWithType: Objective.ReferenceReplaced(ISaveableReference, ISaveableReference)
+  fullName: NuclearOption.SavedMission.Objective.ReferenceReplaced(NuclearOption.SavedMission.ISaveableReference, NuclearOption.SavedMission.ISaveableReference)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual void ReferenceReplaced(ISaveableReference oldRef, ISaveableReference newRef)
+    parameters:
+    - id: oldRef
+      type: NuclearOption.SavedMission.ISaveableReference
+    - id: newRef
+      type: NuclearOption.SavedMission.ISaveableReference
+    content.vb: Public Overridable Sub ReferenceReplaced(oldRef As ISaveableReference, newRef As ISaveableReference)
+  overload: NuclearOption.SavedMission.Objective.ReferenceReplaced*
+- uid: NuclearOption.SavedMission.Objective.Complete
+  commentId: M:NuclearOption.SavedMission.Objective.Complete
+  id: Complete
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: Complete()
+  nameWithType: Objective.Complete()
+  fullName: NuclearOption.SavedMission.Objective.Complete()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public void Complete()
+    content.vb: Public Sub Complete()
+  overload: NuclearOption.SavedMission.Objective.Complete*
+- uid: NuclearOption.SavedMission.Objective.ToString
+  commentId: M:NuclearOption.SavedMission.Objective.ToString
+  id: ToString
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: Objective.ToString()
+  fullName: NuclearOption.SavedMission.Objective.ToString()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: NuclearOption.SavedMission.Objective.ToString*
+- uid: NuclearOption.SavedMission.Objective.DrawData(NuclearOption.MissionEditorScripts.DataDrawer)
+  commentId: M:NuclearOption.SavedMission.Objective.DrawData(NuclearOption.MissionEditorScripts.DataDrawer)
+  id: DrawData(NuclearOption.MissionEditorScripts.DataDrawer)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: DrawData(DataDrawer)
+  nameWithType: Objective.DrawData(DataDrawer)
+  fullName: NuclearOption.SavedMission.Objective.DrawData(NuclearOption.MissionEditorScripts.DataDrawer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract void DrawData(DataDrawer drawer)
+    parameters:
+    - id: drawer
+      type: NuclearOption.MissionEditorScripts.DataDrawer
+    content.vb: Public MustOverride Sub DrawData(drawer As DataDrawer)
+  overload: NuclearOption.SavedMission.Objective.DrawData*
+- uid: NuclearOption.SavedMission.Objective.ToUIString(System.Boolean)
+  commentId: M:NuclearOption.SavedMission.Objective.ToUIString(System.Boolean)
+  id: ToUIString(System.Boolean)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: ToUIString(bool)
+  nameWithType: Objective.ToUIString(bool)
+  fullName: NuclearOption.SavedMission.Objective.ToUIString(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public string ToUIString(bool oneLine = false)
+    parameters:
+    - id: oneLine
+      type: System.Boolean
+    return:
+      type: System.String
+    content.vb: Public Function ToUIString(oneLine As Boolean = False) As String
+  overload: NuclearOption.SavedMission.Objective.ToUIString*
+  implements:
+  - NuclearOption.SavedMission.ISaveableReference.ToUIString(System.Boolean)
+  nameWithType.vb: Objective.ToUIString(Boolean)
+  fullName.vb: NuclearOption.SavedMission.Objective.ToUIString(Boolean)
+  name.vb: ToUIString(Boolean)
+- uid: NuclearOption.SavedMission.Objective.ReceiveNetworkData(System.Collections.Generic.List{System.Int32})
+  commentId: M:NuclearOption.SavedMission.Objective.ReceiveNetworkData(System.Collections.Generic.List{System.Int32})
+  id: ReceiveNetworkData(System.Collections.Generic.List{System.Int32})
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: ReceiveNetworkData(List<int>)
+  nameWithType: Objective.ReceiveNetworkData(List<int>)
+  fullName: NuclearOption.SavedMission.Objective.ReceiveNetworkData(System.Collections.Generic.List<int>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual void ReceiveNetworkData(List<int> data)
+    parameters:
+    - id: data
+      type: System.Collections.Generic.List{System.Int32}
+    content.vb: Public Overridable Sub ReceiveNetworkData(data As List(Of Integer))
+  overload: NuclearOption.SavedMission.Objective.ReceiveNetworkData*
+  nameWithType.vb: Objective.ReceiveNetworkData(List(Of Integer))
+  fullName.vb: NuclearOption.SavedMission.Objective.ReceiveNetworkData(System.Collections.Generic.List(Of Integer))
+  name.vb: ReceiveNetworkData(List(Of Integer))
+- uid: NuclearOption.SavedMission.Objective.AddPins(NuclearOption.NodeGraph.GraphNodeData)
+  commentId: M:NuclearOption.SavedMission.Objective.AddPins(NuclearOption.NodeGraph.GraphNodeData)
+  id: AddPins(NuclearOption.NodeGraph.GraphNodeData)
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: AddPins(GraphNodeData)
+  nameWithType: Objective.AddPins(GraphNodeData)
+  fullName: NuclearOption.SavedMission.Objective.AddPins(NuclearOption.NodeGraph.GraphNodeData)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual void AddPins(GraphNodeData data)
+    parameters:
+    - id: data
+      type: NuclearOption.NodeGraph.GraphNodeData
+    content.vb: Public Overridable Sub AddPins(data As GraphNodeData)
+  overload: NuclearOption.SavedMission.Objective.AddPins*
+- uid: NuclearOption.SavedMission.Objective.CompletePercent
+  commentId: P:NuclearOption.SavedMission.Objective.CompletePercent
+  id: CompletePercent
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: CompletePercent
+  nameWithType: Objective.CompletePercent
+  fullName: NuclearOption.SavedMission.Objective.CompletePercent
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual float CompletePercent { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Overridable ReadOnly Property CompletePercent As Single
+  overload: NuclearOption.SavedMission.Objective.CompletePercent*
+- uid: NuclearOption.SavedMission.Objective.FactionLabelOverride
+  commentId: P:NuclearOption.SavedMission.Objective.FactionLabelOverride
+  id: FactionLabelOverride
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: FactionLabelOverride
+  nameWithType: Objective.FactionLabelOverride
+  fullName: NuclearOption.SavedMission.Objective.FactionLabelOverride
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual string FactionLabelOverride { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Overridable ReadOnly Property FactionLabelOverride As String
+  overload: NuclearOption.SavedMission.Objective.FactionLabelOverride*
+- uid: NuclearOption.SavedMission.Objective.FactionHQ
+  commentId: P:NuclearOption.SavedMission.Objective.FactionHQ
+  id: FactionHQ
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: FactionHQ
+  nameWithType: Objective.FactionHQ
+  fullName: NuclearOption.SavedMission.Objective.FactionHQ
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public FactionHQ FactionHQ { get; set; }
+    parameters: []
+    return:
+      type: FactionHQ
+    content.vb: Public Property FactionHQ As FactionHQ
+  overload: NuclearOption.SavedMission.Objective.FactionHQ*
+- uid: NuclearOption.SavedMission.Objective.NeedsFaction
+  commentId: P:NuclearOption.SavedMission.Objective.NeedsFaction
+  id: NeedsFaction
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: NeedsFaction
+  nameWithType: Objective.NeedsFaction
+  fullName: NuclearOption.SavedMission.Objective.NeedsFaction
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public virtual bool NeedsFaction { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Overridable ReadOnly Property NeedsFaction As Boolean
+  overload: NuclearOption.SavedMission.Objective.NeedsFaction*
+- uid: NuclearOption.SavedMission.Objective.OnRenamed
+  commentId: E:NuclearOption.SavedMission.Objective.OnRenamed
+  id: OnRenamed
+  parent: NuclearOption.SavedMission.Objective
+  langs:
+  - csharp
+  - vb
+  name: OnRenamed
+  nameWithType: Objective.OnRenamed
+  fullName: NuclearOption.SavedMission.Objective.OnRenamed
+  type: Event
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  example: []
+  syntax:
+    content: public event RenamedDelegate OnRenamed
+    return:
+      type: NuclearOption.SavedMission.RenamedDelegate
+    content.vb: Public Event OnRenamed As RenamedDelegate
+  implements:
+  - NuclearOption.SavedMission.ISaveableReference.OnRenamed
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.SavedMission.ISaveableReference
+  commentId: T:NuclearOption.SavedMission.ISaveableReference
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ISaveableReference.html
+  name: ISaveableReference
+  nameWithType: ISaveableReference
+  fullName: NuclearOption.SavedMission.ISaveableReference
+- uid: NuclearOption.SavedMission.IHasFaction
+  commentId: T:NuclearOption.SavedMission.IHasFaction
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.IHasFaction.html
+  name: IHasFaction
+  nameWithType: IHasFaction
+  fullName: NuclearOption.SavedMission.IHasFaction
+- uid: NuclearOption.SavedMission.ISaveableReference.NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed
+  commentId: M:NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  parent: NuclearOption.SavedMission.SaveHelper
+  definition: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ThrowIfDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  name: ThrowIfDestroyed(ISaveableReference)
+  nameWithType: SaveHelper.ThrowIfDestroyed(ISaveableReference)
+  fullName: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+    name: ThrowIfDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ThrowIfDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  - name: (
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+    name: ThrowIfDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ThrowIfDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  - name: (
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+- uid: NuclearOption.SavedMission.Objective.NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1
+  commentId: M:NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+  parent: NuclearOption.SavedMission.SaveHelper
+  definition: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_GetNameSavedCheckDestroyed__1___0_
+  name: GetNameSavedCheckDestroyed<Objective>(Objective)
+  nameWithType: SaveHelper.GetNameSavedCheckDestroyed<Objective>(Objective)
+  fullName: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed<NuclearOption.SavedMission.Objective>(NuclearOption.SavedMission.Objective)
+  nameWithType.vb: SaveHelper.GetNameSavedCheckDestroyed(Of Objective)(Objective)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed(Of NuclearOption.SavedMission.Objective)(NuclearOption.SavedMission.Objective)
+  name.vb: GetNameSavedCheckDestroyed(Of Objective)(Objective)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(NuclearOption.SavedMission.Objective)
+    name: GetNameSavedCheckDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_GetNameSavedCheckDestroyed__1___0_
+  - name: <
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: '>'
+  - name: (
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(NuclearOption.SavedMission.Objective)
+    name: GetNameSavedCheckDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_GetNameSavedCheckDestroyed__1___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: )
+  - name: (
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: )
+- uid: NuclearOption.SavedMission.Objective.NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  parent: NuclearOption.SavedMission.SaveHelper
+  definition: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_SavedReferenceEquals__1___0_NuclearOption_SavedMission_ISaveableReference_
+  name: SavedReferenceEquals<Objective>(Objective, ISaveableReference)
+  nameWithType: SaveHelper.SavedReferenceEquals<Objective>(Objective, ISaveableReference)
+  fullName: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals<NuclearOption.SavedMission.Objective>(NuclearOption.SavedMission.Objective, NuclearOption.SavedMission.ISaveableReference)
+  nameWithType.vb: SaveHelper.SavedReferenceEquals(Of Objective)(Objective, ISaveableReference)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals(Of NuclearOption.SavedMission.Objective)(NuclearOption.SavedMission.Objective, NuclearOption.SavedMission.ISaveableReference)
+  name.vb: SavedReferenceEquals(Of Objective)(Objective, ISaveableReference)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(NuclearOption.SavedMission.Objective,NuclearOption.SavedMission.ISaveableReference)
+    name: SavedReferenceEquals
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_SavedReferenceEquals__1___0_NuclearOption_SavedMission_ISaveableReference_
+  - name: <
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: '>'
+  - name: (
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(NuclearOption.SavedMission.Objective,NuclearOption.SavedMission.ISaveableReference)
+    name: SavedReferenceEquals
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_SavedReferenceEquals__1___0_NuclearOption_SavedMission_ISaveableReference_
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: )
+  - name: (
+  - uid: NuclearOption.SavedMission.Objective
+    name: Objective
+    isExternal: true
+    href: NuclearOption.SavedMission.Objective.html
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ThrowIfDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  name: ThrowIfDestroyed(ISaveableReference)
+  nameWithType: SaveHelper.ThrowIfDestroyed(ISaveableReference)
+  fullName: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+    name: ThrowIfDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ThrowIfDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  - name: (
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.ThrowIfDestroyed(NuclearOption.SavedMission.ISaveableReference)
+    name: ThrowIfDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_ThrowIfDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  - name: (
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+- uid: NuclearOption.SavedMission.SaveHelper
+  commentId: T:NuclearOption.SavedMission.SaveHelper
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html
+  name: SaveHelper
+  nameWithType: SaveHelper
+  fullName: NuclearOption.SavedMission.SaveHelper
+- uid: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_GetNameSavedCheckDestroyed__1___0_
+  name: GetNameSavedCheckDestroyed<T>(T)
+  nameWithType: SaveHelper.GetNameSavedCheckDestroyed<T>(T)
+  fullName: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed<T>(T)
+  nameWithType.vb: SaveHelper.GetNameSavedCheckDestroyed(Of T)(T)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed(Of T)(T)
+  name.vb: GetNameSavedCheckDestroyed(Of T)(T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+    name: GetNameSavedCheckDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_GetNameSavedCheckDestroyed__1___0_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.GetNameSavedCheckDestroyed``1(``0)
+    name: GetNameSavedCheckDestroyed
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_GetNameSavedCheckDestroyed__1___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  commentId: M:NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+  isExternal: true
+  href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_SavedReferenceEquals__1___0_NuclearOption_SavedMission_ISaveableReference_
+  name: SavedReferenceEquals<T>(T, ISaveableReference)
+  nameWithType: SaveHelper.SavedReferenceEquals<T>(T, ISaveableReference)
+  fullName: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals<T>(T, NuclearOption.SavedMission.ISaveableReference)
+  nameWithType.vb: SaveHelper.SavedReferenceEquals(Of T)(T, ISaveableReference)
+  fullName.vb: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals(Of T)(T, NuclearOption.SavedMission.ISaveableReference)
+  name.vb: SavedReferenceEquals(Of T)(T, ISaveableReference)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+    name: SavedReferenceEquals
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_SavedReferenceEquals__1___0_NuclearOption_SavedMission_ISaveableReference_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SaveHelper.SavedReferenceEquals``1(``0,NuclearOption.SavedMission.ISaveableReference)
+    name: SavedReferenceEquals
+    isExternal: true
+    href: NuclearOption.SavedMission.SaveHelper.html#NuclearOption_SavedMission_SaveHelper_SavedReferenceEquals__1___0_NuclearOption_SavedMission_ISaveableReference_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.ISaveableReference
+    name: ISaveableReference
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html
+  - name: )
+- uid: NuclearOption.SavedMission.SavedObjective
+  commentId: T:NuclearOption.SavedMission.SavedObjective
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedObjective.html
+  name: SavedObjective
+  nameWithType: SavedObjective
+  fullName: NuclearOption.SavedMission.SavedObjective
+- uid: NuclearOption.SavedMission.ValueWrapperString
+  commentId: T:NuclearOption.SavedMission.ValueWrapperString
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperString.html
+  name: ValueWrapperString
+  nameWithType: ValueWrapperString
+  fullName: NuclearOption.SavedMission.ValueWrapperString
+- uid: NuclearOption.SavedMission.ObjectiveStatus
+  commentId: T:NuclearOption.SavedMission.ObjectiveStatus
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ObjectiveStatus.html
+  name: ObjectiveStatus
+  nameWithType: ObjectiveStatus
+  fullName: NuclearOption.SavedMission.ObjectiveStatus
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.Outcome}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.Outcome}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.Outcome.html
+  name: List<Outcome>
+  nameWithType: List<Outcome>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.Outcome>
+  nameWithType.vb: List(Of Outcome)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.Outcome)
+  name.vb: List(Of Outcome)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.Outcome
+    name: Outcome
+    isExternal: true
+    href: NuclearOption.SavedMission.Outcome.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.Outcome
+    name: Outcome
+    isExternal: true
+    href: NuclearOption.SavedMission.Outcome.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MissionManager
+  commentId: T:MissionManager
+  isExternal: true
+  name: MissionManager
+  nameWithType: MissionManager
+  fullName: MissionManager
+- uid: NuclearOption.SavedMission.Objective.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.Objective.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective__ctor_NuclearOption_SavedMission_SavedObjective_
+  name: Objective
+  nameWithType: Objective.Objective
+  fullName: NuclearOption.SavedMission.Objective.Objective
+  nameWithType.vb: Objective.New
+  fullName.vb: NuclearOption.SavedMission.Objective.New
+  name.vb: New
+- uid: NuclearOption.SavedMission.Objective.CreateEditorUpdate*
+  commentId: Overload:NuclearOption.SavedMission.Objective.CreateEditorUpdate
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_CreateEditorUpdate_UnityEngine_Canvas_NuclearOption_MissionEditorScripts_UIPrefabs_
+  name: CreateEditorUpdate
+  nameWithType: Objective.CreateEditorUpdate
+  fullName: NuclearOption.SavedMission.Objective.CreateEditorUpdate
+- uid: UnityEngine.Canvas
+  commentId: T:UnityEngine.Canvas
+  parent: UnityEngine
+  isExternal: true
+  name: Canvas
+  nameWithType: Canvas
+  fullName: UnityEngine.Canvas
+- uid: NuclearOption.MissionEditorScripts.UIPrefabs
+  commentId: T:NuclearOption.MissionEditorScripts.UIPrefabs
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UIPrefabs.html
+  name: UIPrefabs
+  nameWithType: UIPrefabs
+  fullName: NuclearOption.MissionEditorScripts.UIPrefabs
+- uid: NuclearOption.SavedMission.IObjectiveEditorUpdate
+  commentId: T:NuclearOption.SavedMission.IObjectiveEditorUpdate
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.IObjectiveEditorUpdate.html
+  name: IObjectiveEditorUpdate
+  nameWithType: IObjectiveEditorUpdate
+  fullName: NuclearOption.SavedMission.IObjectiveEditorUpdate
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: NuclearOption.SavedMission.Objective.Rename*
+  commentId: Overload:NuclearOption.SavedMission.Objective.Rename
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_Rename_System_String_
+  name: Rename
+  nameWithType: Objective.Rename
+  fullName: NuclearOption.SavedMission.Objective.Rename
+- uid: NuclearOption.SavedMission.ISaveableReference.Rename(System.String)
+  commentId: M:NuclearOption.SavedMission.ISaveableReference.Rename(System.String)
+  parent: NuclearOption.SavedMission.ISaveableReference
+  isExternal: true
+  href: NuclearOption.SavedMission.ISaveableReference.html#NuclearOption_SavedMission_ISaveableReference_Rename_System_String_
+  name: Rename(string)
+  nameWithType: ISaveableReference.Rename(string)
+  fullName: NuclearOption.SavedMission.ISaveableReference.Rename(string)
+  nameWithType.vb: ISaveableReference.Rename(String)
+  fullName.vb: NuclearOption.SavedMission.ISaveableReference.Rename(String)
+  name.vb: Rename(String)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ISaveableReference.Rename(System.String)
+    name: Rename
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html#NuclearOption_SavedMission_ISaveableReference_Rename_System_String_
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ISaveableReference.Rename(System.String)
+    name: Rename
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html#NuclearOption_SavedMission_ISaveableReference_Rename_System_String_
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SavedMission.Objective.OnStart*
+  commentId: Overload:NuclearOption.SavedMission.Objective.OnStart
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_OnStart
+  name: OnStart
+  nameWithType: Objective.OnStart
+  fullName: NuclearOption.SavedMission.Objective.OnStart
+- uid: NuclearOption.SavedMission.Objective.Cleanup*
+  commentId: Overload:NuclearOption.SavedMission.Objective.Cleanup
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_Cleanup
+  name: Cleanup
+  nameWithType: Objective.Cleanup
+  fullName: NuclearOption.SavedMission.Objective.Cleanup
+- uid: NuclearOption.SavedMission.Objective.UpdateAndCheck*
+  commentId: Overload:NuclearOption.SavedMission.Objective.UpdateAndCheck
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_UpdateAndCheck
+  name: UpdateAndCheck
+  nameWithType: Objective.UpdateAndCheck
+  fullName: NuclearOption.SavedMission.Objective.UpdateAndCheck
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SavedMission.Objective.ClientOnlyUpdate*
+  commentId: Overload:NuclearOption.SavedMission.Objective.ClientOnlyUpdate
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_ClientOnlyUpdate
+  name: ClientOnlyUpdate
+  nameWithType: Objective.ClientOnlyUpdate
+  fullName: NuclearOption.SavedMission.Objective.ClientOnlyUpdate
+- uid: NuclearOption.SavedMission.Objective.DuplicateFrom*
+  commentId: Overload:NuclearOption.SavedMission.Objective.DuplicateFrom
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_DuplicateFrom_NuclearOption_SavedMission_Objective_
+  name: DuplicateFrom
+  nameWithType: Objective.DuplicateFrom
+  fullName: NuclearOption.SavedMission.Objective.DuplicateFrom
+- uid: NuclearOption.SavedMission.Objective
+  commentId: T:NuclearOption.SavedMission.Objective
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html
+  name: Objective
+  nameWithType: Objective
+  fullName: NuclearOption.SavedMission.Objective
+- uid: NuclearOption.SavedMission.Objective.Load*
+  commentId: Overload:NuclearOption.SavedMission.Objective.Load
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_Load_NuclearOption_SavedMission_MissionLookups_
+  name: Load
+  nameWithType: Objective.Load
+  fullName: NuclearOption.SavedMission.Objective.Load
+- uid: NuclearOption.SavedMission.MissionLookups
+  commentId: T:NuclearOption.SavedMission.MissionLookups
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.MissionLookups.html
+  name: MissionLookups
+  nameWithType: MissionLookups
+  fullName: NuclearOption.SavedMission.MissionLookups
+- uid: NuclearOption.SavedMission.Objective.Save*
+  commentId: Overload:NuclearOption.SavedMission.Objective.Save
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_Save
+  name: Save
+  nameWithType: Objective.Save
+  fullName: NuclearOption.SavedMission.Objective.Save
+- uid: NuclearOption.SavedMission.Objective.ReferenceDestroyed*
+  commentId: Overload:NuclearOption.SavedMission.Objective.ReferenceDestroyed
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_ReferenceDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  name: ReferenceDestroyed
+  nameWithType: Objective.ReferenceDestroyed
+  fullName: NuclearOption.SavedMission.Objective.ReferenceDestroyed
+- uid: NuclearOption.SavedMission.Objective.DataReferenceDestroyed*
+  commentId: Overload:NuclearOption.SavedMission.Objective.DataReferenceDestroyed
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_DataReferenceDestroyed_NuclearOption_SavedMission_ISaveableReference_
+  name: DataReferenceDestroyed
+  nameWithType: Objective.DataReferenceDestroyed
+  fullName: NuclearOption.SavedMission.Objective.DataReferenceDestroyed
+- uid: NuclearOption.SavedMission.Objective.ReferenceReplaced*
+  commentId: Overload:NuclearOption.SavedMission.Objective.ReferenceReplaced
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_ReferenceReplaced_NuclearOption_SavedMission_ISaveableReference_NuclearOption_SavedMission_ISaveableReference_
+  name: ReferenceReplaced
+  nameWithType: Objective.ReferenceReplaced
+  fullName: NuclearOption.SavedMission.Objective.ReferenceReplaced
+- uid: NuclearOption.SavedMission.Objective.Complete*
+  commentId: Overload:NuclearOption.SavedMission.Objective.Complete
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_Complete
+  name: Complete
+  nameWithType: Objective.Complete
+  fullName: NuclearOption.SavedMission.Objective.Complete
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.SavedMission.Objective.ToString*
+  commentId: Overload:NuclearOption.SavedMission.Objective.ToString
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_ToString
+  name: ToString
+  nameWithType: Objective.ToString
+  fullName: NuclearOption.SavedMission.Objective.ToString
+- uid: NuclearOption.SavedMission.Objective.DrawData*
+  commentId: Overload:NuclearOption.SavedMission.Objective.DrawData
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_DrawData_NuclearOption_MissionEditorScripts_DataDrawer_
+  name: DrawData
+  nameWithType: Objective.DrawData
+  fullName: NuclearOption.SavedMission.Objective.DrawData
+- uid: NuclearOption.MissionEditorScripts.DataDrawer
+  commentId: T:NuclearOption.MissionEditorScripts.DataDrawer
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataDrawer.html
+  name: DataDrawer
+  nameWithType: DataDrawer
+  fullName: NuclearOption.MissionEditorScripts.DataDrawer
+- uid: NuclearOption.SavedMission.Objective.ToUIString*
+  commentId: Overload:NuclearOption.SavedMission.Objective.ToUIString
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_ToUIString_System_Boolean_
+  name: ToUIString
+  nameWithType: Objective.ToUIString
+  fullName: NuclearOption.SavedMission.Objective.ToUIString
+- uid: NuclearOption.SavedMission.ISaveableReference.ToUIString(System.Boolean)
+  commentId: M:NuclearOption.SavedMission.ISaveableReference.ToUIString(System.Boolean)
+  parent: NuclearOption.SavedMission.ISaveableReference
+  isExternal: true
+  href: NuclearOption.SavedMission.ISaveableReference.html#NuclearOption_SavedMission_ISaveableReference_ToUIString_System_Boolean_
+  name: ToUIString(bool)
+  nameWithType: ISaveableReference.ToUIString(bool)
+  fullName: NuclearOption.SavedMission.ISaveableReference.ToUIString(bool)
+  nameWithType.vb: ISaveableReference.ToUIString(Boolean)
+  fullName.vb: NuclearOption.SavedMission.ISaveableReference.ToUIString(Boolean)
+  name.vb: ToUIString(Boolean)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ISaveableReference.ToUIString(System.Boolean)
+    name: ToUIString
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html#NuclearOption_SavedMission_ISaveableReference_ToUIString_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ISaveableReference.ToUIString(System.Boolean)
+    name: ToUIString
+    isExternal: true
+    href: NuclearOption.SavedMission.ISaveableReference.html#NuclearOption_SavedMission_ISaveableReference_ToUIString_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.Objective.ReceiveNetworkData*
+  commentId: Overload:NuclearOption.SavedMission.Objective.ReceiveNetworkData
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_ReceiveNetworkData_System_Collections_Generic_List_System_Int32__
+  name: ReceiveNetworkData
+  nameWithType: Objective.ReceiveNetworkData
+  fullName: NuclearOption.SavedMission.Objective.ReceiveNetworkData
+- uid: System.Collections.Generic.List{System.Int32}
+  commentId: T:System.Collections.Generic.List{System.Int32}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<int>
+  nameWithType: List<int>
+  fullName: System.Collections.Generic.List<int>
+  nameWithType.vb: List(Of Integer)
+  fullName.vb: System.Collections.Generic.List(Of Integer)
+  name.vb: List(Of Integer)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission.Objective.AddPins*
+  commentId: Overload:NuclearOption.SavedMission.Objective.AddPins
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_AddPins_NuclearOption_NodeGraph_GraphNodeData_
+  name: AddPins
+  nameWithType: Objective.AddPins
+  fullName: NuclearOption.SavedMission.Objective.AddPins
+- uid: NuclearOption.NodeGraph.GraphNodeData
+  commentId: T:NuclearOption.NodeGraph.GraphNodeData
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNodeData.html
+  name: GraphNodeData
+  nameWithType: GraphNodeData
+  fullName: NuclearOption.NodeGraph.GraphNodeData
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: NuclearOption.SavedMission.Objective.CompletePercent*
+  commentId: Overload:NuclearOption.SavedMission.Objective.CompletePercent
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_CompletePercent
+  name: CompletePercent
+  nameWithType: Objective.CompletePercent
+  fullName: NuclearOption.SavedMission.Objective.CompletePercent
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.SavedMission.Objective.FactionLabelOverride*
+  commentId: Overload:NuclearOption.SavedMission.Objective.FactionLabelOverride
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_FactionLabelOverride
+  name: FactionLabelOverride
+  nameWithType: Objective.FactionLabelOverride
+  fullName: NuclearOption.SavedMission.Objective.FactionLabelOverride
+- uid: NuclearOption.SavedMission.Objective.FactionHQ*
+  commentId: Overload:NuclearOption.SavedMission.Objective.FactionHQ
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_FactionHQ
+  name: FactionHQ
+  nameWithType: Objective.FactionHQ
+  fullName: NuclearOption.SavedMission.Objective.FactionHQ
+- uid: FactionHQ
+  commentId: T:FactionHQ
+  isExternal: true
+  name: FactionHQ
+  nameWithType: FactionHQ
+  fullName: FactionHQ
+- uid: NuclearOption.SavedMission.Objective.NeedsFaction*
+  commentId: Overload:NuclearOption.SavedMission.Objective.NeedsFaction
+  isExternal: true
+  href: NuclearOption.SavedMission.Objective.html#NuclearOption_SavedMission_Objective_NeedsFaction
+  name: NeedsFaction
+  nameWithType: Objective.NeedsFaction
+  fullName: NuclearOption.SavedMission.Objective.NeedsFaction
+- uid: NuclearOption.SavedMission.ISaveableReference.OnRenamed
+  commentId: E:NuclearOption.SavedMission.ISaveableReference.OnRenamed
+  parent: NuclearOption.SavedMission.ISaveableReference
+  isExternal: true
+  href: NuclearOption.SavedMission.ISaveableReference.html#NuclearOption_SavedMission_ISaveableReference_OnRenamed
+  name: OnRenamed
+  nameWithType: ISaveableReference.OnRenamed
+  fullName: NuclearOption.SavedMission.ISaveableReference.OnRenamed
+- uid: NuclearOption.SavedMission.RenamedDelegate
+  commentId: T:NuclearOption.SavedMission.RenamedDelegate
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.RenamedDelegate.html
+  name: RenamedDelegate
+  nameWithType: RenamedDelegate
+  fullName: NuclearOption.SavedMission.RenamedDelegate

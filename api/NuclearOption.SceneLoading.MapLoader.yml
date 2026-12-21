@@ -1,0 +1,1085 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SceneLoading.MapLoader
+  commentId: T:NuclearOption.SceneLoading.MapLoader
+  id: MapLoader
+  parent: NuclearOption.SceneLoading
+  children:
+  - NuclearOption.SceneLoading.MapLoader.#ctor
+  - NuclearOption.SceneLoading.MapLoader.ClearMap
+  - NuclearOption.SceneLoading.MapLoader.CurrentDetails
+  - NuclearOption.SceneLoading.MapLoader.DefaultMap
+  - NuclearOption.SceneLoading.MapLoader.Empty
+  - NuclearOption.SceneLoading.MapLoader.Encyclopedia
+  - NuclearOption.SceneLoading.MapLoader.FinishLoad(System.Threading.CancellationToken)
+  - NuclearOption.SceneLoading.MapLoader.GetMapId(NuclearOption.SceneLoading.MapKey)
+  - NuclearOption.SceneLoading.MapLoader.GetObjectType(Mirage.NetworkIdentity)
+  - NuclearOption.SceneLoading.MapLoader.i
+  - NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapDetails,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  - NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  - NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync
+  - NuclearOption.SceneLoading.MapLoader.MainMenu
+  - NuclearOption.SceneLoading.MapLoader.Maps
+  - NuclearOption.SceneLoading.MapLoader.MissionsMenu
+  - NuclearOption.SceneLoading.MapLoader.MultiplayerMenu
+  - NuclearOption.SceneLoading.MapLoader.StartLoad
+  - NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId(System.UInt16,System.String@)
+  - NuclearOption.SceneLoading.MapLoader.TryResolveKey(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapDetails@)
+  langs:
+  - csharp
+  - vb
+  name: MapLoader
+  nameWithType: MapLoader
+  fullName: NuclearOption.SceneLoading.MapLoader
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "MapLoader", menuName = "ScriptableObjects/MapLoader", order = 998)]
+
+      public class MapLoader : ScriptableObject
+    content.vb: >-
+      <CreateAssetMenu(fileName:="MapLoader", menuName:="ScriptableObjects/MapLoader", order:=998)>
+
+      Public Class MapLoader Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: MapLoader
+    - name: menuName
+      type: System.String
+      value: ScriptableObjects/MapLoader
+    - name: order
+      type: System.Int32
+      value: 998
+- uid: NuclearOption.SceneLoading.MapLoader.Empty
+  commentId: F:NuclearOption.SceneLoading.MapLoader.Empty
+  id: Empty
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: Empty
+  nameWithType: MapLoader.Empty
+  fullName: NuclearOption.SceneLoading.MapLoader.Empty
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static readonly string Empty
+    return:
+      type: System.String
+    content.vb: Public Shared ReadOnly Empty As String
+- uid: NuclearOption.SceneLoading.MapLoader.MainMenu
+  commentId: F:NuclearOption.SceneLoading.MapLoader.MainMenu
+  id: MainMenu
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: MainMenu
+  nameWithType: MapLoader.MainMenu
+  fullName: NuclearOption.SceneLoading.MapLoader.MainMenu
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Header("Menu Scenes")]
+
+      [Scene]
+
+      public string MainMenu
+    return:
+      type: System.String
+    content.vb: >-
+      <Header("Menu Scenes")>
+
+      <Scene>
+
+      Public MainMenu As String
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Menu Scenes
+  - type: Mirage.SceneAttribute
+    ctor: Mirage.SceneAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SceneLoading.MapLoader.MultiplayerMenu
+  commentId: F:NuclearOption.SceneLoading.MapLoader.MultiplayerMenu
+  id: MultiplayerMenu
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: MultiplayerMenu
+  nameWithType: MapLoader.MultiplayerMenu
+  fullName: NuclearOption.SceneLoading.MapLoader.MultiplayerMenu
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Scene]
+
+      public string MultiplayerMenu
+    return:
+      type: System.String
+    content.vb: >-
+      <Scene>
+
+      Public MultiplayerMenu As String
+  attributes:
+  - type: Mirage.SceneAttribute
+    ctor: Mirage.SceneAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SceneLoading.MapLoader.MissionsMenu
+  commentId: F:NuclearOption.SceneLoading.MapLoader.MissionsMenu
+  id: MissionsMenu
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: MissionsMenu
+  nameWithType: MapLoader.MissionsMenu
+  fullName: NuclearOption.SceneLoading.MapLoader.MissionsMenu
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Scene]
+
+      public string MissionsMenu
+    return:
+      type: System.String
+    content.vb: >-
+      <Scene>
+
+      Public MissionsMenu As String
+  attributes:
+  - type: Mirage.SceneAttribute
+    ctor: Mirage.SceneAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SceneLoading.MapLoader.Encyclopedia
+  commentId: F:NuclearOption.SceneLoading.MapLoader.Encyclopedia
+  id: Encyclopedia
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: Encyclopedia
+  nameWithType: MapLoader.Encyclopedia
+  fullName: NuclearOption.SceneLoading.MapLoader.Encyclopedia
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Scene]
+
+      public string Encyclopedia
+    return:
+      type: System.String
+    content.vb: >-
+      <Scene>
+
+      Public Encyclopedia As String
+  attributes:
+  - type: Mirage.SceneAttribute
+    ctor: Mirage.SceneAttribute.#ctor
+    arguments: []
+- uid: NuclearOption.SceneLoading.MapLoader.DefaultMap
+  commentId: F:NuclearOption.SceneLoading.MapLoader.DefaultMap
+  id: DefaultMap
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: DefaultMap
+  nameWithType: MapLoader.DefaultMap
+  fullName: NuclearOption.SceneLoading.MapLoader.DefaultMap
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: >-
+      [Header("Game Scenes")]
+
+      [Tooltip("Scene to load if key is empty or not found")]
+
+      public MapDetails DefaultMap
+    return:
+      type: NuclearOption.SceneLoading.MapDetails
+    content.vb: >-
+      <Header("Game Scenes")>
+
+      <Tooltip("Scene to load if key is empty or not found")>
+
+      Public DefaultMap As MapDetails
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Game Scenes
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Scene to load if key is empty or not found
+- uid: NuclearOption.SceneLoading.MapLoader.Maps
+  commentId: F:NuclearOption.SceneLoading.MapLoader.Maps
+  id: Maps
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: Maps
+  nameWithType: MapLoader.Maps
+  fullName: NuclearOption.SceneLoading.MapLoader.Maps
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MapDetails[] Maps
+    return:
+      type: NuclearOption.SceneLoading.MapDetails[]
+    content.vb: Public Maps As MapDetails()
+- uid: NuclearOption.SceneLoading.MapLoader.StartLoad
+  commentId: M:NuclearOption.SceneLoading.MapLoader.StartLoad
+  id: StartLoad
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: StartLoad()
+  nameWithType: MapLoader.StartLoad()
+  fullName: NuclearOption.SceneLoading.MapLoader.StartLoad()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static void StartLoad()
+    content.vb: Public Shared Sub StartLoad()
+  overload: NuclearOption.SceneLoading.MapLoader.StartLoad*
+- uid: NuclearOption.SceneLoading.MapLoader.FinishLoad(System.Threading.CancellationToken)
+  commentId: M:NuclearOption.SceneLoading.MapLoader.FinishLoad(System.Threading.CancellationToken)
+  id: FinishLoad(System.Threading.CancellationToken)
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: FinishLoad(CancellationToken)
+  nameWithType: MapLoader.FinishLoad(CancellationToken)
+  fullName: NuclearOption.SceneLoading.MapLoader.FinishLoad(System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static UniTask FinishLoad(CancellationToken cancel)
+    parameters:
+    - id: cancel
+      type: System.Threading.CancellationToken
+    return:
+      type: Cysharp.Threading.Tasks.UniTask
+    content.vb: Public Shared Function FinishLoad(cancel As CancellationToken) As UniTask
+  overload: NuclearOption.SceneLoading.MapLoader.FinishLoad*
+- uid: NuclearOption.SceneLoading.MapLoader.ClearMap
+  commentId: M:NuclearOption.SceneLoading.MapLoader.ClearMap
+  id: ClearMap
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: ClearMap()
+  nameWithType: MapLoader.ClearMap()
+  fullName: NuclearOption.SceneLoading.MapLoader.ClearMap()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public void ClearMap()
+    content.vb: Public Sub ClearMap()
+  overload: NuclearOption.SceneLoading.MapLoader.ClearMap*
+- uid: NuclearOption.SceneLoading.MapLoader.TryResolveKey(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapDetails@)
+  commentId: M:NuclearOption.SceneLoading.MapLoader.TryResolveKey(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapDetails@)
+  id: TryResolveKey(NuclearOption.SceneLoading.MapKey,NuclearOption.SceneLoading.MapDetails@)
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: TryResolveKey(MapKey, out MapDetails)
+  nameWithType: MapLoader.TryResolveKey(MapKey, out MapDetails)
+  fullName: NuclearOption.SceneLoading.MapLoader.TryResolveKey(NuclearOption.SceneLoading.MapKey, out NuclearOption.SceneLoading.MapDetails)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public bool TryResolveKey(MapKey key, out MapDetails outDetails)
+    parameters:
+    - id: key
+      type: NuclearOption.SceneLoading.MapKey
+    - id: outDetails
+      type: NuclearOption.SceneLoading.MapDetails
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryResolveKey(key As MapKey, outDetails As MapDetails) As Boolean
+  overload: NuclearOption.SceneLoading.MapLoader.TryResolveKey*
+  nameWithType.vb: MapLoader.TryResolveKey(MapKey, MapDetails)
+  fullName.vb: NuclearOption.SceneLoading.MapLoader.TryResolveKey(NuclearOption.SceneLoading.MapKey, NuclearOption.SceneLoading.MapDetails)
+  name.vb: TryResolveKey(MapKey, MapDetails)
+- uid: NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  commentId: M:NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  id: Load(NuclearOption.SceneLoading.MapKey,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: Load(MapKey, IProgress<float>, LoadingFade?)
+  nameWithType: MapLoader.Load(MapKey, IProgress<float>, LoadingFade?)
+  fullName: NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapKey, System.IProgress<float>, NuclearOption.SceneLoading.LoadingFade?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public UniTask<MapLoader.LoadResult> Load(MapKey mapKey, IProgress<float> progress = null, LoadingFade? loadingFade = null)
+    parameters:
+    - id: mapKey
+      type: NuclearOption.SceneLoading.MapKey
+    - id: progress
+      type: System.IProgress{System.Single}
+    - id: loadingFade
+      type: System.Nullable{NuclearOption.SceneLoading.LoadingFade}
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.SceneLoading.MapLoader.LoadResult}
+    content.vb: Public Function Load(mapKey As MapKey, progress As IProgress(Of Single) = Nothing, loadingFade As LoadingFade? = Nothing) As UniTask(Of MapLoader.LoadResult)
+  overload: NuclearOption.SceneLoading.MapLoader.Load*
+  nameWithType.vb: MapLoader.Load(MapKey, IProgress(Of Single), LoadingFade?)
+  fullName.vb: NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapKey, System.IProgress(Of Single), NuclearOption.SceneLoading.LoadingFade?)
+  name.vb: Load(MapKey, IProgress(Of Single), LoadingFade?)
+- uid: NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapDetails,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  commentId: M:NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapDetails,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  id: Load(NuclearOption.SceneLoading.MapDetails,System.IProgress{System.Single},System.Nullable{NuclearOption.SceneLoading.LoadingFade})
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: Load(MapDetails, IProgress<float>, LoadingFade?)
+  nameWithType: MapLoader.Load(MapDetails, IProgress<float>, LoadingFade?)
+  fullName: NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapDetails, System.IProgress<float>, NuclearOption.SceneLoading.LoadingFade?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public UniTask<MapLoader.LoadResult> Load(MapDetails mapDetails, IProgress<float> _progress = null, LoadingFade? loadingFade = null)
+    parameters:
+    - id: mapDetails
+      type: NuclearOption.SceneLoading.MapDetails
+    - id: _progress
+      type: System.IProgress{System.Single}
+    - id: loadingFade
+      type: System.Nullable{NuclearOption.SceneLoading.LoadingFade}
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.SceneLoading.MapLoader.LoadResult}
+    content.vb: Public Function Load(mapDetails As MapDetails, _progress As IProgress(Of Single) = Nothing, loadingFade As LoadingFade? = Nothing) As UniTask(Of MapLoader.LoadResult)
+  overload: NuclearOption.SceneLoading.MapLoader.Load*
+  nameWithType.vb: MapLoader.Load(MapDetails, IProgress(Of Single), LoadingFade?)
+  fullName.vb: NuclearOption.SceneLoading.MapLoader.Load(NuclearOption.SceneLoading.MapDetails, System.IProgress(Of Single), NuclearOption.SceneLoading.LoadingFade?)
+  name.vb: Load(MapDetails, IProgress(Of Single), LoadingFade?)
+- uid: NuclearOption.SceneLoading.MapLoader.GetObjectType(Mirage.NetworkIdentity)
+  commentId: M:NuclearOption.SceneLoading.MapLoader.GetObjectType(Mirage.NetworkIdentity)
+  id: GetObjectType(Mirage.NetworkIdentity)
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: GetObjectType(NetworkIdentity)
+  nameWithType: MapLoader.GetObjectType(NetworkIdentity)
+  fullName: NuclearOption.SceneLoading.MapLoader.GetObjectType(Mirage.NetworkIdentity)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static ObjectType GetObjectType(NetworkIdentity identity)
+    parameters:
+    - id: identity
+      type: Mirage.NetworkIdentity
+    return:
+      type: NuclearOption.SceneLoading.ObjectType
+    content.vb: Public Shared Function GetObjectType(identity As NetworkIdentity) As ObjectType
+  overload: NuclearOption.SceneLoading.MapLoader.GetObjectType*
+- uid: NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync
+  commentId: M:NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync
+  id: LoadEmptyAsync
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: LoadEmptyAsync()
+  nameWithType: MapLoader.LoadEmptyAsync()
+  fullName: NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public UniTask<bool> LoadEmptyAsync()
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.Boolean}
+    content.vb: Public Function LoadEmptyAsync() As UniTask(Of Boolean)
+  overload: NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync*
+- uid: NuclearOption.SceneLoading.MapLoader.GetMapId(NuclearOption.SceneLoading.MapKey)
+  commentId: M:NuclearOption.SceneLoading.MapLoader.GetMapId(NuclearOption.SceneLoading.MapKey)
+  id: GetMapId(NuclearOption.SceneLoading.MapKey)
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: GetMapId(MapKey)
+  nameWithType: MapLoader.GetMapId(MapKey)
+  fullName: NuclearOption.SceneLoading.MapLoader.GetMapId(NuclearOption.SceneLoading.MapKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public ushort GetMapId(MapKey key)
+    parameters:
+    - id: key
+      type: NuclearOption.SceneLoading.MapKey
+    return:
+      type: System.UInt16
+    content.vb: Public Function GetMapId(key As MapKey) As UShort
+  overload: NuclearOption.SceneLoading.MapLoader.GetMapId*
+- uid: NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId(System.UInt16,System.String@)
+  commentId: M:NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId(System.UInt16,System.String@)
+  id: TryGetMapNameFromId(System.UInt16,System.String@)
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: TryGetMapNameFromId(ushort, out string)
+  nameWithType: MapLoader.TryGetMapNameFromId(ushort, out string)
+  fullName: NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId(ushort, out string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public bool TryGetMapNameFromId(ushort mapId, out string mapName)
+    parameters:
+    - id: mapId
+      type: System.UInt16
+    - id: mapName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetMapNameFromId(mapId As UShort, mapName As String) As Boolean
+  overload: NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId*
+  nameWithType.vb: MapLoader.TryGetMapNameFromId(UShort, String)
+  fullName.vb: NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId(UShort, String)
+  name.vb: TryGetMapNameFromId(UShort, String)
+- uid: NuclearOption.SceneLoading.MapLoader.#ctor
+  commentId: M:NuclearOption.SceneLoading.MapLoader.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: MapLoader()
+  nameWithType: MapLoader.MapLoader()
+  fullName: NuclearOption.SceneLoading.MapLoader.MapLoader()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MapLoader()
+    content.vb: Public Sub New()
+  overload: NuclearOption.SceneLoading.MapLoader.#ctor*
+  nameWithType.vb: MapLoader.New()
+  fullName.vb: NuclearOption.SceneLoading.MapLoader.New()
+  name.vb: New()
+- uid: NuclearOption.SceneLoading.MapLoader.i
+  commentId: P:NuclearOption.SceneLoading.MapLoader.i
+  id: i
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: i
+  nameWithType: MapLoader.i
+  fullName: NuclearOption.SceneLoading.MapLoader.i
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public static MapLoader i { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SceneLoading.MapLoader
+    content.vb: Public Shared ReadOnly Property i As MapLoader
+  overload: NuclearOption.SceneLoading.MapLoader.i*
+- uid: NuclearOption.SceneLoading.MapLoader.CurrentDetails
+  commentId: P:NuclearOption.SceneLoading.MapLoader.CurrentDetails
+  id: CurrentDetails
+  parent: NuclearOption.SceneLoading.MapLoader
+  langs:
+  - csharp
+  - vb
+  name: CurrentDetails
+  nameWithType: MapLoader.CurrentDetails
+  fullName: NuclearOption.SceneLoading.MapLoader.CurrentDetails
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SceneLoading
+  syntax:
+    content: public MapDetails CurrentDetails { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SceneLoading.MapDetails
+    content.vb: Public ReadOnly Property CurrentDetails As MapDetails
+  overload: NuclearOption.SceneLoading.MapLoader.CurrentDetails*
+references:
+- uid: NuclearOption.SceneLoading
+  commentId: N:NuclearOption.SceneLoading
+  isExternal: true
+  name: NuclearOption.SceneLoading
+  nameWithType: NuclearOption.SceneLoading
+  fullName: NuclearOption.SceneLoading
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SceneLoading
+    name: SceneLoading
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SceneLoading.MapDetails
+  commentId: T:NuclearOption.SceneLoading.MapDetails
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapDetails.html
+  name: MapDetails
+  nameWithType: MapDetails
+  fullName: NuclearOption.SceneLoading.MapDetails
+- uid: NuclearOption.SceneLoading.MapDetails[]
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapDetails.html
+  name: MapDetails[]
+  nameWithType: MapDetails[]
+  fullName: NuclearOption.SceneLoading.MapDetails[]
+  nameWithType.vb: MapDetails()
+  fullName.vb: NuclearOption.SceneLoading.MapDetails()
+  name.vb: MapDetails()
+  spec.csharp:
+  - uid: NuclearOption.SceneLoading.MapDetails
+    name: MapDetails
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapDetails.html
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: NuclearOption.SceneLoading.MapDetails
+    name: MapDetails
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapDetails.html
+  - name: (
+  - name: )
+- uid: NuclearOption.SceneLoading.MapLoader.StartLoad*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.StartLoad
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_StartLoad
+  name: StartLoad
+  nameWithType: MapLoader.StartLoad
+  fullName: NuclearOption.SceneLoading.MapLoader.StartLoad
+- uid: NuclearOption.SceneLoading.MapLoader.FinishLoad*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.FinishLoad
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_FinishLoad_System_Threading_CancellationToken_
+  name: FinishLoad
+  nameWithType: MapLoader.FinishLoad
+  fullName: NuclearOption.SceneLoading.MapLoader.FinishLoad
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: Cysharp.Threading.Tasks.UniTask
+  commentId: T:Cysharp.Threading.Tasks.UniTask
+  parent: Cysharp.Threading.Tasks
+  isExternal: true
+  name: UniTask
+  nameWithType: UniTask
+  fullName: Cysharp.Threading.Tasks.UniTask
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.SceneLoading.MapLoader.ClearMap*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.ClearMap
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_ClearMap
+  name: ClearMap
+  nameWithType: MapLoader.ClearMap
+  fullName: NuclearOption.SceneLoading.MapLoader.ClearMap
+- uid: NuclearOption.SceneLoading.MapLoader.TryResolveKey*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.TryResolveKey
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_TryResolveKey_NuclearOption_SceneLoading_MapKey_NuclearOption_SceneLoading_MapDetails__
+  name: TryResolveKey
+  nameWithType: MapLoader.TryResolveKey
+  fullName: NuclearOption.SceneLoading.MapLoader.TryResolveKey
+- uid: NuclearOption.SceneLoading.MapKey
+  commentId: T:NuclearOption.SceneLoading.MapKey
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapKey.html
+  name: MapKey
+  nameWithType: MapKey
+  fullName: NuclearOption.SceneLoading.MapKey
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.SceneLoading.MapLoader.Load*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.Load
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_Load_NuclearOption_SceneLoading_MapKey_System_IProgress_System_Single__System_Nullable_NuclearOption_SceneLoading_LoadingFade__
+  name: Load
+  nameWithType: MapLoader.Load
+  fullName: NuclearOption.SceneLoading.MapLoader.Load
+- uid: System.IProgress{System.Single}
+  commentId: T:System.IProgress{System.Single}
+  parent: System
+  definition: System.IProgress`1
+  name: IProgress<float>
+  nameWithType: IProgress<float>
+  fullName: System.IProgress<float>
+  nameWithType.vb: IProgress(Of Single)
+  fullName.vb: System.IProgress(Of Single)
+  name.vb: IProgress(Of Single)
+  spec.csharp:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System.Nullable{NuclearOption.SceneLoading.LoadingFade}
+  commentId: T:System.Nullable{NuclearOption.SceneLoading.LoadingFade}
+  parent: System
+  definition: System.Nullable`1
+  href: NuclearOption.SceneLoading.LoadingFade.html
+  name: LoadingFade?
+  nameWithType: LoadingFade?
+  fullName: NuclearOption.SceneLoading.LoadingFade?
+  spec.csharp:
+  - uid: NuclearOption.SceneLoading.LoadingFade
+    name: LoadingFade
+    isExternal: true
+    href: NuclearOption.SceneLoading.LoadingFade.html
+  - name: '?'
+  spec.vb:
+  - uid: NuclearOption.SceneLoading.LoadingFade
+    name: LoadingFade
+    isExternal: true
+    href: NuclearOption.SceneLoading.LoadingFade.html
+  - name: '?'
+- uid: Cysharp.Threading.Tasks.UniTask{NuclearOption.SceneLoading.MapLoader.LoadResult}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{NuclearOption.SceneLoading.MapLoader.LoadResult}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  href: NuclearOption.SceneLoading.MapLoader.html
+  name: UniTask<MapLoader.LoadResult>
+  nameWithType: UniTask<MapLoader.LoadResult>
+  fullName: Cysharp.Threading.Tasks.UniTask<NuclearOption.SceneLoading.MapLoader.LoadResult>
+  nameWithType.vb: UniTask(Of MapLoader.LoadResult)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of NuclearOption.SceneLoading.MapLoader.LoadResult)
+  name.vb: UniTask(Of MapLoader.LoadResult)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SceneLoading.MapLoader
+    name: MapLoader
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.html
+  - name: .
+  - uid: NuclearOption.SceneLoading.MapLoader.LoadResult
+    name: LoadResult
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.LoadResult.html
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SceneLoading.MapLoader
+    name: MapLoader
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.html
+  - name: .
+  - uid: NuclearOption.SceneLoading.MapLoader.LoadResult
+    name: LoadResult
+    isExternal: true
+    href: NuclearOption.SceneLoading.MapLoader.LoadResult.html
+  - name: )
+- uid: System.IProgress`1
+  commentId: T:System.IProgress`1
+  isExternal: true
+  name: IProgress<T>
+  nameWithType: IProgress<T>
+  fullName: System.IProgress<T>
+  nameWithType.vb: IProgress(Of T)
+  fullName.vb: System.IProgress(Of T)
+  name.vb: IProgress(Of T)
+  spec.csharp:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IProgress`1
+    name: IProgress
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SceneLoading.MapLoader.GetObjectType*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.GetObjectType
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_GetObjectType_Mirage_NetworkIdentity_
+  name: GetObjectType
+  nameWithType: MapLoader.GetObjectType
+  fullName: NuclearOption.SceneLoading.MapLoader.GetObjectType
+- uid: Mirage.NetworkIdentity
+  commentId: T:Mirage.NetworkIdentity
+  parent: Mirage
+  isExternal: true
+  name: NetworkIdentity
+  nameWithType: NetworkIdentity
+  fullName: Mirage.NetworkIdentity
+- uid: NuclearOption.SceneLoading.ObjectType
+  commentId: T:NuclearOption.SceneLoading.ObjectType
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.ObjectType.html
+  name: ObjectType
+  nameWithType: ObjectType
+  fullName: NuclearOption.SceneLoading.ObjectType
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_LoadEmptyAsync
+  name: LoadEmptyAsync
+  nameWithType: MapLoader.LoadEmptyAsync
+  fullName: NuclearOption.SceneLoading.MapLoader.LoadEmptyAsync
+- uid: Cysharp.Threading.Tasks.UniTask{System.Boolean}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{System.Boolean}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  name: UniTask<bool>
+  nameWithType: UniTask<bool>
+  fullName: Cysharp.Threading.Tasks.UniTask<bool>
+  nameWithType.vb: UniTask(Of Boolean)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of Boolean)
+  name.vb: UniTask(Of Boolean)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SceneLoading.MapLoader.GetMapId*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.GetMapId
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_GetMapId_NuclearOption_SceneLoading_MapKey_
+  name: GetMapId
+  nameWithType: MapLoader.GetMapId
+  fullName: NuclearOption.SceneLoading.MapLoader.GetMapId
+- uid: System.UInt16
+  commentId: T:System.UInt16
+  parent: System
+  isExternal: true
+  name: ushort
+  nameWithType: ushort
+  fullName: ushort
+  nameWithType.vb: UShort
+  fullName.vb: UShort
+  name.vb: UShort
+- uid: NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_TryGetMapNameFromId_System_UInt16_System_String__
+  name: TryGetMapNameFromId
+  nameWithType: MapLoader.TryGetMapNameFromId
+  fullName: NuclearOption.SceneLoading.MapLoader.TryGetMapNameFromId
+- uid: NuclearOption.SceneLoading.MapLoader.#ctor*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.#ctor
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader__ctor
+  name: MapLoader
+  nameWithType: MapLoader.MapLoader
+  fullName: NuclearOption.SceneLoading.MapLoader.MapLoader
+  nameWithType.vb: MapLoader.New
+  fullName.vb: NuclearOption.SceneLoading.MapLoader.New
+  name.vb: New
+- uid: NuclearOption.SceneLoading.MapLoader.i*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.i
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_i
+  name: i
+  nameWithType: MapLoader.i
+  fullName: NuclearOption.SceneLoading.MapLoader.i
+- uid: NuclearOption.SceneLoading.MapLoader
+  commentId: T:NuclearOption.SceneLoading.MapLoader
+  parent: NuclearOption.SceneLoading
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html
+  name: MapLoader
+  nameWithType: MapLoader
+  fullName: NuclearOption.SceneLoading.MapLoader
+- uid: NuclearOption.SceneLoading.MapLoader.CurrentDetails*
+  commentId: Overload:NuclearOption.SceneLoading.MapLoader.CurrentDetails
+  isExternal: true
+  href: NuclearOption.SceneLoading.MapLoader.html#NuclearOption_SceneLoading_MapLoader_CurrentDetails
+  name: CurrentDetails
+  nameWithType: MapLoader.CurrentDetails
+  fullName: NuclearOption.SceneLoading.MapLoader.CurrentDetails

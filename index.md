@@ -3,8 +3,8 @@
 Generated API reference for Nuclear Option's public modding surface, extracted from
 `Assembly-CSharp.dll`.
 
-Scope is controlled by `filterConfig.yml`. It currently includes everything under
-`NuclearOption.ModdingApi`; widen the regex to cover more namespaces.
+Scope is controlled by `filterConfig.yml`. It currently includes every public type and member
+under `NuclearOption.*`; widen or narrow the regex to change coverage.
 
 ## Build
 

@@ -1,0 +1,365 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.ChatCommand
+  commentId: T:NuclearOption.Chat.ChatCommand
+  id: ChatCommand
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.ChatCommand.#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)
+  - NuclearOption.Chat.ChatCommand.#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandSyncHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)
+  - NuclearOption.Chat.ChatCommand.ClientValidate
+  - NuclearOption.Chat.ChatCommand.Descriptor
+  - NuclearOption.Chat.ChatCommand.Handler
+  - NuclearOption.Chat.ChatCommand.MatchesNameOrAlias(System.String)
+  langs:
+  - csharp
+  - vb
+  name: ChatCommand
+  nameWithType: ChatCommand
+  fullName: NuclearOption.Chat.ChatCommand
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public class ChatCommand
+    content.vb: Public Class ChatCommand
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Chat.ChatCommand.Descriptor
+  commentId: F:NuclearOption.Chat.ChatCommand.Descriptor
+  id: Descriptor
+  parent: NuclearOption.Chat.ChatCommand
+  langs:
+  - csharp
+  - vb
+  name: Descriptor
+  nameWithType: ChatCommand.Descriptor
+  fullName: NuclearOption.Chat.ChatCommand.Descriptor
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly ChatCommandDescriptor Descriptor
+    return:
+      type: NuclearOption.Chat.ChatCommandDescriptor
+    content.vb: Public ReadOnly Descriptor As ChatCommandDescriptor
+- uid: NuclearOption.Chat.ChatCommand.Handler
+  commentId: F:NuclearOption.Chat.ChatCommand.Handler
+  id: Handler
+  parent: NuclearOption.Chat.ChatCommand
+  langs:
+  - csharp
+  - vb
+  name: Handler
+  nameWithType: ChatCommand.Handler
+  fullName: NuclearOption.Chat.ChatCommand.Handler
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly ChatCommandHandler Handler
+    return:
+      type: NuclearOption.Chat.ChatCommandHandler
+    content.vb: Public ReadOnly Handler As ChatCommandHandler
+- uid: NuclearOption.Chat.ChatCommand.ClientValidate
+  commentId: F:NuclearOption.Chat.ChatCommand.ClientValidate
+  id: ClientValidate
+  parent: NuclearOption.Chat.ChatCommand
+  langs:
+  - csharp
+  - vb
+  name: ClientValidate
+  nameWithType: ChatCommand.ClientValidate
+  fullName: NuclearOption.Chat.ChatCommand.ClientValidate
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public readonly ChatCommandClientValidator ClientValidate
+    return:
+      type: NuclearOption.Chat.ChatCommandClientValidator
+    content.vb: Public ReadOnly ClientValidate As ChatCommandClientValidator
+- uid: NuclearOption.Chat.ChatCommand.#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)
+  commentId: M:NuclearOption.Chat.ChatCommand.#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)
+  id: '#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)'
+  parent: NuclearOption.Chat.ChatCommand
+  langs:
+  - csharp
+  - vb
+  name: ChatCommand(string, string, ChatCommandHandler, ChatCommandArgument[], PermissionLevel, string[], ChatCommandClientValidator)
+  nameWithType: ChatCommand.ChatCommand(string, string, ChatCommandHandler, ChatCommandArgument[], PermissionLevel, string[], ChatCommandClientValidator)
+  fullName: NuclearOption.Chat.ChatCommand.ChatCommand(string, string, NuclearOption.Chat.ChatCommandHandler, NuclearOption.ModdingApi.ChatCommandArgument[], NuclearOption.ModdingApi.PermissionLevel, string[], NuclearOption.Chat.ChatCommandClientValidator)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatCommand(string name, string description, ChatCommandHandler handler, ChatCommandArgument[] arguments = null, PermissionLevel requiredPermissionLevel = PermissionLevel.Player, string[] aliases = null, ChatCommandClientValidator clientValidate = null)
+    parameters:
+    - id: name
+      type: System.String
+    - id: description
+      type: System.String
+    - id: handler
+      type: NuclearOption.Chat.ChatCommandHandler
+    - id: arguments
+      type: NuclearOption.ModdingApi.ChatCommandArgument[]
+    - id: requiredPermissionLevel
+      type: NuclearOption.ModdingApi.PermissionLevel
+    - id: aliases
+      type: System.String[]
+    - id: clientValidate
+      type: NuclearOption.Chat.ChatCommandClientValidator
+    content.vb: Public Sub New(name As String, description As String, handler As ChatCommandHandler, arguments As ChatCommandArgument() = Nothing, requiredPermissionLevel As PermissionLevel = PermissionLevel.Player, aliases As String() = Nothing, clientValidate As ChatCommandClientValidator = Nothing)
+  overload: NuclearOption.Chat.ChatCommand.#ctor*
+  nameWithType.vb: ChatCommand.New(String, String, ChatCommandHandler, ChatCommandArgument(), PermissionLevel, String(), ChatCommandClientValidator)
+  fullName.vb: NuclearOption.Chat.ChatCommand.New(String, String, NuclearOption.Chat.ChatCommandHandler, NuclearOption.ModdingApi.ChatCommandArgument(), NuclearOption.ModdingApi.PermissionLevel, String(), NuclearOption.Chat.ChatCommandClientValidator)
+  name.vb: New(String, String, ChatCommandHandler, ChatCommandArgument(), PermissionLevel, String(), ChatCommandClientValidator)
+- uid: NuclearOption.Chat.ChatCommand.#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandSyncHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)
+  commentId: M:NuclearOption.Chat.ChatCommand.#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandSyncHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)
+  id: '#ctor(System.String,System.String,NuclearOption.Chat.ChatCommandSyncHandler,NuclearOption.ModdingApi.ChatCommandArgument[],NuclearOption.ModdingApi.PermissionLevel,System.String[],NuclearOption.Chat.ChatCommandClientValidator)'
+  parent: NuclearOption.Chat.ChatCommand
+  langs:
+  - csharp
+  - vb
+  name: ChatCommand(string, string, ChatCommandSyncHandler, ChatCommandArgument[], PermissionLevel, string[], ChatCommandClientValidator)
+  nameWithType: ChatCommand.ChatCommand(string, string, ChatCommandSyncHandler, ChatCommandArgument[], PermissionLevel, string[], ChatCommandClientValidator)
+  fullName: NuclearOption.Chat.ChatCommand.ChatCommand(string, string, NuclearOption.Chat.ChatCommandSyncHandler, NuclearOption.ModdingApi.ChatCommandArgument[], NuclearOption.ModdingApi.PermissionLevel, string[], NuclearOption.Chat.ChatCommandClientValidator)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatCommand(string name, string description, ChatCommandSyncHandler handler, ChatCommandArgument[] arguments = null, PermissionLevel requiredPermissionLevel = PermissionLevel.Player, string[] aliases = null, ChatCommandClientValidator clientValidate = null)
+    parameters:
+    - id: name
+      type: System.String
+    - id: description
+      type: System.String
+    - id: handler
+      type: NuclearOption.Chat.ChatCommandSyncHandler
+    - id: arguments
+      type: NuclearOption.ModdingApi.ChatCommandArgument[]
+    - id: requiredPermissionLevel
+      type: NuclearOption.ModdingApi.PermissionLevel
+    - id: aliases
+      type: System.String[]
+    - id: clientValidate
+      type: NuclearOption.Chat.ChatCommandClientValidator
+    content.vb: Public Sub New(name As String, description As String, handler As ChatCommandSyncHandler, arguments As ChatCommandArgument() = Nothing, requiredPermissionLevel As PermissionLevel = PermissionLevel.Player, aliases As String() = Nothing, clientValidate As ChatCommandClientValidator = Nothing)
+  overload: NuclearOption.Chat.ChatCommand.#ctor*
+  nameWithType.vb: ChatCommand.New(String, String, ChatCommandSyncHandler, ChatCommandArgument(), PermissionLevel, String(), ChatCommandClientValidator)
+  fullName.vb: NuclearOption.Chat.ChatCommand.New(String, String, NuclearOption.Chat.ChatCommandSyncHandler, NuclearOption.ModdingApi.ChatCommandArgument(), NuclearOption.ModdingApi.PermissionLevel, String(), NuclearOption.Chat.ChatCommandClientValidator)
+  name.vb: New(String, String, ChatCommandSyncHandler, ChatCommandArgument(), PermissionLevel, String(), ChatCommandClientValidator)
+- uid: NuclearOption.Chat.ChatCommand.MatchesNameOrAlias(System.String)
+  commentId: M:NuclearOption.Chat.ChatCommand.MatchesNameOrAlias(System.String)
+  id: MatchesNameOrAlias(System.String)
+  parent: NuclearOption.Chat.ChatCommand
+  langs:
+  - csharp
+  - vb
+  name: MatchesNameOrAlias(string)
+  nameWithType: ChatCommand.MatchesNameOrAlias(string)
+  fullName: NuclearOption.Chat.ChatCommand.MatchesNameOrAlias(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool MatchesNameOrAlias(string commandName)
+    parameters:
+    - id: commandName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function MatchesNameOrAlias(commandName As String) As Boolean
+  overload: NuclearOption.Chat.ChatCommand.MatchesNameOrAlias*
+  nameWithType.vb: ChatCommand.MatchesNameOrAlias(String)
+  fullName.vb: NuclearOption.Chat.ChatCommand.MatchesNameOrAlias(String)
+  name.vb: MatchesNameOrAlias(String)
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.Chat.ChatCommandDescriptor
+  commentId: T:NuclearOption.Chat.ChatCommandDescriptor
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandDescriptor.html
+  name: ChatCommandDescriptor
+  nameWithType: ChatCommandDescriptor
+  fullName: NuclearOption.Chat.ChatCommandDescriptor
+- uid: NuclearOption.Chat.ChatCommandHandler
+  commentId: T:NuclearOption.Chat.ChatCommandHandler
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandHandler.html
+  name: ChatCommandHandler
+  nameWithType: ChatCommandHandler
+  fullName: NuclearOption.Chat.ChatCommandHandler
+- uid: NuclearOption.Chat.ChatCommandClientValidator
+  commentId: T:NuclearOption.Chat.ChatCommandClientValidator
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandClientValidator.html
+  name: ChatCommandClientValidator
+  nameWithType: ChatCommandClientValidator
+  fullName: NuclearOption.Chat.ChatCommandClientValidator
+- uid: NuclearOption.Chat.ChatCommand.#ctor*
+  commentId: Overload:NuclearOption.Chat.ChatCommand.#ctor
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommand.html#NuclearOption_Chat_ChatCommand__ctor_System_String_System_String_NuclearOption_Chat_ChatCommandHandler_NuclearOption_ModdingApi_ChatCommandArgument___NuclearOption_ModdingApi_PermissionLevel_System_String___NuclearOption_Chat_ChatCommandClientValidator_
+  name: ChatCommand
+  nameWithType: ChatCommand.ChatCommand
+  fullName: NuclearOption.Chat.ChatCommand.ChatCommand
+  nameWithType.vb: ChatCommand.New
+  fullName.vb: NuclearOption.Chat.ChatCommand.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.ModdingApi.ChatCommandArgument[]
+  isExternal: true
+  href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  name: ChatCommandArgument[]
+  nameWithType: ChatCommandArgument[]
+  fullName: NuclearOption.ModdingApi.ChatCommandArgument[]
+  nameWithType.vb: ChatCommandArgument()
+  fullName.vb: NuclearOption.ModdingApi.ChatCommandArgument()
+  name.vb: ChatCommandArgument()
+  spec.csharp:
+  - uid: NuclearOption.ModdingApi.ChatCommandArgument
+    name: ChatCommandArgument
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: NuclearOption.ModdingApi.ChatCommandArgument
+    name: ChatCommandArgument
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandArgument.html
+  - name: (
+  - name: )
+- uid: NuclearOption.ModdingApi.PermissionLevel
+  commentId: T:NuclearOption.ModdingApi.PermissionLevel
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.PermissionLevel.html
+  name: PermissionLevel
+  nameWithType: PermissionLevel
+  fullName: NuclearOption.ModdingApi.PermissionLevel
+- uid: System.String[]
+  isExternal: true
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: NuclearOption.Chat.ChatCommandSyncHandler
+  commentId: T:NuclearOption.Chat.ChatCommandSyncHandler
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandSyncHandler.html
+  name: ChatCommandSyncHandler
+  nameWithType: ChatCommandSyncHandler
+  fullName: NuclearOption.Chat.ChatCommandSyncHandler
+- uid: NuclearOption.Chat.ChatCommand.MatchesNameOrAlias*
+  commentId: Overload:NuclearOption.Chat.ChatCommand.MatchesNameOrAlias
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommand.html#NuclearOption_Chat_ChatCommand_MatchesNameOrAlias_System_String_
+  name: MatchesNameOrAlias
+  nameWithType: ChatCommand.MatchesNameOrAlias
+  fullName: NuclearOption.Chat.ChatCommand.MatchesNameOrAlias
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean

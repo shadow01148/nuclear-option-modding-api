@@ -1,0 +1,289 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.SavedOutcome
+  commentId: T:NuclearOption.SavedMission.SavedOutcome
+  id: SavedOutcome
+  parent: NuclearOption.SavedMission
+  children:
+  - NuclearOption.SavedMission.SavedOutcome.#ctor
+  - NuclearOption.SavedMission.SavedOutcome.Create(NuclearOption.SavedMission.SavedOutcome)
+  - NuclearOption.SavedMission.SavedOutcome.CreateSaved(NuclearOption.SavedMission.OutcomeType,System.String)
+  - NuclearOption.SavedMission.SavedOutcome.executionSettings
+  - NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum
+  - NuclearOption.SavedMission.SavedOutcome.UniqueName
+  langs:
+  - csharp
+  - vb
+  name: SavedOutcome
+  nameWithType: SavedOutcome
+  fullName: NuclearOption.SavedMission.SavedOutcome
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract class SavedOutcome
+    content.vb: Public MustInherit Class SavedOutcome
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - NuclearOption.SavedMission.Outcomes.CompleteObjectiveSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.EndGameSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.GiveScoreSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.ModifyAirbaseSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.ModifyEnvironmentSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.ModifyFactionSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.ModifyFactorySavedOutcome
+  - NuclearOption.SavedMission.Outcomes.ModifyUnitGroupSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.ModifyUnitSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.NoSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.RemoveUnitSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.RestrictionSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.RevealUnitSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.ShowMessageSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.SpawnUnitSavedOutcome
+  - NuclearOption.SavedMission.Outcomes.StartObjectiveSavedOutcome
+- uid: NuclearOption.SavedMission.SavedOutcome.UniqueName
+  commentId: F:NuclearOption.SavedMission.SavedOutcome.UniqueName
+  id: UniqueName
+  parent: NuclearOption.SavedMission.SavedOutcome
+  langs:
+  - csharp
+  - vb
+  name: UniqueName
+  nameWithType: SavedOutcome.UniqueName
+  fullName: NuclearOption.SavedMission.SavedOutcome.UniqueName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public string UniqueName
+    return:
+      type: System.String
+    content.vb: Public UniqueName As String
+- uid: NuclearOption.SavedMission.SavedOutcome.executionSettings
+  commentId: F:NuclearOption.SavedMission.SavedOutcome.executionSettings
+  id: executionSettings
+  parent: NuclearOption.SavedMission.SavedOutcome
+  langs:
+  - csharp
+  - vb
+  name: executionSettings
+  nameWithType: SavedOutcome.executionSettings
+  fullName: NuclearOption.SavedMission.SavedOutcome.executionSettings
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public RandomExecutionSettings executionSettings
+    return:
+      type: NuclearOption.SavedMission.RandomExecutionSettings
+    content.vb: Public executionSettings As RandomExecutionSettings
+- uid: NuclearOption.SavedMission.SavedOutcome.Create(NuclearOption.SavedMission.SavedOutcome)
+  commentId: M:NuclearOption.SavedMission.SavedOutcome.Create(NuclearOption.SavedMission.SavedOutcome)
+  id: Create(NuclearOption.SavedMission.SavedOutcome)
+  parent: NuclearOption.SavedMission.SavedOutcome
+  langs:
+  - csharp
+  - vb
+  name: Create(SavedOutcome)
+  nameWithType: SavedOutcome.Create(SavedOutcome)
+  fullName: NuclearOption.SavedMission.SavedOutcome.Create(NuclearOption.SavedMission.SavedOutcome)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static Outcome Create(SavedOutcome savedOutcome)
+    parameters:
+    - id: savedOutcome
+      type: NuclearOption.SavedMission.SavedOutcome
+    return:
+      type: NuclearOption.SavedMission.Outcome
+    content.vb: Public Shared Function Create(savedOutcome As SavedOutcome) As Outcome
+  overload: NuclearOption.SavedMission.SavedOutcome.Create*
+- uid: NuclearOption.SavedMission.SavedOutcome.CreateSaved(NuclearOption.SavedMission.OutcomeType,System.String)
+  commentId: M:NuclearOption.SavedMission.SavedOutcome.CreateSaved(NuclearOption.SavedMission.OutcomeType,System.String)
+  id: CreateSaved(NuclearOption.SavedMission.OutcomeType,System.String)
+  parent: NuclearOption.SavedMission.SavedOutcome
+  langs:
+  - csharp
+  - vb
+  name: CreateSaved(OutcomeType, string)
+  nameWithType: SavedOutcome.CreateSaved(OutcomeType, string)
+  fullName: NuclearOption.SavedMission.SavedOutcome.CreateSaved(NuclearOption.SavedMission.OutcomeType, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public static SavedOutcome CreateSaved(OutcomeType type, string uniqueName)
+    parameters:
+    - id: type
+      type: NuclearOption.SavedMission.OutcomeType
+    - id: uniqueName
+      type: System.String
+    return:
+      type: NuclearOption.SavedMission.SavedOutcome
+    content.vb: Public Shared Function CreateSaved(type As OutcomeType, uniqueName As String) As SavedOutcome
+  overload: NuclearOption.SavedMission.SavedOutcome.CreateSaved*
+  nameWithType.vb: SavedOutcome.CreateSaved(OutcomeType, String)
+  fullName.vb: NuclearOption.SavedMission.SavedOutcome.CreateSaved(NuclearOption.SavedMission.OutcomeType, String)
+  name.vb: CreateSaved(OutcomeType, String)
+- uid: NuclearOption.SavedMission.SavedOutcome.#ctor
+  commentId: M:NuclearOption.SavedMission.SavedOutcome.#ctor
+  id: '#ctor'
+  parent: NuclearOption.SavedMission.SavedOutcome
+  langs:
+  - csharp
+  - vb
+  name: SavedOutcome()
+  nameWithType: SavedOutcome.SavedOutcome()
+  fullName: NuclearOption.SavedMission.SavedOutcome.SavedOutcome()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: protected SavedOutcome()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.SavedMission.SavedOutcome.#ctor*
+  nameWithType.vb: SavedOutcome.New()
+  fullName.vb: NuclearOption.SavedMission.SavedOutcome.New()
+  name.vb: New()
+- uid: NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum
+  commentId: P:NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum
+  id: OutcomeTypeEnum
+  parent: NuclearOption.SavedMission.SavedOutcome
+  langs:
+  - csharp
+  - vb
+  name: OutcomeTypeEnum
+  nameWithType: SavedOutcome.OutcomeTypeEnum
+  fullName: NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission
+  syntax:
+    content: public abstract OutcomeType OutcomeTypeEnum { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SavedMission.OutcomeType
+    content.vb: Public MustOverride ReadOnly Property OutcomeTypeEnum As OutcomeType
+  overload: NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum*
+references:
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SavedMission.RandomExecutionSettings
+  commentId: T:NuclearOption.SavedMission.RandomExecutionSettings
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.RandomExecutionSettings.html
+  name: RandomExecutionSettings
+  nameWithType: RandomExecutionSettings
+  fullName: NuclearOption.SavedMission.RandomExecutionSettings
+- uid: NuclearOption.SavedMission.SavedOutcome.Create*
+  commentId: Overload:NuclearOption.SavedMission.SavedOutcome.Create
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedOutcome.html#NuclearOption_SavedMission_SavedOutcome_Create_NuclearOption_SavedMission_SavedOutcome_
+  name: Create
+  nameWithType: SavedOutcome.Create
+  fullName: NuclearOption.SavedMission.SavedOutcome.Create
+- uid: NuclearOption.SavedMission.SavedOutcome
+  commentId: T:NuclearOption.SavedMission.SavedOutcome
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedOutcome.html
+  name: SavedOutcome
+  nameWithType: SavedOutcome
+  fullName: NuclearOption.SavedMission.SavedOutcome
+- uid: NuclearOption.SavedMission.Outcome
+  commentId: T:NuclearOption.SavedMission.Outcome
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.Outcome.html
+  name: Outcome
+  nameWithType: Outcome
+  fullName: NuclearOption.SavedMission.Outcome
+- uid: NuclearOption.SavedMission.SavedOutcome.CreateSaved*
+  commentId: Overload:NuclearOption.SavedMission.SavedOutcome.CreateSaved
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedOutcome.html#NuclearOption_SavedMission_SavedOutcome_CreateSaved_NuclearOption_SavedMission_OutcomeType_System_String_
+  name: CreateSaved
+  nameWithType: SavedOutcome.CreateSaved
+  fullName: NuclearOption.SavedMission.SavedOutcome.CreateSaved
+- uid: NuclearOption.SavedMission.OutcomeType
+  commentId: T:NuclearOption.SavedMission.OutcomeType
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.OutcomeType.html
+  name: OutcomeType
+  nameWithType: OutcomeType
+  fullName: NuclearOption.SavedMission.OutcomeType
+- uid: NuclearOption.SavedMission.SavedOutcome.#ctor*
+  commentId: Overload:NuclearOption.SavedMission.SavedOutcome.#ctor
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedOutcome.html#NuclearOption_SavedMission_SavedOutcome__ctor
+  name: SavedOutcome
+  nameWithType: SavedOutcome.SavedOutcome
+  fullName: NuclearOption.SavedMission.SavedOutcome.SavedOutcome
+  nameWithType.vb: SavedOutcome.New
+  fullName.vb: NuclearOption.SavedMission.SavedOutcome.New
+  name.vb: New
+- uid: NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum*
+  commentId: Overload:NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedOutcome.html#NuclearOption_SavedMission_SavedOutcome_OutcomeTypeEnum
+  name: OutcomeTypeEnum
+  nameWithType: SavedOutcome.OutcomeTypeEnum
+  fullName: NuclearOption.SavedMission.SavedOutcome.OutcomeTypeEnum

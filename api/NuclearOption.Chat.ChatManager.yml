@@ -1,0 +1,1209 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.ChatManager
+  commentId: T:NuclearOption.Chat.ChatManager
+  id: ChatManager
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.ChatManager.#ctor
+  - NuclearOption.Chat.ChatManager.CanSend(System.String,System.Boolean,System.Boolean)
+  - NuclearOption.Chat.ChatManager.GetRpcCount
+  - NuclearOption.Chat.ChatManager.MAX_CHAT_MESSAGE_LENGTH
+  - NuclearOption.Chat.ChatManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  - NuclearOption.Chat.ChatManager.RpcServerMessage(System.String,System.Boolean)
+  - NuclearOption.Chat.ChatManager.RpcTargetServerMessage(Mirage.INetworkPlayer,System.String,System.Boolean)
+  - NuclearOption.Chat.ChatManager.SendChatMessage(System.String,System.Boolean)
+  - NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  - NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  - NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  - NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  - NuclearOption.Chat.ChatManager.TargetReceiveMessage(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  - NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393(System.String,System.Boolean)
+  - NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009(Mirage.INetworkPlayer,System.String,System.Boolean)
+  - NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  langs:
+  - csharp
+  - vb
+  name: ChatManager
+  nameWithType: ChatManager
+  fullName: NuclearOption.Chat.ChatManager
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: 'public class ChatManager : NetworkSceneSingleton<ChatManager>'
+    content.vb: Public Class ChatManager Inherits NetworkSceneSingleton(Of ChatManager)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Mirage.NetworkBehaviour
+  - NetworkSceneSingleton{NuclearOption.Chat.ChatManager}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Chat.ChatManager.MAX_CHAT_MESSAGE_LENGTH
+  commentId: F:NuclearOption.Chat.ChatManager.MAX_CHAT_MESSAGE_LENGTH
+  id: MAX_CHAT_MESSAGE_LENGTH
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: MAX_CHAT_MESSAGE_LENGTH
+  nameWithType: ChatManager.MAX_CHAT_MESSAGE_LENGTH
+  fullName: NuclearOption.Chat.ChatManager.MAX_CHAT_MESSAGE_LENGTH
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const int MAX_CHAT_MESSAGE_LENGTH = 128
+    return:
+      type: System.Int32
+    content.vb: Public Const MAX_CHAT_MESSAGE_LENGTH As Integer = 128
+- uid: NuclearOption.Chat.ChatManager.SendChatMessage(System.String,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.SendChatMessage(System.String,System.Boolean)
+  id: SendChatMessage(System.String,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: SendChatMessage(string, bool)
+  nameWithType: ChatManager.SendChatMessage(string, bool)
+  fullName: NuclearOption.Chat.ChatManager.SendChatMessage(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static void SendChatMessage(string message, bool allChat)
+    parameters:
+    - id: message
+      type: System.String
+    - id: allChat
+      type: System.Boolean
+    content.vb: Public Shared Sub SendChatMessage(message As String, allChat As Boolean)
+  overload: NuclearOption.Chat.ChatManager.SendChatMessage*
+  nameWithType.vb: ChatManager.SendChatMessage(String, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.SendChatMessage(String, Boolean)
+  name.vb: SendChatMessage(String, Boolean)
+- uid: NuclearOption.Chat.ChatManager.CanSend(System.String,System.Boolean,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.CanSend(System.String,System.Boolean,System.Boolean)
+  id: CanSend(System.String,System.Boolean,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: CanSend(string, bool, bool)
+  nameWithType: ChatManager.CanSend(string, bool, bool)
+  fullName: NuclearOption.Chat.ChatManager.CanSend(string, bool, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool CanSend(string message, bool checkAsServer, bool realSend)
+    parameters:
+    - id: message
+      type: System.String
+    - id: checkAsServer
+      type: System.Boolean
+    - id: realSend
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function CanSend(message As String, checkAsServer As Boolean, realSend As Boolean) As Boolean
+  overload: NuclearOption.Chat.ChatManager.CanSend*
+  nameWithType.vb: ChatManager.CanSend(String, Boolean, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.CanSend(String, Boolean, Boolean)
+  name.vb: CanSend(String, Boolean, Boolean)
+- uid: NuclearOption.Chat.ChatManager.TargetReceiveMessage(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.TargetReceiveMessage(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  id: TargetReceiveMessage(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: TargetReceiveMessage(INetworkPlayer, string, Player, bool)
+  nameWithType: ChatManager.TargetReceiveMessage(INetworkPlayer, string, Player, bool)
+  fullName: NuclearOption.Chat.ChatManager.TargetReceiveMessage(Mirage.INetworkPlayer, string, NuclearOption.Networking.Player, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: >-
+      [ClientRpc(target = RpcTarget.Player)]
+
+      public void TargetReceiveMessage(INetworkPlayer _, string message, Player player, bool allChat)
+    parameters:
+    - id: _
+      type: Mirage.INetworkPlayer
+    - id: message
+      type: System.String
+    - id: player
+      type: NuclearOption.Networking.Player
+    - id: allChat
+      type: System.Boolean
+    content.vb: >-
+      <ClientRpc(target:=RpcTarget.Player)>
+
+      Public Sub TargetReceiveMessage(_ As INetworkPlayer, message As String, player As Player, allChat As Boolean)
+  overload: NuclearOption.Chat.ChatManager.TargetReceiveMessage*
+  attributes:
+  - type: Mirage.ClientRpcAttribute
+    ctor: Mirage.ClientRpcAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: target
+      type: Mirage.RpcTarget
+      value: 2
+  nameWithType.vb: ChatManager.TargetReceiveMessage(INetworkPlayer, String, Player, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.TargetReceiveMessage(Mirage.INetworkPlayer, String, NuclearOption.Networking.Player, Boolean)
+  name.vb: TargetReceiveMessage(INetworkPlayer, String, Player, Boolean)
+- uid: NuclearOption.Chat.ChatManager.RpcServerMessage(System.String,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.RpcServerMessage(System.String,System.Boolean)
+  id: RpcServerMessage(System.String,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: RpcServerMessage(string, bool)
+  nameWithType: ChatManager.RpcServerMessage(string, bool)
+  fullName: NuclearOption.Chat.ChatManager.RpcServerMessage(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: >-
+      [ClientRpc]
+
+      public void RpcServerMessage(string message, bool runTtsIfEnabled)
+    parameters:
+    - id: message
+      type: System.String
+    - id: runTtsIfEnabled
+      type: System.Boolean
+    content.vb: >-
+      <ClientRpc>
+
+      Public Sub RpcServerMessage(message As String, runTtsIfEnabled As Boolean)
+  overload: NuclearOption.Chat.ChatManager.RpcServerMessage*
+  attributes:
+  - type: Mirage.ClientRpcAttribute
+    ctor: Mirage.ClientRpcAttribute.#ctor
+    arguments: []
+  nameWithType.vb: ChatManager.RpcServerMessage(String, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.RpcServerMessage(String, Boolean)
+  name.vb: RpcServerMessage(String, Boolean)
+- uid: NuclearOption.Chat.ChatManager.RpcTargetServerMessage(Mirage.INetworkPlayer,System.String,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.RpcTargetServerMessage(Mirage.INetworkPlayer,System.String,System.Boolean)
+  id: RpcTargetServerMessage(Mirage.INetworkPlayer,System.String,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: RpcTargetServerMessage(INetworkPlayer, string, bool)
+  nameWithType: ChatManager.RpcTargetServerMessage(INetworkPlayer, string, bool)
+  fullName: NuclearOption.Chat.ChatManager.RpcTargetServerMessage(Mirage.INetworkPlayer, string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: >-
+      [ClientRpc(target = RpcTarget.Player)]
+
+      public void RpcTargetServerMessage(INetworkPlayer _, string message, bool runTtsIfEnabled)
+    parameters:
+    - id: _
+      type: Mirage.INetworkPlayer
+    - id: message
+      type: System.String
+    - id: runTtsIfEnabled
+      type: System.Boolean
+    content.vb: >-
+      <ClientRpc(target:=RpcTarget.Player)>
+
+      Public Sub RpcTargetServerMessage(_ As INetworkPlayer, message As String, runTtsIfEnabled As Boolean)
+  overload: NuclearOption.Chat.ChatManager.RpcTargetServerMessage*
+  attributes:
+  - type: Mirage.ClientRpcAttribute
+    ctor: Mirage.ClientRpcAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: target
+      type: Mirage.RpcTarget
+      value: 2
+  nameWithType.vb: ChatManager.RpcTargetServerMessage(INetworkPlayer, String, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.RpcTargetServerMessage(Mirage.INetworkPlayer, String, Boolean)
+  name.vb: RpcTargetServerMessage(INetworkPlayer, String, Boolean)
+- uid: NuclearOption.Chat.ChatManager.#ctor
+  commentId: M:NuclearOption.Chat.ChatManager.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: ChatManager()
+  nameWithType: ChatManager.ChatManager()
+  fullName: NuclearOption.Chat.ChatManager.ChatManager()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatManager()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Chat.ChatManager.#ctor*
+  nameWithType.vb: ChatManager.New()
+  fullName.vb: NuclearOption.Chat.ChatManager.New()
+  name.vb: New()
+- uid: NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  commentId: M:NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  id: Skeleton_CmdSendChatMessage_-456754112(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: Skeleton_CmdSendChatMessage_-456754112(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  nameWithType: ChatManager.Skeleton_CmdSendChatMessage_-456754112(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: protected static void Skeleton_CmdSendChatMessage_-456754112(NetworkBehaviour behaviour, NetworkReader reader, INetworkPlayer senderConnection, int replyId)
+    parameters:
+    - id: behaviour
+      type: Mirage.NetworkBehaviour
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: senderConnection
+      type: Mirage.INetworkPlayer
+    - id: replyId
+      type: System.Int32
+    content.vb: Protected Shared Sub Skeleton_CmdSendChatMessage_-456754112(behaviour As NetworkBehaviour, reader As NetworkReader, senderConnection As INetworkPlayer, replyId As Integer)
+  overload: NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112*
+  nameWithType.vb: ChatManager.Skeleton_CmdSendChatMessage_-456754112(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+  fullName.vb: NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, Integer)
+  name.vb: Skeleton_CmdSendChatMessage_-456754112(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+- uid: NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  id: UserCode_TargetReceiveMessage_1307761090(Mirage.INetworkPlayer,System.String,NuclearOption.Networking.Player,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: UserCode_TargetReceiveMessage_1307761090(INetworkPlayer, string, Player, bool)
+  nameWithType: ChatManager.UserCode_TargetReceiveMessage_1307761090(INetworkPlayer, string, Player, bool)
+  fullName: NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090(Mirage.INetworkPlayer, string, NuclearOption.Networking.Player, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void UserCode_TargetReceiveMessage_1307761090(INetworkPlayer _, string message, Player player, bool allChat)
+    parameters:
+    - id: _
+      type: Mirage.INetworkPlayer
+    - id: message
+      type: System.String
+    - id: player
+      type: NuclearOption.Networking.Player
+    - id: allChat
+      type: System.Boolean
+    content.vb: Public Sub UserCode_TargetReceiveMessage_1307761090(_ As INetworkPlayer, message As String, player As Player, allChat As Boolean)
+  overload: NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090*
+  nameWithType.vb: ChatManager.UserCode_TargetReceiveMessage_1307761090(INetworkPlayer, String, Player, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090(Mirage.INetworkPlayer, String, NuclearOption.Networking.Player, Boolean)
+  name.vb: UserCode_TargetReceiveMessage_1307761090(INetworkPlayer, String, Player, Boolean)
+- uid: NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  commentId: M:NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  id: Skeleton_TargetReceiveMessage_1307761090(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: Skeleton_TargetReceiveMessage_1307761090(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  nameWithType: ChatManager.Skeleton_TargetReceiveMessage_1307761090(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: protected static void Skeleton_TargetReceiveMessage_1307761090(NetworkBehaviour behaviour, NetworkReader reader, INetworkPlayer senderConnection, int replyId)
+    parameters:
+    - id: behaviour
+      type: Mirage.NetworkBehaviour
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: senderConnection
+      type: Mirage.INetworkPlayer
+    - id: replyId
+      type: System.Int32
+    content.vb: Protected Shared Sub Skeleton_TargetReceiveMessage_1307761090(behaviour As NetworkBehaviour, reader As NetworkReader, senderConnection As INetworkPlayer, replyId As Integer)
+  overload: NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090*
+  nameWithType.vb: ChatManager.Skeleton_TargetReceiveMessage_1307761090(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+  fullName.vb: NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, Integer)
+  name.vb: Skeleton_TargetReceiveMessage_1307761090(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+- uid: NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393(System.String,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393(System.String,System.Boolean)
+  id: UserCode_RpcServerMessage_1244201393(System.String,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: UserCode_RpcServerMessage_1244201393(string, bool)
+  nameWithType: ChatManager.UserCode_RpcServerMessage_1244201393(string, bool)
+  fullName: NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393(string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void UserCode_RpcServerMessage_1244201393(string message, bool runTtsIfEnabled)
+    parameters:
+    - id: message
+      type: System.String
+    - id: runTtsIfEnabled
+      type: System.Boolean
+    content.vb: Public Sub UserCode_RpcServerMessage_1244201393(message As String, runTtsIfEnabled As Boolean)
+  overload: NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393*
+  nameWithType.vb: ChatManager.UserCode_RpcServerMessage_1244201393(String, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393(String, Boolean)
+  name.vb: UserCode_RpcServerMessage_1244201393(String, Boolean)
+- uid: NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  commentId: M:NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  id: Skeleton_RpcServerMessage_1244201393(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: Skeleton_RpcServerMessage_1244201393(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  nameWithType: ChatManager.Skeleton_RpcServerMessage_1244201393(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: protected static void Skeleton_RpcServerMessage_1244201393(NetworkBehaviour behaviour, NetworkReader reader, INetworkPlayer senderConnection, int replyId)
+    parameters:
+    - id: behaviour
+      type: Mirage.NetworkBehaviour
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: senderConnection
+      type: Mirage.INetworkPlayer
+    - id: replyId
+      type: System.Int32
+    content.vb: Protected Shared Sub Skeleton_RpcServerMessage_1244201393(behaviour As NetworkBehaviour, reader As NetworkReader, senderConnection As INetworkPlayer, replyId As Integer)
+  overload: NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393*
+  nameWithType.vb: ChatManager.Skeleton_RpcServerMessage_1244201393(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+  fullName.vb: NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, Integer)
+  name.vb: Skeleton_RpcServerMessage_1244201393(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+- uid: NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009(Mirage.INetworkPlayer,System.String,System.Boolean)
+  commentId: M:NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009(Mirage.INetworkPlayer,System.String,System.Boolean)
+  id: UserCode_RpcTargetServerMessage_-537879009(Mirage.INetworkPlayer,System.String,System.Boolean)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: UserCode_RpcTargetServerMessage_-537879009(INetworkPlayer, string, bool)
+  nameWithType: ChatManager.UserCode_RpcTargetServerMessage_-537879009(INetworkPlayer, string, bool)
+  fullName: NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009(Mirage.INetworkPlayer, string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void UserCode_RpcTargetServerMessage_-537879009(INetworkPlayer _, string message, bool runTtsIfEnabled)
+    parameters:
+    - id: _
+      type: Mirage.INetworkPlayer
+    - id: message
+      type: System.String
+    - id: runTtsIfEnabled
+      type: System.Boolean
+    content.vb: Public Sub UserCode_RpcTargetServerMessage_-537879009(_ As INetworkPlayer, message As String, runTtsIfEnabled As Boolean)
+  overload: NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009*
+  nameWithType.vb: ChatManager.UserCode_RpcTargetServerMessage_-537879009(INetworkPlayer, String, Boolean)
+  fullName.vb: NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009(Mirage.INetworkPlayer, String, Boolean)
+  name.vb: UserCode_RpcTargetServerMessage_-537879009(INetworkPlayer, String, Boolean)
+- uid: NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  commentId: M:NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  id: Skeleton_RpcTargetServerMessage_-537879009(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: Skeleton_RpcTargetServerMessage_-537879009(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  nameWithType: ChatManager.Skeleton_RpcTargetServerMessage_-537879009(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: protected static void Skeleton_RpcTargetServerMessage_-537879009(NetworkBehaviour behaviour, NetworkReader reader, INetworkPlayer senderConnection, int replyId)
+    parameters:
+    - id: behaviour
+      type: Mirage.NetworkBehaviour
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: senderConnection
+      type: Mirage.INetworkPlayer
+    - id: replyId
+      type: System.Int32
+    content.vb: Protected Shared Sub Skeleton_RpcTargetServerMessage_-537879009(behaviour As NetworkBehaviour, reader As NetworkReader, senderConnection As INetworkPlayer, replyId As Integer)
+  overload: NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009*
+  nameWithType.vb: ChatManager.Skeleton_RpcTargetServerMessage_-537879009(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+  fullName.vb: NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, Integer)
+  name.vb: Skeleton_RpcTargetServerMessage_-537879009(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+- uid: NuclearOption.Chat.ChatManager.GetRpcCount
+  commentId: M:NuclearOption.Chat.ChatManager.GetRpcCount
+  id: GetRpcCount
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: GetRpcCount()
+  nameWithType: ChatManager.GetRpcCount()
+  fullName: NuclearOption.Chat.ChatManager.GetRpcCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  example: []
+  syntax:
+    content: protected override int GetRpcCount()
+    return:
+      type: System.Int32
+    content.vb: Protected Overrides Function GetRpcCount() As Integer
+  overridden: NetworkSceneSingleton{NuclearOption.Chat.ChatManager}.GetRpcCount
+  overload: NuclearOption.Chat.ChatManager.GetRpcCount*
+- uid: NuclearOption.Chat.ChatManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  commentId: M:NuclearOption.Chat.ChatManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  id: RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  parent: NuclearOption.Chat.ChatManager
+  langs:
+  - csharp
+  - vb
+  name: RegisterRpc(RemoteCallCollection)
+  nameWithType: ChatManager.RegisterRpc(RemoteCallCollection)
+  fullName: NuclearOption.Chat.ChatManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  example: []
+  syntax:
+    content: public override void RegisterRpc(RemoteCallCollection collection)
+    parameters:
+    - id: collection
+      type: Mirage.RemoteCalls.RemoteCallCollection
+    content.vb: Public Overrides Sub RegisterRpc(collection As RemoteCallCollection)
+  overridden: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  overload: NuclearOption.Chat.ChatManager.RegisterRpc*
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Mirage.NetworkBehaviour
+  commentId: T:Mirage.NetworkBehaviour
+  parent: Mirage
+  isExternal: true
+  name: NetworkBehaviour
+  nameWithType: NetworkBehaviour
+  fullName: Mirage.NetworkBehaviour
+- uid: NetworkSceneSingleton{NuclearOption.Chat.ChatManager}
+  commentId: T:NetworkSceneSingleton{NuclearOption.Chat.ChatManager}
+  definition: NetworkSceneSingleton`1
+  href: NuclearOption.Chat.ChatManager.html
+  name: NetworkSceneSingleton<ChatManager>
+  nameWithType: NetworkSceneSingleton<ChatManager>
+  fullName: NetworkSceneSingleton<NuclearOption.Chat.ChatManager>
+  nameWithType.vb: NetworkSceneSingleton(Of ChatManager)
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Chat.ChatManager)
+  name.vb: NetworkSceneSingleton(Of ChatManager)
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Chat.ChatManager
+    name: ChatManager
+    isExternal: true
+    href: NuclearOption.Chat.ChatManager.html
+  - name: '>'
+  spec.vb:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Chat.ChatManager
+    name: ChatManager
+    isExternal: true
+    href: NuclearOption.Chat.ChatManager.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NetworkSceneSingleton`1
+  commentId: T:NetworkSceneSingleton`1
+  isExternal: true
+  name: NetworkSceneSingleton<T>
+  nameWithType: NetworkSceneSingleton<T>
+  fullName: NetworkSceneSingleton<T>
+  nameWithType.vb: NetworkSceneSingleton(Of T)
+  fullName.vb: NetworkSceneSingleton(Of T)
+  name.vb: NetworkSceneSingleton(Of T)
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NuclearOption.Chat.ChatManager.SendChatMessage*
+  commentId: Overload:NuclearOption.Chat.ChatManager.SendChatMessage
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_SendChatMessage_System_String_System_Boolean_
+  name: SendChatMessage
+  nameWithType: ChatManager.SendChatMessage
+  fullName: NuclearOption.Chat.ChatManager.SendChatMessage
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Chat.ChatManager.CanSend*
+  commentId: Overload:NuclearOption.Chat.ChatManager.CanSend
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_CanSend_System_String_System_Boolean_System_Boolean_
+  name: CanSend
+  nameWithType: ChatManager.CanSend
+  fullName: NuclearOption.Chat.ChatManager.CanSend
+- uid: NuclearOption.Chat.ChatManager.TargetReceiveMessage*
+  commentId: Overload:NuclearOption.Chat.ChatManager.TargetReceiveMessage
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_TargetReceiveMessage_Mirage_INetworkPlayer_System_String_NuclearOption_Networking_Player_System_Boolean_
+  name: TargetReceiveMessage
+  nameWithType: ChatManager.TargetReceiveMessage
+  fullName: NuclearOption.Chat.ChatManager.TargetReceiveMessage
+- uid: Mirage.INetworkPlayer
+  commentId: T:Mirage.INetworkPlayer
+  parent: Mirage
+  isExternal: true
+  name: INetworkPlayer
+  nameWithType: INetworkPlayer
+  fullName: Mirage.INetworkPlayer
+- uid: NuclearOption.Networking.Player
+  commentId: T:NuclearOption.Networking.Player
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: NuclearOption.Networking.Player
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: NuclearOption.Chat.ChatManager.RpcServerMessage*
+  commentId: Overload:NuclearOption.Chat.ChatManager.RpcServerMessage
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_RpcServerMessage_System_String_System_Boolean_
+  name: RpcServerMessage
+  nameWithType: ChatManager.RpcServerMessage
+  fullName: NuclearOption.Chat.ChatManager.RpcServerMessage
+- uid: NuclearOption.Chat.ChatManager.RpcTargetServerMessage*
+  commentId: Overload:NuclearOption.Chat.ChatManager.RpcTargetServerMessage
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_RpcTargetServerMessage_Mirage_INetworkPlayer_System_String_System_Boolean_
+  name: RpcTargetServerMessage
+  nameWithType: ChatManager.RpcTargetServerMessage
+  fullName: NuclearOption.Chat.ChatManager.RpcTargetServerMessage
+- uid: NuclearOption.Chat.ChatManager.#ctor*
+  commentId: Overload:NuclearOption.Chat.ChatManager.#ctor
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager__ctor
+  name: ChatManager
+  nameWithType: ChatManager.ChatManager
+  fullName: NuclearOption.Chat.ChatManager.ChatManager
+  nameWithType.vb: ChatManager.New
+  fullName.vb: NuclearOption.Chat.ChatManager.New
+  name.vb: New
+- uid: NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112*
+  commentId: Overload:NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_Skeleton_CmdSendChatMessage__456754112_Mirage_NetworkBehaviour_Mirage_Serialization_NetworkReader_Mirage_INetworkPlayer_System_Int32_
+  name: Skeleton_CmdSendChatMessage_-456754112
+  nameWithType: ChatManager.Skeleton_CmdSendChatMessage_-456754112
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_CmdSendChatMessage_-456754112
+- uid: Mirage.Serialization.NetworkReader
+  commentId: T:Mirage.Serialization.NetworkReader
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkReader
+  nameWithType: NetworkReader
+  fullName: Mirage.Serialization.NetworkReader
+- uid: Mirage.Serialization
+  commentId: N:Mirage.Serialization
+  isExternal: true
+  name: Mirage.Serialization
+  nameWithType: Mirage.Serialization
+  fullName: Mirage.Serialization
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+- uid: NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090*
+  commentId: Overload:NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_UserCode_TargetReceiveMessage_1307761090_Mirage_INetworkPlayer_System_String_NuclearOption_Networking_Player_System_Boolean_
+  name: UserCode_TargetReceiveMessage_1307761090
+  nameWithType: ChatManager.UserCode_TargetReceiveMessage_1307761090
+  fullName: NuclearOption.Chat.ChatManager.UserCode_TargetReceiveMessage_1307761090
+- uid: NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090*
+  commentId: Overload:NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_Skeleton_TargetReceiveMessage_1307761090_Mirage_NetworkBehaviour_Mirage_Serialization_NetworkReader_Mirage_INetworkPlayer_System_Int32_
+  name: Skeleton_TargetReceiveMessage_1307761090
+  nameWithType: ChatManager.Skeleton_TargetReceiveMessage_1307761090
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_TargetReceiveMessage_1307761090
+- uid: NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393*
+  commentId: Overload:NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_UserCode_RpcServerMessage_1244201393_System_String_System_Boolean_
+  name: UserCode_RpcServerMessage_1244201393
+  nameWithType: ChatManager.UserCode_RpcServerMessage_1244201393
+  fullName: NuclearOption.Chat.ChatManager.UserCode_RpcServerMessage_1244201393
+- uid: NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393*
+  commentId: Overload:NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_Skeleton_RpcServerMessage_1244201393_Mirage_NetworkBehaviour_Mirage_Serialization_NetworkReader_Mirage_INetworkPlayer_System_Int32_
+  name: Skeleton_RpcServerMessage_1244201393
+  nameWithType: ChatManager.Skeleton_RpcServerMessage_1244201393
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_RpcServerMessage_1244201393
+- uid: NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009*
+  commentId: Overload:NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_UserCode_RpcTargetServerMessage__537879009_Mirage_INetworkPlayer_System_String_System_Boolean_
+  name: UserCode_RpcTargetServerMessage_-537879009
+  nameWithType: ChatManager.UserCode_RpcTargetServerMessage_-537879009
+  fullName: NuclearOption.Chat.ChatManager.UserCode_RpcTargetServerMessage_-537879009
+- uid: NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009*
+  commentId: Overload:NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_Skeleton_RpcTargetServerMessage__537879009_Mirage_NetworkBehaviour_Mirage_Serialization_NetworkReader_Mirage_INetworkPlayer_System_Int32_
+  name: Skeleton_RpcTargetServerMessage_-537879009
+  nameWithType: ChatManager.Skeleton_RpcTargetServerMessage_-537879009
+  fullName: NuclearOption.Chat.ChatManager.Skeleton_RpcTargetServerMessage_-537879009
+- uid: NetworkSceneSingleton{NuclearOption.Chat.ChatManager}.GetRpcCount
+  commentId: M:NetworkSceneSingleton{NuclearOption.Chat.ChatManager}.GetRpcCount
+  parent: NetworkSceneSingleton{NuclearOption.Chat.ChatManager}
+  definition: NetworkSceneSingleton`1.GetRpcCount
+  name: GetRpcCount()
+  nameWithType: NetworkSceneSingleton<ChatManager>.GetRpcCount()
+  fullName: NetworkSceneSingleton<NuclearOption.Chat.ChatManager>.GetRpcCount()
+  nameWithType.vb: NetworkSceneSingleton(Of ChatManager).GetRpcCount()
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Chat.ChatManager).GetRpcCount()
+  spec.csharp:
+  - uid: NetworkSceneSingleton{NuclearOption.Chat.ChatManager}.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton{NuclearOption.Chat.ChatManager}.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Chat.ChatManager.GetRpcCount*
+  commentId: Overload:NuclearOption.Chat.ChatManager.GetRpcCount
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_GetRpcCount
+  name: GetRpcCount
+  nameWithType: ChatManager.GetRpcCount
+  fullName: NuclearOption.Chat.ChatManager.GetRpcCount
+- uid: NetworkSceneSingleton`1.GetRpcCount
+  commentId: M:NetworkSceneSingleton`1.GetRpcCount
+  isExternal: true
+  name: GetRpcCount()
+  nameWithType: NetworkSceneSingleton<T>.GetRpcCount()
+  fullName: NetworkSceneSingleton<T>.GetRpcCount()
+  nameWithType.vb: NetworkSceneSingleton(Of T).GetRpcCount()
+  fullName.vb: NetworkSceneSingleton(Of T).GetRpcCount()
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton`1.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+- uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  commentId: M:Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: RegisterRpc(RemoteCallCollection)
+  nameWithType: NetworkBehaviour.RegisterRpc(RemoteCallCollection)
+  fullName: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+    name: RegisterRpc
+    isExternal: true
+  - name: (
+  - uid: Mirage.RemoteCalls.RemoteCallCollection
+    name: RemoteCallCollection
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+    name: RegisterRpc
+    isExternal: true
+  - name: (
+  - uid: Mirage.RemoteCalls.RemoteCallCollection
+    name: RemoteCallCollection
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Chat.ChatManager.RegisterRpc*
+  commentId: Overload:NuclearOption.Chat.ChatManager.RegisterRpc
+  isExternal: true
+  href: NuclearOption.Chat.ChatManager.html#NuclearOption_Chat_ChatManager_RegisterRpc_Mirage_RemoteCalls_RemoteCallCollection_
+  name: RegisterRpc
+  nameWithType: ChatManager.RegisterRpc
+  fullName: NuclearOption.Chat.ChatManager.RegisterRpc
+- uid: Mirage.RemoteCalls.RemoteCallCollection
+  commentId: T:Mirage.RemoteCalls.RemoteCallCollection
+  parent: Mirage.RemoteCalls
+  isExternal: true
+  name: RemoteCallCollection
+  nameWithType: RemoteCallCollection
+  fullName: Mirage.RemoteCalls.RemoteCallCollection
+- uid: Mirage.RemoteCalls
+  commentId: N:Mirage.RemoteCalls
+  isExternal: true
+  name: Mirage.RemoteCalls
+  nameWithType: Mirage.RemoteCalls
+  fullName: Mirage.RemoteCalls
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.RemoteCalls
+    name: RemoteCalls
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.RemoteCalls
+    name: RemoteCalls
+    isExternal: true

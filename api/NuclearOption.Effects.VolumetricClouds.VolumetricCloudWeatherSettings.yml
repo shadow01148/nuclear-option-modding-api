@@ -1,0 +1,436 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  commentId: T:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  id: VolumetricCloudWeatherSettings
+  parent: NuclearOption.Effects.VolumetricClouds
+  children:
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.#ctor
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.ambientFog
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereDesaturation
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereFogDarkening
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.baseCoverage
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.densityMultiplier
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.overcastDarkening
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.tallCoverage
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.thickness
+  langs:
+  - csharp
+  - vb
+  name: VolumetricCloudWeatherSettings
+  nameWithType: VolumetricCloudWeatherSettings
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: public sealed class VolumetricCloudWeatherSettings
+    content.vb: Public NotInheritable Class VolumetricCloudWeatherSettings
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.baseCoverage
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.baseCoverage
+  id: baseCoverage
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: baseCoverage
+  nameWithType: VolumetricCloudWeatherSettings.baseCoverage
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.baseCoverage
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 1)]
+
+      [Tooltip("Overall cloud coverage. Macro R provides the spatial pattern.")]
+
+      public float baseCoverage
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0, 1)>
+
+      <Tooltip("Overall cloud coverage. Macro R provides the spatial pattern.")>
+
+      Public baseCoverage As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Overall cloud coverage. Macro R provides the spatial pattern.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.tallCoverage
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.tallCoverage
+  id: tallCoverage
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: tallCoverage
+  nameWithType: VolumetricCloudWeatherSettings.tallCoverage
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.tallCoverage
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 1)]
+
+      [Tooltip("Shallow-to-developed profile weight. Macro G provides spatial variation.")]
+
+      public float tallCoverage
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0, 1)>
+
+      <Tooltip("Shallow-to-developed profile weight. Macro G provides spatial variation.")>
+
+      Public tallCoverage As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Shallow-to-developed profile weight. Macro G provides spatial variation.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.thickness
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.thickness
+  id: thickness
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: thickness
+  nameWithType: VolumetricCloudWeatherSettings.thickness
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.thickness
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      public float thickness
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(1)>
+
+      Public thickness As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.densityMultiplier
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.densityMultiplier
+  id: densityMultiplier
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: densityMultiplier
+  nameWithType: VolumetricCloudWeatherSettings.densityMultiplier
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.densityMultiplier
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 1)]
+
+      public float densityMultiplier
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0, 1)>
+
+      Public densityMultiplier As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.ambientFog
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.ambientFog
+  id: ambientFog
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: ambientFog
+  nameWithType: VolumetricCloudWeatherSettings.ambientFog
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.ambientFog
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 1)]
+
+      [Tooltip("Strength of the additional spatial weather haze. Color is derived from the time-of-day atmosphere and Atmosphere Desaturation.")]
+
+      public float ambientFog
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0, 1)>
+
+      <Tooltip("Strength of the additional spatial weather haze. Color is derived from the time-of-day atmosphere and Atmosphere Desaturation.")>
+
+      Public ambientFog As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Strength of the additional spatial weather haze. Color is derived from the time-of-day atmosphere and Atmosphere Desaturation.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.overcastDarkening
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.overcastDarkening
+  id: overcastDarkening
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: overcastDarkening
+  nameWithType: VolumetricCloudWeatherSettings.overcastDarkening
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.overcastDarkening
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(-0.5, 1)]
+
+      [Tooltip("How strongly established cloud weather darkens scene ambient light.")]
+
+      public float overcastDarkening
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(-0.5, 1)>
+
+      <Tooltip("How strongly established cloud weather darkens scene ambient light.")>
+
+      Public overcastDarkening As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: -0.5
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: How strongly established cloud weather darkens scene ambient light.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereDesaturation
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereDesaturation
+  id: atmosphereDesaturation
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: atmosphereDesaturation
+  nameWithType: VolumetricCloudWeatherSettings.atmosphereDesaturation
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereDesaturation
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 1)]
+
+      [Tooltip("How strongly established cloud weather desaturates scene ambient light, atmospheric fog, volumetric-cloud ambient light, and weather haze.")]
+
+      public float atmosphereDesaturation
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0, 1)>
+
+      <Tooltip("How strongly established cloud weather desaturates scene ambient light, atmospheric fog, volumetric-cloud ambient light, and weather haze.")>
+
+      Public atmosphereDesaturation As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: How strongly established cloud weather desaturates scene ambient light, atmospheric fog, volumetric-cloud ambient light, and weather haze.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereFogDarkening
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereFogDarkening
+  id: atmosphereFogDarkening
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: atmosphereFogDarkening
+  nameWithType: VolumetricCloudWeatherSettings.atmosphereFogDarkening
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.atmosphereFogDarkening
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 1)]
+
+      [Tooltip("How strongly established cloud weather darkens atmospheric fog and weather haze without changing ambient-light or cloud-shadow strength.")]
+
+      public float atmosphereFogDarkening
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0, 1)>
+
+      <Tooltip("How strongly established cloud weather darkens atmospheric fog and weather haze without changing ambient-light or cloud-shadow strength.")>
+
+      Public atmosphereFogDarkening As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: How strongly established cloud weather darkens atmospheric fog and weather haze without changing ambient-light or cloud-shadow strength.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.#ctor
+  commentId: M:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings
+  langs:
+  - csharp
+  - vb
+  name: VolumetricCloudWeatherSettings()
+  nameWithType: VolumetricCloudWeatherSettings.VolumetricCloudWeatherSettings()
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.VolumetricCloudWeatherSettings()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: public VolumetricCloudWeatherSettings()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.#ctor*
+  nameWithType.vb: VolumetricCloudWeatherSettings.New()
+  fullName.vb: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.Effects.VolumetricClouds
+  commentId: N:NuclearOption.Effects.VolumetricClouds
+  isExternal: true
+  name: NuclearOption.Effects.VolumetricClouds
+  nameWithType: NuclearOption.Effects.VolumetricClouds
+  fullName: NuclearOption.Effects.VolumetricClouds
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects.VolumetricClouds
+    name: VolumetricClouds
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects.VolumetricClouds
+    name: VolumetricClouds
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.#ctor*
+  commentId: Overload:NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.#ctor
+  isExternal: true
+  href: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.html#NuclearOption_Effects_VolumetricClouds_VolumetricCloudWeatherSettings__ctor
+  name: VolumetricCloudWeatherSettings
+  nameWithType: VolumetricCloudWeatherSettings.VolumetricCloudWeatherSettings
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.VolumetricCloudWeatherSettings
+  nameWithType.vb: VolumetricCloudWeatherSettings.New
+  fullName.vb: NuclearOption.Effects.VolumetricClouds.VolumetricCloudWeatherSettings.New
+  name.vb: New

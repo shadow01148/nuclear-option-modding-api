@@ -1,0 +1,897 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NodeGraph.GraphNode
+  commentId: T:NuclearOption.NodeGraph.GraphNode
+  id: GraphNode
+  parent: NuclearOption.NodeGraph
+  children:
+  - NuclearOption.NodeGraph.GraphNode.#ctor
+  - NuclearOption.NodeGraph.GraphNode.Data
+  - NuclearOption.NodeGraph.GraphNode.IsSelected
+  - NuclearOption.NodeGraph.GraphNode.Pins
+  - NuclearOption.NodeGraph.GraphNode.rectTransform
+  - NuclearOption.NodeGraph.GraphNode.SelectIndividually
+  - NuclearOption.NodeGraph.GraphNode.SelectionState
+  - NuclearOption.NodeGraph.GraphNode.SetSelected(NuclearOption.NodeGraph.NodeSelectionState,System.Boolean,System.Boolean)
+  - NuclearOption.NodeGraph.GraphNode.Setup(NuclearOption.NodeGraph.GraphNodeData,NuclearOption.NodeGraph.GraphEditor)
+  - NuclearOption.NodeGraph.GraphNode.TryGetPin(NuclearOption.NodeGraph.PinId,NuclearOption.NodeGraph.PinDirection,NuclearOption.NodeGraph.GraphPin@)
+  - NuclearOption.NodeGraph.GraphNode.UpdateTitle(System.String)
+  langs:
+  - csharp
+  - vb
+  name: GraphNode
+  nameWithType: GraphNode
+  fullName: NuclearOption.NodeGraph.GraphNode
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: 'public class GraphNode : MonoBehaviour, ILayoutRebuildRoot'
+    content.vb: Public Class GraphNode Inherits MonoBehaviour Implements ILayoutRebuildRoot
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  implements:
+  - NuclearOption.MissionEditorScripts.ILayoutRebuildRoot
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.NodeGraph.GraphNode.Setup(NuclearOption.NodeGraph.GraphNodeData,NuclearOption.NodeGraph.GraphEditor)
+  commentId: M:NuclearOption.NodeGraph.GraphNode.Setup(NuclearOption.NodeGraph.GraphNodeData,NuclearOption.NodeGraph.GraphEditor)
+  id: Setup(NuclearOption.NodeGraph.GraphNodeData,NuclearOption.NodeGraph.GraphEditor)
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: Setup(GraphNodeData, GraphEditor)
+  nameWithType: GraphNode.Setup(GraphNodeData, GraphEditor)
+  fullName: NuclearOption.NodeGraph.GraphNode.Setup(NuclearOption.NodeGraph.GraphNodeData, NuclearOption.NodeGraph.GraphEditor)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void Setup(GraphNodeData data, GraphEditor editor)
+    parameters:
+    - id: data
+      type: NuclearOption.NodeGraph.GraphNodeData
+    - id: editor
+      type: NuclearOption.NodeGraph.GraphEditor
+    content.vb: Public Sub Setup(data As GraphNodeData, editor As GraphEditor)
+  overload: NuclearOption.NodeGraph.GraphNode.Setup*
+- uid: NuclearOption.NodeGraph.GraphNode.UpdateTitle(System.String)
+  commentId: M:NuclearOption.NodeGraph.GraphNode.UpdateTitle(System.String)
+  id: UpdateTitle(System.String)
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: UpdateTitle(string)
+  nameWithType: GraphNode.UpdateTitle(string)
+  fullName: NuclearOption.NodeGraph.GraphNode.UpdateTitle(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void UpdateTitle(string newTitle)
+    parameters:
+    - id: newTitle
+      type: System.String
+    content.vb: Public Sub UpdateTitle(newTitle As String)
+  overload: NuclearOption.NodeGraph.GraphNode.UpdateTitle*
+  nameWithType.vb: GraphNode.UpdateTitle(String)
+  fullName.vb: NuclearOption.NodeGraph.GraphNode.UpdateTitle(String)
+  name.vb: UpdateTitle(String)
+- uid: NuclearOption.NodeGraph.GraphNode.TryGetPin(NuclearOption.NodeGraph.PinId,NuclearOption.NodeGraph.PinDirection,NuclearOption.NodeGraph.GraphPin@)
+  commentId: M:NuclearOption.NodeGraph.GraphNode.TryGetPin(NuclearOption.NodeGraph.PinId,NuclearOption.NodeGraph.PinDirection,NuclearOption.NodeGraph.GraphPin@)
+  id: TryGetPin(NuclearOption.NodeGraph.PinId,NuclearOption.NodeGraph.PinDirection,NuclearOption.NodeGraph.GraphPin@)
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: TryGetPin(PinId, PinDirection, out GraphPin)
+  nameWithType: GraphNode.TryGetPin(PinId, PinDirection, out GraphPin)
+  fullName: NuclearOption.NodeGraph.GraphNode.TryGetPin(NuclearOption.NodeGraph.PinId, NuclearOption.NodeGraph.PinDirection, out NuclearOption.NodeGraph.GraphPin)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public bool TryGetPin(PinId pinId, PinDirection direction, out GraphPin pin)
+    parameters:
+    - id: pinId
+      type: NuclearOption.NodeGraph.PinId
+    - id: direction
+      type: NuclearOption.NodeGraph.PinDirection
+    - id: pin
+      type: NuclearOption.NodeGraph.GraphPin
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetPin(pinId As PinId, direction As PinDirection, pin As GraphPin) As Boolean
+  overload: NuclearOption.NodeGraph.GraphNode.TryGetPin*
+  nameWithType.vb: GraphNode.TryGetPin(PinId, PinDirection, GraphPin)
+  fullName.vb: NuclearOption.NodeGraph.GraphNode.TryGetPin(NuclearOption.NodeGraph.PinId, NuclearOption.NodeGraph.PinDirection, NuclearOption.NodeGraph.GraphPin)
+  name.vb: TryGetPin(PinId, PinDirection, GraphPin)
+- uid: NuclearOption.NodeGraph.GraphNode.SetSelected(NuclearOption.NodeGraph.NodeSelectionState,System.Boolean,System.Boolean)
+  commentId: M:NuclearOption.NodeGraph.GraphNode.SetSelected(NuclearOption.NodeGraph.NodeSelectionState,System.Boolean,System.Boolean)
+  id: SetSelected(NuclearOption.NodeGraph.NodeSelectionState,System.Boolean,System.Boolean)
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: SetSelected(NodeSelectionState, bool, bool)
+  nameWithType: GraphNode.SetSelected(NodeSelectionState, bool, bool)
+  fullName: NuclearOption.NodeGraph.GraphNode.SetSelected(NuclearOption.NodeGraph.NodeSelectionState, bool, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void SetSelected(NodeSelectionState state, bool updateEditor = true, bool notify = true)
+    parameters:
+    - id: state
+      type: NuclearOption.NodeGraph.NodeSelectionState
+    - id: updateEditor
+      type: System.Boolean
+    - id: notify
+      type: System.Boolean
+    content.vb: Public Sub SetSelected(state As NodeSelectionState, updateEditor As Boolean = True, notify As Boolean = True)
+  overload: NuclearOption.NodeGraph.GraphNode.SetSelected*
+  nameWithType.vb: GraphNode.SetSelected(NodeSelectionState, Boolean, Boolean)
+  fullName.vb: NuclearOption.NodeGraph.GraphNode.SetSelected(NuclearOption.NodeGraph.NodeSelectionState, Boolean, Boolean)
+  name.vb: SetSelected(NodeSelectionState, Boolean, Boolean)
+- uid: NuclearOption.NodeGraph.GraphNode.SelectIndividually
+  commentId: M:NuclearOption.NodeGraph.GraphNode.SelectIndividually
+  id: SelectIndividually
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: SelectIndividually()
+  nameWithType: GraphNode.SelectIndividually()
+  fullName: NuclearOption.NodeGraph.GraphNode.SelectIndividually()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public void SelectIndividually()
+    content.vb: Public Sub SelectIndividually()
+  overload: NuclearOption.NodeGraph.GraphNode.SelectIndividually*
+- uid: NuclearOption.NodeGraph.GraphNode.#ctor
+  commentId: M:NuclearOption.NodeGraph.GraphNode.#ctor
+  id: '#ctor'
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: GraphNode()
+  nameWithType: GraphNode.GraphNode()
+  fullName: NuclearOption.NodeGraph.GraphNode.GraphNode()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphNode()
+    content.vb: Public Sub New()
+  overload: NuclearOption.NodeGraph.GraphNode.#ctor*
+  nameWithType.vb: GraphNode.New()
+  fullName.vb: NuclearOption.NodeGraph.GraphNode.New()
+  name.vb: New()
+- uid: NuclearOption.NodeGraph.GraphNode.rectTransform
+  commentId: P:NuclearOption.NodeGraph.GraphNode.rectTransform
+  id: rectTransform
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: rectTransform
+  nameWithType: GraphNode.rectTransform
+  fullName: NuclearOption.NodeGraph.GraphNode.rectTransform
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public RectTransform rectTransform { get; }
+    parameters: []
+    return:
+      type: UnityEngine.RectTransform
+    content.vb: Public ReadOnly Property rectTransform As RectTransform
+  overload: NuclearOption.NodeGraph.GraphNode.rectTransform*
+- uid: NuclearOption.NodeGraph.GraphNode.Data
+  commentId: P:NuclearOption.NodeGraph.GraphNode.Data
+  id: Data
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: Data
+  nameWithType: GraphNode.Data
+  fullName: NuclearOption.NodeGraph.GraphNode.Data
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public GraphNodeData Data { get; }
+    parameters: []
+    return:
+      type: NuclearOption.NodeGraph.GraphNodeData
+    content.vb: Public ReadOnly Property Data As GraphNodeData
+  overload: NuclearOption.NodeGraph.GraphNode.Data*
+- uid: NuclearOption.NodeGraph.GraphNode.SelectionState
+  commentId: P:NuclearOption.NodeGraph.GraphNode.SelectionState
+  id: SelectionState
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: SelectionState
+  nameWithType: GraphNode.SelectionState
+  fullName: NuclearOption.NodeGraph.GraphNode.SelectionState
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public NodeSelectionState SelectionState { get; }
+    parameters: []
+    return:
+      type: NuclearOption.NodeGraph.NodeSelectionState
+    content.vb: Public ReadOnly Property SelectionState As NodeSelectionState
+  overload: NuclearOption.NodeGraph.GraphNode.SelectionState*
+- uid: NuclearOption.NodeGraph.GraphNode.IsSelected
+  commentId: P:NuclearOption.NodeGraph.GraphNode.IsSelected
+  id: IsSelected
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: IsSelected
+  nameWithType: GraphNode.IsSelected
+  fullName: NuclearOption.NodeGraph.GraphNode.IsSelected
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public bool IsSelected { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsSelected As Boolean
+  overload: NuclearOption.NodeGraph.GraphNode.IsSelected*
+- uid: NuclearOption.NodeGraph.GraphNode.Pins
+  commentId: P:NuclearOption.NodeGraph.GraphNode.Pins
+  id: Pins
+  parent: NuclearOption.NodeGraph.GraphNode
+  langs:
+  - csharp
+  - vb
+  name: Pins
+  nameWithType: GraphNode.Pins
+  fullName: NuclearOption.NodeGraph.GraphNode.Pins
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public List<GraphPin> Pins { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphPin}
+    content.vb: Public ReadOnly Property Pins As List(Of GraphPin)
+  overload: NuclearOption.NodeGraph.GraphNode.Pins*
+references:
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: NuclearOption.MissionEditorScripts.ILayoutRebuildRoot
+  commentId: T:NuclearOption.MissionEditorScripts.ILayoutRebuildRoot
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.ILayoutRebuildRoot.html
+  name: ILayoutRebuildRoot
+  nameWithType: ILayoutRebuildRoot
+  fullName: NuclearOption.MissionEditorScripts.ILayoutRebuildRoot
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.NodeGraph.GraphNode.Setup*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.Setup
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_Setup_NuclearOption_NodeGraph_GraphNodeData_NuclearOption_NodeGraph_GraphEditor_
+  name: Setup
+  nameWithType: GraphNode.Setup
+  fullName: NuclearOption.NodeGraph.GraphNode.Setup
+- uid: NuclearOption.NodeGraph.GraphNodeData
+  commentId: T:NuclearOption.NodeGraph.GraphNodeData
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNodeData.html
+  name: GraphNodeData
+  nameWithType: GraphNodeData
+  fullName: NuclearOption.NodeGraph.GraphNodeData
+- uid: NuclearOption.NodeGraph.GraphEditor
+  commentId: T:NuclearOption.NodeGraph.GraphEditor
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.html
+  name: GraphEditor
+  nameWithType: GraphEditor
+  fullName: NuclearOption.NodeGraph.GraphEditor
+- uid: NuclearOption.NodeGraph.GraphNode.UpdateTitle*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.UpdateTitle
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_UpdateTitle_System_String_
+  name: UpdateTitle
+  nameWithType: GraphNode.UpdateTitle
+  fullName: NuclearOption.NodeGraph.GraphNode.UpdateTitle
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.NodeGraph.GraphNode.TryGetPin*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.TryGetPin
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_TryGetPin_NuclearOption_NodeGraph_PinId_NuclearOption_NodeGraph_PinDirection_NuclearOption_NodeGraph_GraphPin__
+  name: TryGetPin
+  nameWithType: GraphNode.TryGetPin
+  fullName: NuclearOption.NodeGraph.GraphNode.TryGetPin
+- uid: NuclearOption.NodeGraph.PinId
+  commentId: T:NuclearOption.NodeGraph.PinId
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.PinId.html
+  name: PinId
+  nameWithType: PinId
+  fullName: NuclearOption.NodeGraph.PinId
+- uid: NuclearOption.NodeGraph.PinDirection
+  commentId: T:NuclearOption.NodeGraph.PinDirection
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.PinDirection.html
+  name: PinDirection
+  nameWithType: PinDirection
+  fullName: NuclearOption.NodeGraph.PinDirection
+- uid: NuclearOption.NodeGraph.GraphPin
+  commentId: T:NuclearOption.NodeGraph.GraphPin
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphPin.html
+  name: GraphPin
+  nameWithType: GraphPin
+  fullName: NuclearOption.NodeGraph.GraphPin
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.NodeGraph.GraphNode.SetSelected*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.SetSelected
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_SetSelected_NuclearOption_NodeGraph_NodeSelectionState_System_Boolean_System_Boolean_
+  name: SetSelected
+  nameWithType: GraphNode.SetSelected
+  fullName: NuclearOption.NodeGraph.GraphNode.SetSelected
+- uid: NuclearOption.NodeGraph.NodeSelectionState
+  commentId: T:NuclearOption.NodeGraph.NodeSelectionState
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.NodeSelectionState.html
+  name: NodeSelectionState
+  nameWithType: NodeSelectionState
+  fullName: NuclearOption.NodeGraph.NodeSelectionState
+- uid: NuclearOption.NodeGraph.GraphNode.SelectIndividually*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.SelectIndividually
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_SelectIndividually
+  name: SelectIndividually
+  nameWithType: GraphNode.SelectIndividually
+  fullName: NuclearOption.NodeGraph.GraphNode.SelectIndividually
+- uid: NuclearOption.NodeGraph.GraphNode.#ctor*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.#ctor
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode__ctor
+  name: GraphNode
+  nameWithType: GraphNode.GraphNode
+  fullName: NuclearOption.NodeGraph.GraphNode.GraphNode
+  nameWithType.vb: GraphNode.New
+  fullName.vb: NuclearOption.NodeGraph.GraphNode.New
+  name.vb: New
+- uid: NuclearOption.NodeGraph.GraphNode.rectTransform*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.rectTransform
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_rectTransform
+  name: rectTransform
+  nameWithType: GraphNode.rectTransform
+  fullName: NuclearOption.NodeGraph.GraphNode.rectTransform
+- uid: UnityEngine.RectTransform
+  commentId: T:UnityEngine.RectTransform
+  parent: UnityEngine
+  isExternal: true
+  name: RectTransform
+  nameWithType: RectTransform
+  fullName: UnityEngine.RectTransform
+- uid: NuclearOption.NodeGraph.GraphNode.Data*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.Data
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_Data
+  name: Data
+  nameWithType: GraphNode.Data
+  fullName: NuclearOption.NodeGraph.GraphNode.Data
+- uid: NuclearOption.NodeGraph.GraphNode.SelectionState*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.SelectionState
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_SelectionState
+  name: SelectionState
+  nameWithType: GraphNode.SelectionState
+  fullName: NuclearOption.NodeGraph.GraphNode.SelectionState
+- uid: NuclearOption.NodeGraph.GraphNode.IsSelected*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.IsSelected
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_IsSelected
+  name: IsSelected
+  nameWithType: GraphNode.IsSelected
+  fullName: NuclearOption.NodeGraph.GraphNode.IsSelected
+- uid: NuclearOption.NodeGraph.GraphNode.Pins*
+  commentId: Overload:NuclearOption.NodeGraph.GraphNode.Pins
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphNode.html#NuclearOption_NodeGraph_GraphNode_Pins
+  name: Pins
+  nameWithType: GraphNode.Pins
+  fullName: NuclearOption.NodeGraph.GraphNode.Pins
+- uid: System.Collections.Generic.List{NuclearOption.NodeGraph.GraphPin}
+  commentId: T:System.Collections.Generic.List{NuclearOption.NodeGraph.GraphPin}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.NodeGraph.GraphPin.html
+  name: List<GraphPin>
+  nameWithType: List<GraphPin>
+  fullName: System.Collections.Generic.List<NuclearOption.NodeGraph.GraphPin>
+  nameWithType.vb: List(Of GraphPin)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.NodeGraph.GraphPin)
+  name.vb: List(Of GraphPin)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.NodeGraph.GraphPin
+    name: GraphPin
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphPin.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.NodeGraph.GraphPin
+    name: GraphPin
+    isExternal: true
+    href: NuclearOption.NodeGraph.GraphPin.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic

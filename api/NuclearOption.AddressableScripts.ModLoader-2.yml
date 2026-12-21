@@ -1,0 +1,823 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.AddressableScripts.ModLoader`2
+  commentId: T:NuclearOption.AddressableScripts.ModLoader`2
+  id: ModLoader`2
+  parent: NuclearOption.AddressableScripts
+  children:
+  - NuclearOption.AddressableScripts.ModLoader`2.#ctor
+  - NuclearOption.AddressableScripts.ModLoader`2.AssetType
+  - NuclearOption.AddressableScripts.ModLoader`2.ListMetaData
+  langs:
+  - csharp
+  - vb
+  name: ModLoader<TMeta, TData>
+  nameWithType: ModLoader<TMeta, TData>
+  fullName: NuclearOption.AddressableScripts.ModLoader<TMeta, TData>
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: 'public abstract class ModLoader<TMeta, TData> : ModLoader where TMeta : struct, IMetaData'
+    typeParameters:
+    - id: TMeta
+    - id: TData
+    content.vb: Public MustInherit Class ModLoader(Of TMeta As {Structure, IMetaData}, TData) Inherits ModLoader
+  inheritance:
+  - System.Object
+  - NuclearOption.AddressableScripts.ModLoader
+  derivedClasses:
+  - NuclearOption.AddressableScripts.ModFoldersImpl.Skins
+  inheritedMembers:
+  - NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,{TMeta})
+  - NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+  - NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+  - NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+  - NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{{TData}})
+  - NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  - NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+  - NuclearOption.AddressableScripts.ModLoader.Label
+  nameWithType.vb: ModLoader(Of TMeta, TData)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader(Of TMeta, TData)
+  name.vb: ModLoader(Of TMeta, TData)
+- uid: NuclearOption.AddressableScripts.ModLoader`2.ListMetaData
+  commentId: M:NuclearOption.AddressableScripts.ModLoader`2.ListMetaData
+  id: ListMetaData
+  parent: NuclearOption.AddressableScripts.ModLoader`2
+  langs:
+  - csharp
+  - vb
+  name: ListMetaData()
+  nameWithType: ModLoader<TMeta, TData>.ListMetaData()
+  fullName: NuclearOption.AddressableScripts.ModLoader<TMeta, TData>.ListMetaData()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: public abstract IEnumerable<TMeta> ListMetaData()
+    return:
+      type: System.Collections.Generic.IEnumerable{{TMeta}}
+    content.vb: Public MustOverride Function ListMetaData() As IEnumerable(Of TMeta)
+  overload: NuclearOption.AddressableScripts.ModLoader`2.ListMetaData*
+  nameWithType.vb: ModLoader(Of TMeta, TData).ListMetaData()
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader(Of TMeta, TData).ListMetaData()
+- uid: NuclearOption.AddressableScripts.ModLoader`2.#ctor
+  commentId: M:NuclearOption.AddressableScripts.ModLoader`2.#ctor
+  id: '#ctor'
+  parent: NuclearOption.AddressableScripts.ModLoader`2
+  langs:
+  - csharp
+  - vb
+  name: ModLoader()
+  nameWithType: ModLoader<TMeta, TData>.ModLoader()
+  fullName: NuclearOption.AddressableScripts.ModLoader<TMeta, TData>.ModLoader()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  syntax:
+    content: protected ModLoader()
+    content.vb: Protected Sub New()
+  overload: NuclearOption.AddressableScripts.ModLoader`2.#ctor*
+  nameWithType.vb: ModLoader(Of TMeta, TData).New()
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader(Of TMeta, TData).New()
+  name.vb: New()
+- uid: NuclearOption.AddressableScripts.ModLoader`2.AssetType
+  commentId: P:NuclearOption.AddressableScripts.ModLoader`2.AssetType
+  id: AssetType
+  parent: NuclearOption.AddressableScripts.ModLoader`2
+  langs:
+  - csharp
+  - vb
+  name: AssetType
+  nameWithType: ModLoader<TMeta, TData>.AssetType
+  fullName: NuclearOption.AddressableScripts.ModLoader<TMeta, TData>.AssetType
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.AddressableScripts
+  example: []
+  syntax:
+    content: public override Type AssetType { get; }
+    parameters: []
+    return:
+      type: System.Type
+    content.vb: Public Overrides ReadOnly Property AssetType As Type
+  overridden: NuclearOption.AddressableScripts.ModLoader.AssetType
+  overload: NuclearOption.AddressableScripts.ModLoader`2.AssetType*
+  nameWithType.vb: ModLoader(Of TMeta, TData).AssetType
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader(Of TMeta, TData).AssetType
+references:
+- uid: NuclearOption.AddressableScripts
+  commentId: N:NuclearOption.AddressableScripts
+  isExternal: true
+  name: NuclearOption.AddressableScripts
+  nameWithType: NuclearOption.AddressableScripts
+  fullName: NuclearOption.AddressableScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.AddressableScripts
+    name: AddressableScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.AddressableScripts
+    name: AddressableScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: NuclearOption.AddressableScripts.ModLoader
+  commentId: T:NuclearOption.AddressableScripts.ModLoader
+  parent: NuclearOption.AddressableScripts
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html
+  name: ModLoader
+  nameWithType: ModLoader
+  fullName: NuclearOption.AddressableScripts.ModLoader
+- uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,{TMeta})
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  definition: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_WriteMetaData__1_System_String___0_
+  name: WriteMetaData<TMeta>(string, TMeta)
+  nameWithType: ModLoader.WriteMetaData<TMeta>(string, TMeta)
+  fullName: NuclearOption.AddressableScripts.ModLoader.WriteMetaData<TMeta>(string, TMeta)
+  nameWithType.vb: ModLoader.WriteMetaData(Of TMeta)(String, TMeta)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.WriteMetaData(Of TMeta)(String, TMeta)
+  name.vb: WriteMetaData(Of TMeta)(String, TMeta)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+    name: WriteMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_WriteMetaData__1_System_String___0_
+  - name: <
+  - name: TMeta
+  - name: '>'
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TMeta
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+    name: WriteMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_WriteMetaData__1_System_String___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TMeta
+  - name: )
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TMeta
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_NuclearOption_Workshop_SubscribedItem_
+  name: ReadMetaData<TMeta>(SubscribedItem)
+  nameWithType: ModLoader.ReadMetaData<TMeta>(SubscribedItem)
+  fullName: NuclearOption.AddressableScripts.ModLoader.ReadMetaData<TMeta>(NuclearOption.Workshop.SubscribedItem)
+  nameWithType.vb: ModLoader.ReadMetaData(Of TMeta)(SubscribedItem)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.ReadMetaData(Of TMeta)(NuclearOption.Workshop.SubscribedItem)
+  name.vb: ReadMetaData(Of TMeta)(SubscribedItem)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+    name: ReadMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_NuclearOption_Workshop_SubscribedItem_
+  - name: <
+  - name: TMeta
+  - name: '>'
+  - name: (
+  - uid: NuclearOption.Workshop.SubscribedItem
+    name: SubscribedItem
+    isExternal: true
+    href: NuclearOption.Workshop.SubscribedItem.html
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(NuclearOption.Workshop.SubscribedItem)
+    name: ReadMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_NuclearOption_Workshop_SubscribedItem_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TMeta
+  - name: )
+  - name: (
+  - uid: NuclearOption.Workshop.SubscribedItem
+    name: SubscribedItem
+    isExternal: true
+    href: NuclearOption.Workshop.SubscribedItem.html
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_System_String_
+  name: ReadMetaData<TMeta>(string)
+  nameWithType: ModLoader.ReadMetaData<TMeta>(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.ReadMetaData<TMeta>(string)
+  nameWithType.vb: ModLoader.ReadMetaData(Of TMeta)(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.ReadMetaData(Of TMeta)(String)
+  name.vb: ReadMetaData(Of TMeta)(String)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+    name: ReadMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_System_String_
+  - name: <
+  - name: TMeta
+  - name: '>'
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(System.String)
+    name: ReadMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_System_String_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TMeta
+  - name: )
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_Steamworks_PublishedFileId_t_System_String_
+  name: ReadMetaData<TMeta>(PublishedFileId_t, string)
+  nameWithType: ModLoader.ReadMetaData<TMeta>(PublishedFileId_t, string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.ReadMetaData<TMeta>(Steamworks.PublishedFileId_t, string)
+  nameWithType.vb: ModLoader.ReadMetaData(Of TMeta)(PublishedFileId_t, String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.ReadMetaData(Of TMeta)(Steamworks.PublishedFileId_t, String)
+  name.vb: ReadMetaData(Of TMeta)(PublishedFileId_t, String)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+    name: ReadMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_Steamworks_PublishedFileId_t_System_String_
+  - name: <
+  - name: TMeta
+  - name: '>'
+  - name: (
+  - uid: Steamworks.PublishedFileId_t
+    name: PublishedFileId_t
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.ReadMetaData``1(Steamworks.PublishedFileId_t,System.String)
+    name: ReadMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_ReadMetaData__1_Steamworks_PublishedFileId_t_System_String_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TMeta
+  - name: )
+  - name: (
+  - uid: Steamworks.PublishedFileId_t
+    name: PublishedFileId_t
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetCatalogPath_System_String_
+  name: GetCatalogPath(string)
+  nameWithType: ModLoader.GetCatalogPath(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(string)
+  nameWithType.vb: ModLoader.GetCatalogPath(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(String)
+  name.vb: GetCatalogPath(String)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+    name: GetCatalogPath
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetCatalogPath_System_String_
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.GetCatalogPath(System.String)
+    name: GetCatalogPath
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetCatalogPath_System_String_
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKey_System_String_
+  name: GetAddressableKey(string)
+  nameWithType: ModLoader.GetAddressableKey(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(string)
+  nameWithType.vb: ModLoader.GetAddressableKey(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(String)
+  name.vb: GetAddressableKey(String)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+    name: GetAddressableKey
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKey_System_String_
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKey(System.String)
+    name: GetAddressableKey
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKey_System_String_
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKeyFullLoad_System_String_
+  name: GetAddressableKeyFullLoad(string)
+  nameWithType: ModLoader.GetAddressableKeyFullLoad(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(string)
+  nameWithType.vb: ModLoader.GetAddressableKeyFullLoad(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(String)
+  name.vb: GetAddressableKeyFullLoad(String)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+    name: GetAddressableKeyFullLoad
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKeyFullLoad_System_String_
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.GetAddressableKeyFullLoad(System.String)
+    name: GetAddressableKeyFullLoad
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_GetAddressableKeyFullLoad_System_String_
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_System_String_
+  name: LoadAsset<TData>(string)
+  nameWithType: ModLoader.LoadAsset<TData>(string)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAsset<TData>(string)
+  nameWithType.vb: ModLoader.LoadAsset(Of TData)(String)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAsset(Of TData)(String)
+  name.vb: LoadAsset(Of TData)(String)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+    name: LoadAsset
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_System_String_
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(System.String)
+    name: LoadAsset
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_System_String_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{{TData}})
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  parent: NuclearOption.AddressableScripts.ModLoader
+  definition: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_UnityEngine_AddressableAssets_AssetReferenceT___0__
+  name: LoadAsset<TData>(AssetReferenceT<TData>)
+  nameWithType: ModLoader.LoadAsset<TData>(AssetReferenceT<TData>)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAsset<TData>(UnityEngine.AddressableAssets.AssetReferenceT<TData>)
+  nameWithType.vb: ModLoader.LoadAsset(Of TData)(AssetReferenceT(Of TData))
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAsset(Of TData)(UnityEngine.AddressableAssets.AssetReferenceT(Of TData))
+  name.vb: LoadAsset(Of TData)(AssetReferenceT(Of TData))
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+    name: LoadAsset
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_UnityEngine_AddressableAssets_AssetReferenceT___0__
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: (
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+    name: LoadAsset
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_UnityEngine_AddressableAssets_AssetReferenceT___0__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: (
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromLocation__1_UnityEngine_ResourceManagement_ResourceLocations_IResourceLocation_
+  name: LoadAssetFromLocation<TData>(IResourceLocation)
+  nameWithType: ModLoader.LoadAssetFromLocation<TData>(IResourceLocation)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation<TData>(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  nameWithType.vb: ModLoader.LoadAssetFromLocation(Of TData)(IResourceLocation)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation(Of TData)(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+  name.vb: LoadAssetFromLocation(Of TData)(IResourceLocation)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+    name: LoadAssetFromLocation
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromLocation__1_UnityEngine_ResourceManagement_ResourceLocations_IResourceLocation_
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: (
+  - uid: UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+    name: IResourceLocation
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromLocation``1(UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation)
+    name: LoadAssetFromLocation
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromLocation__1_UnityEngine_ResourceManagement_ResourceLocations_IResourceLocation_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: (
+  - uid: UnityEngine.ResourceManagement.ResourceLocations.IResourceLocation
+    name: IResourceLocation
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromObject__1_System_Object_
+  name: LoadAssetFromObject<TData>(object)
+  nameWithType: ModLoader.LoadAssetFromObject<TData>(object)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject<TData>(object)
+  nameWithType.vb: ModLoader.LoadAssetFromObject(Of TData)(Object)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject(Of TData)(Object)
+  name.vb: LoadAssetFromObject(Of TData)(Object)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+    name: LoadAssetFromObject
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromObject__1_System_Object_
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAssetFromObject``1(System.Object)
+    name: LoadAssetFromObject
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAssetFromObject__1_System_Object_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.Label
+  commentId: P:NuclearOption.AddressableScripts.ModLoader.Label
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_Label
+  name: Label
+  nameWithType: ModLoader.Label
+  fullName: NuclearOption.AddressableScripts.ModLoader.Label
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_WriteMetaData__1_System_String___0_
+  name: WriteMetaData<TMeta>(string, TMeta)
+  nameWithType: ModLoader.WriteMetaData<TMeta>(string, TMeta)
+  fullName: NuclearOption.AddressableScripts.ModLoader.WriteMetaData<TMeta>(string, TMeta)
+  nameWithType.vb: ModLoader.WriteMetaData(Of TMeta)(String, TMeta)
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.WriteMetaData(Of TMeta)(String, TMeta)
+  name.vb: WriteMetaData(Of TMeta)(String, TMeta)
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+    name: WriteMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_WriteMetaData__1_System_String___0_
+  - name: <
+  - name: TMeta
+  - name: '>'
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TMeta
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.WriteMetaData``1(System.String,``0)
+    name: WriteMetaData
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_WriteMetaData__1_System_String___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TMeta
+  - name: )
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TMeta
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  commentId: M:NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_UnityEngine_AddressableAssets_AssetReferenceT___0__
+  name: LoadAsset<TData>(AssetReferenceT<TData>)
+  nameWithType: ModLoader.LoadAsset<TData>(AssetReferenceT<TData>)
+  fullName: NuclearOption.AddressableScripts.ModLoader.LoadAsset<TData>(UnityEngine.AddressableAssets.AssetReferenceT<TData>)
+  nameWithType.vb: ModLoader.LoadAsset(Of TData)(AssetReferenceT(Of TData))
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader.LoadAsset(Of TData)(UnityEngine.AddressableAssets.AssetReferenceT(Of TData))
+  name.vb: LoadAsset(Of TData)(AssetReferenceT(Of TData))
+  spec.csharp:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+    name: LoadAsset
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_UnityEngine_AddressableAssets_AssetReferenceT___0__
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: (
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: <
+  - name: TData
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.AddressableScripts.ModLoader.LoadAsset``1(UnityEngine.AddressableAssets.AssetReferenceT{``0})
+    name: LoadAsset
+    isExternal: true
+    href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_LoadAsset__1_UnityEngine_AddressableAssets_AssetReferenceT___0__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: (
+  - uid: UnityEngine.AddressableAssets.AssetReferenceT`1
+    name: AssetReferenceT
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TData
+  - name: )
+  - name: )
+- uid: NuclearOption.AddressableScripts.ModLoader`2.ListMetaData*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader`2.ListMetaData
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader-2.html#NuclearOption_AddressableScripts_ModLoader_2_ListMetaData
+  name: ListMetaData
+  nameWithType: ModLoader<TMeta, TData>.ListMetaData
+  fullName: NuclearOption.AddressableScripts.ModLoader<TMeta, TData>.ListMetaData
+  nameWithType.vb: ModLoader(Of TMeta, TData).ListMetaData
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader(Of TMeta, TData).ListMetaData
+- uid: System.Collections.Generic.IEnumerable{{TMeta}}
+  commentId: T:System.Collections.Generic.IEnumerable{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  name: IEnumerable<TMeta>
+  nameWithType: IEnumerable<TMeta>
+  fullName: System.Collections.Generic.IEnumerable<TMeta>
+  nameWithType.vb: IEnumerable(Of TMeta)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of TMeta)
+  name.vb: IEnumerable(Of TMeta)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - name: TMeta
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TMeta
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.AddressableScripts.ModLoader`2.#ctor*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader`2.#ctor
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader-2.html#NuclearOption_AddressableScripts_ModLoader_2__ctor
+  name: ModLoader
+  nameWithType: ModLoader<TMeta, TData>.ModLoader
+  fullName: NuclearOption.AddressableScripts.ModLoader<TMeta, TData>.ModLoader
+  nameWithType.vb: ModLoader(Of TMeta, TData).New
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader(Of TMeta, TData).New
+  name.vb: New
+- uid: NuclearOption.AddressableScripts.ModLoader.AssetType
+  commentId: P:NuclearOption.AddressableScripts.ModLoader.AssetType
+  parent: NuclearOption.AddressableScripts.ModLoader
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader.html#NuclearOption_AddressableScripts_ModLoader_AssetType
+  name: AssetType
+  nameWithType: ModLoader.AssetType
+  fullName: NuclearOption.AddressableScripts.ModLoader.AssetType
+- uid: NuclearOption.AddressableScripts.ModLoader`2.AssetType*
+  commentId: Overload:NuclearOption.AddressableScripts.ModLoader`2.AssetType
+  isExternal: true
+  href: NuclearOption.AddressableScripts.ModLoader-2.html#NuclearOption_AddressableScripts_ModLoader_2_AssetType
+  name: AssetType
+  nameWithType: ModLoader<TMeta, TData>.AssetType
+  fullName: NuclearOption.AddressableScripts.ModLoader<TMeta, TData>.AssetType
+  nameWithType.vb: ModLoader(Of TMeta, TData).AssetType
+  fullName.vb: NuclearOption.AddressableScripts.ModLoader(Of TMeta, TData).AssetType
+- uid: System.Type
+  commentId: T:System.Type
+  parent: System
+  isExternal: true
+  name: Type
+  nameWithType: Type
+  fullName: System.Type

@@ -1,0 +1,751 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser
+  commentId: T:NuclearOption.MissionEditorScripts.UnitBrowser
+  id: UnitBrowser
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.UnitBrowser.#ctor
+  - NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList
+  - NuclearOption.MissionEditorScripts.UnitBrowser.I
+  - NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters(NuclearOption.SavedMission.SavedUnit)
+  - NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild
+  - NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters
+  - NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits
+  - NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits(System.Boolean)
+  - NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow
+  langs:
+  - csharp
+  - vb
+  name: UnitBrowser
+  nameWithType: UnitBrowser
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class UnitBrowser : MonoBehaviour'
+    content.vb: Public Class UnitBrowser Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow
+  id: ToggleWindow
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: ToggleWindow()
+  nameWithType: UnitBrowser.ToggleWindow()
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ToggleWindow()
+    content.vb: Public Sub ToggleWindow()
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow*
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits
+  id: SelectVisibleUnits
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: SelectVisibleUnits()
+  nameWithType: UnitBrowser.SelectVisibleUnits()
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SelectVisibleUnits()
+    content.vb: Public Sub SelectVisibleUnits()
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits*
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits(System.Boolean)
+  id: SetShowAllUnits(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: SetShowAllUnits(bool)
+  nameWithType: UnitBrowser.SetShowAllUnits(bool)
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetShowAllUnits(bool showAll)
+    parameters:
+    - id: showAll
+      type: System.Boolean
+    content.vb: Public Sub SetShowAllUnits(showAll As Boolean)
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits*
+  nameWithType.vb: UnitBrowser.SetShowAllUnits(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits(Boolean)
+  name.vb: SetShowAllUnits(Boolean)
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters
+  id: ResetFilters
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: ResetFilters()
+  nameWithType: UnitBrowser.ResetFilters()
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ResetFilters()
+    content.vb: Public Sub ResetFilters()
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters*
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList
+  id: GetSelectedUnitsList
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: GetSelectedUnitsList()
+  nameWithType: UnitBrowser.GetSelectedUnitsList()
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public List<Unit> GetSelectedUnitsList()
+    return:
+      type: System.Collections.Generic.List{Unit}
+    content.vb: Public Function GetSelectedUnitsList() As List(Of Unit)
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList*
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild
+  id: Rebuild
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: Rebuild()
+  nameWithType: UnitBrowser.Rebuild()
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Rebuild()
+    content.vb: Public Sub Rebuild()
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild*
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters(NuclearOption.SavedMission.SavedUnit)
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters(NuclearOption.SavedMission.SavedUnit)
+  id: PassesFilters(NuclearOption.SavedMission.SavedUnit)
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: PassesFilters(SavedUnit)
+  nameWithType: UnitBrowser.PassesFilters(SavedUnit)
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters(NuclearOption.SavedMission.SavedUnit)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool PassesFilters(SavedUnit savedUnit)
+    parameters:
+    - id: savedUnit
+      type: NuclearOption.SavedMission.SavedUnit
+    return:
+      type: System.Boolean
+    content.vb: Public Function PassesFilters(savedUnit As SavedUnit) As Boolean
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters*
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.UnitBrowser.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: UnitBrowser()
+  nameWithType: UnitBrowser.UnitBrowser()
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.UnitBrowser()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public UnitBrowser()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.#ctor*
+  nameWithType.vb: UnitBrowser.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitBrowser.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.I
+  commentId: P:NuclearOption.MissionEditorScripts.UnitBrowser.I
+  id: I
+  parent: NuclearOption.MissionEditorScripts.UnitBrowser
+  langs:
+  - csharp
+  - vb
+  name: I
+  nameWithType: UnitBrowser.I
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.I
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static UnitBrowser I { get; }
+    parameters: []
+    return:
+      type: NuclearOption.MissionEditorScripts.UnitBrowser
+    content.vb: Public Shared ReadOnly Property I As UnitBrowser
+  overload: NuclearOption.MissionEditorScripts.UnitBrowser.I*
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_ToggleWindow
+  name: ToggleWindow
+  nameWithType: UnitBrowser.ToggleWindow
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.ToggleWindow
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_SelectVisibleUnits
+  name: SelectVisibleUnits
+  nameWithType: UnitBrowser.SelectVisibleUnits
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.SelectVisibleUnits
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_SetShowAllUnits_System_Boolean_
+  name: SetShowAllUnits
+  nameWithType: UnitBrowser.SetShowAllUnits
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.SetShowAllUnits
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_ResetFilters
+  name: ResetFilters
+  nameWithType: UnitBrowser.ResetFilters
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.ResetFilters
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_GetSelectedUnitsList
+  name: GetSelectedUnitsList
+  nameWithType: UnitBrowser.GetSelectedUnitsList
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.GetSelectedUnitsList
+- uid: System.Collections.Generic.List{Unit}
+  commentId: T:System.Collections.Generic.List{Unit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<Unit>
+  nameWithType: List<Unit>
+  fullName: System.Collections.Generic.List<Unit>
+  nameWithType.vb: List(Of Unit)
+  fullName.vb: System.Collections.Generic.List(Of Unit)
+  name.vb: List(Of Unit)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Unit
+    name: Unit
+    isExternal: true
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_Rebuild
+  name: Rebuild
+  nameWithType: UnitBrowser.Rebuild
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.Rebuild
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_PassesFilters_NuclearOption_SavedMission_SavedUnit_
+  name: PassesFilters
+  nameWithType: UnitBrowser.PassesFilters
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.PassesFilters
+- uid: NuclearOption.SavedMission.SavedUnit
+  commentId: T:NuclearOption.SavedMission.SavedUnit
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: SavedUnit
+  nameWithType: SavedUnit
+  fullName: NuclearOption.SavedMission.SavedUnit
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser__ctor
+  name: UnitBrowser
+  nameWithType: UnitBrowser.UnitBrowser
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.UnitBrowser
+  nameWithType.vb: UnitBrowser.New
+  fullName.vb: NuclearOption.MissionEditorScripts.UnitBrowser.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser.I*
+  commentId: Overload:NuclearOption.MissionEditorScripts.UnitBrowser.I
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html#NuclearOption_MissionEditorScripts_UnitBrowser_I
+  name: I
+  nameWithType: UnitBrowser.I
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser.I
+- uid: NuclearOption.MissionEditorScripts.UnitBrowser
+  commentId: T:NuclearOption.MissionEditorScripts.UnitBrowser
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.UnitBrowser.html
+  name: UnitBrowser
+  nameWithType: UnitBrowser
+  fullName: NuclearOption.MissionEditorScripts.UnitBrowser

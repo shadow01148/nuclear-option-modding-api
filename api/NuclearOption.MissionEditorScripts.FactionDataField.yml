@@ -1,0 +1,1191 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.FactionDataField
+  commentId: T:NuclearOption.MissionEditorScripts.FactionDataField
+  id: FactionDataField
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.FactionDataField.#ctor
+  - NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup
+  - NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable(System.Boolean)
+  - NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString(System.String)
+  - NuclearOption.MissionEditorScripts.FactionDataField.Setup(NuclearOption.SavedMission.IValueWrapper{System.String})
+  - NuclearOption.MissionEditorScripts.FactionDataField.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+  langs:
+  - csharp
+  - vb
+  name: FactionDataField
+  nameWithType: FactionDataField
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class FactionDataField : DataField, IDataField<string>'
+    content.vb: Public Class FactionDataField Inherits DataField Implements IDataField(Of String)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - NuclearOption.MissionEditorScripts.DataField
+  implements:
+  - NuclearOption.MissionEditorScripts.IDataField{System.String}
+  inheritedMembers:
+  - NuclearOption.MissionEditorScripts.DataField.label
+  - NuclearOption.MissionEditorScripts.DataField.LabelLayout
+  - NuclearOption.MissionEditorScripts.DataField.FieldLayout
+  - NuclearOption.MissionEditorScripts.DataField.HideLabel
+  - NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+  - NuclearOption.MissionEditorScripts.DataField.LabelColor
+  - NuclearOption.MissionEditorScripts.DataField.Interactable
+  extensionMethods:
+  - NuclearOption.MissionEditorScripts.IDataField{System.String}.NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(System.String,System.String,System.Action{System.String})
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString(System.String)
+  commentId: M:NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString(System.String)
+  id: SetNoFactionString(System.String)
+  parent: NuclearOption.MissionEditorScripts.FactionDataField
+  langs:
+  - csharp
+  - vb
+  name: SetNoFactionString(string)
+  nameWithType: FactionDataField.SetNoFactionString(string)
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetNoFactionString(string label)
+    parameters:
+    - id: label
+      type: System.String
+    content.vb: Public Sub SetNoFactionString(label As String)
+  overload: NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString*
+  nameWithType.vb: FactionDataField.SetNoFactionString(String)
+  fullName.vb: NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString(String)
+  name.vb: SetNoFactionString(String)
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable(System.Boolean)
+  id: SetFieldInteractable(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.FactionDataField
+  langs:
+  - csharp
+  - vb
+  name: SetFieldInteractable(bool)
+  nameWithType: FactionDataField.SetFieldInteractable(bool)
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable(bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override void SetFieldInteractable(bool value)
+    parameters:
+    - id: value
+      type: System.Boolean
+    content.vb: Protected Overrides Sub SetFieldInteractable(value As Boolean)
+  overridden: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+  overload: NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable*
+  nameWithType.vb: FactionDataField.SetFieldInteractable(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable(Boolean)
+  name.vb: SetFieldInteractable(Boolean)
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup
+  commentId: M:NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup
+  id: AwakeSetup
+  parent: NuclearOption.MissionEditorScripts.FactionDataField
+  langs:
+  - csharp
+  - vb
+  name: AwakeSetup()
+  nameWithType: FactionDataField.AwakeSetup()
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: protected override void AwakeSetup()
+    content.vb: Protected Overrides Sub AwakeSetup()
+  overridden: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+  overload: NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup*
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+  commentId: M:NuclearOption.MissionEditorScripts.FactionDataField.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+  id: Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+  parent: NuclearOption.MissionEditorScripts.FactionDataField
+  langs:
+  - csharp
+  - vb
+  name: Setup(string, IValueWrapper<string>)
+  nameWithType: FactionDataField.Setup(string, IValueWrapper<string>)
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.Setup(string, NuclearOption.SavedMission.IValueWrapper<string>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public void Setup(string label, IValueWrapper<string> wrapper)
+    parameters:
+    - id: label
+      type: System.String
+    - id: wrapper
+      type: NuclearOption.SavedMission.IValueWrapper{System.String}
+    content.vb: Public Sub Setup(label As String, wrapper As IValueWrapper(Of String))
+  overload: NuclearOption.MissionEditorScripts.FactionDataField.Setup*
+  implements:
+  - NuclearOption.MissionEditorScripts.IDataField{System.String}.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+  nameWithType.vb: FactionDataField.Setup(String, IValueWrapper(Of String))
+  fullName.vb: NuclearOption.MissionEditorScripts.FactionDataField.Setup(String, NuclearOption.SavedMission.IValueWrapper(Of String))
+  name.vb: Setup(String, IValueWrapper(Of String))
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.Setup(NuclearOption.SavedMission.IValueWrapper{System.String})
+  commentId: M:NuclearOption.MissionEditorScripts.FactionDataField.Setup(NuclearOption.SavedMission.IValueWrapper{System.String})
+  id: Setup(NuclearOption.SavedMission.IValueWrapper{System.String})
+  parent: NuclearOption.MissionEditorScripts.FactionDataField
+  langs:
+  - csharp
+  - vb
+  name: Setup(IValueWrapper<string>)
+  nameWithType: FactionDataField.Setup(IValueWrapper<string>)
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.Setup(NuclearOption.SavedMission.IValueWrapper<string>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Setup(IValueWrapper<string> wrapper)
+    parameters:
+    - id: wrapper
+      type: NuclearOption.SavedMission.IValueWrapper{System.String}
+    content.vb: Public Sub Setup(wrapper As IValueWrapper(Of String))
+  overload: NuclearOption.MissionEditorScripts.FactionDataField.Setup*
+  nameWithType.vb: FactionDataField.Setup(IValueWrapper(Of String))
+  fullName.vb: NuclearOption.MissionEditorScripts.FactionDataField.Setup(NuclearOption.SavedMission.IValueWrapper(Of String))
+  name.vb: Setup(IValueWrapper(Of String))
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.FactionDataField.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.FactionDataField
+  langs:
+  - csharp
+  - vb
+  name: FactionDataField()
+  nameWithType: FactionDataField.FactionDataField()
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.FactionDataField()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public FactionDataField()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.FactionDataField.#ctor*
+  nameWithType.vb: FactionDataField.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.FactionDataField.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: NuclearOption.MissionEditorScripts.DataField
+  commentId: T:NuclearOption.MissionEditorScripts.DataField
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html
+  name: DataField
+  nameWithType: DataField
+  fullName: NuclearOption.MissionEditorScripts.DataField
+- uid: NuclearOption.MissionEditorScripts.IDataField{System.String}
+  commentId: T:NuclearOption.MissionEditorScripts.IDataField{System.String}
+  parent: NuclearOption.MissionEditorScripts
+  definition: NuclearOption.MissionEditorScripts.IDataField`1
+  href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  name: IDataField<string>
+  nameWithType: IDataField<string>
+  fullName: NuclearOption.MissionEditorScripts.IDataField<string>
+  nameWithType.vb: IDataField(Of String)
+  fullName.vb: NuclearOption.MissionEditorScripts.IDataField(Of String)
+  name.vb: IDataField(Of String)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DataField.label
+  commentId: F:NuclearOption.MissionEditorScripts.DataField.label
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_label
+  name: label
+  nameWithType: DataField.label
+  fullName: NuclearOption.MissionEditorScripts.DataField.label
+- uid: NuclearOption.MissionEditorScripts.DataField.LabelLayout
+  commentId: F:NuclearOption.MissionEditorScripts.DataField.LabelLayout
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_LabelLayout
+  name: LabelLayout
+  nameWithType: DataField.LabelLayout
+  fullName: NuclearOption.MissionEditorScripts.DataField.LabelLayout
+- uid: NuclearOption.MissionEditorScripts.DataField.FieldLayout
+  commentId: F:NuclearOption.MissionEditorScripts.DataField.FieldLayout
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_FieldLayout
+  name: FieldLayout
+  nameWithType: DataField.FieldLayout
+  fullName: NuclearOption.MissionEditorScripts.DataField.FieldLayout
+- uid: NuclearOption.MissionEditorScripts.DataField.HideLabel
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.HideLabel
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_HideLabel
+  name: HideLabel()
+  nameWithType: DataField.HideLabel()
+  fullName: NuclearOption.MissionEditorScripts.DataField.HideLabel()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.HideLabel
+    name: HideLabel
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_HideLabel
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.HideLabel
+    name: HideLabel
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_HideLabel
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetTooltip_NuclearOption_MissionEditorScripts_DataDrawer_System_String_
+  name: SetTooltip(DataDrawer, string)
+  nameWithType: DataField.SetTooltip(DataDrawer, string)
+  fullName: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer, string)
+  nameWithType.vb: DataField.SetTooltip(DataDrawer, String)
+  fullName.vb: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer, String)
+  name.vb: SetTooltip(DataDrawer, String)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+    name: SetTooltip
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetTooltip_NuclearOption_MissionEditorScripts_DataDrawer_System_String_
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.DataDrawer
+    name: DataDrawer
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataDrawer.html
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetTooltip(NuclearOption.MissionEditorScripts.DataDrawer,System.String)
+    name: SetTooltip
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetTooltip_NuclearOption_MissionEditorScripts_DataDrawer_System_String_
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.DataDrawer
+    name: DataDrawer
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataDrawer.html
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.DataField.LabelColor
+  commentId: P:NuclearOption.MissionEditorScripts.DataField.LabelColor
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_LabelColor
+  name: LabelColor
+  nameWithType: DataField.LabelColor
+  fullName: NuclearOption.MissionEditorScripts.DataField.LabelColor
+- uid: NuclearOption.MissionEditorScripts.DataField.Interactable
+  commentId: P:NuclearOption.MissionEditorScripts.DataField.Interactable
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_Interactable
+  name: Interactable
+  nameWithType: DataField.Interactable
+  fullName: NuclearOption.MissionEditorScripts.DataField.Interactable
+- uid: NuclearOption.MissionEditorScripts.IDataField{System.String}.NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(System.String,System.String,System.Action{System.String})
+  commentId: M:NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  parent: NuclearOption.SavedMission.ValueWrapperExtension
+  definition: NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  href: NuclearOption.SavedMission.ValueWrapperExtension.html#NuclearOption_SavedMission_ValueWrapperExtension_Setup__2_NuclearOption_MissionEditorScripts_IDataField___1__System_String___1_System_Action___1__
+  name: Setup<TWrapper, string>(IDataField<string>, string, string, Action<string>)
+  nameWithType: ValueWrapperExtension.Setup<TWrapper, string>(IDataField<string>, string, string, Action<string>)
+  fullName: NuclearOption.SavedMission.ValueWrapperExtension.Setup<TWrapper, string>(NuclearOption.MissionEditorScripts.IDataField<string>, string, string, System.Action<string>)
+  nameWithType.vb: ValueWrapperExtension.Setup(Of TWrapper, String)(IDataField(Of String), String, String, Action(Of String))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperExtension.Setup(Of TWrapper, String)(NuclearOption.MissionEditorScripts.IDataField(Of String), String, String, System.Action(Of String))
+  name.vb: Setup(Of TWrapper, String)(IDataField(Of String), String, String, Action(Of String))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{System.String},System.String,System.String,System.Action{System.String})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperExtension.html#NuclearOption_SavedMission_ValueWrapperExtension_Setup__2_NuclearOption_MissionEditorScripts_IDataField___1__System_String___1_System_Action___1__
+  - name: <
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{System.String},System.String,System.String,System.Action{System.String})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperExtension.html#NuclearOption_SavedMission_ValueWrapperExtension_Setup__2_NuclearOption_MissionEditorScripts_IDataField___1__System_String___1_System_Action___1__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.MissionEditorScripts.IDataField`1
+  commentId: T:NuclearOption.MissionEditorScripts.IDataField`1
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  name: IDataField<T>
+  nameWithType: IDataField<T>
+  fullName: NuclearOption.MissionEditorScripts.IDataField<T>
+  nameWithType.vb: IDataField(Of T)
+  fullName.vb: NuclearOption.MissionEditorScripts.IDataField(Of T)
+  name.vb: IDataField(Of T)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  commentId: M:NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperExtension.html#NuclearOption_SavedMission_ValueWrapperExtension_Setup__2_NuclearOption_MissionEditorScripts_IDataField___1__System_String___1_System_Action___1__
+  name: Setup<TWrapper, TValue>(IDataField<TValue>, string, TValue, Action<TValue>)
+  nameWithType: ValueWrapperExtension.Setup<TWrapper, TValue>(IDataField<TValue>, string, TValue, Action<TValue>)
+  fullName: NuclearOption.SavedMission.ValueWrapperExtension.Setup<TWrapper, TValue>(NuclearOption.MissionEditorScripts.IDataField<TValue>, string, TValue, System.Action<TValue>)
+  nameWithType.vb: ValueWrapperExtension.Setup(Of TWrapper, TValue)(IDataField(Of TValue), String, TValue, Action(Of TValue))
+  fullName.vb: NuclearOption.SavedMission.ValueWrapperExtension.Setup(Of TWrapper, TValue)(NuclearOption.MissionEditorScripts.IDataField(Of TValue), String, TValue, System.Action(Of TValue))
+  name.vb: Setup(Of TWrapper, TValue)(IDataField(Of TValue), String, TValue, Action(Of TValue))
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperExtension.html#NuclearOption_SavedMission_ValueWrapperExtension_Setup__2_NuclearOption_MissionEditorScripts_IDataField___1__System_String___1_System_Action___1__
+  - name: <
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: <
+  - name: TValue
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: <
+  - name: TValue
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.SavedMission.ValueWrapperExtension.Setup``2(NuclearOption.MissionEditorScripts.IDataField{``1},System.String,``1,System.Action{``1})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.SavedMission.ValueWrapperExtension.html#NuclearOption_SavedMission_ValueWrapperExtension_Setup__2_NuclearOption_MissionEditorScripts_IDataField___1__System_String___1_System_Action___1__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TWrapper
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: (
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1
+    name: IDataField
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValue
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.ValueWrapperExtension
+  commentId: T:NuclearOption.SavedMission.ValueWrapperExtension
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperExtension.html
+  name: ValueWrapperExtension
+  nameWithType: ValueWrapperExtension
+  fullName: NuclearOption.SavedMission.ValueWrapperExtension
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString*
+  commentId: Overload:NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.FactionDataField.html#NuclearOption_MissionEditorScripts_FactionDataField_SetNoFactionString_System_String_
+  name: SetNoFactionString
+  nameWithType: FactionDataField.SetNoFactionString
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.SetNoFactionString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetFieldInteractable_System_Boolean_
+  name: SetFieldInteractable(bool)
+  nameWithType: DataField.SetFieldInteractable(bool)
+  fullName: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(bool)
+  nameWithType.vb: DataField.SetFieldInteractable(Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(Boolean)
+  name.vb: SetFieldInteractable(Boolean)
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+    name: SetFieldInteractable
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetFieldInteractable_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.SetFieldInteractable(System.Boolean)
+    name: SetFieldInteractable
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_SetFieldInteractable_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable*
+  commentId: Overload:NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.FactionDataField.html#NuclearOption_MissionEditorScripts_FactionDataField_SetFieldInteractable_System_Boolean_
+  name: SetFieldInteractable
+  nameWithType: FactionDataField.SetFieldInteractable
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.SetFieldInteractable
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+  commentId: M:NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+  parent: NuclearOption.MissionEditorScripts.DataField
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_AwakeSetup
+  name: AwakeSetup()
+  nameWithType: DataField.AwakeSetup()
+  fullName: NuclearOption.MissionEditorScripts.DataField.AwakeSetup()
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+    name: AwakeSetup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_AwakeSetup
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.DataField.AwakeSetup
+    name: AwakeSetup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.DataField.html#NuclearOption_MissionEditorScripts_DataField_AwakeSetup
+  - name: (
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.FactionDataField.html#NuclearOption_MissionEditorScripts_FactionDataField_AwakeSetup
+  name: AwakeSetup
+  nameWithType: FactionDataField.AwakeSetup
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.AwakeSetup
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.Setup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.FactionDataField.Setup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.FactionDataField.html#NuclearOption_MissionEditorScripts_FactionDataField_Setup_System_String_NuclearOption_SavedMission_IValueWrapper_System_String__
+  name: Setup
+  nameWithType: FactionDataField.Setup
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.Setup
+- uid: NuclearOption.MissionEditorScripts.IDataField{System.String}.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+  commentId: M:NuclearOption.MissionEditorScripts.IDataField{System.String}.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+  parent: NuclearOption.MissionEditorScripts.IDataField{System.String}
+  definition: NuclearOption.MissionEditorScripts.IDataField`1.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{`0})
+  href: NuclearOption.MissionEditorScripts.IDataField-1.html#NuclearOption_MissionEditorScripts_IDataField_1_Setup_System_String_NuclearOption_SavedMission_IValueWrapper__0__
+  name: Setup(string, IValueWrapper<string>)
+  nameWithType: IDataField<string>.Setup(string, IValueWrapper<string>)
+  fullName: NuclearOption.MissionEditorScripts.IDataField<string>.Setup(string, NuclearOption.SavedMission.IValueWrapper<string>)
+  nameWithType.vb: IDataField(Of String).Setup(String, IValueWrapper(Of String))
+  fullName.vb: NuclearOption.MissionEditorScripts.IDataField(Of String).Setup(String, NuclearOption.SavedMission.IValueWrapper(Of String))
+  name.vb: Setup(String, IValueWrapper(Of String))
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IDataField{System.String}.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html#NuclearOption_MissionEditorScripts_IDataField_1_Setup_System_String_NuclearOption_SavedMission_IValueWrapper__0__
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IDataField{System.String}.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{System.String})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html#NuclearOption_MissionEditorScripts_IDataField_1_Setup_System_String_NuclearOption_SavedMission_IValueWrapper__0__
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper{System.String}
+  commentId: T:NuclearOption.SavedMission.IValueWrapper{System.String}
+  parent: NuclearOption.SavedMission
+  definition: NuclearOption.SavedMission.IValueWrapper`1
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<string>
+  nameWithType: IValueWrapper<string>
+  fullName: NuclearOption.SavedMission.IValueWrapper<string>
+  nameWithType.vb: IValueWrapper(Of String)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of String)
+  name.vb: IValueWrapper(Of String)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.IDataField`1.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{`0})
+  commentId: M:NuclearOption.MissionEditorScripts.IDataField`1.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{`0})
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IDataField-1.html#NuclearOption_MissionEditorScripts_IDataField_1_Setup_System_String_NuclearOption_SavedMission_IValueWrapper__0__
+  name: Setup(string, IValueWrapper<T>)
+  nameWithType: IDataField<T>.Setup(string, IValueWrapper<T>)
+  fullName: NuclearOption.MissionEditorScripts.IDataField<T>.Setup(string, NuclearOption.SavedMission.IValueWrapper<T>)
+  nameWithType.vb: IDataField(Of T).Setup(String, IValueWrapper(Of T))
+  fullName.vb: NuclearOption.MissionEditorScripts.IDataField(Of T).Setup(String, NuclearOption.SavedMission.IValueWrapper(Of T))
+  name.vb: Setup(String, IValueWrapper(Of T))
+  spec.csharp:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{`0})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html#NuclearOption_MissionEditorScripts_IDataField_1_Setup_System_String_NuclearOption_SavedMission_IValueWrapper__0__
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.MissionEditorScripts.IDataField`1.Setup(System.String,NuclearOption.SavedMission.IValueWrapper{`0})
+    name: Setup
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.IDataField-1.html#NuclearOption_MissionEditorScripts_IDataField_1_Setup_System_String_NuclearOption_SavedMission_IValueWrapper__0__
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: NuclearOption.SavedMission.IValueWrapper`1
+  commentId: T:NuclearOption.SavedMission.IValueWrapper`1
+  isExternal: true
+  href: NuclearOption.SavedMission.IValueWrapper-1.html
+  name: IValueWrapper<T>
+  nameWithType: IValueWrapper<T>
+  fullName: NuclearOption.SavedMission.IValueWrapper<T>
+  nameWithType.vb: IValueWrapper(Of T)
+  fullName.vb: NuclearOption.SavedMission.IValueWrapper(Of T)
+  name.vb: IValueWrapper(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SavedMission.IValueWrapper`1
+    name: IValueWrapper
+    isExternal: true
+    href: NuclearOption.SavedMission.IValueWrapper-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.FactionDataField.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.FactionDataField.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.FactionDataField.html#NuclearOption_MissionEditorScripts_FactionDataField__ctor
+  name: FactionDataField
+  nameWithType: FactionDataField.FactionDataField
+  fullName: NuclearOption.MissionEditorScripts.FactionDataField.FactionDataField
+  nameWithType.vb: FactionDataField.New
+  fullName.vb: NuclearOption.MissionEditorScripts.FactionDataField.New
+  name.vb: New

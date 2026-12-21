@@ -1,0 +1,339 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  commentId: T:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  id: V2LoadoutMap
+  parent: NuclearOption.SavedMission.ConvertVersions
+  children:
+  - NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export(System.Collections.Generic.List{AircraftDefinition})
+  - NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.JSON
+  - NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load
+  - NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Units
+  langs:
+  - csharp
+  - vb
+  name: V2LoadoutMap
+  nameWithType: V2LoadoutMap
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: >-
+      [Obsolete("V5", true)]
+
+      public class V2LoadoutMap
+    content.vb: >-
+      <Obsolete("V5", True)>
+
+      Public Class V2LoadoutMap
+  inheritance:
+  - System.Object
+  attributes:
+  - type: System.ObsoleteAttribute
+    ctor: System.ObsoleteAttribute.#ctor(System.String,System.Boolean)
+    arguments:
+    - type: System.String
+      value: V5
+    - type: System.Boolean
+      value: true
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Units
+  commentId: F:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Units
+  id: Units
+  parent: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  langs:
+  - csharp
+  - vb
+  name: Units
+  nameWithType: V2LoadoutMap.Units
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Units
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public List<V2LoadoutMap.UnitLoadout> Units
+    return:
+      type: System.Collections.Generic.List{NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout}
+    content.vb: Public Units As List(Of V2LoadoutMap.UnitLoadout)
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.JSON
+  commentId: F:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.JSON
+  id: JSON
+  parent: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  langs:
+  - csharp
+  - vb
+  name: JSON
+  nameWithType: V2LoadoutMap.JSON
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.JSON
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public static string JSON
+    return:
+      type: System.String
+    content.vb: Public Shared JSON As String
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load
+  commentId: M:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load
+  id: Load
+  parent: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  langs:
+  - csharp
+  - vb
+  name: Load()
+  nameWithType: V2LoadoutMap.Load()
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public static V2LoadoutMap Load()
+    return:
+      type: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+    content.vb: Public Shared Function Load() As V2LoadoutMap
+  overload: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load*
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export(System.Collections.Generic.List{AircraftDefinition})
+  commentId: M:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export(System.Collections.Generic.List{AircraftDefinition})
+  id: Export(System.Collections.Generic.List{AircraftDefinition})
+  parent: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  langs:
+  - csharp
+  - vb
+  name: Export(List<AircraftDefinition>)
+  nameWithType: V2LoadoutMap.Export(List<AircraftDefinition>)
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export(System.Collections.Generic.List<AircraftDefinition>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.SavedMission.ConvertVersions
+  syntax:
+    content: public static string Export(List<AircraftDefinition> units)
+    parameters:
+    - id: units
+      type: System.Collections.Generic.List{AircraftDefinition}
+    return:
+      type: System.String
+    content.vb: Public Shared Function Export(units As List(Of AircraftDefinition)) As String
+  overload: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export*
+  nameWithType.vb: V2LoadoutMap.Export(List(Of AircraftDefinition))
+  fullName.vb: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export(System.Collections.Generic.List(Of AircraftDefinition))
+  name.vb: Export(List(Of AircraftDefinition))
+references:
+- uid: NuclearOption.SavedMission.ConvertVersions
+  commentId: N:NuclearOption.SavedMission.ConvertVersions
+  isExternal: true
+  name: NuclearOption.SavedMission.ConvertVersions
+  nameWithType: NuclearOption.SavedMission.ConvertVersions
+  fullName: NuclearOption.SavedMission.ConvertVersions
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission.ConvertVersions
+    name: ConvertVersions
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission.ConvertVersions
+    name: ConvertVersions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.List{NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout}
+  commentId: T:System.Collections.Generic.List{NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.html
+  name: List<V2LoadoutMap.UnitLoadout>
+  nameWithType: List<V2LoadoutMap.UnitLoadout>
+  fullName: System.Collections.Generic.List<NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout>
+  nameWithType.vb: List(Of V2LoadoutMap.UnitLoadout)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout)
+  name.vb: List(Of V2LoadoutMap.UnitLoadout)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+    name: V2LoadoutMap
+    isExternal: true
+    href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.html
+  - name: .
+  - uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout
+    name: UnitLoadout
+    isExternal: true
+    href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+    name: V2LoadoutMap
+    isExternal: true
+    href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.html
+  - name: .
+  - uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout
+    name: UnitLoadout
+    isExternal: true
+    href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.UnitLoadout.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load*
+  commentId: Overload:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load
+  isExternal: true
+  href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.html#NuclearOption_SavedMission_ConvertVersions_V2LoadoutMap_Load
+  name: Load
+  nameWithType: V2LoadoutMap.Load
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Load
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  commentId: T:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+  parent: NuclearOption.SavedMission.ConvertVersions
+  isExternal: true
+  href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.html
+  name: V2LoadoutMap
+  nameWithType: V2LoadoutMap
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap
+- uid: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export*
+  commentId: Overload:NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export
+  isExternal: true
+  href: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.html#NuclearOption_SavedMission_ConvertVersions_V2LoadoutMap_Export_System_Collections_Generic_List_AircraftDefinition__
+  name: Export
+  nameWithType: V2LoadoutMap.Export
+  fullName: NuclearOption.SavedMission.ConvertVersions.V2LoadoutMap.Export
+- uid: System.Collections.Generic.List{AircraftDefinition}
+  commentId: T:System.Collections.Generic.List{AircraftDefinition}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<AircraftDefinition>
+  nameWithType: List<AircraftDefinition>
+  fullName: System.Collections.Generic.List<AircraftDefinition>
+  nameWithType.vb: List(Of AircraftDefinition)
+  fullName.vb: System.Collections.Generic.List(Of AircraftDefinition)
+  name.vb: List(Of AircraftDefinition)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: AircraftDefinition
+    name: AircraftDefinition
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: AircraftDefinition
+    name: AircraftDefinition
+    isExternal: true
+  - name: )

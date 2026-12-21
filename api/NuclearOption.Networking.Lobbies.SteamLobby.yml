@@ -1,0 +1,1505 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Networking.Lobbies.SteamLobby
+  commentId: T:NuclearOption.Networking.Lobbies.SteamLobby
+  id: SteamLobby
+  parent: NuclearOption.Networking.Lobbies
+  children:
+  - NuclearOption.Networking.Lobbies.SteamLobby.#ctor
+  - NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask
+  - NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache
+  - NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId(Steamworks.CSteamID)
+  - NuclearOption.Networking.Lobbies.SteamLobby.CurrentLobbyName
+  - NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing(System.String,System.Int32@)
+  - NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList(NuclearOption.Networking.Lobbies.LobbySearchFilter)
+  - NuclearOption.Networking.Lobbies.SteamLobby.HostLobby(System.Int32,Steamworks.ELobbyType)
+  - NuclearOption.Networking.Lobbies.SteamLobby.instance
+  - NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed
+  - NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby
+  - NuclearOption.Networking.Lobbies.SteamLobby.Manager
+  - NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyDataUpdated
+  - NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyListCleared
+  - NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyPingUpdated
+  - NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyRefreshFinished
+  - NuclearOption.Networking.Lobbies.SteamLobby.OnLocationUpdated
+  - NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString(Steamworks.SteamNetworkingPOPID)
+  - NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  - NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  - NuclearOption.Networking.Lobbies.SteamLobby.REFRESH_COOLDOWN_SECONDS
+  - NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount(System.Int32)
+  - NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby(NuclearOption.Networking.Lobbies.LobbyInstance,System.String,System.Boolean)
+  - NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId(System.ReadOnlySpan{System.Char},Steamworks.SteamNetworkingPOPID@)
+  - NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation(System.String,Steamworks.SteamNetworkingPOPID@,System.Int32@)
+  langs:
+  - csharp
+  - vb
+  name: SteamLobby
+  nameWithType: SteamLobby
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: 'public class SteamLobby : MonoBehaviour'
+    content.vb: Public Class SteamLobby Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.instance
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.instance
+  id: instance
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: instance
+  nameWithType: SteamLobby.instance
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.instance
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public static SteamLobby instance
+    return:
+      type: NuclearOption.Networking.Lobbies.SteamLobby
+    content.vb: Public Shared instance As SteamLobby
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.Manager
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.Manager
+  id: Manager
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: Manager
+  nameWithType: SteamLobby.Manager
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.Manager
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public NetworkManagerNuclearOption Manager
+    return:
+      type: NuclearOption.Networking.NetworkManagerNuclearOption
+    content.vb: Public Manager As NetworkManagerNuclearOption
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.CurrentLobbyName
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.CurrentLobbyName
+  id: CurrentLobbyName
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: CurrentLobbyName
+  nameWithType: SteamLobby.CurrentLobbyName
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.CurrentLobbyName
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public string CurrentLobbyName
+    return:
+      type: System.String
+    content.vb: Public CurrentLobbyName As String
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyListCleared
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyListCleared
+  id: OnLobbyListCleared
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: OnLobbyListCleared
+  nameWithType: SteamLobby.OnLobbyListCleared
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyListCleared
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public readonly SafeEvent OnLobbyListCleared
+    return:
+      type: NuclearOption.SafeEvent
+    content.vb: Public ReadOnly OnLobbyListCleared As SafeEvent
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyDataUpdated
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyDataUpdated
+  id: OnLobbyDataUpdated
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: OnLobbyDataUpdated
+  nameWithType: SteamLobby.OnLobbyDataUpdated
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyDataUpdated
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public readonly SafeEvent<LobbyInstance> OnLobbyDataUpdated
+    return:
+      type: NuclearOption.SafeEvent{NuclearOption.Networking.Lobbies.LobbyInstance}
+    content.vb: Public ReadOnly OnLobbyDataUpdated As SafeEvent(Of LobbyInstance)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyPingUpdated
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyPingUpdated
+  id: OnLobbyPingUpdated
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: OnLobbyPingUpdated
+  nameWithType: SteamLobby.OnLobbyPingUpdated
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyPingUpdated
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public readonly SafeEvent<ServerLobbyInstance> OnLobbyPingUpdated
+    return:
+      type: NuclearOption.SafeEvent{NuclearOption.Networking.Lobbies.ServerLobbyInstance}
+    content.vb: Public ReadOnly OnLobbyPingUpdated As SafeEvent(Of ServerLobbyInstance)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyRefreshFinished
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyRefreshFinished
+  id: OnLobbyRefreshFinished
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: OnLobbyRefreshFinished
+  nameWithType: SteamLobby.OnLobbyRefreshFinished
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.OnLobbyRefreshFinished
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public readonly SafeEvent OnLobbyRefreshFinished
+    return:
+      type: NuclearOption.SafeEvent
+    content.vb: Public ReadOnly OnLobbyRefreshFinished As SafeEvent
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.OnLocationUpdated
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.OnLocationUpdated
+  id: OnLocationUpdated
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: OnLocationUpdated
+  nameWithType: SteamLobby.OnLocationUpdated
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.OnLocationUpdated
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public readonly SafeEvent<string> OnLocationUpdated
+    return:
+      type: NuclearOption.SafeEvent{System.String}
+    content.vb: Public ReadOnly OnLocationUpdated As SafeEvent(Of String)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.REFRESH_COOLDOWN_SECONDS
+  commentId: F:NuclearOption.Networking.Lobbies.SteamLobby.REFRESH_COOLDOWN_SECONDS
+  id: REFRESH_COOLDOWN_SECONDS
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: REFRESH_COOLDOWN_SECONDS
+  nameWithType: SteamLobby.REFRESH_COOLDOWN_SECONDS
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.REFRESH_COOLDOWN_SECONDS
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public const float REFRESH_COOLDOWN_SECONDS = 3
+    return:
+      type: System.Single
+    content.vb: Public Const REFRESH_COOLDOWN_SECONDS As Single = 3
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.HostLobby(System.Int32,Steamworks.ELobbyType)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.HostLobby(System.Int32,Steamworks.ELobbyType)
+  id: HostLobby(System.Int32,Steamworks.ELobbyType)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: HostLobby(int, ELobbyType)
+  nameWithType: SteamLobby.HostLobby(int, ELobbyType)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.HostLobby(int, Steamworks.ELobbyType)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public UniTask<HostedLobbyInstance?> HostLobby(int maxPlayers, ELobbyType lobbyType)
+    parameters:
+    - id: maxPlayers
+      type: System.Int32
+    - id: lobbyType
+      type: Steamworks.ELobbyType
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.Lobbies.HostedLobbyInstance}}
+    content.vb: Public Function HostLobby(maxPlayers As Integer, lobbyType As ELobbyType) As UniTask(Of HostedLobbyInstance?)
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.HostLobby*
+  nameWithType.vb: SteamLobby.HostLobby(Integer, ELobbyType)
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.HostLobby(Integer, Steamworks.ELobbyType)
+  name.vb: HostLobby(Integer, ELobbyType)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask
+  id: CheckRelayLocationTask
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: CheckRelayLocationTask()
+  nameWithType: SteamLobby.CheckRelayLocationTask()
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void CheckRelayLocationTask()
+    content.vb: Public Sub CheckRelayLocationTask()
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache
+  id: ClearLobbyCache
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: ClearLobbyCache()
+  nameWithType: SteamLobby.ClearLobbyCache()
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void ClearLobbyCache()
+    content.vb: Public Sub ClearLobbyCache()
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString(Steamworks.SteamNetworkingPOPID)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString(Steamworks.SteamNetworkingPOPID)
+  id: PopIdToString(Steamworks.SteamNetworkingPOPID)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: PopIdToString(SteamNetworkingPOPID)
+  nameWithType: SteamLobby.PopIdToString(SteamNetworkingPOPID)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString(Steamworks.SteamNetworkingPOPID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public static string PopIdToString(SteamNetworkingPOPID popId)
+    parameters:
+    - id: popId
+      type: Steamworks.SteamNetworkingPOPID
+    return:
+      type: System.String
+    content.vb: Public Shared Function PopIdToString(popId As SteamNetworkingPOPID) As String
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId(System.ReadOnlySpan{System.Char},Steamworks.SteamNetworkingPOPID@)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId(System.ReadOnlySpan{System.Char},Steamworks.SteamNetworkingPOPID@)
+  id: TryParsePopId(System.ReadOnlySpan{System.Char},Steamworks.SteamNetworkingPOPID@)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: TryParsePopId(ReadOnlySpan<char>, out SteamNetworkingPOPID)
+  nameWithType: SteamLobby.TryParsePopId(ReadOnlySpan<char>, out SteamNetworkingPOPID)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId(System.ReadOnlySpan<char>, out Steamworks.SteamNetworkingPOPID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public static bool TryParsePopId(ReadOnlySpan<char> str, out SteamNetworkingPOPID popId)
+    parameters:
+    - id: str
+      type: System.ReadOnlySpan{System.Char}
+    - id: popId
+      type: Steamworks.SteamNetworkingPOPID
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParsePopId(str As ReadOnlySpan(Of Char), popId As SteamNetworkingPOPID) As Boolean
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId*
+  nameWithType.vb: SteamLobby.TryParsePopId(ReadOnlySpan(Of Char), SteamNetworkingPOPID)
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId(System.ReadOnlySpan(Of Char), Steamworks.SteamNetworkingPOPID)
+  name.vb: TryParsePopId(ReadOnlySpan(Of Char), SteamNetworkingPOPID)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation(System.String,Steamworks.SteamNetworkingPOPID@,System.Int32@)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation(System.String,Steamworks.SteamNetworkingPOPID@,System.Int32@)
+  id: TryParsePopLocation(System.String,Steamworks.SteamNetworkingPOPID@,System.Int32@)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: TryParsePopLocation(string, out SteamNetworkingPOPID, out int)
+  nameWithType: SteamLobby.TryParsePopLocation(string, out SteamNetworkingPOPID, out int)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation(string, out Steamworks.SteamNetworkingPOPID, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public static bool TryParsePopLocation(string location, out SteamNetworkingPOPID popId, out int serverPing)
+    parameters:
+    - id: location
+      type: System.String
+    - id: popId
+      type: Steamworks.SteamNetworkingPOPID
+    - id: serverPing
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function TryParsePopLocation(location As String, popId As SteamNetworkingPOPID, serverPing As Integer) As Boolean
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation*
+  nameWithType.vb: SteamLobby.TryParsePopLocation(String, SteamNetworkingPOPID, Integer)
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation(String, Steamworks.SteamNetworkingPOPID, Integer)
+  name.vb: TryParsePopLocation(String, SteamNetworkingPOPID, Integer)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing(System.String,System.Int32@)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing(System.String,System.Int32@)
+  id: EstimatePing(System.String,System.Int32@)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: EstimatePing(string, out int)
+  nameWithType: SteamLobby.EstimatePing(string, out int)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing(string, out int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public static bool EstimatePing(string hostLocation, out int ping)
+    parameters:
+    - id: hostLocation
+      type: System.String
+    - id: ping
+      type: System.Int32
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function EstimatePing(hostLocation As String, ping As Integer) As Boolean
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing*
+  nameWithType.vb: SteamLobby.EstimatePing(String, Integer)
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing(String, Integer)
+  name.vb: EstimatePing(String, Integer)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId(Steamworks.CSteamID)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId(Steamworks.CSteamID)
+  id: CliJoinBySteamId(Steamworks.CSteamID)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: CliJoinBySteamId(CSteamID)
+  nameWithType: SteamLobby.CliJoinBySteamId(CSteamID)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId(Steamworks.CSteamID)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void CliJoinBySteamId(CSteamID lobbyId)
+    parameters:
+    - id: lobbyId
+      type: Steamworks.CSteamID
+    content.vb: Public Sub CliJoinBySteamId(lobbyId As CSteamID)
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby(NuclearOption.Networking.Lobbies.LobbyInstance,System.String,System.Boolean)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby(NuclearOption.Networking.Lobbies.LobbyInstance,System.String,System.Boolean)
+  id: TryJoinLobby(NuclearOption.Networking.Lobbies.LobbyInstance,System.String,System.Boolean)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: TryJoinLobby(LobbyInstance, string, bool)
+  nameWithType: SteamLobby.TryJoinLobby(LobbyInstance, string, bool)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby(NuclearOption.Networking.Lobbies.LobbyInstance, string, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void TryJoinLobby(LobbyInstance lobby, string password, bool promptIfPasswordNeeded)
+    parameters:
+    - id: lobby
+      type: NuclearOption.Networking.Lobbies.LobbyInstance
+    - id: password
+      type: System.String
+    - id: promptIfPasswordNeeded
+      type: System.Boolean
+    content.vb: Public Sub TryJoinLobby(lobby As LobbyInstance, password As String, promptIfPasswordNeeded As Boolean)
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby*
+  nameWithType.vb: SteamLobby.TryJoinLobby(LobbyInstance, String, Boolean)
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby(NuclearOption.Networking.Lobbies.LobbyInstance, String, Boolean)
+  name.vb: TryJoinLobby(LobbyInstance, String, Boolean)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList(NuclearOption.Networking.Lobbies.LobbySearchFilter)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList(NuclearOption.Networking.Lobbies.LobbySearchFilter)
+  id: GetLobbiesList(NuclearOption.Networking.Lobbies.LobbySearchFilter)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: GetLobbiesList(LobbySearchFilter)
+  nameWithType: SteamLobby.GetLobbiesList(LobbySearchFilter)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList(NuclearOption.Networking.Lobbies.LobbySearchFilter)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void GetLobbiesList(LobbySearchFilter lobbyFilter)
+    parameters:
+    - id: lobbyFilter
+      type: NuclearOption.Networking.Lobbies.LobbySearchFilter
+    content.vb: Public Sub GetLobbiesList(lobbyFilter As LobbySearchFilter)
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby
+  id: LeaveLobby
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: LeaveLobby()
+  nameWithType: SteamLobby.LeaveLobby()
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void LeaveLobby()
+    content.vb: Public Sub LeaveLobby()
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount(System.Int32)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount(System.Int32)
+  id: SetServerPlayerCount(System.Int32)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: SetServerPlayerCount(int)
+  nameWithType: SteamLobby.SetServerPlayerCount(int)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void SetServerPlayerCount(int playerCount)
+    parameters:
+    - id: playerCount
+      type: System.Int32
+    content.vb: Public Sub SetServerPlayerCount(playerCount As Integer)
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount*
+  nameWithType.vb: SteamLobby.SetServerPlayerCount(Integer)
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount(Integer)
+  name.vb: SetServerPlayerCount(Integer)
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  id: QueryServerRules(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: QueryServerRules(ServerLobbyInstance, CancellationToken, Action)
+  nameWithType: SteamLobby.QueryServerRules(ServerLobbyInstance, CancellationToken, Action)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules(NuclearOption.Networking.Lobbies.ServerLobbyInstance, System.Threading.CancellationToken, System.Action)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void QueryServerRules(ServerLobbyInstance lobby, CancellationToken cancellationToken = default, Action onComplete = null)
+    parameters:
+    - id: lobby
+      type: NuclearOption.Networking.Lobbies.ServerLobbyInstance
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    - id: onComplete
+      type: System.Action
+    content.vb: Public Sub QueryServerRules(lobby As ServerLobbyInstance, cancellationToken As CancellationToken = Nothing, onComplete As Action = Nothing)
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  id: QueryServerPing(NuclearOption.Networking.Lobbies.ServerLobbyInstance,System.Threading.CancellationToken,System.Action)
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: QueryServerPing(ServerLobbyInstance, CancellationToken, Action)
+  nameWithType: SteamLobby.QueryServerPing(ServerLobbyInstance, CancellationToken, Action)
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing(NuclearOption.Networking.Lobbies.ServerLobbyInstance, System.Threading.CancellationToken, System.Action)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public void QueryServerPing(ServerLobbyInstance lobby, CancellationToken cancellationToken = default, Action onPingResult = null)
+    parameters:
+    - id: lobby
+      type: NuclearOption.Networking.Lobbies.ServerLobbyInstance
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    - id: onPingResult
+      type: System.Action
+    content.vb: Public Sub QueryServerPing(lobby As ServerLobbyInstance, cancellationToken As CancellationToken = Nothing, onPingResult As Action = Nothing)
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing*
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.#ctor
+  commentId: M:NuclearOption.Networking.Lobbies.SteamLobby.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: SteamLobby()
+  nameWithType: SteamLobby.SteamLobby()
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.SteamLobby()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public SteamLobby()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.#ctor*
+  nameWithType.vb: SteamLobby.New()
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.New()
+  name.vb: New()
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed
+  commentId: P:NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed
+  id: LastRefreshFailed
+  parent: NuclearOption.Networking.Lobbies.SteamLobby
+  langs:
+  - csharp
+  - vb
+  name: LastRefreshFailed
+  nameWithType: SteamLobby.LastRefreshFailed
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Networking.Lobbies
+  syntax:
+    content: public bool LastRefreshFailed { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property LastRefreshFailed As Boolean
+  overload: NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed*
+references:
+- uid: NuclearOption.Networking.Lobbies
+  commentId: N:NuclearOption.Networking.Lobbies
+  isExternal: true
+  name: NuclearOption.Networking.Lobbies
+  nameWithType: NuclearOption.Networking.Lobbies
+  fullName: NuclearOption.Networking.Lobbies
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies
+    name: Lobbies
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking.Lobbies
+    name: Lobbies
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: NuclearOption.Networking.Lobbies.SteamLobby
+  commentId: T:NuclearOption.Networking.Lobbies.SteamLobby
+  parent: NuclearOption.Networking.Lobbies
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html
+  name: SteamLobby
+  nameWithType: SteamLobby
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby
+- uid: NuclearOption.Networking.NetworkManagerNuclearOption
+  commentId: T:NuclearOption.Networking.NetworkManagerNuclearOption
+  parent: NuclearOption.Networking
+  isExternal: true
+  href: NuclearOption.Networking.NetworkManagerNuclearOption.html
+  name: NetworkManagerNuclearOption
+  nameWithType: NetworkManagerNuclearOption
+  fullName: NuclearOption.Networking.NetworkManagerNuclearOption
+- uid: NuclearOption.Networking
+  commentId: N:NuclearOption.Networking
+  isExternal: true
+  name: NuclearOption.Networking
+  nameWithType: NuclearOption.Networking
+  fullName: NuclearOption.Networking
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Networking
+    name: Networking
+    isExternal: true
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.SafeEvent
+  commentId: T:NuclearOption.SafeEvent
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.SafeEvent.html
+  name: SafeEvent
+  nameWithType: SafeEvent
+  fullName: NuclearOption.SafeEvent
+- uid: NuclearOption.SafeEvent{NuclearOption.Networking.Lobbies.LobbyInstance}
+  commentId: T:NuclearOption.SafeEvent{NuclearOption.Networking.Lobbies.LobbyInstance}
+  parent: NuclearOption
+  definition: NuclearOption.SafeEvent`1
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<LobbyInstance>
+  nameWithType: SafeEvent<LobbyInstance>
+  fullName: NuclearOption.SafeEvent<NuclearOption.Networking.Lobbies.LobbyInstance>
+  nameWithType.vb: SafeEvent(Of LobbyInstance)
+  fullName.vb: NuclearOption.SafeEvent(Of NuclearOption.Networking.Lobbies.LobbyInstance)
+  name.vb: SafeEvent(Of LobbyInstance)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - uid: NuclearOption.Networking.Lobbies.LobbyInstance
+    name: LobbyInstance
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.LobbyInstance.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.Lobbies.LobbyInstance
+    name: LobbyInstance
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.LobbyInstance.html
+  - name: )
+- uid: NuclearOption.SafeEvent`1
+  commentId: T:NuclearOption.SafeEvent`1
+  isExternal: true
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<T>
+  nameWithType: SafeEvent<T>
+  fullName: NuclearOption.SafeEvent<T>
+  nameWithType.vb: SafeEvent(Of T)
+  fullName.vb: NuclearOption.SafeEvent(Of T)
+  name.vb: SafeEvent(Of T)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.SafeEvent{NuclearOption.Networking.Lobbies.ServerLobbyInstance}
+  commentId: T:NuclearOption.SafeEvent{NuclearOption.Networking.Lobbies.ServerLobbyInstance}
+  parent: NuclearOption
+  definition: NuclearOption.SafeEvent`1
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<ServerLobbyInstance>
+  nameWithType: SafeEvent<ServerLobbyInstance>
+  fullName: NuclearOption.SafeEvent<NuclearOption.Networking.Lobbies.ServerLobbyInstance>
+  nameWithType.vb: SafeEvent(Of ServerLobbyInstance)
+  fullName.vb: NuclearOption.SafeEvent(Of NuclearOption.Networking.Lobbies.ServerLobbyInstance)
+  name.vb: SafeEvent(Of ServerLobbyInstance)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - uid: NuclearOption.Networking.Lobbies.ServerLobbyInstance
+    name: ServerLobbyInstance
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.ServerLobbyInstance.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.Lobbies.ServerLobbyInstance
+    name: ServerLobbyInstance
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.ServerLobbyInstance.html
+  - name: )
+- uid: NuclearOption.SafeEvent{System.String}
+  commentId: T:NuclearOption.SafeEvent{System.String}
+  parent: NuclearOption
+  definition: NuclearOption.SafeEvent`1
+  href: NuclearOption.SafeEvent-1.html
+  name: SafeEvent<string>
+  nameWithType: SafeEvent<string>
+  fullName: NuclearOption.SafeEvent<string>
+  nameWithType.vb: SafeEvent(Of String)
+  fullName.vb: NuclearOption.SafeEvent(Of String)
+  name.vb: SafeEvent(Of String)
+  spec.csharp:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.SafeEvent`1
+    name: SafeEvent
+    isExternal: true
+    href: NuclearOption.SafeEvent-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.HostLobby*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.HostLobby
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_HostLobby_System_Int32_Steamworks_ELobbyType_
+  name: HostLobby
+  nameWithType: SteamLobby.HostLobby
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.HostLobby
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Steamworks.ELobbyType
+  commentId: T:Steamworks.ELobbyType
+  parent: Steamworks
+  isExternal: true
+  name: ELobbyType
+  nameWithType: ELobbyType
+  fullName: Steamworks.ELobbyType
+- uid: Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.Lobbies.HostedLobbyInstance}}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{System.Nullable{NuclearOption.Networking.Lobbies.HostedLobbyInstance}}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  href: NuclearOption.Networking.Lobbies.HostedLobbyInstance.html
+  name: UniTask<HostedLobbyInstance?>
+  nameWithType: UniTask<HostedLobbyInstance?>
+  fullName: Cysharp.Threading.Tasks.UniTask<NuclearOption.Networking.Lobbies.HostedLobbyInstance?>
+  nameWithType.vb: UniTask(Of HostedLobbyInstance?)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of NuclearOption.Networking.Lobbies.HostedLobbyInstance?)
+  name.vb: UniTask(Of HostedLobbyInstance?)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Networking.Lobbies.HostedLobbyInstance
+    name: HostedLobbyInstance
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.HostedLobbyInstance.html
+  - name: '?'
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Networking.Lobbies.HostedLobbyInstance
+    name: HostedLobbyInstance
+    isExternal: true
+    href: NuclearOption.Networking.Lobbies.HostedLobbyInstance.html
+  - name: '?'
+  - name: )
+- uid: Steamworks
+  commentId: N:Steamworks
+  isExternal: true
+  name: Steamworks
+  nameWithType: Steamworks
+  fullName: Steamworks
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_CheckRelayLocationTask
+  name: CheckRelayLocationTask
+  nameWithType: SteamLobby.CheckRelayLocationTask
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.CheckRelayLocationTask
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_ClearLobbyCache
+  name: ClearLobbyCache
+  nameWithType: SteamLobby.ClearLobbyCache
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.ClearLobbyCache
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_PopIdToString_Steamworks_SteamNetworkingPOPID_
+  name: PopIdToString
+  nameWithType: SteamLobby.PopIdToString
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.PopIdToString
+- uid: Steamworks.SteamNetworkingPOPID
+  commentId: T:Steamworks.SteamNetworkingPOPID
+  parent: Steamworks
+  isExternal: true
+  name: SteamNetworkingPOPID
+  nameWithType: SteamNetworkingPOPID
+  fullName: Steamworks.SteamNetworkingPOPID
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_TryParsePopId_System_ReadOnlySpan_System_Char__Steamworks_SteamNetworkingPOPID__
+  name: TryParsePopId
+  nameWithType: SteamLobby.TryParsePopId
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopId
+- uid: System.ReadOnlySpan{System.Char}
+  commentId: T:System.ReadOnlySpan{System.Char}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  name: ReadOnlySpan<char>
+  nameWithType: ReadOnlySpan<char>
+  fullName: System.ReadOnlySpan<char>
+  nameWithType.vb: ReadOnlySpan(Of Char)
+  fullName.vb: System.ReadOnlySpan(Of Char)
+  name.vb: ReadOnlySpan(Of Char)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: <
+  - uid: System.Char
+    name: char
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Char
+    name: Char
+    isExternal: true
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.ReadOnlySpan`1
+  commentId: T:System.ReadOnlySpan`1
+  isExternal: true
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_TryParsePopLocation_System_String_Steamworks_SteamNetworkingPOPID__System_Int32__
+  name: TryParsePopLocation
+  nameWithType: SteamLobby.TryParsePopLocation
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.TryParsePopLocation
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_EstimatePing_System_String_System_Int32__
+  name: EstimatePing
+  nameWithType: SteamLobby.EstimatePing
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.EstimatePing
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_CliJoinBySteamId_Steamworks_CSteamID_
+  name: CliJoinBySteamId
+  nameWithType: SteamLobby.CliJoinBySteamId
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.CliJoinBySteamId
+- uid: Steamworks.CSteamID
+  commentId: T:Steamworks.CSteamID
+  parent: Steamworks
+  isExternal: true
+  name: CSteamID
+  nameWithType: CSteamID
+  fullName: Steamworks.CSteamID
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_TryJoinLobby_NuclearOption_Networking_Lobbies_LobbyInstance_System_String_System_Boolean_
+  name: TryJoinLobby
+  nameWithType: SteamLobby.TryJoinLobby
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.TryJoinLobby
+- uid: NuclearOption.Networking.Lobbies.LobbyInstance
+  commentId: T:NuclearOption.Networking.Lobbies.LobbyInstance
+  parent: NuclearOption.Networking.Lobbies
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.LobbyInstance.html
+  name: LobbyInstance
+  nameWithType: LobbyInstance
+  fullName: NuclearOption.Networking.Lobbies.LobbyInstance
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_GetLobbiesList_NuclearOption_Networking_Lobbies_LobbySearchFilter_
+  name: GetLobbiesList
+  nameWithType: SteamLobby.GetLobbiesList
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.GetLobbiesList
+- uid: NuclearOption.Networking.Lobbies.LobbySearchFilter
+  commentId: T:NuclearOption.Networking.Lobbies.LobbySearchFilter
+  parent: NuclearOption.Networking.Lobbies
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.LobbySearchFilter.html
+  name: LobbySearchFilter
+  nameWithType: LobbySearchFilter
+  fullName: NuclearOption.Networking.Lobbies.LobbySearchFilter
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_LeaveLobby
+  name: LeaveLobby
+  nameWithType: SteamLobby.LeaveLobby
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.LeaveLobby
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_SetServerPlayerCount_System_Int32_
+  name: SetServerPlayerCount
+  nameWithType: SteamLobby.SetServerPlayerCount
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.SetServerPlayerCount
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_QueryServerRules_NuclearOption_Networking_Lobbies_ServerLobbyInstance_System_Threading_CancellationToken_System_Action_
+  name: QueryServerRules
+  nameWithType: SteamLobby.QueryServerRules
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerRules
+- uid: NuclearOption.Networking.Lobbies.ServerLobbyInstance
+  commentId: T:NuclearOption.Networking.Lobbies.ServerLobbyInstance
+  parent: NuclearOption.Networking.Lobbies
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.ServerLobbyInstance.html
+  name: ServerLobbyInstance
+  nameWithType: ServerLobbyInstance
+  fullName: NuclearOption.Networking.Lobbies.ServerLobbyInstance
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Action
+  commentId: T:System.Action
+  parent: System
+  isExternal: true
+  name: Action
+  nameWithType: Action
+  fullName: System.Action
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_QueryServerPing_NuclearOption_Networking_Lobbies_ServerLobbyInstance_System_Threading_CancellationToken_System_Action_
+  name: QueryServerPing
+  nameWithType: SteamLobby.QueryServerPing
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.QueryServerPing
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.#ctor*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.#ctor
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby__ctor
+  name: SteamLobby
+  nameWithType: SteamLobby.SteamLobby
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.SteamLobby
+  nameWithType.vb: SteamLobby.New
+  fullName.vb: NuclearOption.Networking.Lobbies.SteamLobby.New
+  name.vb: New
+- uid: NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed*
+  commentId: Overload:NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed
+  isExternal: true
+  href: NuclearOption.Networking.Lobbies.SteamLobby.html#NuclearOption_Networking_Lobbies_SteamLobby_LastRefreshFailed
+  name: LastRefreshFailed
+  nameWithType: SteamLobby.LastRefreshFailed
+  fullName: NuclearOption.Networking.Lobbies.SteamLobby.LastRefreshFailed

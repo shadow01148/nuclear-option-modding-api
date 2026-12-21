@@ -1,0 +1,963 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.EditorHandle
+  commentId: T:NuclearOption.MissionEditorScripts.EditorHandle
+  id: EditorHandle
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.EditorHandle.#ctor
+  - NuclearOption.MissionEditorScripts.EditorHandle.AngleSnapStep
+  - NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  - NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate(NuclearOption.MissionEditorScripts.SelectionDetails,System.Boolean)
+  - NuclearOption.MissionEditorScripts.EditorHandle.DraggingHandle
+  - NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation
+  - NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract
+  - NuclearOption.MissionEditorScripts.EditorHandle.PositionSnapStep
+  - NuclearOption.MissionEditorScripts.EditorHandle.proxyTransform
+  - NuclearOption.MissionEditorScripts.EditorHandle.scrollStep
+  - NuclearOption.MissionEditorScripts.EditorHandle.SetMode(RuntimeHandle.HandleType,System.Boolean)
+  - NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle(System.Single)
+  - NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition(UnityEngine.Vector3,System.Boolean)
+  - NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition(GlobalPosition,System.Nullable{RuntimeHandle.HandleSpace})
+  - NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation(UnityEngine.Quaternion,System.Nullable{RuntimeHandle.HandleSpace})
+  - NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  langs:
+  - csharp
+  - vb
+  name: EditorHandle
+  nameWithType: EditorHandle
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [DefaultExecutionOrder(10)]
+
+      public class EditorHandle : MonoBehaviour
+    content.vb: >-
+      <DefaultExecutionOrder(10)>
+
+      Public Class EditorHandle Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  attributes:
+  - type: UnityEngine.DefaultExecutionOrder
+    ctor: UnityEngine.DefaultExecutionOrder.#ctor(System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 10
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.PositionSnapStep
+  commentId: F:NuclearOption.MissionEditorScripts.EditorHandle.PositionSnapStep
+  id: PositionSnapStep
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: PositionSnapStep
+  nameWithType: EditorHandle.PositionSnapStep
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.PositionSnapStep
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public float PositionSnapStep
+    return:
+      type: System.Single
+    content.vb: Public PositionSnapStep As Single
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.scrollStep
+  commentId: F:NuclearOption.MissionEditorScripts.EditorHandle.scrollStep
+  id: scrollStep
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: scrollStep
+  nameWithType: EditorHandle.scrollStep
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.scrollStep
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: >-
+      [SerializeField]
+
+      public float scrollStep
+    return:
+      type: System.Single
+    content.vb: >-
+      <SerializeField>
+
+      Public scrollStep As Single
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.AngleSnapStep
+  commentId: F:NuclearOption.MissionEditorScripts.EditorHandle.AngleSnapStep
+  id: AngleSnapStep
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: AngleSnapStep
+  nameWithType: EditorHandle.AngleSnapStep
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.AngleSnapStep
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public float AngleSnapStep
+    return:
+      type: System.Single
+    content.vb: Public AngleSnapStep As Single
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.DraggingHandle
+  commentId: F:NuclearOption.MissionEditorScripts.EditorHandle.DraggingHandle
+  id: DraggingHandle
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: DraggingHandle
+  nameWithType: EditorHandle.DraggingHandle
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.DraggingHandle
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static bool DraggingHandle
+    return:
+      type: System.Boolean
+    content.vb: Public Shared DraggingHandle As Boolean
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.proxyTransform
+  commentId: F:NuclearOption.MissionEditorScripts.EditorHandle.proxyTransform
+  id: proxyTransform
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: proxyTransform
+  nameWithType: EditorHandle.proxyTransform
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.proxyTransform
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public Transform proxyTransform
+    return:
+      type: UnityEngine.Transform
+    content.vb: Public proxyTransform As Transform
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SetMode(RuntimeHandle.HandleType,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.SetMode(RuntimeHandle.HandleType,System.Boolean)
+  id: SetMode(RuntimeHandle.HandleType,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: SetMode(HandleType, bool)
+  nameWithType: EditorHandle.SetMode(HandleType, bool)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SetMode(RuntimeHandle.HandleType, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void SetMode(HandleType value, bool forceRefresh = false)
+    parameters:
+    - id: value
+      type: RuntimeHandle.HandleType
+    - id: forceRefresh
+      type: System.Boolean
+    content.vb: Public Sub SetMode(value As HandleType, forceRefresh As Boolean = False)
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.SetMode*
+  nameWithType.vb: EditorHandle.SetMode(HandleType, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.SetMode(RuntimeHandle.HandleType, Boolean)
+  name.vb: SetMode(HandleType, Boolean)
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition(GlobalPosition,System.Nullable{RuntimeHandle.HandleSpace})
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition(GlobalPosition,System.Nullable{RuntimeHandle.HandleSpace})
+  id: SnapPosition(GlobalPosition,System.Nullable{RuntimeHandle.HandleSpace})
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: SnapPosition(GlobalPosition, HandleSpace?)
+  nameWithType: EditorHandle.SnapPosition(GlobalPosition, HandleSpace?)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition(GlobalPosition, RuntimeHandle.HandleSpace?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public GlobalPosition SnapPosition(GlobalPosition position, HandleSpace? snapSpace = null)
+    parameters:
+    - id: position
+      type: GlobalPosition
+    - id: snapSpace
+      type: System.Nullable{RuntimeHandle.HandleSpace}
+    return:
+      type: GlobalPosition
+    content.vb: Public Function SnapPosition(position As GlobalPosition, snapSpace As HandleSpace? = Nothing) As GlobalPosition
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition*
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation(UnityEngine.Quaternion,System.Nullable{RuntimeHandle.HandleSpace})
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation(UnityEngine.Quaternion,System.Nullable{RuntimeHandle.HandleSpace})
+  id: SnapRotation(UnityEngine.Quaternion,System.Nullable{RuntimeHandle.HandleSpace})
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: SnapRotation(Quaternion, HandleSpace?)
+  nameWithType: EditorHandle.SnapRotation(Quaternion, HandleSpace?)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation(UnityEngine.Quaternion, RuntimeHandle.HandleSpace?)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public Quaternion SnapRotation(Quaternion rotation, HandleSpace? snapSpace = null)
+    parameters:
+    - id: rotation
+      type: UnityEngine.Quaternion
+    - id: snapSpace
+      type: System.Nullable{RuntimeHandle.HandleSpace}
+    return:
+      type: UnityEngine.Quaternion
+    content.vb: Public Function SnapRotation(rotation As Quaternion, snapSpace As HandleSpace? = Nothing) As Quaternion
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation*
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition(UnityEngine.Vector3,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition(UnityEngine.Vector3,System.Boolean)
+  id: SnapPlacementPosition(UnityEngine.Vector3,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: SnapPlacementPosition(Vector3, bool)
+  nameWithType: EditorHandle.SnapPlacementPosition(Vector3, bool)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition(UnityEngine.Vector3, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public Vector3 SnapPlacementPosition(Vector3 localPosition, bool snapY)
+    parameters:
+    - id: localPosition
+      type: UnityEngine.Vector3
+    - id: snapY
+      type: System.Boolean
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public Function SnapPlacementPosition(localPosition As Vector3, snapY As Boolean) As Vector3
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition*
+  nameWithType.vb: EditorHandle.SnapPlacementPosition(Vector3, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition(UnityEngine.Vector3, Boolean)
+  name.vb: SnapPlacementPosition(Vector3, Boolean)
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle(System.Single)
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle(System.Single)
+  id: SnapAngle(System.Single)
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: SnapAngle(float)
+  nameWithType: EditorHandle.SnapAngle(float)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle(float)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public float SnapAngle(float angle)
+    parameters:
+    - id: angle
+      type: System.Single
+    return:
+      type: System.Single
+    content.vb: Public Function SnapAngle(angle As Single) As Single
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle*
+  nameWithType.vb: EditorHandle.SnapAngle(Single)
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle(Single)
+  name.vb: SnapAngle(Single)
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate(NuclearOption.MissionEditorScripts.SelectionDetails,System.Boolean)
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate(NuclearOption.MissionEditorScripts.SelectionDetails,System.Boolean)
+  id: CanDirectManipulate(NuclearOption.MissionEditorScripts.SelectionDetails,System.Boolean)
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: CanDirectManipulate(SelectionDetails, bool)
+  nameWithType: EditorHandle.CanDirectManipulate(SelectionDetails, bool)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate(NuclearOption.MissionEditorScripts.SelectionDetails, bool)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool CanDirectManipulate(SelectionDetails target, bool rotate)
+    parameters:
+    - id: target
+      type: NuclearOption.MissionEditorScripts.SelectionDetails
+    - id: rotate
+      type: System.Boolean
+    return:
+      type: System.Boolean
+    content.vb: Public Function CanDirectManipulate(target As SelectionDetails, rotate As Boolean) As Boolean
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate*
+  nameWithType.vb: EditorHandle.CanDirectManipulate(SelectionDetails, Boolean)
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate(NuclearOption.MissionEditorScripts.SelectionDetails, Boolean)
+  name.vb: CanDirectManipulate(SelectionDetails, Boolean)
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  id: BeginDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: BeginDirectManipulation(bool, bool, Vector2)
+  nameWithType: EditorHandle.BeginDirectManipulation(bool, bool, Vector2)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation(bool, bool, UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool BeginDirectManipulation(bool rotate, bool vertical, Vector2 mousePosition)
+    parameters:
+    - id: rotate
+      type: System.Boolean
+    - id: vertical
+      type: System.Boolean
+    - id: mousePosition
+      type: UnityEngine.Vector2
+    return:
+      type: System.Boolean
+    content.vb: Public Function BeginDirectManipulation(rotate As Boolean, vertical As Boolean, mousePosition As Vector2) As Boolean
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation*
+  nameWithType.vb: EditorHandle.BeginDirectManipulation(Boolean, Boolean, Vector2)
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation(Boolean, Boolean, UnityEngine.Vector2)
+  name.vb: BeginDirectManipulation(Boolean, Boolean, Vector2)
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  id: UpdateDirectManipulation(System.Boolean,System.Boolean,UnityEngine.Vector2)
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: UpdateDirectManipulation(bool, bool, Vector2)
+  nameWithType: EditorHandle.UpdateDirectManipulation(bool, bool, Vector2)
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation(bool, bool, UnityEngine.Vector2)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool UpdateDirectManipulation(bool rotate, bool vertical, Vector2 mousePosition)
+    parameters:
+    - id: rotate
+      type: System.Boolean
+    - id: vertical
+      type: System.Boolean
+    - id: mousePosition
+      type: UnityEngine.Vector2
+    return:
+      type: System.Boolean
+    content.vb: Public Function UpdateDirectManipulation(rotate As Boolean, vertical As Boolean, mousePosition As Vector2) As Boolean
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation*
+  nameWithType.vb: EditorHandle.UpdateDirectManipulation(Boolean, Boolean, Vector2)
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation(Boolean, Boolean, UnityEngine.Vector2)
+  name.vb: UpdateDirectManipulation(Boolean, Boolean, Vector2)
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation
+  id: EndDirectManipulation
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: EndDirectManipulation()
+  nameWithType: EditorHandle.EndDirectManipulation()
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void EndDirectManipulation()
+    content.vb: Public Sub EndDirectManipulation()
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation*
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.EditorHandle.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: EditorHandle()
+  nameWithType: EditorHandle.EditorHandle()
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.EditorHandle()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public EditorHandle()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.#ctor*
+  nameWithType.vb: EditorHandle.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract
+  commentId: P:NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract
+  id: MouseHoverOrInteract
+  parent: NuclearOption.MissionEditorScripts.EditorHandle
+  langs:
+  - csharp
+  - vb
+  name: MouseHoverOrInteract
+  nameWithType: EditorHandle.MouseHoverOrInteract
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public bool MouseHoverOrInteract { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property MouseHoverOrInteract As Boolean
+  overload: NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract*
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SetMode*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.SetMode
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_SetMode_RuntimeHandle_HandleType_System_Boolean_
+  name: SetMode
+  nameWithType: EditorHandle.SetMode
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SetMode
+- uid: RuntimeHandle.HandleType
+  commentId: T:RuntimeHandle.HandleType
+  parent: RuntimeHandle
+  isExternal: true
+  name: HandleType
+  nameWithType: HandleType
+  fullName: RuntimeHandle.HandleType
+- uid: RuntimeHandle
+  commentId: N:RuntimeHandle
+  isExternal: true
+  name: RuntimeHandle
+  nameWithType: RuntimeHandle
+  fullName: RuntimeHandle
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_SnapPosition_GlobalPosition_System_Nullable_RuntimeHandle_HandleSpace__
+  name: SnapPosition
+  nameWithType: EditorHandle.SnapPosition
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapPosition
+- uid: GlobalPosition
+  commentId: T:GlobalPosition
+  isExternal: true
+  name: GlobalPosition
+  nameWithType: GlobalPosition
+  fullName: GlobalPosition
+- uid: System.Nullable{RuntimeHandle.HandleSpace}
+  commentId: T:System.Nullable{RuntimeHandle.HandleSpace}
+  parent: System
+  definition: System.Nullable`1
+  name: HandleSpace?
+  nameWithType: HandleSpace?
+  fullName: RuntimeHandle.HandleSpace?
+  spec.csharp:
+  - uid: RuntimeHandle.HandleSpace
+    name: HandleSpace
+    isExternal: true
+  - name: '?'
+  spec.vb:
+  - uid: RuntimeHandle.HandleSpace
+    name: HandleSpace
+    isExternal: true
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_SnapRotation_UnityEngine_Quaternion_System_Nullable_RuntimeHandle_HandleSpace__
+  name: SnapRotation
+  nameWithType: EditorHandle.SnapRotation
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapRotation
+- uid: UnityEngine.Quaternion
+  commentId: T:UnityEngine.Quaternion
+  parent: UnityEngine
+  isExternal: true
+  name: Quaternion
+  nameWithType: Quaternion
+  fullName: UnityEngine.Quaternion
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_SnapPlacementPosition_UnityEngine_Vector3_System_Boolean_
+  name: SnapPlacementPosition
+  nameWithType: EditorHandle.SnapPlacementPosition
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapPlacementPosition
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_SnapAngle_System_Single_
+  name: SnapAngle
+  nameWithType: EditorHandle.SnapAngle
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.SnapAngle
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_CanDirectManipulate_NuclearOption_MissionEditorScripts_SelectionDetails_System_Boolean_
+  name: CanDirectManipulate
+  nameWithType: EditorHandle.CanDirectManipulate
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.CanDirectManipulate
+- uid: NuclearOption.MissionEditorScripts.SelectionDetails
+  commentId: T:NuclearOption.MissionEditorScripts.SelectionDetails
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SelectionDetails.html
+  name: SelectionDetails
+  nameWithType: SelectionDetails
+  fullName: NuclearOption.MissionEditorScripts.SelectionDetails
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_BeginDirectManipulation_System_Boolean_System_Boolean_UnityEngine_Vector2_
+  name: BeginDirectManipulation
+  nameWithType: EditorHandle.BeginDirectManipulation
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.BeginDirectManipulation
+- uid: UnityEngine.Vector2
+  commentId: T:UnityEngine.Vector2
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_UpdateDirectManipulation_System_Boolean_System_Boolean_UnityEngine_Vector2_
+  name: UpdateDirectManipulation
+  nameWithType: EditorHandle.UpdateDirectManipulation
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.UpdateDirectManipulation
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_EndDirectManipulation
+  name: EndDirectManipulation
+  nameWithType: EditorHandle.EndDirectManipulation
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.EndDirectManipulation
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle__ctor
+  name: EditorHandle
+  nameWithType: EditorHandle.EditorHandle
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.EditorHandle
+  nameWithType.vb: EditorHandle.New
+  fullName.vb: NuclearOption.MissionEditorScripts.EditorHandle.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract*
+  commentId: Overload:NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.EditorHandle.html#NuclearOption_MissionEditorScripts_EditorHandle_MouseHoverOrInteract
+  name: MouseHoverOrInteract
+  nameWithType: EditorHandle.MouseHoverOrInteract
+  fullName: NuclearOption.MissionEditorScripts.EditorHandle.MouseHoverOrInteract

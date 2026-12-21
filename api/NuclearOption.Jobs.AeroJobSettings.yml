@@ -1,0 +1,915 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Jobs.AeroJobSettings
+  commentId: T:NuclearOption.Jobs.AeroJobSettings
+  id: AeroJobSettings
+  parent: NuclearOption.Jobs
+  children:
+  - NuclearOption.Jobs.AeroJobSettings.#ctor(JobPerf,NuclearOption.Jobs.ControlJobSettings)
+  - NuclearOption.Jobs.AeroJobSettings.BATCH_SIZE
+  - NuclearOption.Jobs.AeroJobSettings.CheckCapacity(System.Int32)
+  - NuclearOption.Jobs.AeroJobSettings.countInJob
+  - NuclearOption.Jobs.AeroJobSettings.DisposeAll
+  - NuclearOption.Jobs.AeroJobSettings.dragCharts
+  - NuclearOption.Jobs.AeroJobSettings.fields
+  - NuclearOption.Jobs.AeroJobSettings.FinishJob
+  - NuclearOption.Jobs.AeroJobSettings.liftCharts
+  - NuclearOption.Jobs.AeroJobSettings.partsInJob
+  - NuclearOption.Jobs.AeroJobSettings.Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  - NuclearOption.Jobs.AeroJobSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  - NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  - NuclearOption.Jobs.AeroJobSettings.SetArgs_Update
+  - NuclearOption.Jobs.AeroJobSettings.transformAccess
+  - NuclearOption.Jobs.AeroJobSettings.transformLinks
+  - NuclearOption.Jobs.AeroJobSettings.transformValues
+  langs:
+  - csharp
+  - vb
+  name: AeroJobSettings
+  nameWithType: AeroJobSettings
+  fullName: NuclearOption.Jobs.AeroJobSettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public class AeroJobSettings
+    content.vb: Public Class AeroJobSettings
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Jobs.AeroJobSettings.BATCH_SIZE
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.BATCH_SIZE
+  id: BATCH_SIZE
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: BATCH_SIZE
+  nameWithType: AeroJobSettings.BATCH_SIZE
+  fullName: NuclearOption.Jobs.AeroJobSettings.BATCH_SIZE
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public const int BATCH_SIZE = 64
+    return:
+      type: System.Int32
+    content.vb: Public Const BATCH_SIZE As Integer = 64
+- uid: NuclearOption.Jobs.AeroJobSettings.liftCharts
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.liftCharts
+  id: liftCharts
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: liftCharts
+  nameWithType: AeroJobSettings.liftCharts
+  fullName: NuclearOption.Jobs.AeroJobSettings.liftCharts
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<float> liftCharts
+    return:
+      type: Unity.Collections.NativeArray{System.Single}
+    content.vb: Public liftCharts As NativeArray(Of Single)
+- uid: NuclearOption.Jobs.AeroJobSettings.dragCharts
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.dragCharts
+  id: dragCharts
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: dragCharts
+  nameWithType: AeroJobSettings.dragCharts
+  fullName: NuclearOption.Jobs.AeroJobSettings.dragCharts
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<float> dragCharts
+    return:
+      type: Unity.Collections.NativeArray{System.Single}
+    content.vb: Public dragCharts As NativeArray(Of Single)
+- uid: NuclearOption.Jobs.AeroJobSettings.partsInJob
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.partsInJob
+  id: partsInJob
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: partsInJob
+  nameWithType: AeroJobSettings.partsInJob
+  fullName: NuclearOption.Jobs.AeroJobSettings.partsInJob
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public AeroPart[] partsInJob
+    return:
+      type: AeroPart[]
+    content.vb: Public partsInJob As AeroPart()
+- uid: NuclearOption.Jobs.AeroJobSettings.transformAccess
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.transformAccess
+  id: transformAccess
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: transformAccess
+  nameWithType: AeroJobSettings.transformAccess
+  fullName: NuclearOption.Jobs.AeroJobSettings.transformAccess
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public TransformAccessArray transformAccess
+    return:
+      type: UnityEngine.Jobs.TransformAccessArray
+    content.vb: Public transformAccess As TransformAccessArray
+- uid: NuclearOption.Jobs.AeroJobSettings.fields
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.fields
+  id: fields
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: fields
+  nameWithType: AeroJobSettings.fields
+  fullName: NuclearOption.Jobs.AeroJobSettings.fields
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<Ptr<AeroPartFields>> fields
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.AeroPartFields}}
+    content.vb: Public fields As NativeArray(Of Ptr(Of AeroPartFields))
+- uid: NuclearOption.Jobs.AeroJobSettings.transformValues
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.transformValues
+  id: transformValues
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: transformValues
+  nameWithType: AeroJobSettings.transformValues
+  fullName: NuclearOption.Jobs.AeroJobSettings.transformValues
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<JobTransformValues> transformValues
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+    content.vb: Public transformValues As NativeArray(Of JobTransformValues)
+- uid: NuclearOption.Jobs.AeroJobSettings.transformLinks
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.transformLinks
+  id: transformLinks
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: transformLinks
+  nameWithType: AeroJobSettings.transformLinks
+  fullName: NuclearOption.Jobs.AeroJobSettings.transformLinks
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public NativeArray<PtrRefCounter<IndexLink>> transformLinks
+    return:
+      type: Unity.Collections.NativeArray{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+    content.vb: Public transformLinks As NativeArray(Of PtrRefCounter(Of IndexLink))
+- uid: NuclearOption.Jobs.AeroJobSettings.countInJob
+  commentId: F:NuclearOption.Jobs.AeroJobSettings.countInJob
+  id: countInJob
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: countInJob
+  nameWithType: AeroJobSettings.countInJob
+  fullName: NuclearOption.Jobs.AeroJobSettings.countInJob
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public int countInJob
+    return:
+      type: System.Int32
+    content.vb: Public countInJob As Integer
+- uid: NuclearOption.Jobs.AeroJobSettings.#ctor(JobPerf,NuclearOption.Jobs.ControlJobSettings)
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.#ctor(JobPerf,NuclearOption.Jobs.ControlJobSettings)
+  id: '#ctor(JobPerf,NuclearOption.Jobs.ControlJobSettings)'
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: AeroJobSettings(JobPerf, ControlJobSettings)
+  nameWithType: AeroJobSettings.AeroJobSettings(JobPerf, ControlJobSettings)
+  fullName: NuclearOption.Jobs.AeroJobSettings.AeroJobSettings(JobPerf, NuclearOption.Jobs.ControlJobSettings)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public AeroJobSettings(JobPerf jobPerf, ControlJobSettings controlJob)
+    parameters:
+    - id: jobPerf
+      type: JobPerf
+    - id: controlJob
+      type: NuclearOption.Jobs.ControlJobSettings
+    content.vb: Public Sub New(jobPerf As JobPerf, controlJob As ControlJobSettings)
+  overload: NuclearOption.Jobs.AeroJobSettings.#ctor*
+  nameWithType.vb: AeroJobSettings.New(JobPerf, ControlJobSettings)
+  fullName.vb: NuclearOption.Jobs.AeroJobSettings.New(JobPerf, NuclearOption.Jobs.ControlJobSettings)
+  name.vb: New(JobPerf, ControlJobSettings)
+- uid: NuclearOption.Jobs.AeroJobSettings.CheckCapacity(System.Int32)
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.CheckCapacity(System.Int32)
+  id: CheckCapacity(System.Int32)
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: CheckCapacity(int)
+  nameWithType: AeroJobSettings.CheckCapacity(int)
+  fullName: NuclearOption.Jobs.AeroJobSettings.CheckCapacity(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void CheckCapacity(int neededLength)
+    parameters:
+    - id: neededLength
+      type: System.Int32
+    content.vb: Public Sub CheckCapacity(neededLength As Integer)
+  overload: NuclearOption.Jobs.AeroJobSettings.CheckCapacity*
+  nameWithType.vb: AeroJobSettings.CheckCapacity(Integer)
+  fullName.vb: NuclearOption.Jobs.AeroJobSettings.CheckCapacity(Integer)
+  name.vb: CheckCapacity(Integer)
+- uid: NuclearOption.Jobs.AeroJobSettings.DisposeAll
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.DisposeAll
+  id: DisposeAll
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: DisposeAll()
+  nameWithType: AeroJobSettings.DisposeAll()
+  fullName: NuclearOption.Jobs.AeroJobSettings.DisposeAll()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void DisposeAll()
+    content.vb: Public Sub DisposeAll()
+  overload: NuclearOption.Jobs.AeroJobSettings.DisposeAll*
+- uid: NuclearOption.Jobs.AeroJobSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  id: SetArgs_Added(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Added(JobUnitList<JobPart<AeroPart, AeroPartFields>>)
+  nameWithType: AeroJobSettings.SetArgs_Added(JobUnitList<JobPart<AeroPart, AeroPartFields>>)
+  fullName: NuclearOption.Jobs.AeroJobSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<AeroPart, NuclearOption.Jobs.AeroPartFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Added(JobUnitList<JobPart<AeroPart, AeroPartFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}}
+    content.vb: Public Sub SetArgs_Added(list As JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)))
+  overload: NuclearOption.Jobs.AeroJobSettings.SetArgs_Added*
+  nameWithType.vb: AeroJobSettings.SetArgs_Added(JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)))
+  fullName.vb: NuclearOption.Jobs.AeroJobSettings.SetArgs_Added(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of AeroPart, NuclearOption.Jobs.AeroPartFields)))
+  name.vb: SetArgs_Added(JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)))
+- uid: NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  id: SetArgs_Removed(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}})
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Removed(JobUnitList<JobPart<AeroPart, AeroPartFields>>)
+  nameWithType: AeroJobSettings.SetArgs_Removed(JobUnitList<JobPart<AeroPart, AeroPartFields>>)
+  fullName: NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<AeroPart, NuclearOption.Jobs.AeroPartFields>>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Removed(JobUnitList<JobPart<AeroPart, AeroPartFields>> list)
+    parameters:
+    - id: list
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}}
+    content.vb: Public Sub SetArgs_Removed(list As JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)))
+  overload: NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed*
+  nameWithType.vb: AeroJobSettings.SetArgs_Removed(JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)))
+  fullName.vb: NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of AeroPart, NuclearOption.Jobs.AeroPartFields)))
+  name.vb: SetArgs_Removed(JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)))
+- uid: NuclearOption.Jobs.AeroJobSettings.SetArgs_Update
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.SetArgs_Update
+  id: SetArgs_Update
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: SetArgs_Update()
+  nameWithType: AeroJobSettings.SetArgs_Update()
+  fullName: NuclearOption.Jobs.AeroJobSettings.SetArgs_Update()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void SetArgs_Update()
+    content.vb: Public Sub SetArgs_Update()
+  overload: NuclearOption.Jobs.AeroJobSettings.SetArgs_Update*
+- uid: NuclearOption.Jobs.AeroJobSettings.Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  id: Schedule(NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}},NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields})
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: Schedule(JobUnitList<JobPart<AeroPart, AeroPartFields>>, Ptr<JobSharedFields>)
+  nameWithType: AeroJobSettings.Schedule(JobUnitList<JobPart<AeroPart, AeroPartFields>>, Ptr<JobSharedFields>)
+  fullName: NuclearOption.Jobs.AeroJobSettings.Schedule(NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<AeroPart, NuclearOption.Jobs.AeroPartFields>>, NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void Schedule(JobUnitList<JobPart<AeroPart, AeroPartFields>> aeroParts, Ptr<JobSharedFields> shared)
+    parameters:
+    - id: aeroParts
+      type: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}}
+    - id: shared
+      type: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+    content.vb: Public Sub Schedule(aeroParts As JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)), [shared] As Ptr(Of JobSharedFields))
+  overload: NuclearOption.Jobs.AeroJobSettings.Schedule*
+  nameWithType.vb: AeroJobSettings.Schedule(JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)), Ptr(Of JobSharedFields))
+  fullName.vb: NuclearOption.Jobs.AeroJobSettings.Schedule(NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of AeroPart, NuclearOption.Jobs.AeroPartFields)), NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields))
+  name.vb: Schedule(JobUnitList(Of JobPart(Of AeroPart, AeroPartFields)), Ptr(Of JobSharedFields))
+- uid: NuclearOption.Jobs.AeroJobSettings.FinishJob
+  commentId: M:NuclearOption.Jobs.AeroJobSettings.FinishJob
+  id: FinishJob
+  parent: NuclearOption.Jobs.AeroJobSettings
+  langs:
+  - csharp
+  - vb
+  name: FinishJob()
+  nameWithType: AeroJobSettings.FinishJob()
+  fullName: NuclearOption.Jobs.AeroJobSettings.FinishJob()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Jobs
+  syntax:
+    content: public void FinishJob()
+    content.vb: Public Sub FinishJob()
+  overload: NuclearOption.Jobs.AeroJobSettings.FinishJob*
+references:
+- uid: NuclearOption.Jobs
+  commentId: N:NuclearOption.Jobs
+  isExternal: true
+  name: NuclearOption.Jobs
+  nameWithType: NuclearOption.Jobs
+  fullName: NuclearOption.Jobs
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Jobs
+    name: Jobs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Unity.Collections.NativeArray{System.Single}
+  commentId: T:Unity.Collections.NativeArray{System.Single}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  name: NativeArray<float>
+  nameWithType: NativeArray<float>
+  fullName: Unity.Collections.NativeArray<float>
+  nameWithType.vb: NativeArray(Of Single)
+  fullName.vb: Unity.Collections.NativeArray(Of Single)
+  name.vb: NativeArray(Of Single)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: Unity.Collections.NativeArray`1
+  commentId: T:Unity.Collections.NativeArray`1
+  isExternal: true
+  name: NativeArray<T>
+  nameWithType: NativeArray<T>
+  fullName: Unity.Collections.NativeArray<T>
+  nameWithType.vb: NativeArray(Of T)
+  fullName.vb: Unity.Collections.NativeArray(Of T)
+  name.vb: NativeArray(Of T)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Unity.Collections
+  commentId: N:Unity.Collections
+  isExternal: true
+  name: Unity.Collections
+  nameWithType: Unity.Collections
+  fullName: Unity.Collections
+  spec.csharp:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+  spec.vb:
+  - uid: Unity
+    name: Unity
+    isExternal: true
+  - name: .
+  - uid: Unity.Collections
+    name: Collections
+    isExternal: true
+- uid: AeroPart[]
+  isExternal: true
+  name: AeroPart[]
+  nameWithType: AeroPart[]
+  fullName: AeroPart[]
+  nameWithType.vb: AeroPart()
+  fullName.vb: AeroPart()
+  name.vb: AeroPart()
+  spec.csharp:
+  - uid: AeroPart
+    name: AeroPart
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: AeroPart
+    name: AeroPart
+    isExternal: true
+  - name: (
+  - name: )
+- uid: UnityEngine.Jobs.TransformAccessArray
+  commentId: T:UnityEngine.Jobs.TransformAccessArray
+  parent: UnityEngine.Jobs
+  isExternal: true
+  name: TransformAccessArray
+  nameWithType: TransformAccessArray
+  fullName: UnityEngine.Jobs.TransformAccessArray
+- uid: UnityEngine.Jobs
+  commentId: N:UnityEngine.Jobs
+  isExternal: true
+  name: UnityEngine.Jobs
+  nameWithType: UnityEngine.Jobs
+  fullName: UnityEngine.Jobs
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Jobs
+    name: Jobs
+    isExternal: true
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.AeroPartFields}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.Ptr{NuclearOption.Jobs.AeroPartFields}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: NativeArray<Ptr<AeroPartFields>>
+  nameWithType: NativeArray<Ptr<AeroPartFields>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.Ptr<NuclearOption.Jobs.AeroPartFields>>
+  nameWithType.vb: NativeArray(Of Ptr(Of AeroPartFields))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.AeroPartFields))
+  name.vb: NativeArray(Of Ptr(Of AeroPartFields))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: )
+  - name: )
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.JobTransformValues}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.JobTransformValues.html
+  name: NativeArray<JobTransformValues>
+  nameWithType: NativeArray<JobTransformValues>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.JobTransformValues>
+  nameWithType.vb: NativeArray(Of JobTransformValues)
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.JobTransformValues)
+  name.vb: NativeArray(Of JobTransformValues)
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobTransformValues
+    name: JobTransformValues
+    isExternal: true
+    href: NuclearOption.Jobs.JobTransformValues.html
+  - name: )
+- uid: Unity.Collections.NativeArray{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+  commentId: T:Unity.Collections.NativeArray{NuclearOption.Jobs.PtrRefCounter{NuclearOption.Jobs.IndexLink}}
+  parent: Unity.Collections
+  definition: Unity.Collections.NativeArray`1
+  href: NuclearOption.Jobs.PtrRefCounter-1.html
+  name: NativeArray<PtrRefCounter<IndexLink>>
+  nameWithType: NativeArray<PtrRefCounter<IndexLink>>
+  fullName: Unity.Collections.NativeArray<NuclearOption.Jobs.PtrRefCounter<NuclearOption.Jobs.IndexLink>>
+  nameWithType.vb: NativeArray(Of PtrRefCounter(Of IndexLink))
+  fullName.vb: Unity.Collections.NativeArray(Of NuclearOption.Jobs.PtrRefCounter(Of NuclearOption.Jobs.IndexLink))
+  name.vb: NativeArray(Of PtrRefCounter(Of IndexLink))
+  spec.csharp:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.IndexLink
+    name: IndexLink
+    isExternal: true
+    href: NuclearOption.Jobs.IndexLink.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: Unity.Collections.NativeArray`1
+    name: NativeArray
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.PtrRefCounter`1
+    name: PtrRefCounter
+    isExternal: true
+    href: NuclearOption.Jobs.PtrRefCounter-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.IndexLink
+    name: IndexLink
+    isExternal: true
+    href: NuclearOption.Jobs.IndexLink.html
+  - name: )
+  - name: )
+- uid: NuclearOption.Jobs.AeroJobSettings.#ctor*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.#ctor
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings__ctor_JobPerf_NuclearOption_Jobs_ControlJobSettings_
+  name: AeroJobSettings
+  nameWithType: AeroJobSettings.AeroJobSettings
+  fullName: NuclearOption.Jobs.AeroJobSettings.AeroJobSettings
+  nameWithType.vb: AeroJobSettings.New
+  fullName.vb: NuclearOption.Jobs.AeroJobSettings.New
+  name.vb: New
+- uid: JobPerf
+  commentId: T:JobPerf
+  isExternal: true
+  name: JobPerf
+  nameWithType: JobPerf
+  fullName: JobPerf
+- uid: NuclearOption.Jobs.ControlJobSettings
+  commentId: T:NuclearOption.Jobs.ControlJobSettings
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.ControlJobSettings.html
+  name: ControlJobSettings
+  nameWithType: ControlJobSettings
+  fullName: NuclearOption.Jobs.ControlJobSettings
+- uid: NuclearOption.Jobs.AeroJobSettings.CheckCapacity*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.CheckCapacity
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings_CheckCapacity_System_Int32_
+  name: CheckCapacity
+  nameWithType: AeroJobSettings.CheckCapacity
+  fullName: NuclearOption.Jobs.AeroJobSettings.CheckCapacity
+- uid: NuclearOption.Jobs.AeroJobSettings.DisposeAll*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.DisposeAll
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings_DisposeAll
+  name: DisposeAll
+  nameWithType: AeroJobSettings.DisposeAll
+  fullName: NuclearOption.Jobs.AeroJobSettings.DisposeAll
+- uid: NuclearOption.Jobs.AeroJobSettings.SetArgs_Added*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.SetArgs_Added
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings_SetArgs_Added_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_AeroPart_NuclearOption_Jobs_AeroPartFields___
+  name: SetArgs_Added
+  nameWithType: AeroJobSettings.SetArgs_Added
+  fullName: NuclearOption.Jobs.AeroJobSettings.SetArgs_Added
+- uid: NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}}
+  commentId: T:NuclearOption.Jobs.JobUnitList{NuclearOption.Jobs.JobPart{AeroPart,NuclearOption.Jobs.AeroPartFields}}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.JobUnitList`1
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<JobPart<AeroPart, AeroPartFields>>
+  nameWithType: JobUnitList<JobPart<AeroPart, AeroPartFields>>
+  fullName: NuclearOption.Jobs.JobUnitList<NuclearOption.Jobs.JobPart<AeroPart, NuclearOption.Jobs.AeroPartFields>>
+  nameWithType.vb: JobUnitList(Of JobPart(Of AeroPart, AeroPartFields))
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of NuclearOption.Jobs.JobPart(Of AeroPart, NuclearOption.Jobs.AeroPartFields))
+  name.vb: JobUnitList(Of JobPart(Of AeroPart, AeroPartFields))
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: <
+  - uid: AeroPart
+    name: AeroPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobPart`2
+    name: JobPart
+    isExternal: true
+    href: NuclearOption.Jobs.JobPart-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: AeroPart
+    name: AeroPart
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: NuclearOption.Jobs.AeroPartFields
+    name: AeroPartFields
+    isExternal: true
+    href: NuclearOption.Jobs.AeroPartFields.html
+  - name: )
+  - name: )
+- uid: NuclearOption.Jobs.JobUnitList`1
+  commentId: T:NuclearOption.Jobs.JobUnitList`1
+  isExternal: true
+  href: NuclearOption.Jobs.JobUnitList-1.html
+  name: JobUnitList<T>
+  nameWithType: JobUnitList<T>
+  fullName: NuclearOption.Jobs.JobUnitList<T>
+  nameWithType.vb: JobUnitList(Of T)
+  fullName.vb: NuclearOption.Jobs.JobUnitList(Of T)
+  name.vb: JobUnitList(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.JobUnitList`1
+    name: JobUnitList
+    isExternal: true
+    href: NuclearOption.Jobs.JobUnitList-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings_SetArgs_Removed_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_AeroPart_NuclearOption_Jobs_AeroPartFields___
+  name: SetArgs_Removed
+  nameWithType: AeroJobSettings.SetArgs_Removed
+  fullName: NuclearOption.Jobs.AeroJobSettings.SetArgs_Removed
+- uid: NuclearOption.Jobs.AeroJobSettings.SetArgs_Update*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.SetArgs_Update
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings_SetArgs_Update
+  name: SetArgs_Update
+  nameWithType: AeroJobSettings.SetArgs_Update
+  fullName: NuclearOption.Jobs.AeroJobSettings.SetArgs_Update
+- uid: NuclearOption.Jobs.AeroJobSettings.Schedule*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.Schedule
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings_Schedule_NuclearOption_Jobs_JobUnitList_NuclearOption_Jobs_JobPart_AeroPart_NuclearOption_Jobs_AeroPartFields___NuclearOption_Jobs_Ptr_NuclearOption_Jobs_JobSharedFields__
+  name: Schedule
+  nameWithType: AeroJobSettings.Schedule
+  fullName: NuclearOption.Jobs.AeroJobSettings.Schedule
+- uid: NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  commentId: T:NuclearOption.Jobs.Ptr{NuclearOption.Jobs.JobSharedFields}
+  parent: NuclearOption.Jobs
+  definition: NuclearOption.Jobs.Ptr`1
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<JobSharedFields>
+  nameWithType: Ptr<JobSharedFields>
+  fullName: NuclearOption.Jobs.Ptr<NuclearOption.Jobs.JobSharedFields>
+  nameWithType.vb: Ptr(Of JobSharedFields)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of NuclearOption.Jobs.JobSharedFields)
+  name.vb: Ptr(Of JobSharedFields)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Jobs.JobSharedFields
+    name: JobSharedFields
+    isExternal: true
+    href: NuclearOption.Jobs.JobSharedFields.html
+  - name: )
+- uid: NuclearOption.Jobs.Ptr`1
+  commentId: T:NuclearOption.Jobs.Ptr`1
+  parent: NuclearOption.Jobs
+  isExternal: true
+  href: NuclearOption.Jobs.Ptr-1.html
+  name: Ptr<T>
+  nameWithType: Ptr<T>
+  fullName: NuclearOption.Jobs.Ptr<T>
+  nameWithType.vb: Ptr(Of T)
+  fullName.vb: NuclearOption.Jobs.Ptr(Of T)
+  name.vb: Ptr(Of T)
+  spec.csharp:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NuclearOption.Jobs.Ptr`1
+    name: Ptr
+    isExternal: true
+    href: NuclearOption.Jobs.Ptr-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.Jobs.AeroJobSettings.FinishJob*
+  commentId: Overload:NuclearOption.Jobs.AeroJobSettings.FinishJob
+  isExternal: true
+  href: NuclearOption.Jobs.AeroJobSettings.html#NuclearOption_Jobs_AeroJobSettings_FinishJob
+  name: FinishJob
+  nameWithType: AeroJobSettings.FinishJob
+  fullName: NuclearOption.Jobs.AeroJobSettings.FinishJob

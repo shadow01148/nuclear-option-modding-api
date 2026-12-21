@@ -1,0 +1,745 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.UIStyleSystem.Theme
+  commentId: T:NuclearOption.UIStyleSystem.Theme
+  id: Theme
+  parent: NuclearOption.UIStyleSystem
+  children:
+  - NuclearOption.UIStyleSystem.Theme.#ctor
+  - NuclearOption.UIStyleSystem.Theme.ButtonStyles
+  - NuclearOption.UIStyleSystem.Theme.GetColors
+  - NuclearOption.UIStyleSystem.Theme.GetStyle``1(NuclearOption.UIStyleSystem.StyleLabel)
+  - NuclearOption.UIStyleSystem.Theme.Id
+  - NuclearOption.UIStyleSystem.Theme.ImageStyles
+  - NuclearOption.UIStyleSystem.Theme.LoadFromJson(System.String,NuclearOption.UIStyleSystem.ThemeManager.ThemeContext)
+  - NuclearOption.UIStyleSystem.Theme.SaveToJson(System.String)
+  - NuclearOption.UIStyleSystem.Theme.SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  - NuclearOption.UIStyleSystem.Theme.TextStyles
+  langs:
+  - csharp
+  - vb
+  name: Theme
+  nameWithType: Theme
+  fullName: NuclearOption.UIStyleSystem.Theme
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "NewTheme", menuName = "UI Style System/Theme")]
+
+      public class Theme : ScriptableObject
+    content.vb: >-
+      <CreateAssetMenu(fileName:="NewTheme", menuName:="UI Style System/Theme")>
+
+      Public Class Theme Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: NewTheme
+    - name: menuName
+      type: System.String
+      value: UI Style System/Theme
+- uid: NuclearOption.UIStyleSystem.Theme.TextStyles
+  commentId: F:NuclearOption.UIStyleSystem.Theme.TextStyles
+  id: TextStyles
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: TextStyles
+  nameWithType: Theme.TextStyles
+  fullName: NuclearOption.UIStyleSystem.Theme.TextStyles
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public List<Theme.TextStyleItem> TextStyles
+    return:
+      type: System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.TextStyleItem}
+    content.vb: Public TextStyles As List(Of Theme.TextStyleItem)
+- uid: NuclearOption.UIStyleSystem.Theme.ImageStyles
+  commentId: F:NuclearOption.UIStyleSystem.Theme.ImageStyles
+  id: ImageStyles
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: ImageStyles
+  nameWithType: Theme.ImageStyles
+  fullName: NuclearOption.UIStyleSystem.Theme.ImageStyles
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public List<Theme.ImageStyleItem> ImageStyles
+    return:
+      type: System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.ImageStyleItem}
+    content.vb: Public ImageStyles As List(Of Theme.ImageStyleItem)
+- uid: NuclearOption.UIStyleSystem.Theme.ButtonStyles
+  commentId: F:NuclearOption.UIStyleSystem.Theme.ButtonStyles
+  id: ButtonStyles
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: ButtonStyles
+  nameWithType: Theme.ButtonStyles
+  fullName: NuclearOption.UIStyleSystem.Theme.ButtonStyles
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public List<Theme.ButtonStyleItem> ButtonStyles
+    return:
+      type: System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.ButtonStyleItem}
+    content.vb: Public ButtonStyles As List(Of Theme.ButtonStyleItem)
+- uid: NuclearOption.UIStyleSystem.Theme.GetStyle``1(NuclearOption.UIStyleSystem.StyleLabel)
+  commentId: M:NuclearOption.UIStyleSystem.Theme.GetStyle``1(NuclearOption.UIStyleSystem.StyleLabel)
+  id: GetStyle``1(NuclearOption.UIStyleSystem.StyleLabel)
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: GetStyle<T>(StyleLabel)
+  nameWithType: Theme.GetStyle<T>(StyleLabel)
+  fullName: NuclearOption.UIStyleSystem.Theme.GetStyle<T>(NuclearOption.UIStyleSystem.StyleLabel)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: 'public T GetStyle<T>(StyleLabel label) where T : class'
+    parameters:
+    - id: label
+      type: NuclearOption.UIStyleSystem.StyleLabel
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Function GetStyle(Of T As Class)(label As StyleLabel) As T
+  overload: NuclearOption.UIStyleSystem.Theme.GetStyle*
+  nameWithType.vb: Theme.GetStyle(Of T)(StyleLabel)
+  fullName.vb: NuclearOption.UIStyleSystem.Theme.GetStyle(Of T)(NuclearOption.UIStyleSystem.StyleLabel)
+  name.vb: GetStyle(Of T)(StyleLabel)
+- uid: NuclearOption.UIStyleSystem.Theme.GetColors
+  commentId: M:NuclearOption.UIStyleSystem.Theme.GetColors
+  id: GetColors
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: GetColors()
+  nameWithType: Theme.GetColors()
+  fullName: NuclearOption.UIStyleSystem.Theme.GetColors()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public List<Tuple<string, Color, string>> GetColors()
+    return:
+      type: System.Collections.Generic.List{System.Tuple{System.String,UnityEngine.Color,System.String}}
+    content.vb: Public Function GetColors() As List(Of Tuple(Of String, Color, String))
+  overload: NuclearOption.UIStyleSystem.Theme.GetColors*
+- uid: NuclearOption.UIStyleSystem.Theme.SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  commentId: M:NuclearOption.UIStyleSystem.Theme.SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  id: SetColors(System.Collections.Generic.List{UnityEngine.Color})
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: SetColors(List<Color>)
+  nameWithType: Theme.SetColors(List<Color>)
+  fullName: NuclearOption.UIStyleSystem.Theme.SetColors(System.Collections.Generic.List<UnityEngine.Color>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public void SetColors(List<Color> colors)
+    parameters:
+    - id: colors
+      type: System.Collections.Generic.List{UnityEngine.Color}
+    content.vb: Public Sub SetColors(colors As List(Of Color))
+  overload: NuclearOption.UIStyleSystem.Theme.SetColors*
+  nameWithType.vb: Theme.SetColors(List(Of Color))
+  fullName.vb: NuclearOption.UIStyleSystem.Theme.SetColors(System.Collections.Generic.List(Of UnityEngine.Color))
+  name.vb: SetColors(List(Of Color))
+- uid: NuclearOption.UIStyleSystem.Theme.SaveToJson(System.String)
+  commentId: M:NuclearOption.UIStyleSystem.Theme.SaveToJson(System.String)
+  id: SaveToJson(System.String)
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: SaveToJson(string)
+  nameWithType: Theme.SaveToJson(string)
+  fullName: NuclearOption.UIStyleSystem.Theme.SaveToJson(string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: >-
+      [ContextMenu("Save to JSON")]
+
+      public void SaveToJson(string context = "")
+    parameters:
+    - id: context
+      type: System.String
+    content.vb: >-
+      <ContextMenu("Save to JSON")>
+
+      Public Sub SaveToJson(context As String = "")
+  overload: NuclearOption.UIStyleSystem.Theme.SaveToJson*
+  attributes:
+  - type: UnityEngine.ContextMenu
+    ctor: UnityEngine.ContextMenu.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Save to JSON
+  nameWithType.vb: Theme.SaveToJson(String)
+  fullName.vb: NuclearOption.UIStyleSystem.Theme.SaveToJson(String)
+  name.vb: SaveToJson(String)
+- uid: NuclearOption.UIStyleSystem.Theme.LoadFromJson(System.String,NuclearOption.UIStyleSystem.ThemeManager.ThemeContext)
+  commentId: M:NuclearOption.UIStyleSystem.Theme.LoadFromJson(System.String,NuclearOption.UIStyleSystem.ThemeManager.ThemeContext)
+  id: LoadFromJson(System.String,NuclearOption.UIStyleSystem.ThemeManager.ThemeContext)
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: LoadFromJson(string, ThemeContext)
+  nameWithType: Theme.LoadFromJson(string, ThemeManager.ThemeContext)
+  fullName: NuclearOption.UIStyleSystem.Theme.LoadFromJson(string, NuclearOption.UIStyleSystem.ThemeManager.ThemeContext)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public static Theme LoadFromJson(string jsonPath, ThemeManager.ThemeContext context)
+    parameters:
+    - id: jsonPath
+      type: System.String
+    - id: context
+      type: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+    return:
+      type: NuclearOption.UIStyleSystem.Theme
+    content.vb: Public Shared Function LoadFromJson(jsonPath As String, context As ThemeManager.ThemeContext) As Theme
+  overload: NuclearOption.UIStyleSystem.Theme.LoadFromJson*
+  nameWithType.vb: Theme.LoadFromJson(String, ThemeManager.ThemeContext)
+  fullName.vb: NuclearOption.UIStyleSystem.Theme.LoadFromJson(String, NuclearOption.UIStyleSystem.ThemeManager.ThemeContext)
+  name.vb: LoadFromJson(String, ThemeContext)
+- uid: NuclearOption.UIStyleSystem.Theme.#ctor
+  commentId: M:NuclearOption.UIStyleSystem.Theme.#ctor
+  id: '#ctor'
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: Theme()
+  nameWithType: Theme.Theme()
+  fullName: NuclearOption.UIStyleSystem.Theme.Theme()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public Theme()
+    content.vb: Public Sub New()
+  overload: NuclearOption.UIStyleSystem.Theme.#ctor*
+  nameWithType.vb: Theme.New()
+  fullName.vb: NuclearOption.UIStyleSystem.Theme.New()
+  name.vb: New()
+- uid: NuclearOption.UIStyleSystem.Theme.Id
+  commentId: P:NuclearOption.UIStyleSystem.Theme.Id
+  id: Id
+  parent: NuclearOption.UIStyleSystem.Theme
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: Theme.Id
+  fullName: NuclearOption.UIStyleSystem.Theme.Id
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.UIStyleSystem
+  syntax:
+    content: public string Id { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Id As String
+  overload: NuclearOption.UIStyleSystem.Theme.Id*
+references:
+- uid: NuclearOption.UIStyleSystem
+  commentId: N:NuclearOption.UIStyleSystem
+  isExternal: true
+  name: NuclearOption.UIStyleSystem
+  nameWithType: NuclearOption.UIStyleSystem
+  fullName: NuclearOption.UIStyleSystem
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UIStyleSystem
+    name: UIStyleSystem
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.UIStyleSystem
+    name: UIStyleSystem
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.TextStyleItem}
+  commentId: T:System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.TextStyleItem}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.UIStyleSystem.Theme.html
+  name: List<Theme.TextStyleItem>
+  nameWithType: List<Theme.TextStyleItem>
+  fullName: System.Collections.Generic.List<NuclearOption.UIStyleSystem.Theme.TextStyleItem>
+  nameWithType.vb: List(Of Theme.TextStyleItem)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.UIStyleSystem.Theme.TextStyleItem)
+  name.vb: List(Of Theme.TextStyleItem)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.UIStyleSystem.Theme
+    name: Theme
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.Theme.TextStyleItem
+    name: TextStyleItem
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.TextStyleItem.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.UIStyleSystem.Theme
+    name: Theme
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.Theme.TextStyleItem
+    name: TextStyleItem
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.TextStyleItem.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.ImageStyleItem}
+  commentId: T:System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.ImageStyleItem}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.UIStyleSystem.Theme.html
+  name: List<Theme.ImageStyleItem>
+  nameWithType: List<Theme.ImageStyleItem>
+  fullName: System.Collections.Generic.List<NuclearOption.UIStyleSystem.Theme.ImageStyleItem>
+  nameWithType.vb: List(Of Theme.ImageStyleItem)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.UIStyleSystem.Theme.ImageStyleItem)
+  name.vb: List(Of Theme.ImageStyleItem)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.UIStyleSystem.Theme
+    name: Theme
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.Theme.ImageStyleItem
+    name: ImageStyleItem
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.ImageStyleItem.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.UIStyleSystem.Theme
+    name: Theme
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.Theme.ImageStyleItem
+    name: ImageStyleItem
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.ImageStyleItem.html
+  - name: )
+- uid: System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.ButtonStyleItem}
+  commentId: T:System.Collections.Generic.List{NuclearOption.UIStyleSystem.Theme.ButtonStyleItem}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.UIStyleSystem.Theme.html
+  name: List<Theme.ButtonStyleItem>
+  nameWithType: List<Theme.ButtonStyleItem>
+  fullName: System.Collections.Generic.List<NuclearOption.UIStyleSystem.Theme.ButtonStyleItem>
+  nameWithType.vb: List(Of Theme.ButtonStyleItem)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.UIStyleSystem.Theme.ButtonStyleItem)
+  name.vb: List(Of Theme.ButtonStyleItem)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.UIStyleSystem.Theme
+    name: Theme
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.Theme.ButtonStyleItem
+    name: ButtonStyleItem
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.ButtonStyleItem.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.UIStyleSystem.Theme
+    name: Theme
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.Theme.ButtonStyleItem
+    name: ButtonStyleItem
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.Theme.ButtonStyleItem.html
+  - name: )
+- uid: NuclearOption.UIStyleSystem.Theme.GetStyle*
+  commentId: Overload:NuclearOption.UIStyleSystem.Theme.GetStyle
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html#NuclearOption_UIStyleSystem_Theme_GetStyle__1_NuclearOption_UIStyleSystem_StyleLabel_
+  name: GetStyle
+  nameWithType: Theme.GetStyle
+  fullName: NuclearOption.UIStyleSystem.Theme.GetStyle
+- uid: NuclearOption.UIStyleSystem.StyleLabel
+  commentId: T:NuclearOption.UIStyleSystem.StyleLabel
+  parent: NuclearOption.UIStyleSystem
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.StyleLabel.html
+  name: StyleLabel
+  nameWithType: StyleLabel
+  fullName: NuclearOption.UIStyleSystem.StyleLabel
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: NuclearOption.UIStyleSystem.Theme.GetColors*
+  commentId: Overload:NuclearOption.UIStyleSystem.Theme.GetColors
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html#NuclearOption_UIStyleSystem_Theme_GetColors
+  name: GetColors
+  nameWithType: Theme.GetColors
+  fullName: NuclearOption.UIStyleSystem.Theme.GetColors
+- uid: System.Collections.Generic.List{System.Tuple{System.String,UnityEngine.Color,System.String}}
+  commentId: T:System.Collections.Generic.List{System.Tuple{System.String,UnityEngine.Color,System.String}}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<Tuple<string, Color, string>>
+  nameWithType: List<Tuple<string, Color, string>>
+  fullName: System.Collections.Generic.List<System.Tuple<string, UnityEngine.Color, string>>
+  nameWithType.vb: List(Of Tuple(Of String, Color, String))
+  fullName.vb: System.Collections.Generic.List(Of System.Tuple(Of String, UnityEngine.Color, String))
+  name.vb: List(Of Tuple(Of String, Color, String))
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: System.Tuple`3
+    name: Tuple
+    isExternal: true
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Tuple`3
+    name: Tuple
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+  - name: )
+  - name: )
+- uid: NuclearOption.UIStyleSystem.Theme.SetColors*
+  commentId: Overload:NuclearOption.UIStyleSystem.Theme.SetColors
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html#NuclearOption_UIStyleSystem_Theme_SetColors_System_Collections_Generic_List_UnityEngine_Color__
+  name: SetColors
+  nameWithType: Theme.SetColors
+  fullName: NuclearOption.UIStyleSystem.Theme.SetColors
+- uid: System.Collections.Generic.List{UnityEngine.Color}
+  commentId: T:System.Collections.Generic.List{UnityEngine.Color}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  name: List<Color>
+  nameWithType: List<Color>
+  fullName: System.Collections.Generic.List<UnityEngine.Color>
+  nameWithType.vb: List(Of Color)
+  fullName.vb: System.Collections.Generic.List(Of UnityEngine.Color)
+  name.vb: List(Of Color)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: UnityEngine.Color
+    name: Color
+    isExternal: true
+  - name: )
+- uid: NuclearOption.UIStyleSystem.Theme.SaveToJson*
+  commentId: Overload:NuclearOption.UIStyleSystem.Theme.SaveToJson
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html#NuclearOption_UIStyleSystem_Theme_SaveToJson_System_String_
+  name: SaveToJson
+  nameWithType: Theme.SaveToJson
+  fullName: NuclearOption.UIStyleSystem.Theme.SaveToJson
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.UIStyleSystem.Theme.LoadFromJson*
+  commentId: Overload:NuclearOption.UIStyleSystem.Theme.LoadFromJson
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html#NuclearOption_UIStyleSystem_Theme_LoadFromJson_System_String_NuclearOption_UIStyleSystem_ThemeManager_ThemeContext_
+  name: LoadFromJson
+  nameWithType: Theme.LoadFromJson
+  fullName: NuclearOption.UIStyleSystem.Theme.LoadFromJson
+- uid: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+  commentId: T:NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+  parent: NuclearOption.UIStyleSystem
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.ThemeManager.html
+  name: ThemeManager.ThemeContext
+  nameWithType: ThemeManager.ThemeContext
+  fullName: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+  spec.csharp:
+  - uid: NuclearOption.UIStyleSystem.ThemeManager
+    name: ThemeManager
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+    name: ThemeContext
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext.html
+  spec.vb:
+  - uid: NuclearOption.UIStyleSystem.ThemeManager
+    name: ThemeManager
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.html
+  - name: .
+  - uid: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext
+    name: ThemeContext
+    isExternal: true
+    href: NuclearOption.UIStyleSystem.ThemeManager.ThemeContext.html
+- uid: NuclearOption.UIStyleSystem.Theme
+  commentId: T:NuclearOption.UIStyleSystem.Theme
+  parent: NuclearOption.UIStyleSystem
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html
+  name: Theme
+  nameWithType: Theme
+  fullName: NuclearOption.UIStyleSystem.Theme
+- uid: NuclearOption.UIStyleSystem.Theme.#ctor*
+  commentId: Overload:NuclearOption.UIStyleSystem.Theme.#ctor
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html#NuclearOption_UIStyleSystem_Theme__ctor
+  name: Theme
+  nameWithType: Theme.Theme
+  fullName: NuclearOption.UIStyleSystem.Theme.Theme
+  nameWithType.vb: Theme.New
+  fullName.vb: NuclearOption.UIStyleSystem.Theme.New
+  name.vb: New
+- uid: NuclearOption.UIStyleSystem.Theme.Id*
+  commentId: Overload:NuclearOption.UIStyleSystem.Theme.Id
+  isExternal: true
+  href: NuclearOption.UIStyleSystem.Theme.html#NuclearOption_UIStyleSystem_Theme_Id
+  name: Id
+  nameWithType: Theme.Id
+  fullName: NuclearOption.UIStyleSystem.Theme.Id

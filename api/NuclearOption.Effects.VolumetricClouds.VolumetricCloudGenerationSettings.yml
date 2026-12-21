@@ -1,0 +1,771 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  commentId: T:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  id: VolumetricCloudGenerationSettings
+  parent: NuclearOption.Effects.VolumetricClouds
+  children:
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.#ctor
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseHorizontalPeriod
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseVerticalPeriod
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.densityResponseCurve
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.developedProfile
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionAdvectionMultiplier
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionField
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionHorizontalPeriod
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionProfile
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionStrength
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionVerticalPeriod
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpField
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpPeriod
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpStrength
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroField
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroHorizontalPeriod
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shallowProfile
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeAdvectionMultiplier
+  - NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeField
+  langs:
+  - csharp
+  - vb
+  name: VolumetricCloudGenerationSettings
+  nameWithType: VolumetricCloudGenerationSettings
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: public sealed class VolumetricCloudGenerationSettings
+    content.vb: Public NotInheritable Class VolumetricCloudGenerationSettings
+  inheritance:
+  - System.Object
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeField
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeField
+  id: shapeField
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: shapeField
+  nameWithType: VolumetricCloudGenerationSettings.shapeField
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeField
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Header("Fields")]
+
+      [Tooltip("R baked base shape")]
+
+      public Texture3D shapeField
+    return:
+      type: UnityEngine.Texture3D
+    content.vb: >-
+      <Header("Fields")>
+
+      <Tooltip("R baked base shape")>
+
+      Public shapeField As Texture3D
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Fields
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: R baked base shape
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroField
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroField
+  id: macroField
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: macroField
+  nameWithType: VolumetricCloudGenerationSettings.macroField
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroField
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("RG macro field: R cloud coverage; G shallow-to-developed potential")]
+
+      public Texture2D macroField
+    return:
+      type: UnityEngine.Texture2D
+    content.vb: >-
+      <Tooltip("RG macro field: R cloud coverage; G shallow-to-developed potential")>
+
+      Public macroField As Texture2D
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: 'RG macro field: R cloud coverage; G shallow-to-developed potential'
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionField
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionField
+  id: erosionField
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionField
+  nameWithType: VolumetricCloudGenerationSettings.erosionField
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionField
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("R baked erosion")]
+
+      public Texture3D erosionField
+    return:
+      type: UnityEngine.Texture3D
+    content.vb: >-
+      <Tooltip("R baked erosion")>
+
+      Public erosionField As Texture3D
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: R baked erosion
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpField
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpField
+  id: erosionWarpField
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionWarpField
+  nameWithType: VolumetricCloudGenerationSettings.erosionWarpField
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpField
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("RG erosion warp")]
+
+      public Texture2D erosionWarpField
+    return:
+      type: UnityEngine.Texture2D
+    content.vb: >-
+      <Tooltip("RG erosion warp")>
+
+      Public erosionWarpField As Texture2D
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: RG erosion warp
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroHorizontalPeriod
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroHorizontalPeriod
+  id: macroHorizontalPeriod
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: macroHorizontalPeriod
+  nameWithType: VolumetricCloudGenerationSettings.macroHorizontalPeriod
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.macroHorizontalPeriod
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Header("Macro Field")]
+
+      [Min(1)]
+
+      public float macroHorizontalPeriod
+    return:
+      type: System.Single
+    content.vb: >-
+      <Header("Macro Field")>
+
+      <Min(1)>
+
+      Public macroHorizontalPeriod As Single
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Macro Field
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shallowProfile
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shallowProfile
+  id: shallowProfile
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: shallowProfile
+  nameWithType: VolumetricCloudGenerationSettings.shallowProfile
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shallowProfile
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Header("Vertical Profiles")]
+
+      [Tooltip("Normalized shallow density profile over the cloud slab. Use (0,0) and (1,0) endpoints.")]
+
+      public AnimationCurve shallowProfile
+    return:
+      type: UnityEngine.AnimationCurve
+    content.vb: >-
+      <Header("Vertical Profiles")>
+
+      <Tooltip("Normalized shallow density profile over the cloud slab. Use (0,0) and (1,0) endpoints.")>
+
+      Public shallowProfile As AnimationCurve
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Vertical Profiles
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Normalized shallow density profile over the cloud slab. Use (0,0) and (1,0) endpoints.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.developedProfile
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.developedProfile
+  id: developedProfile
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: developedProfile
+  nameWithType: VolumetricCloudGenerationSettings.developedProfile
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.developedProfile
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("Normalized developed density profile over the cloud slab. Use (0,0) and (1,0) endpoints.")]
+
+      public AnimationCurve developedProfile
+    return:
+      type: UnityEngine.AnimationCurve
+    content.vb: >-
+      <Tooltip("Normalized developed density profile over the cloud slab. Use (0,0) and (1,0) endpoints.")>
+
+      Public developedProfile As AnimationCurve
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Normalized developed density profile over the cloud slab. Use (0,0) and (1,0) endpoints.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseHorizontalPeriod
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseHorizontalPeriod
+  id: baseHorizontalPeriod
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: baseHorizontalPeriod
+  nameWithType: VolumetricCloudGenerationSettings.baseHorizontalPeriod
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseHorizontalPeriod
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Header("Base Shape")]
+
+      [Min(1)]
+
+      public float baseHorizontalPeriod
+    return:
+      type: System.Single
+    content.vb: >-
+      <Header("Base Shape")>
+
+      <Min(1)>
+
+      Public baseHorizontalPeriod As Single
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Base Shape
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseVerticalPeriod
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseVerticalPeriod
+  id: baseVerticalPeriod
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: baseVerticalPeriod
+  nameWithType: VolumetricCloudGenerationSettings.baseVerticalPeriod
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.baseVerticalPeriod
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      public float baseVerticalPeriod
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(1)>
+
+      Public baseVerticalPeriod As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.densityResponseCurve
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.densityResponseCurve
+  id: densityResponseCurve
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: densityResponseCurve
+  nameWithType: VolumetricCloudGenerationSettings.densityResponseCurve
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.densityResponseCurve
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("Maps final structural cloud potential to optical density.")]
+
+      public AnimationCurve densityResponseCurve
+    return:
+      type: UnityEngine.AnimationCurve
+    content.vb: >-
+      <Tooltip("Maps final structural cloud potential to optical density.")>
+
+      Public densityResponseCurve As AnimationCurve
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Maps final structural cloud potential to optical density.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionHorizontalPeriod
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionHorizontalPeriod
+  id: erosionHorizontalPeriod
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionHorizontalPeriod
+  nameWithType: VolumetricCloudGenerationSettings.erosionHorizontalPeriod
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionHorizontalPeriod
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Header("Erosion")]
+
+      [Min(1)]
+
+      public float erosionHorizontalPeriod
+    return:
+      type: System.Single
+    content.vb: >-
+      <Header("Erosion")>
+
+      <Min(1)>
+
+      Public erosionHorizontalPeriod As Single
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Erosion
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionVerticalPeriod
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionVerticalPeriod
+  id: erosionVerticalPeriod
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionVerticalPeriod
+  nameWithType: VolumetricCloudGenerationSettings.erosionVerticalPeriod
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionVerticalPeriod
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      public float erosionVerticalPeriod
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(1)>
+
+      Public erosionVerticalPeriod As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionStrength
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionStrength
+  id: erosionStrength
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionStrength
+  nameWithType: VolumetricCloudGenerationSettings.erosionStrength
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionStrength
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Range(0, 1)]
+
+      public float erosionStrength
+    return:
+      type: System.Single
+    content.vb: >-
+      <Range(0, 1)>
+
+      Public erosionStrength As Single
+  attributes:
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionProfile
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionProfile
+  id: erosionProfile
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionProfile
+  nameWithType: VolumetricCloudGenerationSettings.erosionProfile
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionProfile
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Tooltip("Normalized erosion strength over the cloud slab.")]
+
+      public AnimationCurve erosionProfile
+    return:
+      type: UnityEngine.AnimationCurve
+    content.vb: >-
+      <Tooltip("Normalized erosion strength over the cloud slab.")>
+
+      Public erosionProfile As AnimationCurve
+  attributes:
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Normalized erosion strength over the cloud slab.
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpPeriod
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpPeriod
+  id: erosionWarpPeriod
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionWarpPeriod
+  nameWithType: VolumetricCloudGenerationSettings.erosionWarpPeriod
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpPeriod
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(1)]
+
+      public float erosionWarpPeriod
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(1)>
+
+      Public erosionWarpPeriod As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 1
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpStrength
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpStrength
+  id: erosionWarpStrength
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionWarpStrength
+  nameWithType: VolumetricCloudGenerationSettings.erosionWarpStrength
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionWarpStrength
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(0)]
+
+      public float erosionWarpStrength
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(0)>
+
+      Public erosionWarpStrength As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeAdvectionMultiplier
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeAdvectionMultiplier
+  id: shapeAdvectionMultiplier
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: shapeAdvectionMultiplier
+  nameWithType: VolumetricCloudGenerationSettings.shapeAdvectionMultiplier
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.shapeAdvectionMultiplier
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Header("Advection")]
+
+      [Min(0)]
+
+      public float shapeAdvectionMultiplier
+    return:
+      type: System.Single
+    content.vb: >-
+      <Header("Advection")>
+
+      <Min(0)>
+
+      Public shapeAdvectionMultiplier As Single
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Advection
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionAdvectionMultiplier
+  commentId: F:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionAdvectionMultiplier
+  id: erosionAdvectionMultiplier
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: erosionAdvectionMultiplier
+  nameWithType: VolumetricCloudGenerationSettings.erosionAdvectionMultiplier
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.erosionAdvectionMultiplier
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: >-
+      [Min(0)]
+
+      public float erosionAdvectionMultiplier
+    return:
+      type: System.Single
+    content.vb: >-
+      <Min(0)>
+
+      Public erosionAdvectionMultiplier As Single
+  attributes:
+  - type: UnityEngine.MinAttribute
+    ctor: UnityEngine.MinAttribute.#ctor(System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.#ctor
+  commentId: M:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings
+  langs:
+  - csharp
+  - vb
+  name: VolumetricCloudGenerationSettings()
+  nameWithType: VolumetricCloudGenerationSettings.VolumetricCloudGenerationSettings()
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.VolumetricCloudGenerationSettings()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Effects.VolumetricClouds
+  syntax:
+    content: public VolumetricCloudGenerationSettings()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.#ctor*
+  nameWithType.vb: VolumetricCloudGenerationSettings.New()
+  fullName.vb: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.New()
+  name.vb: New()
+references:
+- uid: NuclearOption.Effects.VolumetricClouds
+  commentId: N:NuclearOption.Effects.VolumetricClouds
+  isExternal: true
+  name: NuclearOption.Effects.VolumetricClouds
+  nameWithType: NuclearOption.Effects.VolumetricClouds
+  fullName: NuclearOption.Effects.VolumetricClouds
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects.VolumetricClouds
+    name: VolumetricClouds
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects
+    name: Effects
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Effects.VolumetricClouds
+    name: VolumetricClouds
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Texture3D
+  commentId: T:UnityEngine.Texture3D
+  parent: UnityEngine
+  isExternal: true
+  name: Texture3D
+  nameWithType: Texture3D
+  fullName: UnityEngine.Texture3D
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.Texture2D
+  commentId: T:UnityEngine.Texture2D
+  parent: UnityEngine
+  isExternal: true
+  name: Texture2D
+  nameWithType: Texture2D
+  fullName: UnityEngine.Texture2D
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: UnityEngine.AnimationCurve
+  commentId: T:UnityEngine.AnimationCurve
+  parent: UnityEngine
+  isExternal: true
+  name: AnimationCurve
+  nameWithType: AnimationCurve
+  fullName: UnityEngine.AnimationCurve
+- uid: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.#ctor*
+  commentId: Overload:NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.#ctor
+  isExternal: true
+  href: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.html#NuclearOption_Effects_VolumetricClouds_VolumetricCloudGenerationSettings__ctor
+  name: VolumetricCloudGenerationSettings
+  nameWithType: VolumetricCloudGenerationSettings.VolumetricCloudGenerationSettings
+  fullName: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.VolumetricCloudGenerationSettings
+  nameWithType.vb: VolumetricCloudGenerationSettings.New
+  fullName.vb: NuclearOption.Effects.VolumetricClouds.VolumetricCloudGenerationSettings.New
+  name.vb: New

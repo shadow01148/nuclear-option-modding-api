@@ -1,0 +1,1033 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  commentId: T:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  id: AlternativeSpawnPointHandle
+  parent: NuclearOption.MissionEditorScripts
+  children:
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.#ctor
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ActiveHandles
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup(NuclearOption.MissionEditorScripts.SpawnPointGhosts,NuclearOption.SavedMission.SavedUnit,NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint,Unit,System.Int32,UnityEngine.Material)
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex(System.Int32)
+  - NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery(LiveryKey)
+  langs:
+  - csharp
+  - vb
+  name: AlternativeSpawnPointHandle
+  nameWithType: AlternativeSpawnPointHandle
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: 'public class AlternativeSpawnPointHandle : MonoBehaviour, IEditorSelectable, IEditorSelectableProxy'
+    content.vb: Public Class AlternativeSpawnPointHandle Inherits MonoBehaviour Implements IEditorSelectable, IEditorSelectableProxy
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  implements:
+  - NuclearOption.MissionEditorScripts.IEditorSelectable
+  - NuclearOption.MissionEditorScripts.IEditorSelectableProxy
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ActiveHandles
+  commentId: F:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ActiveHandles
+  id: ActiveHandles
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: ActiveHandles
+  nameWithType: AlternativeSpawnPointHandle.ActiveHandles
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ActiveHandles
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public static readonly List<AlternativeSpawnPointHandle> ActiveHandles
+    return:
+      type: System.Collections.Generic.List{NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle}
+    content.vb: Public Shared ReadOnly ActiveHandles As List(Of AlternativeSpawnPointHandle)
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup(NuclearOption.MissionEditorScripts.SpawnPointGhosts,NuclearOption.SavedMission.SavedUnit,NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint,Unit,System.Int32,UnityEngine.Material)
+  commentId: M:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup(NuclearOption.MissionEditorScripts.SpawnPointGhosts,NuclearOption.SavedMission.SavedUnit,NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint,Unit,System.Int32,UnityEngine.Material)
+  id: Setup(NuclearOption.MissionEditorScripts.SpawnPointGhosts,NuclearOption.SavedMission.SavedUnit,NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint,Unit,System.Int32,UnityEngine.Material)
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: Setup(SpawnPointGhosts, SavedUnit, AlternativeSpawnPoint, Unit, int, Material)
+  nameWithType: AlternativeSpawnPointHandle.Setup(SpawnPointGhosts, SavedUnit, SavedUnit.AlternativeSpawnPoint, Unit, int, Material)
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup(NuclearOption.MissionEditorScripts.SpawnPointGhosts, NuclearOption.SavedMission.SavedUnit, NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint, Unit, int, UnityEngine.Material)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void Setup(SpawnPointGhosts ghosts, SavedUnit targetUnit, SavedUnit.AlternativeSpawnPoint spawnPoint, Unit ghostUnit, int spawnPointIndex, Material ghostBaseMaterial)
+    parameters:
+    - id: ghosts
+      type: NuclearOption.MissionEditorScripts.SpawnPointGhosts
+    - id: targetUnit
+      type: NuclearOption.SavedMission.SavedUnit
+    - id: spawnPoint
+      type: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint
+    - id: ghostUnit
+      type: Unit
+    - id: spawnPointIndex
+      type: System.Int32
+    - id: ghostBaseMaterial
+      type: UnityEngine.Material
+    content.vb: Public Sub Setup(ghosts As SpawnPointGhosts, targetUnit As SavedUnit, spawnPoint As SavedUnit.AlternativeSpawnPoint, ghostUnit As Unit, spawnPointIndex As Integer, ghostBaseMaterial As Material)
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup*
+  nameWithType.vb: AlternativeSpawnPointHandle.Setup(SpawnPointGhosts, SavedUnit, SavedUnit.AlternativeSpawnPoint, Unit, Integer, Material)
+  fullName.vb: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup(NuclearOption.MissionEditorScripts.SpawnPointGhosts, NuclearOption.SavedMission.SavedUnit, NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint, Unit, Integer, UnityEngine.Material)
+  name.vb: Setup(SpawnPointGhosts, SavedUnit, AlternativeSpawnPoint, Unit, Integer, Material)
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial
+  commentId: M:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial
+  id: ApplyGhostMaterial
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: ApplyGhostMaterial()
+  nameWithType: AlternativeSpawnPointHandle.ApplyGhostMaterial()
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void ApplyGhostMaterial()
+    content.vb: Public Sub ApplyGhostMaterial()
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery(LiveryKey)
+  commentId: M:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery(LiveryKey)
+  id: UpdateLivery(LiveryKey)
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: UpdateLivery(LiveryKey)
+  nameWithType: AlternativeSpawnPointHandle.UpdateLivery(LiveryKey)
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery(LiveryKey)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void UpdateLivery(LiveryKey liveryKey)
+    parameters:
+    - id: liveryKey
+      type: LiveryKey
+    content.vb: Public Sub UpdateLivery(liveryKey As LiveryKey)
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex(System.Int32)
+  commentId: M:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex(System.Int32)
+  id: UpdateIndex(System.Int32)
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: UpdateIndex(int)
+  nameWithType: AlternativeSpawnPointHandle.UpdateIndex(int)
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex(int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public void UpdateIndex(int newIndex)
+    parameters:
+    - id: newIndex
+      type: System.Int32
+    content.vb: Public Sub UpdateIndex(newIndex As Integer)
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex*
+  nameWithType.vb: AlternativeSpawnPointHandle.UpdateIndex(Integer)
+  fullName.vb: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex(Integer)
+  name.vb: UpdateIndex(Integer)
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.#ctor
+  commentId: M:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.#ctor
+  id: '#ctor'
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: AlternativeSpawnPointHandle()
+  nameWithType: AlternativeSpawnPointHandle.AlternativeSpawnPointHandle()
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.AlternativeSpawnPointHandle()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public AlternativeSpawnPointHandle()
+    content.vb: Public Sub New()
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.#ctor*
+  nameWithType.vb: AlternativeSpawnPointHandle.New()
+  fullName.vb: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.New()
+  name.vb: New()
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority
+  id: SelectionPriority
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: SelectionPriority
+  nameWithType: AlternativeSpawnPointHandle.SelectionPriority
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  example: []
+  syntax:
+    content: public int SelectionPriority { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property SelectionPriority As Integer
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority*
+  implements:
+  - NuclearOption.MissionEditorScripts.IEditorSelectable.SelectionPriority
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts
+  id: Ghosts
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: Ghosts
+  nameWithType: AlternativeSpawnPointHandle.Ghosts
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public SpawnPointGhosts Ghosts { get; }
+    parameters: []
+    return:
+      type: NuclearOption.MissionEditorScripts.SpawnPointGhosts
+    content.vb: Public ReadOnly Property Ghosts As SpawnPointGhosts
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit
+  id: TargetUnit
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: TargetUnit
+  nameWithType: AlternativeSpawnPointHandle.TargetUnit
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public SavedUnit TargetUnit { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SavedMission.SavedUnit
+    content.vb: Public ReadOnly Property TargetUnit As SavedUnit
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint
+  id: SpawnPoint
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: SpawnPoint
+  nameWithType: AlternativeSpawnPointHandle.SpawnPoint
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public SavedUnit.AlternativeSpawnPoint SpawnPoint { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint
+    content.vb: Public ReadOnly Property SpawnPoint As SavedUnit.AlternativeSpawnPoint
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit
+  id: GhostUnit
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: GhostUnit
+  nameWithType: AlternativeSpawnPointHandle.GhostUnit
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public Unit GhostUnit { get; }
+    parameters: []
+    return:
+      type: Unit
+    content.vb: Public ReadOnly Property GhostUnit As Unit
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex
+  id: SpawnPointIndex
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: SpawnPointIndex
+  nameWithType: AlternativeSpawnPointHandle.SpawnPointIndex
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public int SpawnPointIndex { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property SpawnPointIndex As Integer
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial
+  id: GhostBaseMaterial
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: GhostBaseMaterial
+  nameWithType: AlternativeSpawnPointHandle.GhostBaseMaterial
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public Material GhostBaseMaterial { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Material
+    content.vb: Public ReadOnly Property GhostBaseMaterial As Material
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper
+  id: PositionWrapper
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: PositionWrapper
+  nameWithType: AlternativeSpawnPointHandle.PositionWrapper
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public ValueWrapperGlobalPosition PositionWrapper { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SavedMission.ValueWrapperGlobalPosition
+    content.vb: Public ReadOnly Property PositionWrapper As ValueWrapperGlobalPosition
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper*
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper
+  commentId: P:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper
+  id: RotationWrapper
+  parent: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+  langs:
+  - csharp
+  - vb
+  name: RotationWrapper
+  nameWithType: AlternativeSpawnPointHandle.RotationWrapper
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper
+  type: Property
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.MissionEditorScripts
+  syntax:
+    content: public ValueWrapperQuaternion RotationWrapper { get; }
+    parameters: []
+    return:
+      type: NuclearOption.SavedMission.ValueWrapperQuaternion
+    content.vb: Public ReadOnly Property RotationWrapper As ValueWrapperQuaternion
+  overload: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper*
+references:
+- uid: NuclearOption.MissionEditorScripts
+  commentId: N:NuclearOption.MissionEditorScripts
+  isExternal: true
+  name: NuclearOption.MissionEditorScripts
+  nameWithType: NuclearOption.MissionEditorScripts
+  fullName: NuclearOption.MissionEditorScripts
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.MissionEditorScripts
+    name: MissionEditorScripts
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: NuclearOption.MissionEditorScripts.IEditorSelectable
+  commentId: T:NuclearOption.MissionEditorScripts.IEditorSelectable
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IEditorSelectable.html
+  name: IEditorSelectable
+  nameWithType: IEditorSelectable
+  fullName: NuclearOption.MissionEditorScripts.IEditorSelectable
+- uid: NuclearOption.MissionEditorScripts.IEditorSelectableProxy
+  commentId: T:NuclearOption.MissionEditorScripts.IEditorSelectableProxy
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IEditorSelectableProxy.html
+  name: IEditorSelectableProxy
+  nameWithType: IEditorSelectableProxy
+  fullName: NuclearOption.MissionEditorScripts.IEditorSelectableProxy
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Collections.Generic.List{NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle}
+  commentId: T:System.Collections.Generic.List{NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html
+  name: List<AlternativeSpawnPointHandle>
+  nameWithType: List<AlternativeSpawnPointHandle>
+  fullName: System.Collections.Generic.List<NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle>
+  nameWithType.vb: List(Of AlternativeSpawnPointHandle)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle)
+  name.vb: List(Of AlternativeSpawnPointHandle)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+    name: AlternativeSpawnPointHandle
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle
+    name: AlternativeSpawnPointHandle
+    isExternal: true
+    href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_Setup_NuclearOption_MissionEditorScripts_SpawnPointGhosts_NuclearOption_SavedMission_SavedUnit_NuclearOption_SavedMission_SavedUnit_AlternativeSpawnPoint_Unit_System_Int32_UnityEngine_Material_
+  name: Setup
+  nameWithType: AlternativeSpawnPointHandle.Setup
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Setup
+- uid: NuclearOption.MissionEditorScripts.SpawnPointGhosts
+  commentId: T:NuclearOption.MissionEditorScripts.SpawnPointGhosts
+  parent: NuclearOption.MissionEditorScripts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.SpawnPointGhosts.html
+  name: SpawnPointGhosts
+  nameWithType: SpawnPointGhosts
+  fullName: NuclearOption.MissionEditorScripts.SpawnPointGhosts
+- uid: NuclearOption.SavedMission.SavedUnit
+  commentId: T:NuclearOption.SavedMission.SavedUnit
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: SavedUnit
+  nameWithType: SavedUnit
+  fullName: NuclearOption.SavedMission.SavedUnit
+- uid: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint
+  commentId: T:NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.SavedUnit.html
+  name: SavedUnit.AlternativeSpawnPoint
+  nameWithType: SavedUnit.AlternativeSpawnPoint
+  fullName: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint
+  spec.csharp:
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: .
+  - uid: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint
+    name: AlternativeSpawnPoint
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint.html
+  spec.vb:
+  - uid: NuclearOption.SavedMission.SavedUnit
+    name: SavedUnit
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.html
+  - name: .
+  - uid: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint
+    name: AlternativeSpawnPoint
+    isExternal: true
+    href: NuclearOption.SavedMission.SavedUnit.AlternativeSpawnPoint.html
+- uid: Unit
+  commentId: T:Unit
+  isExternal: true
+  name: Unit
+  nameWithType: Unit
+  fullName: Unit
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: UnityEngine.Material
+  commentId: T:UnityEngine.Material
+  parent: UnityEngine
+  isExternal: true
+  name: Material
+  nameWithType: Material
+  fullName: UnityEngine.Material
+- uid: NuclearOption.SavedMission
+  commentId: N:NuclearOption.SavedMission
+  isExternal: true
+  name: NuclearOption.SavedMission
+  nameWithType: NuclearOption.SavedMission
+  fullName: NuclearOption.SavedMission
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.SavedMission
+    name: SavedMission
+    isExternal: true
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_ApplyGhostMaterial
+  name: ApplyGhostMaterial
+  nameWithType: AlternativeSpawnPointHandle.ApplyGhostMaterial
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.ApplyGhostMaterial
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_UpdateLivery_LiveryKey_
+  name: UpdateLivery
+  nameWithType: AlternativeSpawnPointHandle.UpdateLivery
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateLivery
+- uid: LiveryKey
+  commentId: T:LiveryKey
+  isExternal: true
+  name: LiveryKey
+  nameWithType: LiveryKey
+  fullName: LiveryKey
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_UpdateIndex_System_Int32_
+  name: UpdateIndex
+  nameWithType: AlternativeSpawnPointHandle.UpdateIndex
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.UpdateIndex
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.#ctor*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.#ctor
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle__ctor
+  name: AlternativeSpawnPointHandle
+  nameWithType: AlternativeSpawnPointHandle.AlternativeSpawnPointHandle
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.AlternativeSpawnPointHandle
+  nameWithType.vb: AlternativeSpawnPointHandle.New
+  fullName.vb: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.New
+  name.vb: New
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_SelectionPriority
+  name: SelectionPriority
+  nameWithType: AlternativeSpawnPointHandle.SelectionPriority
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SelectionPriority
+- uid: NuclearOption.MissionEditorScripts.IEditorSelectable.SelectionPriority
+  commentId: P:NuclearOption.MissionEditorScripts.IEditorSelectable.SelectionPriority
+  parent: NuclearOption.MissionEditorScripts.IEditorSelectable
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.IEditorSelectable.html#NuclearOption_MissionEditorScripts_IEditorSelectable_SelectionPriority
+  name: SelectionPriority
+  nameWithType: IEditorSelectable.SelectionPriority
+  fullName: NuclearOption.MissionEditorScripts.IEditorSelectable.SelectionPriority
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_Ghosts
+  name: Ghosts
+  nameWithType: AlternativeSpawnPointHandle.Ghosts
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.Ghosts
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_TargetUnit
+  name: TargetUnit
+  nameWithType: AlternativeSpawnPointHandle.TargetUnit
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.TargetUnit
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_SpawnPoint
+  name: SpawnPoint
+  nameWithType: AlternativeSpawnPointHandle.SpawnPoint
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPoint
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_GhostUnit
+  name: GhostUnit
+  nameWithType: AlternativeSpawnPointHandle.GhostUnit
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostUnit
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_SpawnPointIndex
+  name: SpawnPointIndex
+  nameWithType: AlternativeSpawnPointHandle.SpawnPointIndex
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.SpawnPointIndex
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_GhostBaseMaterial
+  name: GhostBaseMaterial
+  nameWithType: AlternativeSpawnPointHandle.GhostBaseMaterial
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.GhostBaseMaterial
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_PositionWrapper
+  name: PositionWrapper
+  nameWithType: AlternativeSpawnPointHandle.PositionWrapper
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.PositionWrapper
+- uid: NuclearOption.SavedMission.ValueWrapperGlobalPosition
+  commentId: T:NuclearOption.SavedMission.ValueWrapperGlobalPosition
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperGlobalPosition.html
+  name: ValueWrapperGlobalPosition
+  nameWithType: ValueWrapperGlobalPosition
+  fullName: NuclearOption.SavedMission.ValueWrapperGlobalPosition
+- uid: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper*
+  commentId: Overload:NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper
+  isExternal: true
+  href: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.html#NuclearOption_MissionEditorScripts_AlternativeSpawnPointHandle_RotationWrapper
+  name: RotationWrapper
+  nameWithType: AlternativeSpawnPointHandle.RotationWrapper
+  fullName: NuclearOption.MissionEditorScripts.AlternativeSpawnPointHandle.RotationWrapper
+- uid: NuclearOption.SavedMission.ValueWrapperQuaternion
+  commentId: T:NuclearOption.SavedMission.ValueWrapperQuaternion
+  parent: NuclearOption.SavedMission
+  isExternal: true
+  href: NuclearOption.SavedMission.ValueWrapperQuaternion.html
+  name: ValueWrapperQuaternion
+  nameWithType: ValueWrapperQuaternion
+  fullName: NuclearOption.SavedMission.ValueWrapperQuaternion

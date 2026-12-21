@@ -1,0 +1,1373 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.Chat.ChatCommandManager
+  commentId: T:NuclearOption.Chat.ChatCommandManager
+  id: ChatCommandManager
+  parent: NuclearOption.Chat
+  children:
+  - NuclearOption.Chat.ChatCommandManager.#ctor
+  - NuclearOption.Chat.ChatCommandManager.Awake
+  - NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand(System.String,System.String,Mirage.INetworkPlayer)
+  - NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal(System.String,System.String)
+  - NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors(System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor})
+  - NuclearOption.Chat.ChatCommandManager.GetRpcCount
+  - NuclearOption.Chat.ChatCommandManager.HasLocalPermission(NuclearOption.ModdingApi.PermissionLevel)
+  - NuclearOption.Chat.ChatCommandManager.IsCommandVisible(NuclearOption.Chat.ChatCommandDescriptor)
+  - NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_ARGS_LENGTH
+  - NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_NAME_LENGTH
+  - NuclearOption.Chat.ChatCommandManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  - NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  - NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  - NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  - NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835(System.String,System.String,Mirage.INetworkPlayer)
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandManager
+  nameWithType: ChatCommandManager
+  fullName: NuclearOption.Chat.ChatCommandManager
+  type: Class
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: 'public class ChatCommandManager : NetworkSceneSingleton<ChatCommandManager>'
+    content.vb: Public Class ChatCommandManager Inherits NetworkSceneSingleton(Of ChatCommandManager)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Mirage.NetworkBehaviour
+  - NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}
+  extensionMethods:
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  - UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+- uid: NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_NAME_LENGTH
+  commentId: F:NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_NAME_LENGTH
+  id: MAX_COMMAND_NAME_LENGTH
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: MAX_COMMAND_NAME_LENGTH
+  nameWithType: ChatCommandManager.MAX_COMMAND_NAME_LENGTH
+  fullName: NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_NAME_LENGTH
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const int MAX_COMMAND_NAME_LENGTH = 32
+    return:
+      type: System.Int32
+    content.vb: Public Const MAX_COMMAND_NAME_LENGTH As Integer = 32
+- uid: NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_ARGS_LENGTH
+  commentId: F:NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_ARGS_LENGTH
+  id: MAX_COMMAND_ARGS_LENGTH
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: MAX_COMMAND_ARGS_LENGTH
+  nameWithType: ChatCommandManager.MAX_COMMAND_ARGS_LENGTH
+  fullName: NuclearOption.Chat.ChatCommandManager.MAX_COMMAND_ARGS_LENGTH
+  type: Field
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public const int MAX_COMMAND_ARGS_LENGTH = 256
+    return:
+      type: System.Int32
+    content.vb: Public Const MAX_COMMAND_ARGS_LENGTH As Integer = 256
+- uid: NuclearOption.Chat.ChatCommandManager.Awake
+  commentId: M:NuclearOption.Chat.ChatCommandManager.Awake
+  id: Awake
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: ChatCommandManager.Awake()
+  fullName: NuclearOption.Chat.ChatCommandManager.Awake()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  example: []
+  syntax:
+    content: protected override void Awake()
+    content.vb: Protected Overrides Sub Awake()
+  overridden: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.Awake
+  overload: NuclearOption.Chat.ChatCommandManager.Awake*
+- uid: NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  id: TryGetModServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: TryGetModServerCommandDescriptor(string, out ChatCommandDescriptor)
+  nameWithType: ChatCommandManager.TryGetModServerCommandDescriptor(string, out ChatCommandDescriptor)
+  fullName: NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor(string, out NuclearOption.Chat.ChatCommandDescriptor)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool TryGetModServerCommandDescriptor(string commandName, out ChatCommandDescriptor descriptor)
+    parameters:
+    - id: commandName
+      type: System.String
+    - id: descriptor
+      type: NuclearOption.Chat.ChatCommandDescriptor
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetModServerCommandDescriptor(commandName As String, descriptor As ChatCommandDescriptor) As Boolean
+  overload: NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor*
+  nameWithType.vb: ChatCommandManager.TryGetModServerCommandDescriptor(String, ChatCommandDescriptor)
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor(String, NuclearOption.Chat.ChatCommandDescriptor)
+  name.vb: TryGetModServerCommandDescriptor(String, ChatCommandDescriptor)
+- uid: NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  id: TryGetServerCommandDescriptor(System.String,NuclearOption.Chat.ChatCommandDescriptor@)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: TryGetServerCommandDescriptor(string, out ChatCommandDescriptor)
+  nameWithType: ChatCommandManager.TryGetServerCommandDescriptor(string, out ChatCommandDescriptor)
+  fullName: NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor(string, out NuclearOption.Chat.ChatCommandDescriptor)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public bool TryGetServerCommandDescriptor(string commandName, out ChatCommandDescriptor descriptor)
+    parameters:
+    - id: commandName
+      type: System.String
+    - id: descriptor
+      type: NuclearOption.Chat.ChatCommandDescriptor
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetServerCommandDescriptor(commandName As String, descriptor As ChatCommandDescriptor) As Boolean
+  overload: NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor*
+  nameWithType.vb: ChatCommandManager.TryGetServerCommandDescriptor(String, ChatCommandDescriptor)
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor(String, NuclearOption.Chat.ChatCommandDescriptor)
+  name.vb: TryGetServerCommandDescriptor(String, ChatCommandDescriptor)
+- uid: NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors(System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor})
+  commentId: M:NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors(System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor})
+  id: GetAllCommandDescriptors(System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor})
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: GetAllCommandDescriptors(List<ChatCommandDescriptor>)
+  nameWithType: ChatCommandManager.GetAllCommandDescriptors(List<ChatCommandDescriptor>)
+  fullName: NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors(System.Collections.Generic.List<NuclearOption.Chat.ChatCommandDescriptor>)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void GetAllCommandDescriptors(List<ChatCommandDescriptor> result)
+    parameters:
+    - id: result
+      type: System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor}
+    content.vb: Public Sub GetAllCommandDescriptors(result As List(Of ChatCommandDescriptor))
+  overload: NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors*
+  nameWithType.vb: ChatCommandManager.GetAllCommandDescriptors(List(Of ChatCommandDescriptor))
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors(System.Collections.Generic.List(Of NuclearOption.Chat.ChatCommandDescriptor))
+  name.vb: GetAllCommandDescriptors(List(Of ChatCommandDescriptor))
+- uid: NuclearOption.Chat.ChatCommandManager.IsCommandVisible(NuclearOption.Chat.ChatCommandDescriptor)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.IsCommandVisible(NuclearOption.Chat.ChatCommandDescriptor)
+  id: IsCommandVisible(NuclearOption.Chat.ChatCommandDescriptor)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: IsCommandVisible(ChatCommandDescriptor)
+  nameWithType: ChatCommandManager.IsCommandVisible(ChatCommandDescriptor)
+  fullName: NuclearOption.Chat.ChatCommandManager.IsCommandVisible(NuclearOption.Chat.ChatCommandDescriptor)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool IsCommandVisible(ChatCommandDescriptor command)
+    parameters:
+    - id: command
+      type: NuclearOption.Chat.ChatCommandDescriptor
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsCommandVisible(command As ChatCommandDescriptor) As Boolean
+  overload: NuclearOption.Chat.ChatCommandManager.IsCommandVisible*
+- uid: NuclearOption.Chat.ChatCommandManager.HasLocalPermission(NuclearOption.ModdingApi.PermissionLevel)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.HasLocalPermission(NuclearOption.ModdingApi.PermissionLevel)
+  id: HasLocalPermission(NuclearOption.ModdingApi.PermissionLevel)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: HasLocalPermission(PermissionLevel)
+  nameWithType: ChatCommandManager.HasLocalPermission(PermissionLevel)
+  fullName: NuclearOption.Chat.ChatCommandManager.HasLocalPermission(NuclearOption.ModdingApi.PermissionLevel)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public static bool HasLocalPermission(PermissionLevel required)
+    parameters:
+    - id: required
+      type: NuclearOption.ModdingApi.PermissionLevel
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function HasLocalPermission(required As PermissionLevel) As Boolean
+  overload: NuclearOption.Chat.ChatCommandManager.HasLocalPermission*
+- uid: NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal(System.String,System.String)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal(System.String,System.String)
+  id: ExecuteCommandLocal(System.String,System.String)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: ExecuteCommandLocal(string, string)
+  nameWithType: ChatCommandManager.ExecuteCommandLocal(string, string)
+  fullName: NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal(string, string)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public void ExecuteCommandLocal(string commandName, string rawArgs)
+    parameters:
+    - id: commandName
+      type: System.String
+    - id: rawArgs
+      type: System.String
+    content.vb: Public Sub ExecuteCommandLocal(commandName As String, rawArgs As String)
+  overload: NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal*
+  nameWithType.vb: ChatCommandManager.ExecuteCommandLocal(String, String)
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal(String, String)
+  name.vb: ExecuteCommandLocal(String, String)
+- uid: NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand(System.String,System.String,Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand(System.String,System.String,Mirage.INetworkPlayer)
+  id: CmdExecuteCommand(System.String,System.String,Mirage.INetworkPlayer)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: CmdExecuteCommand(string, string, INetworkPlayer)
+  nameWithType: ChatCommandManager.CmdExecuteCommand(string, string, INetworkPlayer)
+  fullName: NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand(string, string, Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: >-
+      [ServerRpc(requireAuthority = false)]
+
+      [RateLimit(Interval = 1, Refill = 5, MaxTokens = 15, Penalty = 1)]
+
+      public UniTask<ChatCommandResult> CmdExecuteCommand(string commandName, string rawArgs, INetworkPlayer sender = null)
+    parameters:
+    - id: commandName
+      type: System.String
+      attributes:
+      - type: Mirage.MaxLengthAttribute
+        ctor: Mirage.MaxLengthAttribute.#ctor(System.Int32)
+        arguments:
+        - type: System.Int32
+          value: 32
+    - id: rawArgs
+      type: System.String
+      attributes:
+      - type: Mirage.MaxLengthAttribute
+        ctor: Mirage.MaxLengthAttribute.#ctor(System.Int32)
+        arguments:
+        - type: System.Int32
+          value: 256
+    - id: sender
+      type: Mirage.INetworkPlayer
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+    content.vb: >-
+      <ServerRpc(requireAuthority:=False)>
+
+      <RateLimit(Interval:=1, Refill:=5, MaxTokens:=15, Penalty:=1)>
+
+      Public Function CmdExecuteCommand(commandName As String, rawArgs As String, sender As INetworkPlayer = Nothing) As UniTask(Of ChatCommandResult)
+  overload: NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand*
+  attributes:
+  - type: Mirage.ServerRpcAttribute
+    ctor: Mirage.ServerRpcAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: requireAuthority
+      type: System.Boolean
+      value: false
+  - type: Mirage.RateLimitAttribute
+    ctor: Mirage.RateLimitAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: Interval
+      type: System.Single
+      value: 1
+    - name: Refill
+      type: System.Int32
+      value: 5
+    - name: MaxTokens
+      type: System.Int32
+      value: 15
+    - name: Penalty
+      type: System.Int32
+      value: 1
+  nameWithType.vb: ChatCommandManager.CmdExecuteCommand(String, String, INetworkPlayer)
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand(String, String, Mirage.INetworkPlayer)
+  name.vb: CmdExecuteCommand(String, String, INetworkPlayer)
+- uid: NuclearOption.Chat.ChatCommandManager.#ctor
+  commentId: M:NuclearOption.Chat.ChatCommandManager.#ctor
+  id: '#ctor'
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: ChatCommandManager()
+  nameWithType: ChatCommandManager.ChatCommandManager()
+  fullName: NuclearOption.Chat.ChatCommandManager.ChatCommandManager()
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public ChatCommandManager()
+    content.vb: Public Sub New()
+  overload: NuclearOption.Chat.ChatCommandManager.#ctor*
+  nameWithType.vb: ChatCommandManager.New()
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.New()
+  name.vb: New()
+- uid: NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835(System.String,System.String,Mirage.INetworkPlayer)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835(System.String,System.String,Mirage.INetworkPlayer)
+  id: UserCode_CmdExecuteCommand_-1762240835(System.String,System.String,Mirage.INetworkPlayer)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: UserCode_CmdExecuteCommand_-1762240835(string, string, INetworkPlayer)
+  nameWithType: ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835(string, string, INetworkPlayer)
+  fullName: NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835(string, string, Mirage.INetworkPlayer)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: public UniTask<ChatCommandResult> UserCode_CmdExecuteCommand_-1762240835(string commandName, string rawArgs, INetworkPlayer sender)
+    parameters:
+    - id: commandName
+      type: System.String
+    - id: rawArgs
+      type: System.String
+    - id: sender
+      type: Mirage.INetworkPlayer
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+    content.vb: Public Function UserCode_CmdExecuteCommand_-1762240835(commandName As String, rawArgs As String, sender As INetworkPlayer) As UniTask(Of ChatCommandResult)
+  overload: NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835*
+  nameWithType.vb: ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835(String, String, INetworkPlayer)
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835(String, String, Mirage.INetworkPlayer)
+  name.vb: UserCode_CmdExecuteCommand_-1762240835(String, String, INetworkPlayer)
+- uid: NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  id: Skeleton_CmdExecuteCommand_-1762240835(Mirage.NetworkBehaviour,Mirage.Serialization.NetworkReader,Mirage.INetworkPlayer,System.Int32)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: Skeleton_CmdExecuteCommand_-1762240835(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  nameWithType: ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835(NetworkBehaviour, NetworkReader, INetworkPlayer, int)
+  fullName: NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, int)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  syntax:
+    content: protected static UniTask<ChatCommandResult> Skeleton_CmdExecuteCommand_-1762240835(NetworkBehaviour behaviour, NetworkReader reader, INetworkPlayer senderConnection, int replyId)
+    parameters:
+    - id: behaviour
+      type: Mirage.NetworkBehaviour
+    - id: reader
+      type: Mirage.Serialization.NetworkReader
+    - id: senderConnection
+      type: Mirage.INetworkPlayer
+    - id: replyId
+      type: System.Int32
+    return:
+      type: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+    content.vb: Protected Shared Function Skeleton_CmdExecuteCommand_-1762240835(behaviour As NetworkBehaviour, reader As NetworkReader, senderConnection As INetworkPlayer, replyId As Integer) As UniTask(Of ChatCommandResult)
+  overload: NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835*
+  nameWithType.vb: ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835(Mirage.NetworkBehaviour, Mirage.Serialization.NetworkReader, Mirage.INetworkPlayer, Integer)
+  name.vb: Skeleton_CmdExecuteCommand_-1762240835(NetworkBehaviour, NetworkReader, INetworkPlayer, Integer)
+- uid: NuclearOption.Chat.ChatCommandManager.GetRpcCount
+  commentId: M:NuclearOption.Chat.ChatCommandManager.GetRpcCount
+  id: GetRpcCount
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: GetRpcCount()
+  nameWithType: ChatCommandManager.GetRpcCount()
+  fullName: NuclearOption.Chat.ChatCommandManager.GetRpcCount()
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  example: []
+  syntax:
+    content: protected override int GetRpcCount()
+    return:
+      type: System.Int32
+    content.vb: Protected Overrides Function GetRpcCount() As Integer
+  overridden: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.GetRpcCount
+  overload: NuclearOption.Chat.ChatCommandManager.GetRpcCount*
+- uid: NuclearOption.Chat.ChatCommandManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  commentId: M:NuclearOption.Chat.ChatCommandManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  id: RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  parent: NuclearOption.Chat.ChatCommandManager
+  langs:
+  - csharp
+  - vb
+  name: RegisterRpc(RemoteCallCollection)
+  nameWithType: ChatCommandManager.RegisterRpc(RemoteCallCollection)
+  fullName: NuclearOption.Chat.ChatCommandManager.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.Chat
+  example: []
+  syntax:
+    content: public override void RegisterRpc(RemoteCallCollection collection)
+    parameters:
+    - id: collection
+      type: Mirage.RemoteCalls.RemoteCallCollection
+    content.vb: Public Overrides Sub RegisterRpc(collection As RemoteCallCollection)
+  overridden: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  overload: NuclearOption.Chat.ChatCommandManager.RegisterRpc*
+references:
+- uid: NuclearOption.Chat
+  commentId: N:NuclearOption.Chat
+  isExternal: true
+  name: NuclearOption.Chat
+  nameWithType: NuclearOption.Chat
+  fullName: NuclearOption.Chat
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.Chat
+    name: Chat
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Mirage.NetworkBehaviour
+  commentId: T:Mirage.NetworkBehaviour
+  parent: Mirage
+  isExternal: true
+  name: NetworkBehaviour
+  nameWithType: NetworkBehaviour
+  fullName: Mirage.NetworkBehaviour
+- uid: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}
+  commentId: T:NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}
+  definition: NetworkSceneSingleton`1
+  href: NuclearOption.Chat.ChatCommandManager.html
+  name: NetworkSceneSingleton<ChatCommandManager>
+  nameWithType: NetworkSceneSingleton<ChatCommandManager>
+  fullName: NetworkSceneSingleton<NuclearOption.Chat.ChatCommandManager>
+  nameWithType.vb: NetworkSceneSingleton(Of ChatCommandManager)
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Chat.ChatCommandManager)
+  name.vb: NetworkSceneSingleton(Of ChatCommandManager)
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Chat.ChatCommandManager
+    name: ChatCommandManager
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandManager.html
+  - name: '>'
+  spec.vb:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Chat.ChatCommandManager
+    name: ChatCommandManager
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandManager.html
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectHeight(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: UnityEngine.Component.NuclearOption.RectTransformExtensions.SetRectWidth(System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  parent: NuclearOption.RectTransformExtensions
+  definition: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Mirage
+  commentId: N:Mirage
+  isExternal: true
+  name: Mirage
+  nameWithType: Mirage
+  fullName: Mirage
+- uid: NetworkSceneSingleton`1
+  commentId: T:NetworkSceneSingleton`1
+  isExternal: true
+  name: NetworkSceneSingleton<T>
+  nameWithType: NetworkSceneSingleton<T>
+  fullName: NetworkSceneSingleton<T>
+  nameWithType.vb: NetworkSceneSingleton(Of T)
+  fullName.vb: NetworkSceneSingleton(Of T)
+  name.vb: NetworkSceneSingleton(Of T)
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: NetworkSceneSingleton`1
+    name: NetworkSceneSingleton
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  name: SetRectHeight(Component, float)
+  nameWithType: RectTransformExtensions.SetRectHeight(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectHeight(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component, Single)
+  name.vb: SetRectHeight(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectHeight(UnityEngine.Component,System.Single)
+    name: SetRectHeight
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectHeight_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions
+  commentId: T:NuclearOption.RectTransformExtensions
+  parent: NuclearOption
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html
+  name: RectTransformExtensions
+  nameWithType: RectTransformExtensions
+  fullName: NuclearOption.RectTransformExtensions
+- uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  name: SetRectSize(Component, Vector2)
+  nameWithType: RectTransformExtensions.SetRectSize(Component, Vector2)
+  fullName: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component, UnityEngine.Vector2)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectSize(UnityEngine.Component,UnityEngine.Vector2)
+    name: SetRectSize
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectSize_UnityEngine_Component_UnityEngine_Vector2_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector2
+    name: Vector2
+    isExternal: true
+  - name: )
+- uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  commentId: M:NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+  isExternal: true
+  href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  name: SetRectWidth(Component, float)
+  nameWithType: RectTransformExtensions.SetRectWidth(Component, float)
+  fullName: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, float)
+  nameWithType.vb: RectTransformExtensions.SetRectWidth(Component, Single)
+  fullName.vb: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component, Single)
+  name.vb: SetRectWidth(Component, Single)
+  spec.csharp:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: NuclearOption.RectTransformExtensions.SetRectWidth(UnityEngine.Component,System.Single)
+    name: SetRectWidth
+    isExternal: true
+    href: NuclearOption.RectTransformExtensions.html#NuclearOption_RectTransformExtensions_SetRectWidth_UnityEngine_Component_System_Single_
+  - name: (
+  - uid: UnityEngine.Component
+    name: Component
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+  - name: )
+- uid: NuclearOption
+  commentId: N:NuclearOption
+  isExternal: true
+  name: NuclearOption
+  nameWithType: NuclearOption
+  fullName: NuclearOption
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.Awake
+  commentId: M:NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.Awake
+  parent: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}
+  definition: NetworkSceneSingleton`1.Awake
+  name: Awake()
+  nameWithType: NetworkSceneSingleton<ChatCommandManager>.Awake()
+  fullName: NetworkSceneSingleton<NuclearOption.Chat.ChatCommandManager>.Awake()
+  nameWithType.vb: NetworkSceneSingleton(Of ChatCommandManager).Awake()
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Chat.ChatCommandManager).Awake()
+  spec.csharp:
+  - uid: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Chat.ChatCommandManager.Awake*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.Awake
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_Awake
+  name: Awake
+  nameWithType: ChatCommandManager.Awake
+  fullName: NuclearOption.Chat.ChatCommandManager.Awake
+- uid: NetworkSceneSingleton`1.Awake
+  commentId: M:NetworkSceneSingleton`1.Awake
+  isExternal: true
+  name: Awake()
+  nameWithType: NetworkSceneSingleton<T>.Awake()
+  fullName: NetworkSceneSingleton<T>.Awake()
+  nameWithType.vb: NetworkSceneSingleton(Of T).Awake()
+  fullName.vb: NetworkSceneSingleton(Of T).Awake()
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton`1.Awake
+    name: Awake
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_TryGetModServerCommandDescriptor_System_String_NuclearOption_Chat_ChatCommandDescriptor__
+  name: TryGetModServerCommandDescriptor
+  nameWithType: ChatCommandManager.TryGetModServerCommandDescriptor
+  fullName: NuclearOption.Chat.ChatCommandManager.TryGetModServerCommandDescriptor
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: NuclearOption.Chat.ChatCommandDescriptor
+  commentId: T:NuclearOption.Chat.ChatCommandDescriptor
+  parent: NuclearOption.Chat
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandDescriptor.html
+  name: ChatCommandDescriptor
+  nameWithType: ChatCommandDescriptor
+  fullName: NuclearOption.Chat.ChatCommandDescriptor
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_TryGetServerCommandDescriptor_System_String_NuclearOption_Chat_ChatCommandDescriptor__
+  name: TryGetServerCommandDescriptor
+  nameWithType: ChatCommandManager.TryGetServerCommandDescriptor
+  fullName: NuclearOption.Chat.ChatCommandManager.TryGetServerCommandDescriptor
+- uid: NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_GetAllCommandDescriptors_System_Collections_Generic_List_NuclearOption_Chat_ChatCommandDescriptor__
+  name: GetAllCommandDescriptors
+  nameWithType: ChatCommandManager.GetAllCommandDescriptors
+  fullName: NuclearOption.Chat.ChatCommandManager.GetAllCommandDescriptors
+- uid: System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor}
+  commentId: T:System.Collections.Generic.List{NuclearOption.Chat.ChatCommandDescriptor}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: NuclearOption.Chat.ChatCommandDescriptor.html
+  name: List<ChatCommandDescriptor>
+  nameWithType: List<ChatCommandDescriptor>
+  fullName: System.Collections.Generic.List<NuclearOption.Chat.ChatCommandDescriptor>
+  nameWithType.vb: List(Of ChatCommandDescriptor)
+  fullName.vb: System.Collections.Generic.List(Of NuclearOption.Chat.ChatCommandDescriptor)
+  name.vb: List(Of ChatCommandDescriptor)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.Chat.ChatCommandDescriptor
+    name: ChatCommandDescriptor
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandDescriptor.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.Chat.ChatCommandDescriptor
+    name: ChatCommandDescriptor
+    isExternal: true
+    href: NuclearOption.Chat.ChatCommandDescriptor.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: NuclearOption.Chat.ChatCommandManager.IsCommandVisible*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.IsCommandVisible
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_IsCommandVisible_NuclearOption_Chat_ChatCommandDescriptor_
+  name: IsCommandVisible
+  nameWithType: ChatCommandManager.IsCommandVisible
+  fullName: NuclearOption.Chat.ChatCommandManager.IsCommandVisible
+- uid: NuclearOption.Chat.ChatCommandManager.HasLocalPermission*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.HasLocalPermission
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_HasLocalPermission_NuclearOption_ModdingApi_PermissionLevel_
+  name: HasLocalPermission
+  nameWithType: ChatCommandManager.HasLocalPermission
+  fullName: NuclearOption.Chat.ChatCommandManager.HasLocalPermission
+- uid: NuclearOption.ModdingApi.PermissionLevel
+  commentId: T:NuclearOption.ModdingApi.PermissionLevel
+  parent: NuclearOption.ModdingApi
+  isExternal: true
+  href: NuclearOption.ModdingApi.PermissionLevel.html
+  name: PermissionLevel
+  nameWithType: PermissionLevel
+  fullName: NuclearOption.ModdingApi.PermissionLevel
+- uid: NuclearOption.ModdingApi
+  commentId: N:NuclearOption.ModdingApi
+  isExternal: true
+  name: NuclearOption.ModdingApi
+  nameWithType: NuclearOption.ModdingApi
+  fullName: NuclearOption.ModdingApi
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.ModdingApi
+    name: ModdingApi
+    isExternal: true
+- uid: NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_ExecuteCommandLocal_System_String_System_String_
+  name: ExecuteCommandLocal
+  nameWithType: ChatCommandManager.ExecuteCommandLocal
+  fullName: NuclearOption.Chat.ChatCommandManager.ExecuteCommandLocal
+- uid: NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_CmdExecuteCommand_System_String_System_String_Mirage_INetworkPlayer_
+  name: CmdExecuteCommand
+  nameWithType: ChatCommandManager.CmdExecuteCommand
+  fullName: NuclearOption.Chat.ChatCommandManager.CmdExecuteCommand
+- uid: Mirage.INetworkPlayer
+  commentId: T:Mirage.INetworkPlayer
+  parent: Mirage
+  isExternal: true
+  name: INetworkPlayer
+  nameWithType: INetworkPlayer
+  fullName: Mirage.INetworkPlayer
+- uid: Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+  commentId: T:Cysharp.Threading.Tasks.UniTask{NuclearOption.ModdingApi.ChatCommandResult}
+  parent: Cysharp.Threading.Tasks
+  definition: Cysharp.Threading.Tasks.UniTask`1
+  href: NuclearOption.ModdingApi.ChatCommandResult.html
+  name: UniTask<ChatCommandResult>
+  nameWithType: UniTask<ChatCommandResult>
+  fullName: Cysharp.Threading.Tasks.UniTask<NuclearOption.ModdingApi.ChatCommandResult>
+  nameWithType.vb: UniTask(Of ChatCommandResult)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of NuclearOption.ModdingApi.ChatCommandResult)
+  name.vb: UniTask(Of ChatCommandResult)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - uid: NuclearOption.ModdingApi.ChatCommandResult
+    name: ChatCommandResult
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandResult.html
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: NuclearOption.ModdingApi.ChatCommandResult
+    name: ChatCommandResult
+    isExternal: true
+    href: NuclearOption.ModdingApi.ChatCommandResult.html
+  - name: )
+- uid: Cysharp.Threading.Tasks.UniTask`1
+  commentId: T:Cysharp.Threading.Tasks.UniTask`1
+  isExternal: true
+  name: UniTask<T>
+  nameWithType: UniTask<T>
+  fullName: Cysharp.Threading.Tasks.UniTask<T>
+  nameWithType.vb: UniTask(Of T)
+  fullName.vb: Cysharp.Threading.Tasks.UniTask(Of T)
+  name.vb: UniTask(Of T)
+  spec.csharp:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Cysharp.Threading.Tasks.UniTask`1
+    name: UniTask
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Cysharp.Threading.Tasks
+  commentId: N:Cysharp.Threading.Tasks
+  isExternal: true
+  name: Cysharp.Threading.Tasks
+  nameWithType: Cysharp.Threading.Tasks
+  fullName: Cysharp.Threading.Tasks
+  spec.csharp:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+  spec.vb:
+  - uid: Cysharp
+    name: Cysharp
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading
+    name: Threading
+    isExternal: true
+  - name: .
+  - uid: Cysharp.Threading.Tasks
+    name: Tasks
+    isExternal: true
+- uid: NuclearOption.Chat.ChatCommandManager.#ctor*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.#ctor
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager__ctor
+  name: ChatCommandManager
+  nameWithType: ChatCommandManager.ChatCommandManager
+  fullName: NuclearOption.Chat.ChatCommandManager.ChatCommandManager
+  nameWithType.vb: ChatCommandManager.New
+  fullName.vb: NuclearOption.Chat.ChatCommandManager.New
+  name.vb: New
+- uid: NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_UserCode_CmdExecuteCommand__1762240835_System_String_System_String_Mirage_INetworkPlayer_
+  name: UserCode_CmdExecuteCommand_-1762240835
+  nameWithType: ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835
+  fullName: NuclearOption.Chat.ChatCommandManager.UserCode_CmdExecuteCommand_-1762240835
+- uid: NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_Skeleton_CmdExecuteCommand__1762240835_Mirage_NetworkBehaviour_Mirage_Serialization_NetworkReader_Mirage_INetworkPlayer_System_Int32_
+  name: Skeleton_CmdExecuteCommand_-1762240835
+  nameWithType: ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835
+  fullName: NuclearOption.Chat.ChatCommandManager.Skeleton_CmdExecuteCommand_-1762240835
+- uid: Mirage.Serialization.NetworkReader
+  commentId: T:Mirage.Serialization.NetworkReader
+  parent: Mirage.Serialization
+  isExternal: true
+  name: NetworkReader
+  nameWithType: NetworkReader
+  fullName: Mirage.Serialization.NetworkReader
+- uid: Mirage.Serialization
+  commentId: N:Mirage.Serialization
+  isExternal: true
+  name: Mirage.Serialization
+  nameWithType: Mirage.Serialization
+  fullName: Mirage.Serialization
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.Serialization
+    name: Serialization
+    isExternal: true
+- uid: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.GetRpcCount
+  commentId: M:NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.GetRpcCount
+  parent: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}
+  definition: NetworkSceneSingleton`1.GetRpcCount
+  name: GetRpcCount()
+  nameWithType: NetworkSceneSingleton<ChatCommandManager>.GetRpcCount()
+  fullName: NetworkSceneSingleton<NuclearOption.Chat.ChatCommandManager>.GetRpcCount()
+  nameWithType.vb: NetworkSceneSingleton(Of ChatCommandManager).GetRpcCount()
+  fullName.vb: NetworkSceneSingleton(Of NuclearOption.Chat.ChatCommandManager).GetRpcCount()
+  spec.csharp:
+  - uid: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton{NuclearOption.Chat.ChatCommandManager}.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+- uid: NuclearOption.Chat.ChatCommandManager.GetRpcCount*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.GetRpcCount
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_GetRpcCount
+  name: GetRpcCount
+  nameWithType: ChatCommandManager.GetRpcCount
+  fullName: NuclearOption.Chat.ChatCommandManager.GetRpcCount
+- uid: NetworkSceneSingleton`1.GetRpcCount
+  commentId: M:NetworkSceneSingleton`1.GetRpcCount
+  isExternal: true
+  name: GetRpcCount()
+  nameWithType: NetworkSceneSingleton<T>.GetRpcCount()
+  fullName: NetworkSceneSingleton<T>.GetRpcCount()
+  nameWithType.vb: NetworkSceneSingleton(Of T).GetRpcCount()
+  fullName.vb: NetworkSceneSingleton(Of T).GetRpcCount()
+  spec.csharp:
+  - uid: NetworkSceneSingleton`1.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: NetworkSceneSingleton`1.GetRpcCount
+    name: GetRpcCount
+    isExternal: true
+  - name: (
+  - name: )
+- uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  commentId: M:Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  parent: Mirage.NetworkBehaviour
+  isExternal: true
+  name: RegisterRpc(RemoteCallCollection)
+  nameWithType: NetworkBehaviour.RegisterRpc(RemoteCallCollection)
+  fullName: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+  spec.csharp:
+  - uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+    name: RegisterRpc
+    isExternal: true
+  - name: (
+  - uid: Mirage.RemoteCalls.RemoteCallCollection
+    name: RemoteCallCollection
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Mirage.NetworkBehaviour.RegisterRpc(Mirage.RemoteCalls.RemoteCallCollection)
+    name: RegisterRpc
+    isExternal: true
+  - name: (
+  - uid: Mirage.RemoteCalls.RemoteCallCollection
+    name: RemoteCallCollection
+    isExternal: true
+  - name: )
+- uid: NuclearOption.Chat.ChatCommandManager.RegisterRpc*
+  commentId: Overload:NuclearOption.Chat.ChatCommandManager.RegisterRpc
+  isExternal: true
+  href: NuclearOption.Chat.ChatCommandManager.html#NuclearOption_Chat_ChatCommandManager_RegisterRpc_Mirage_RemoteCalls_RemoteCallCollection_
+  name: RegisterRpc
+  nameWithType: ChatCommandManager.RegisterRpc
+  fullName: NuclearOption.Chat.ChatCommandManager.RegisterRpc
+- uid: Mirage.RemoteCalls.RemoteCallCollection
+  commentId: T:Mirage.RemoteCalls.RemoteCallCollection
+  parent: Mirage.RemoteCalls
+  isExternal: true
+  name: RemoteCallCollection
+  nameWithType: RemoteCallCollection
+  fullName: Mirage.RemoteCalls.RemoteCallCollection
+- uid: Mirage.RemoteCalls
+  commentId: N:Mirage.RemoteCalls
+  isExternal: true
+  name: Mirage.RemoteCalls
+  nameWithType: Mirage.RemoteCalls
+  fullName: Mirage.RemoteCalls
+  spec.csharp:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.RemoteCalls
+    name: RemoteCalls
+    isExternal: true
+  spec.vb:
+  - uid: Mirage
+    name: Mirage
+    isExternal: true
+  - name: .
+  - uid: Mirage.RemoteCalls
+    name: RemoteCalls
+    isExternal: true

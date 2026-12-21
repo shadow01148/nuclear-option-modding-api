@@ -1,0 +1,231 @@
+### YamlMime:ManagedReference
+items:
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  commentId: T:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  id: GraphEditor.PinConnectionDelegate
+  parent: NuclearOption.NodeGraph
+  children:
+  - NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.#ctor(System.Object,System.IntPtr)
+  - NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin,System.AsyncCallback,System.Object)
+  - NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke(System.IAsyncResult)
+  - NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  langs:
+  - csharp
+  - vb
+  name: GraphEditor.PinConnectionDelegate
+  nameWithType: GraphEditor.PinConnectionDelegate
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  type: Delegate
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public delegate void GraphEditor.PinConnectionDelegate(GraphPin outputPin, GraphPin inputPin)
+    parameters:
+    - id: outputPin
+      type: NuclearOption.NodeGraph.GraphPin
+    - id: inputPin
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public Delegate Sub GraphEditor.PinConnectionDelegate(outputPin As GraphPin, inputPin As GraphPin)
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.#ctor(System.Object,System.IntPtr)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.#ctor(System.Object,System.IntPtr)
+  id: '#ctor(System.Object,System.IntPtr)'
+  parent: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  langs:
+  - csharp
+  - vb
+  name: PinConnectionDelegate(object, IntPtr)
+  nameWithType: GraphEditor.PinConnectionDelegate.PinConnectionDelegate(object, IntPtr)
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.PinConnectionDelegate(object, System.IntPtr)
+  type: Constructor
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public PinConnectionDelegate(object @object, IntPtr method)
+    parameters:
+    - id: object
+      type: System.Object
+    - id: method
+      type: System.IntPtr
+    content.vb: Public Sub New([object] As Object, method As IntPtr)
+  overload: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.#ctor*
+  nameWithType.vb: GraphEditor.PinConnectionDelegate.New(Object, IntPtr)
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.New(Object, System.IntPtr)
+  name.vb: New(Object, IntPtr)
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  id: Invoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin)
+  parent: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  langs:
+  - csharp
+  - vb
+  name: Invoke(GraphPin, GraphPin)
+  nameWithType: GraphEditor.PinConnectionDelegate.Invoke(GraphPin, GraphPin)
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke(NuclearOption.NodeGraph.GraphPin, NuclearOption.NodeGraph.GraphPin)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public virtual void Invoke(GraphPin outputPin, GraphPin inputPin)
+    parameters:
+    - id: outputPin
+      type: NuclearOption.NodeGraph.GraphPin
+    - id: inputPin
+      type: NuclearOption.NodeGraph.GraphPin
+    content.vb: Public Overridable Sub Invoke(outputPin As GraphPin, inputPin As GraphPin)
+  overload: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke*
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin,System.AsyncCallback,System.Object)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin,System.AsyncCallback,System.Object)
+  id: BeginInvoke(NuclearOption.NodeGraph.GraphPin,NuclearOption.NodeGraph.GraphPin,System.AsyncCallback,System.Object)
+  parent: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  langs:
+  - csharp
+  - vb
+  name: BeginInvoke(GraphPin, GraphPin, AsyncCallback, object)
+  nameWithType: GraphEditor.PinConnectionDelegate.BeginInvoke(GraphPin, GraphPin, AsyncCallback, object)
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke(NuclearOption.NodeGraph.GraphPin, NuclearOption.NodeGraph.GraphPin, System.AsyncCallback, object)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public virtual IAsyncResult BeginInvoke(GraphPin outputPin, GraphPin inputPin, AsyncCallback callback, object @object)
+    parameters:
+    - id: outputPin
+      type: NuclearOption.NodeGraph.GraphPin
+    - id: inputPin
+      type: NuclearOption.NodeGraph.GraphPin
+    - id: callback
+      type: System.AsyncCallback
+    - id: object
+      type: System.Object
+    return:
+      type: System.IAsyncResult
+    content.vb: Public Overridable Function BeginInvoke(outputPin As GraphPin, inputPin As GraphPin, callback As AsyncCallback, [object] As Object) As IAsyncResult
+  overload: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke*
+  nameWithType.vb: GraphEditor.PinConnectionDelegate.BeginInvoke(GraphPin, GraphPin, AsyncCallback, Object)
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke(NuclearOption.NodeGraph.GraphPin, NuclearOption.NodeGraph.GraphPin, System.AsyncCallback, Object)
+  name.vb: BeginInvoke(GraphPin, GraphPin, AsyncCallback, Object)
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke(System.IAsyncResult)
+  commentId: M:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke(System.IAsyncResult)
+  id: EndInvoke(System.IAsyncResult)
+  parent: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate
+  langs:
+  - csharp
+  - vb
+  name: EndInvoke(IAsyncResult)
+  nameWithType: GraphEditor.PinConnectionDelegate.EndInvoke(IAsyncResult)
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke(System.IAsyncResult)
+  type: Method
+  assemblies:
+  - Assembly-CSharp
+  namespace: NuclearOption.NodeGraph
+  syntax:
+    content: public virtual void EndInvoke(IAsyncResult result)
+    parameters:
+    - id: result
+      type: System.IAsyncResult
+    content.vb: Public Overridable Sub EndInvoke(result As IAsyncResult)
+  overload: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke*
+references:
+- uid: NuclearOption.NodeGraph
+  commentId: N:NuclearOption.NodeGraph
+  isExternal: true
+  name: NuclearOption.NodeGraph
+  nameWithType: NuclearOption.NodeGraph
+  fullName: NuclearOption.NodeGraph
+  spec.csharp:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+  spec.vb:
+  - uid: NuclearOption
+    name: NuclearOption
+    isExternal: true
+  - name: .
+  - uid: NuclearOption.NodeGraph
+    name: NodeGraph
+    isExternal: true
+- uid: NuclearOption.NodeGraph.GraphPin
+  commentId: T:NuclearOption.NodeGraph.GraphPin
+  parent: NuclearOption.NodeGraph
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphPin.html
+  name: GraphPin
+  nameWithType: GraphPin
+  fullName: NuclearOption.NodeGraph.GraphPin
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.#ctor*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.#ctor
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.html#NuclearOption_NodeGraph_GraphEditor_PinConnectionDelegate__ctor_System_Object_System_IntPtr_
+  name: PinConnectionDelegate
+  nameWithType: GraphEditor.PinConnectionDelegate.PinConnectionDelegate
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.PinConnectionDelegate
+  nameWithType.vb: GraphEditor.PinConnectionDelegate.New
+  fullName.vb: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.New
+  name.vb: New
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IntPtr
+  commentId: T:System.IntPtr
+  parent: System
+  isExternal: true
+  name: IntPtr
+  nameWithType: IntPtr
+  fullName: System.IntPtr
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.html#NuclearOption_NodeGraph_GraphEditor_PinConnectionDelegate_Invoke_NuclearOption_NodeGraph_GraphPin_NuclearOption_NodeGraph_GraphPin_
+  name: Invoke
+  nameWithType: GraphEditor.PinConnectionDelegate.Invoke
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.Invoke
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.html#NuclearOption_NodeGraph_GraphEditor_PinConnectionDelegate_BeginInvoke_NuclearOption_NodeGraph_GraphPin_NuclearOption_NodeGraph_GraphPin_System_AsyncCallback_System_Object_
+  name: BeginInvoke
+  nameWithType: GraphEditor.PinConnectionDelegate.BeginInvoke
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.BeginInvoke
+- uid: System.AsyncCallback
+  commentId: T:System.AsyncCallback
+  parent: System
+  isExternal: true
+  name: AsyncCallback
+  nameWithType: AsyncCallback
+  fullName: System.AsyncCallback
+- uid: System.IAsyncResult
+  commentId: T:System.IAsyncResult
+  parent: System
+  isExternal: true
+  name: IAsyncResult
+  nameWithType: IAsyncResult
+  fullName: System.IAsyncResult
+- uid: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke*
+  commentId: Overload:NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke
+  isExternal: true
+  href: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.html#NuclearOption_NodeGraph_GraphEditor_PinConnectionDelegate_EndInvoke_System_IAsyncResult_
+  name: EndInvoke
+  nameWithType: GraphEditor.PinConnectionDelegate.EndInvoke
+  fullName: NuclearOption.NodeGraph.GraphEditor.PinConnectionDelegate.EndInvoke
